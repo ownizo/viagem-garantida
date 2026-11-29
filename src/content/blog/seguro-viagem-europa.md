@@ -9,7 +9,7 @@ kicker: 'Europa'
 featured: false
 faqs:
   - q: 'Preciso de seguro de viagem para viajar na Europa?'
-    a: 'Para quem reside em Portugal, não é obrigatório. O Cartão Europeu de Seguro de Doença dá acesso ao sistema público dos países da UE, do EEE, da Suíça e do Reino Unido, mas não cobre clínicas privadas nem o regresso a Portugal. Para quem vem de fora da Europa, o seguro com cobertura mínima de 30 000 € é exigido para o visto Schengen e pode ser pedido na fronteira.'
+    a: 'Para quem reside em Portugal, não é obrigatório. O Cartão Europeu de Seguro de Doença dá acesso ao sistema público dos países da UE, do EEE, da Suíça e do Reino Unido, mas não cobre clínicas privadas nem o retorno a Portugal. Para quem vem de fora da Europa, o seguro com cobertura mínima de 30 000 € é exigido para o visto Schengen e pode ser pedido na fronteira.'
   - q: 'Um só seguro cobre vários países europeus na mesma viagem?'
     a: 'Sim, desde que a zona geográfica da apólice seja a Europa e inclua todos os países do roteiro. No comparador pode indicar até 20 destinos.'
   - q: 'Os países europeus fora da UE estão incluídos na zona Europa?'
@@ -25,7 +25,7 @@ faqs:
 O **Cartão Europeu de Seguro de Doença (CESD)** dá acesso ao sistema **público** dos países da União Europeia, Islândia, Liechtenstein, Noruega, Suíça e Reino Unido, nas mesmas condições dos residentes. Ficam de fora:
 
 - **clínicas e hospitais privados**, muito comuns nas zonas turísticas;
-- o **repatriamento** e o transporte sanitário para Portugal;
+- o **repatriação** e o transporte sanitário para Portugal;
 - os copagamentos e a parte não comparticipada, que em alguns países é significativa;
 - **bagagem**, **cancelamento** e **responsabilidade civil**.
 
@@ -43,11 +43,11 @@ Um interrail, uma road trip pelos Alpes ou um cruzeiro no Mediterrâneo cruzam v
 
 ### Neve
 
-Ski nos Alpes, nos Pirenéus ou em Andorra: o resgate em pista e o ski estão excluídos de muitas apólices base. Veja o [guia de seguro para ski](/blog/seguro-viagem-ski-neve).
+Esqui nos Alpes, nos Pirenéus ou em Andorra: o resgate em pista e o esqui estão excluídos de muitas apólices base. Veja o [guia de seguro para esqui](/blog/seguro-viagem-ski-neve).
 
 ## Para quem vem de fora da Europa
 
-Para os residentes no Brasil, em Angola, em Cabo Verde, em Moçambique e noutros países, o seguro tem outro peso:
+Para os residentes no Brasil, em Angola, em Cabo Verde, em Moçambique e em outros países, o seguro tem outro peso:
 
 - quem precisa de **visto Schengen** tem de apresentar um seguro com **pelo menos 30 000 €** de despesas médicas, válido em todo o espaço Schengen e durante toda a estadia — veja o [guia do seguro para visto Schengen](/blog/seguro-visto-schengen);
 - quem está **isento de visto**, como os brasileiros, pode ter de mostrar seguro e meios de subsistência na fronteira — veja o [guia para brasileiros](/blog/seguro-viagem-europa-brasileiros).
@@ -55,3 +55,15 @@ Para os residentes no Brasil, em Angola, em Cabo Verde, em Moçambique e noutros
 No comparador, escolha o seu **país de residência** e os países europeus do roteiro.
 
 [Comparar seguros de viagem para a Europa](/cotacao)
+
+<span id="guia-093"></span>
+
+## Melhor seguro viagem para Europa
+
+Para um roteiro europeu, comece pela lista de países, confira o período completo e, se houver solicitação de visto, use a lista documental do consulado. Compare os limites de duas ofertas somente depois de identificar a moeda de cada cobertura.
+
+<span id="guia-187"></span>
+
+## Quanto custa seguro viagem Europa?
+
+Para saber quanto custa para a Europa, cote os países efetivos e as datas de ida e volta. Se uma oferta usar denominação regional, confirme a área. Compare preço total e limite médico com as respectivas moedas.

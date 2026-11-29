@@ -1,7 +1,7 @@
 ---
 title: 'Seguro de viagem com cancelamento incluído: como funciona e quanto cobre'
 seoTitle: "Seguro de viagem com cancelamento: como funciona"
-description: 'Seguro de viagem completo com cancelamento ou só seguro de cancelamento? Quando subscrever, que capital indicar, que motivos são aceites e como comparar.'
+description: 'Seguro de viagem completo com cancelamento ou só seguro de cancelamento? Quando contratar, que capital indicar, que motivos são aceites e como comparar.'
 category: cancelamento
 pubDate: 2026-11-25
 readingTime: 6
@@ -11,18 +11,18 @@ faqs:
   - q: 'Posso ter só seguro de cancelamento, sem despesas médicas?'
     a: 'Sim. Existem seguros só de cancelamento, pensados para quem já tem proteção médica por outra via — por exemplo, um seguro anual ou um cartão de crédito com seguro de viagem — e quer apenas proteger o valor da reserva. No comparador, escolha o tipo de viagem "Só cancelamento".'
   - q: 'Que valor devo indicar como custo da viagem?'
-    a: 'O custo total da viagem para todo o grupo: voos, alojamento, pacote e atividades já pagas e não reembolsáveis. Se indicar menos, o reembolso fica limitado a esse valor.'
-  - q: 'Quando devo subscrever o seguro com cancelamento?'
-    a: 'O mais cedo possível, idealmente logo a seguir à reserva. Muitas apólices só aceitam a cobertura de cancelamento se for subscrita dentro de um prazo após a reserva e nunca cobrem um motivo que já existia na data da subscrição.'
+    a: 'O custo total da viagem para todo o grupo: voos, hospedagem, pacote e atividades já pagas e não reembolsáveis. Se indicar menos, o reembolso fica limitado a esse valor.'
+  - q: 'Quando devo contratar o seguro com cancelamento?'
+    a: 'O mais cedo possível, idealmente logo a seguir à reserva. Muitas apólices só aceitam a cobertura de cancelamento se for subscrita dentro de um prazo após a reserva e nunca cobrem um motivo que já existia na data da contratação.'
   - q: 'O seguro de cancelamento cobre se eu mudar de ideias?'
     a: 'Não. Só reembolsa pelos motivos previstos na apólice, como doença grave, acidente ou falecimento de familiar. Algumas apólices mais completas aceitam qualquer motivo justificado e documentado, mas mudar de ideias não é um deles.'
 ---
 
-Muitas pesquisas por seguro de viagem acabam numa pergunta mais específica: **"tem cancelamento incluído?"**. A resposta depende da apólice — há seguros que o incluem, seguros onde é opcional e seguros só de cancelamento. Este guia ajuda a escolher.
+Muitas pesquisas por seguro de viagem acabam em uma pergunta mais específica: **"tem cancelamento incluído?"**. A resposta depende da apólice — há seguros que o incluem, seguros onde é opcional e seguros só de cancelamento. Este guia ajuda a escolher.
 
 ## Três formas de ter cobertura de cancelamento
 
-**1. Seguro de viagem completo com cancelamento.** Despesas médicas, repatriamento, bagagem e cancelamento numa só apólice. É a escolha natural para uma viagem cara reservada com antecedência.
+**1. Seguro de viagem completo com cancelamento.** Despesas médicas, repatriação, bagagem e cancelamento em uma só apólice. É a escolha natural para uma viagem cara reservada com antecedência.
 
 **2. Seguro de viagem com cancelamento opcional.** A apólice base não inclui cancelamento; acrescenta-se com o capital da viagem. Permite ajustar o preço ao que realmente está em risco.
 
@@ -45,11 +45,11 @@ As apólices mais completas aceitam **qualquer motivo justificado** e documentad
 
 ## O capital: indique o custo total
 
-O capital de cancelamento é o custo total da viagem para **todo o grupo**: voos, alojamento, pacote, atividades e transfers já pagos. Se indicar menos, o reembolso fica limitado a esse valor; se indicar mais, paga um prémio maior sem benefício.
+O capital de cancelamento é o custo total da viagem para **todo o grupo**: voos, hospedagem, pacote, atividades e transfers já pagos. Se indicar menos, o reembolso fica limitado a esse valor; se indicar mais, paga um prêmio maior sem benefício.
 
 Atenção à **franquia**: muitas apólices deduzem uma percentagem ou um valor fixo ao reembolso.
 
-## Quando subscrever
+## Quando contratar
 
 O mais cedo possível. Duas razões:
 
@@ -72,7 +72,19 @@ O seguro entra quando é **o viajante** que não pode viajar por um motivo cober
 - Lista de motivos ou "qualquer motivo justificado".
 - Capital máximo por pessoa e por viagem.
 - Franquia.
-- Prazo para subscrever após a reserva.
-- Se inclui **interrupção** (regresso antecipado com reembolso dos dias perdidos).
+- Prazo para contratar após a reserva.
+- Se inclui **interrupção** (retorno antecipado com reembolso dos dias perdidos).
 
 [Comparar seguros com cancelamento](/cotacao?cancelamento=1) · [Só cancelamento](/cotacao?purpose=cancelamento)
+
+<span id="guia-161"></span>
+
+## Seguro viagem: Interrupção de viagem
+
+Interrupção ocorre com a viagem em andamento. Identifique quais serviços ficaram sem uso e pergunte à central se a cláusula inclui novas passagens, a parte perdida da reserva ou ambos.
+
+<span id="guia-245"></span>
+
+## Interrupção de viagem: como acionar
+
+Se precisar interromper a viagem, identifique o trecho já utilizado e o que ficou sem uso. Avise a assistência antes da remarcação quando possível. Peça o demonstrativo das diárias ou passeios perdidos e das devoluções.

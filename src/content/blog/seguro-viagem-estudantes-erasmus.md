@@ -9,7 +9,7 @@ kicker: 'Estudar lá fora'
 featured: true
 ---
 
-Estudar fora durante um semestre ou um ano é uma das experiências mais marcantes da vida académica. É também um período longo, longe da rede de apoio habitual, em que o estudante vive, desloca-se, pratica desporto e viaja dentro do país de acolhimento. Um seguro de férias de duas semanas não foi pensado para isto.
+Estudar fora durante um semestre ou um ano é uma das experiências mais marcantes da vida académica. É também um período longo, longe da rede de apoio habitual, em que o estudante vive, desloca-se, pratica esporte e viaja dentro do país de acolhimento. Um seguro de férias de duas semanas não foi pensado para isto.
 
 ## Porque é que uma estadia académica precisa de outro seguro
 
@@ -18,11 +18,11 @@ Os seguros de viagem convencionais têm durações máximas por viagem, muitas v
 ### O que deve estar incluído
 
 - **Despesas médicas e hospitalização** durante toda a estadia, com capitais adequados ao país de destino.
-- **Repatriamento ou transporte sanitário** para Portugal em caso de doença grave ou acidente.
+- **Repatriação ou transporte sanitário** para Portugal em caso de doença grave ou acidente.
 - **Responsabilidade civil privada**: danos causados a terceiros, como inundar o apartamento do vizinho ou partir equipamento de um laboratório. Muitas universidades e residências pedem-na expressamente.
 - **Acidentes pessoais**, com capitais por invalidez permanente.
 - **Visita de familiar** em caso de hospitalização prolongada.
-- **Regresso antecipado** por falecimento ou doença grave de um familiar.
+- **Retorno antecipado** por falecimento ou doença grave de um familiar.
 - **Interrupção de estudos**, em algumas apólices: reembolso de propinas ou custos não recuperáveis se o estudante tiver de regressar por motivo coberto.
 
 ## Erasmus na Europa: e o Cartão Europeu de Seguro de Doença?
@@ -30,7 +30,7 @@ Os seguros de viagem convencionais têm durações máximas por viagem, muitas v
 O Cartão Europeu de Seguro de Doença (CESD) dá acesso aos cuidados de saúde **públicos** do país de acolhimento, nas mesmas condições dos cidadãos nacionais. É útil e deve ser pedido antes da partida — mas tem limites importantes:
 
 - Não cobre cuidados em **hospitais e clínicas privadas**, que são muitas vezes a primeira porta para estrangeiros.
-- Não cobre **repatriamento** nem transporte sanitário para Portugal.
+- Não cobre **repatriação** nem transporte sanitário para Portugal.
 - Não inclui **responsabilidade civil**, acidentes pessoais nem cobertura de bens.
 - Em vários países há **taxas moderadoras ou copagamentos** que ficam a cargo do doente.
 
@@ -42,10 +42,10 @@ Fora do espaço europeu não há CESD. O seguro é a única proteção — e em 
 
 ## Desporto, viagens dentro da viagem e vida noturna
 
-A vida de estudante no estrangeiro inclui escapadinhas de fim de semana, ski, surf, caminhadas na montanha. Três pontos a confirmar:
+A vida de estudante no estrangeiro inclui escapadinhas de fim de semana, esqui, surf, caminhadas na montanha. Três pontos a confirmar:
 
 1. **Viagens a outros países durante a estadia** estão cobertas? Algumas apólices limitam a cobertura ao país de estudo.
-2. **Desportos de inverno e de aventura** são frequentemente excluídos ou exigem extensão.
+2. **Esportes de inverno e de aventura** são frequentemente excluídos ou exigem extensão.
 3. **Exclusões relacionadas com álcool** são comuns em todas as apólices — vale a pena o estudante saber que existem.
 
 ## Estágios e trabalho
@@ -56,7 +56,7 @@ Num estágio profissional ou num programa de trabalho e estudo, confirme se a ap
 
 - Pedir o **CESD** (para destinos na UE/EEE e Suíça).
 - Pedir à universidade de acolhimento a **lista de requisitos de seguro** por escrito.
-- Contratar um seguro com **duração igual à estadia completa**, incluindo dias de chegada e regresso.
+- Contratar um seguro com **duração igual à estadia completa**, incluindo dias de chegada e retorno.
 - Guardar a **apólice e o certificado em inglês** (ou na língua exigida) em formato digital.
 - Partilhar com a família o **número de assistência 24h**.
 

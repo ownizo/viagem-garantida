@@ -2,11 +2,11 @@
 country: 'Indonésia'
 code: 'ID'
 region: asia
-title: 'Seguro de viagem para Bali e Indonésia: scooters, vulcões e evacuação'
-seoTitle: "Seguro de viagem para Bali e Indonésia"
-description: 'Seguro de viagem para Bali e Indonésia: visto à chegada, taxa turística de Bali, scooters sem carta, trekking em vulcões, mergulho e evacuação médica.'
+title: "Seguro viagem para Indonésia para quem sai do Brasil"
+seoTitle: "Seguro viagem para Indonésia"
+description: "Em Bali e nas demais ilhas, compare as condições para surf, mergulho e traslados."
 mandatory: false
-summary: 'Não é exigido para entrar. Mas os acidentes de scooter são a primeira causa de problemas em Bali, e fora das zonas turísticas um caso grave pode exigir evacuação para Singapura ou Austrália.'
+summary: "Em Bali e nas demais ilhas, compare as condições para surf, mergulho e traslados."
 checklist:
   - 'Despesas médicas com pagamento direto — os hospitais privados de Bali pedem garantia.'
   - 'Transporte sanitário e evacuação com capital elevado.'
@@ -22,9 +22,19 @@ faqs:
   - q: 'O seguro cobre o trekking ao Monte Batur?'
     a: 'Depende da altitude e da apólice. O Batur é um trekking turístico comum, mas algumas apólices limitam atividades de montanha. Confirme os limites nas condições gerais.'
 related: ['destinos-asiaticos-em-alta', 'exclusoes-seguro-de-viagem', 'coberturas-medicas-essenciais']
-updatedDate: 2026-11-25
+updatedDate: 2026-11-29
 order: 17
 ---
+
+## Planejamento para residentes no Brasil
+
+Em Bali e nas demais ilhas, compare as condições para surf, mergulho e traslados. [Como comparar para este destino](/blog/seguro-viagem-asia-oriente-medio#guia-047).
+
+[Comparar para este roteiro](/cotacao?residencia=BR&destinos=ID) · [Conferir documentos e preparar a viagem](/planejar)
+
+## Contexto do guia original para quem viaja de Portugal
+
+As referências a passaporte português, documentação europeia e retorno a Portugal abaixo se aplicam a esse perfil. Para passaporte brasileiro, confira a lista da autoridade do destino para sua finalidade e datas.
 
 Bali é o grande sonho de longo curso para muitos portugueses: arrozais em Ubud, praias e surf em Uluwatu e Canggu, mergulho em Nusa Penida e nas Gili, o vulcão Batur ao nascer do sol. A Indonésia tem muito mais — Java, Lombok, Komodo —, mas é em Bali que acontece a maioria das viagens, e a maioria dos sinistros.
 
@@ -44,7 +54,7 @@ Alugar uma scooter é a forma mais comum de andar em Bali, e os acidentes são a
 - não usa **capacete**;
 - está sob efeito de **álcool**.
 
-Se não tem carta de mota, use transporte com motorista. Lemos todas as regras no guia de [exclusões](/blog/exclusoes-seguro-de-viagem).
+Se não tem carta de moto, use transporte com motorista. Lemos todas as regras no guia de [exclusões](/blog/exclusoes-seguro-de-viagem).
 
 ## Saúde e evacuação
 
@@ -52,7 +62,7 @@ Bali tem hospitais privados internacionais em Denpasar, Kuta e Nusa Dua, mas sã
 
 ## Mergulho, surf e vulcões
 
-O mergulho em Nusa Penida, Amed e nas Gili, o surf em Uluwatu e o trekking no Batur ou no Rinjani podem exigir uma cobertura de desportos. Confirme a profundidade máxima no mergulho e a altitude no trekking.
+O mergulho em Nusa Penida, Amed e nas Gili, o surf em Uluwatu e o trekking no Batur ou no Rinjani podem exigir uma cobertura de esportes. Confirme a profundidade máxima no mergulho e a altitude no trekking.
 
 ## Mosquitos e "Bali belly"
 

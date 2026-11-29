@@ -22,7 +22,7 @@ const cleanPath = Astro.url.pathname.replace(/(index)?\.html$/, '').replace(/\/+
 const canonical = new URL(cleanPath, SITE.url).toString().replace(/\/$/, cleanPath === '/' ? '/' : '');
 // Nome da marca no fim só quando o título completo ainda cabe nos ~60 caracteres que o Google mostra.
 const fullTitle =
-    title === SITE.name ? `Comparador de seguros de viagem | ${SITE.name}` : title.length + SITE.name.length + 3 > 60 ? title : `${title} | ${SITE.name}`;
+    title === SITE.name ? `Seguro viagem internacional | ${SITE.name}` : title.length + SITE.name.length + 3 > 60 ? title : `${title} | ${SITE.name}`;
 
 const orgLd = {
     '@context': 'https://schema.org',
@@ -31,13 +31,13 @@ const orgLd = {
     url: SITE.url,
     email: SITE.email,
     logo: `${SITE.url}/brand/logo-viagem-garantida.png`,
-    description: 'Comparador de seguros de viagem em Portugal, com ofertas ordenadas pela proteção médica. Os seguros são comercializados pela HelloSafe.',
+    description: SITE.description,
     slogan: SITE.tagline,
-    knowsAbout: ['Seguro de viagem', 'Seguro de cancelamento de viagem', 'Seguro de viagem para estudantes', 'Seguro de viagem para famílias', 'Repatriamento', 'Assistência em viagem'],
+    knowsAbout: ['Seguro de viagem', 'Seguro de cancelamento de viagem', 'Seguro de viagem para estudantes', 'Seguro de viagem para famílias', 'Repatriação', 'Assistência em viagem'],
     sameAs: SOCIAL.map((s) => s.href),
     parentOrganization: { '@type': 'Organization', name: OPERATOR.legalName, legalName: OPERATOR.legalName },
     address: { '@type': 'PostalAddress', streetAddress: 'Av. do Atlântico 16, Esc. 5.07', postalCode: '1990-019', addressLocality: 'Lisboa', addressCountry: 'PT' },
-    areaServed: 'PT'
+    areaServed: ['BR', 'PT']
 };
 const siteLd = {
     '@context': 'https://schema.org',
@@ -45,7 +45,7 @@ const siteLd = {
     name: SITE.name,
     alternateName: 'VG — Comparador de seguros de viagem',
     url: SITE.url,
-    inLanguage: 'pt-PT',
+    inLanguage: 'pt-BR',
     publisher: { '@type': 'Organization', name: SITE.name }
 };
 const isHome = cleanPath === '/';
@@ -53,9 +53,9 @@ const ldBlocks = [orgLd, ...(isHome ? [siteLd] : []), ...(jsonLd ? (Array.isArra
 ---
 
 <!doctype html>
-<html lang="pt-PT">
+<html lang="pt-BR">
     <head>
-        <!-- Google Consent Mode v2: tudo recusado por omissão; atualizado pelo banner de cookies (vg-consent) -->
+        <!-- Google Consent Mode v2: tudo recusado por padrão; atualizado pelo banner de cookies (vg-consent) -->
         <script is:inline>
             window.dataLayer = window.dataLayer || [];
             function gtag(){dataLayer.push(arguments);}
@@ -84,7 +84,7 @@ const ldBlocks = [orgLd, ...(isHome ? [siteLd] : []), ...(jsonLd ? (Array.isArra
         <meta name="theme-color" content="#14213D" />
 
         <meta property="og:type" content={type} />
-        <meta property="og:locale" content="pt_PT" />
+        <meta property="og:locale" content="pt_BR" />
         <meta property="og:site_name" content={SITE.name} />
         <meta property="og:title" content={fullTitle} />
         <meta property="og:description" content={description} />
@@ -96,7 +96,7 @@ const ldBlocks = [orgLd, ...(isHome ? [siteLd] : []), ...(jsonLd ? (Array.isArra
         {ldBlocks.map((block) => <script type="application/ld+json" set:html={JSON.stringify(block)} />)}
     </head>
     <body class="flex min-h-screen flex-col">
-        <a href="#conteudo" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded-full focus:bg-ink focus:px-4 focus:py-2 focus:text-paper">Saltar para o conteúdo</a>
+        <a href="#conteudo" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded-full focus:bg-ink focus:px-4 focus:py-2 focus:text-paper">Pular para o conteúdo</a>
         <Header />
         <main id="conteudo" class="grow"><slot /></main>
         <Footer />

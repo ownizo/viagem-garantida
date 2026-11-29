@@ -17,7 +17,7 @@ const all = await getCollection('destinos');
 const posts = await getCollection('blog');
 const related = d.data.related.map((id) => posts.find((p) => p.id === id)).filter(Boolean);
 const others = all.filter((x) => x.id !== d.id).sort((a, b) => Number(b.data.region === d.data.region) - Number(a.data.region === d.data.region) || a.data.order - b.data.order).slice(0, 6);
-const dateFmt = new Intl.DateTimeFormat('pt-PT', { day: 'numeric', month: 'long', year: 'numeric' });
+const dateFmt = new Intl.DateTimeFormat('pt-BR', { day: 'numeric', month: 'long', year: 'numeric' });
 const quoteHref = `/cotacao?destinos=${d.data.code}`;
 
 const ld = [
@@ -32,7 +32,7 @@ const ld = [
         headline: d.data.title,
         description: d.data.description,
         dateModified: d.data.updatedDate.toISOString(),
-        inLanguage: 'pt-PT',
+        inLanguage: 'pt-BR',
         about: { '@type': 'Country', name: d.data.country },
         mainEntityOfPage: `${SITE.url}/seguro-viagem/${d.id}`,
         author: { '@type': 'Organization', name: SITE.name, url: SITE.url },
@@ -57,8 +57,8 @@ const ld = [
                     <p class="mt-6 text-sm text-ink/50">Atualizado a <time datetime={d.data.updatedDate.toISOString()}>{dateFmt.format(d.data.updatedDate)}</time></p>
                 </div>
                 <div class="rounded-3xl border border-ink/10 bg-white/80 p-7">
-                    <p class="text-xs font-semibold uppercase tracking-[0.18em] text-ink/50">Seguro obrigatório para entrar?</p>
-                    <p class:list={['mt-2 font-serif text-3xl italic', d.data.mandatory ? 'text-sunset-deep' : 'text-sea']}>{d.data.mandatory ? 'Sim' : 'Não, mas indispensável'}</p>
+                    <p class="text-xs font-semibold uppercase tracking-[0.18em] text-ink/50">Documentos e cobertura</p>
+                    <p class="mt-2 font-semibold">Confira os requisitos para o seu passaporte e visto.</p>
                     <p class="mt-3 text-sm leading-relaxed text-ink-soft">{d.data.summary}</p>
                     <a href={quoteHref} class="btn-sunset mt-6 w-full">Comparar seguros para {d.data.country}</a>
                 </div>
@@ -85,7 +85,7 @@ const ld = [
                 {
                     d.data.faqs.length > 0 && (
                         <section class="mt-16" aria-labelledby="faq">
-                            <h2 id="faq" class="text-2xl">Perguntas frequentes</h2>
+                            <h2 id="faq" class="text-2xl">Perguntas do guia para quem sai de Portugal</h2>
                             <div class="mt-6 divide-y divide-ink/10 border-y border-ink/10">
                                 {d.data.faqs.map(({ q, a }) => (
                                     <details class="group py-5">
@@ -101,7 +101,7 @@ const ld = [
                     )
                 }
                 <p class="mt-10 text-xs leading-relaxed text-ink/50">
-                    As regras de entrada podem mudar sem aviso. Antes de viajar, confirme os requisitos no Portal das Comunidades Portuguesas e junto da embaixada ou consulado do país de destino. As coberturas, capitais e exclusões de cada seguro constam do IPID e das condições gerais da apólice.
+                    As regras de entrada podem mudar sem aviso. Antes de viajar, consulte a embaixada ou o consulado do destino para o seu passaporte e a finalidade da viagem. <a class="underline" href="/planejar">Consultar o planejador e as fontes</a>. As coberturas, capitais e exclusões de cada seguro constam do IPID e das condições gerais da apólice.
                 </p>
             </div>
             <aside class="hidden lg:block">

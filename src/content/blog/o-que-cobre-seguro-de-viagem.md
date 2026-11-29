@@ -1,7 +1,7 @@
 ---
 title: 'O que cobre um seguro de viagem? Todas as coberturas explicadas'
 seoTitle: "O que cobre um seguro de viagem? Coberturas explicadas"
-description: "Despesas médicas, repatriamento, cancelamento, bagagem, responsabilidade civil e assistência: o que cobre um seguro de viagem e o que verificar."
+description: "Despesas médicas, repatriação, cancelamento, bagagem, responsabilidade civil e assistência: o que cobre um seguro de viagem e o que verificar."
 category: coberturas
 pubDate: 2026-11-25
 readingTime: 9
@@ -9,7 +9,7 @@ kicker: 'Coberturas'
 featured: true
 faqs:
   - q: 'O que cobre um seguro de viagem básico?'
-    a: 'Um seguro de viagem básico cobre, em regra, despesas médicas e hospitalares no estrangeiro em caso de doença súbita ou acidente, repatriamento e transporte sanitário, e assistência 24 horas. Cancelamento, bagagem e responsabilidade civil podem estar incluídos ou ser opcionais, consoante a apólice.'
+    a: 'Um seguro de viagem básico cobre, em regra, despesas médicas e hospitalares no estrangeiro em caso de doença súbita ou acidente, repatriação e transporte sanitário, e assistência 24 horas. Cancelamento, bagagem e responsabilidade civil podem estar incluídos ou ser opcionais, consoante a apólice.'
   - q: 'O seguro de viagem cobre o cancelamento da viagem?'
     a: 'Só se a cobertura de cancelamento estiver incluída ou tiver sido contratada. Reembolsa as despesas já pagas e não recuperáveis quando o cancelamento se deve a um motivo coberto, como doença grave, acidente ou falecimento de um familiar.'
   - q: 'O seguro de viagem cobre perda de bagagem?'
@@ -24,35 +24,35 @@ faqs:
 
 ### Despesas médicas e hospitalares
 
-Paga consultas, exames, medicamentos, cirurgia e internamento no estrangeiro em caso de **doença súbita ou acidente**. É a cobertura mais importante, e a que deve comparar primeiro. O capital deve acompanhar o custo da saúde no destino: na Europa, os custos são moderados; nos Estados Unidos, no Canadá, no Japão ou na Suíça, um internamento pode chegar a valores de seis dígitos.
+Paga consultas, exames, medicamentos, cirurgia e internação no estrangeiro em caso de **doença súbita ou acidente**. É a cobertura mais importante, e a que deve comparar primeiro. O capital deve acompanhar o custo da saúde no destino: na Europa, os custos são moderados; nos Estados Unidos, no Canadá, no Japão ou na Suíça, uma internação pode chegar a valores de seis dígitos.
 
 Confirme também se a assistência **paga diretamente** ao hospital ou se terá de adiantar o valor e pedir reembolso. Desenvolvemos este tema no guia de [coberturas médicas essenciais](/blog/coberturas-medicas-essenciais).
 
-### Repatriamento e transporte sanitário
+### Repatriação e transporte sanitário
 
-Se o estado clínico o exigir, a seguradora organiza e paga o transporte para um hospital mais adequado ou o regresso a Portugal — de ambulância, voo comercial com acompanhamento médico ou avião-ambulância. Inclui normalmente o repatriamento em caso de falecimento. É a cobertura mais cara de acionar e a mais subvalorizada na compra.
+Se o estado clínico o exigir, a seguradora organiza e paga o transporte para um hospital mais adequado ou o retorno a Portugal — de ambulância, voo comercial com acompanhamento médico ou avião-ambulância. Inclui normalmente a repatriação em caso de falecimento. É a cobertura mais cara de acionar e a mais subvalorizada na compra.
 
 ### Assistência 24 horas
 
-Uma linha permanente, com equipa médica, que orienta o viajante para o hospital certo, fala com os médicos locais, autoriza despesas e organiza transportes. É ela que transforma um contrato numa ajuda real quando algo corre mal.
+Uma linha permanente, com equipe médica, que orienta o viajante para o hospital certo, fala com os médicos locais, autoriza despesas e organiza transportes. É ela que transforma um contrato em uma ajuda real quando algo corre mal.
 
 ### Acompanhante e visita de familiar
 
-Despesas de um familiar que acompanha o doente internado, ou bilhete e alojamento para um familiar visitar quem viaja sozinho e fica hospitalizado. Inclui frequentemente o prolongamento de estadia quando o médico não autoriza o regresso.
+Despesas de um familiar que acompanha o doente internado, ou bilhete e hospedagem para um familiar visitar quem viaja sozinho e fica hospitalizado. Inclui frequentemente o prolongamento de estadia quando o médico não autoriza o retorno.
 
 ## As coberturas que protegem o dinheiro da viagem
 
 ### Cancelamento
 
-Reembolsa as despesas já pagas e não recuperáveis — voos, hotel, pacote — se tiver de cancelar por um **motivo coberto**: doença grave, acidente, falecimento de familiar, convocatória judicial, entre outros. Só funciona se for subscrito com antecedência e se o capital corresponder ao custo total da viagem. Veja o [guia completo de cancelamento](/blog/seguro-cancelamento-viagem-guia) e o artigo sobre [seguro de viagem com cancelamento incluído](/blog/seguro-viagem-com-cancelamento).
+Reembolsa as despesas já pagas e não recuperáveis — voos, hotel, pacote — se tiver de cancelar por um **motivo coberto**: doença grave, acidente, falecimento de familiar, convocatória judicial, entre outros. Só funciona se for contratado com antecedência e se o capital corresponder ao custo total da viagem. Veja o [guia completo de cancelamento](/blog/seguro-cancelamento-viagem-guia) e o artigo sobre [seguro de viagem com cancelamento incluído](/blog/seguro-viagem-com-cancelamento).
 
-### Interrupção e regresso antecipado
+### Interrupção e retorno antecipado
 
-Paga o regresso antecipado e, em algumas apólices, os dias de viagem perdidos quando é preciso voltar por um motivo grave: doença ou falecimento de um familiar em Portugal, sinistro grave em casa.
+Paga o retorno antecipado e, em algumas apólices, os dias de viagem perdidos quando é preciso voltar por um motivo grave: doença ou falecimento de um familiar no país de residência, sinistro grave em casa.
 
 ### Atrasos e perdas de ligação
 
-Indemnizações ou despesas de refeição e alojamento quando o voo se atrasa várias horas ou se perde uma ligação. Estas coberturas não substituem os direitos que já tem perante a companhia aérea ao abrigo das regras europeias; complementam-nos.
+Indemnizações ou despesas de refeição e hospedagem quando o voo se atrasa várias horas ou se perde uma ligação. Estas coberturas não substituem os direitos que já tem perante a companhia aérea ao abrigo das regras europeias; complementam-nos.
 
 ## As coberturas complementares
 
@@ -62,7 +62,7 @@ Capital para perda, roubo ou dano da bagagem, com **sublimites** por objeto e ex
 
 ### Responsabilidade civil
 
-Cobre danos que cause involuntariamente a terceiros — partir um objeto numa loja, um acidente de ski que fere outra pessoa. É barata e pode evitar uma conta muito alta, sobretudo em países com indemnizações elevadas.
+Cobre danos que cause involuntariamente a terceiros — partir um objeto em uma loja, um acidente de esqui que fere outra pessoa. É barata e pode evitar uma conta muito alta, sobretudo em países com indemnizações elevadas.
 
 ### Acidentes pessoais
 
@@ -74,16 +74,52 @@ Adiantamento de cauções, apoio jurídico, perda de documentos, assistência ao
 
 ## E o que não cobre?
 
-Tão importante como as coberturas são as exclusões: doenças preexistentes, tratamentos programados, álcool, desportos de risco sem extensão, condução sem carta válida, entre outras. Lemos todas no guia de [exclusões do seguro de viagem](/blog/exclusoes-seguro-de-viagem).
+Tão importante como as coberturas são as exclusões: doenças preexistentes, tratamentos programados, álcool, esportes de risco sem extensão, condução sem carta válida, entre outras. Lemos todas no guia de [exclusões do seguro de viagem](/blog/exclusoes-seguro-de-viagem).
 
 ## Que coberturas escolher para a sua viagem
 
 | Viagem | O essencial |
 | --- | --- |
-| Fim de semana na Europa | Despesas médicas, repatriamento, assistência 24h. O Cartão Europeu de Seguro de Doença ajuda, mas não chega. |
+| Fim de semana na Europa | Despesas médicas, repatriação, assistência 24h. O Cartão Europeu de Seguro de Doença ajuda, mas não chega. |
 | Longo curso (EUA, Ásia, América do Sul) | Capital médico muito elevado, pagamento direto, transporte sanitário ilimitado ou elevado. |
 | Pacote ou viagem cara reservada com antecedência | Tudo o anterior e **cancelamento** pelo valor total da viagem. |
-| Ski, mergulho, trekking | Extensão de desportos e resgate. |
+| Esqui, mergulho, trekking | Extensão de esportes e resgate. |
 | Várias viagens por ano | Um [seguro anual multiviagem](/blog/seguro-viagem-anual-multiviagem). |
 
 O passo seguinte é comparar ofertas reais com as coberturas lado a lado. No comparador, as ofertas aparecem ordenadas pela proteção médica, não pelo preço. [Ver seguros para a minha viagem](/cotacao).
+
+<span id="guia-101"></span>
+
+## Seguro viagem básico ou completo
+
+“Básico” e “completo” são nomes comerciais. Para decidir, faça três colunas: despesa que deseja proteger, limite por evento e principal exclusão. Preencha com os documentos das duas ofertas.
+
+<span id="guia-105"></span>
+
+## Seguro viagem nacional ou internacional
+
+Em viagem nacional, confira expressamente se o produto aceita residência e destino no Brasil e se exige distância mínima de casa. No internacional, verifique todos os territórios. Anote a data em que a cobertura termina no trajeto de volta.
+
+<span id="guia-162"></span>
+
+## Seguro viagem: Retorno antecipado
+
+Para retorno antecipado, confira os motivos aceitos e o grau de parentesco previsto. Antes de alterar a passagem, contate a assistência para saber quem deve organizar o novo embarque.
+
+<span id="guia-164"></span>
+
+## Seguro viagem: Responsabilidade civil
+
+Responsabilidade civil diz respeito a danos a terceiros nos termos da apólice. Compare o limite e as exclusões para bens alugados, prática de esportes e atividades profissionais.
+
+<span id="guia-165"></span>
+
+## Seguro viagem: Acidentes pessoais
+
+Em acidentes pessoais, identifique qual evento dá direito a indenização e quem é o beneficiário. Leia essa cláusula separadamente da cobertura que paga as despesas de atendimento.
+
+<span id="guia-166"></span>
+
+## Seguro viagem: Invalidez
+
+Para invalidez, confira a definição contratual, se a cobertura se refere a acidente e como se determina o percentual da indenização. O limite máximo do certificado não indica sozinho o valor devido.

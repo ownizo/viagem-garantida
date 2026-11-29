@@ -1,4 +1,5 @@
 import { env } from '../env';
+import { quoteCurrency } from '../currency';
 import { atlasCredentials, atlasRequest, isSandboxKey } from '../atlas/client';
 import type { CheckoutLink, InsuranceProvider, ProviderQuote, QuoteOffer, TravelQuoteRequest, TripPurpose } from '../types';
 
@@ -69,7 +70,7 @@ export function toAtlasTrip(req: TravelQuoteRequest) {
         countryResidence: req.residence,
         arrivalCountries: req.destinations,
         travellers: req.travellers.map((t) => ({ age: t.age })),
-        currency: 'EUR',
+        currency: quoteCurrency(req.residence),
         ...(req.cancellation
             ? { shouldCoverCancellation: true, tripPrice: req.tripPrice, ...(req.tripBookedDate ? { tripBoughtDate: req.tripBookedDate } : {}) }
             : {}),
@@ -103,7 +104,10 @@ export const hellosafeProvider: InsuranceProvider = {
         if (!creds) return false;
         // Uma chave sandbox devolve preços fictícios e o link abre o funil real:
         // nunca a mostrar a viajantes reais. Só é usada se for explicitamente permitida.
-        if (isSandboxKey(creds.keyId) && env('ATLAS_ALLOW_SANDBOX') !== 'true') return false;
+        if (isSandboxKey(creds.keyId)) {
+            const context = env('CONTEXT');
+            if (env('ATLAS_ALLOW_SANDBOX') !== 'true' || !['deploy-preview', 'branch-deploy', 'dev'].includes(context ?? '')) return false;
+        }
         return true;
     },
 

@@ -4,33 +4,33 @@ import PageHeader from '../components/PageHeader.astro';
 import { SITE, OPERATOR, PARTNER, LEGAL_UPDATED } from '../site';
 ---
 
-<Layout title="Política de privacidade" description="Como a Viagem Garantida trata os dados de quem visita o site e compara seguros de viagem, e o papel da HelloSafe na subscrição.">
+<Layout title="Política de privacidade" description="Como a Viagem Garantida trata os dados de quem visita o site e compara seguros de viagem, e o papel da HelloSafe na contratação.">
     <PageHeader eyebrow="Privacidade" title="Política de" accent="privacidade" intro={`Última atualização: ${LEGAL_UPDATED}.`} />
 
     <section class="container-vg">
         <div class="prose-vg max-w-3xl">
             <h2>1. Quem somos</h2>
             <p>
-                O site viagemgarantida.com («Viagem Garantida») é explorado pela {OPERATOR.legalName}, com sede em {OPERATOR.address} («nós»). Somos responsáveis pelo tratamento dos dados recolhidos neste site. Contacto para questões de privacidade: <a href={`mailto:${SITE.email}`}>{SITE.email}</a>.
+                O site viagemgarantida.com («Viagem Garantida») é explorado pela {OPERATOR.legalName}, com sede em {OPERATOR.address} («nós»). Somos responsáveis pelo tratamento dos dados recolhidos neste site. Contato para questões de privacidade: <a href={`mailto:${SITE.email}`}>{SITE.email}</a>.
             </p>
             <p>
-                A Viagem Garantida é uma plataforma de informação e marketing sobre seguros de viagem. <strong>Não vendemos seguros nem celebramos contratos de seguro neste site.</strong> A subscrição, o pagamento e a gestão dos seguros são feitos pela {PARTNER.legalName} («{PARTNER.name}»), que trata os dados que lhe fornecer na plataforma dela como responsável pelo tratamento independente, nos termos da sua própria política de privacidade.
+                A Viagem Garantida é uma plataforma de informação e marketing sobre seguros de viagem. <strong>Não vendemos seguros nem celebramos contratos de seguro neste site.</strong> A contratação, o pagamento e a gestão dos seguros são feitos pela {PARTNER.legalName} («{PARTNER.name}»), que trata os dados que lhe fornecer na plataforma dela como responsável pelo tratamento independente, nos termos da sua própria política de privacidade.
             </p>
 
             <h2>2. Que dados tratamos</h2>
             <h3>a) Comparação de seguros</h3>
             <p>
-                Para lhe mostrar ofertas, o formulário de comparação pede apenas os <strong>dados da viagem</strong>: país de residência, países de destino, datas, tipo de viagem, idade de cada viajante e, se o indicar, o custo total da viagem, a data da reserva e a prática de desportos de aventura. Não pedimos nome, email, telefone, morada nem dados de saúde.
+                Para lhe mostrar ofertas, o formulário de comparação pede apenas os <strong>dados da viagem</strong>: país de residência, países de destino, datas, tipo de viagem, idade de cada viajante e, se o indicar, o custo total da viagem, a data da reserva e a prática de esportes de aventura. Não pedimos nome, email, telefone, morada nem dados de saúde.
             </p>
             <h3>b) Dados técnicos</h3>
             <p>
-                Como qualquer site, o nosso alojamento regista dados técnicos necessários ao funcionamento e à segurança (endereço IP, tipo de navegador, páginas pedidas, data e hora), conservados por períodos curtos para diagnóstico e prevenção de abusos.
+                Como qualquer site, o nosso hospedagem registra dados técnicos necessários ao funcionamento e à segurança (endereço IP, tipo de navegador, páginas pedidas, data e hora), conservados por períodos curtos para diagnóstico e prevenção de abusos.
             </p>
             <h3>c) Estatísticas de visitas</h3>
             <p>
-                Um contador próprio, sem cookies, regista cada página vista: endereço da página, origem da visita (site de origem e parâmetros de campanha), país, tipo de dispositivo e tempo na página. Não guarda o endereço IP nem a identificação do navegador. Se aceitar a categoria «Estatística», é usado também um identificador de sessão aleatório para agrupar as páginas da mesma visita. Estes dados são guardados na base de dados interna da {OPERATOR.legalName}, alojada na União Europeia (Supabase, Irlanda), e conservados até 25 meses.
+                Um contador próprio, sem cookies, registra cada página vista: endereço da página, origem da visita (site de origem e parâmetros de campanha), país, tipo de dispositivo e tempo na página. Não guarda o endereço IP nem a identificação do navegador. Se aceitar a categoria «Estatística», é usado também um identificador de sessão aleatório para agrupar as páginas da mesma visita. Estes dados são guardados na base de dados interna da {OPERATOR.legalName}, alojada na União Europeia (Supabase, Irlanda), e conservados até 25 meses.
             </p>
-            <h3>d) Contactos por email</h3>
+            <h3>d) Contatos por email</h3>
             <p>Se nos escrever, tratamos os dados que nos enviar (nome, email e conteúdo da mensagem) para lhe responder.</p>
             <h3>e) Cookies e armazenamento local</h3>
             <p>Ver a <a href="/cookies">Política de cookies</a>.</p>
@@ -40,9 +40,9 @@ import { SITE, OPERATOR, PARTNER, LEGAL_UPDATED } from '../site';
                 <thead><tr><th>Finalidade</th><th>Fundamento (RGPD)</th></tr></thead>
                 <tbody>
                     <tr><td>Calcular e mostrar ofertas de seguro de viagem a seu pedido</td><td>Diligências a pedido do titular e interesse legítimo em prestar o serviço pedido (art. 6.º, n.º 1, al. b) e f))</td></tr>
-                    <tr><td>Encaminhar para a subscrição na {PARTNER.name} e registar a referência da comparação para atribuição e faturação da nossa remuneração</td><td>Interesse legítimo (art. 6.º, n.º 1, al. f))</td></tr>
+                    <tr><td>Encaminhar para a contratação na {PARTNER.name} e registrar a referência da comparação para atribuição e faturação da nossa remuneração</td><td>Interesse legítimo (art. 6.º, n.º 1, al. f))</td></tr>
                     <tr><td>Funcionamento, segurança e prevenção de fraude do site</td><td>Interesse legítimo (art. 6.º, n.º 1, al. f))</td></tr>
-                    <tr><td>Responder a contactos</td><td>Interesse legítimo e diligências a pedido do titular</td></tr>
+                    <tr><td>Responder a contatos</td><td>Interesse legítimo e diligências a pedido do titular</td></tr>
                     <tr><td>Contagem de visitas sem cookies e sem dados identificativos</td><td>Interesse legítimo em medir a audiência do site (art. 6.º, n.º 1, al. f))</td></tr>
                     <tr><td>Identificador de sessão para estatísticas e marketing (só se ativados)</td><td>Consentimento (art. 6.º, n.º 1, al. a)), dado no banner de cookies</td></tr>
                     <tr><td>Cumprimento de obrigações legais, fiscais e contabilísticas</td><td>Obrigação legal (art. 6.º, n.º 1, al. c))</td></tr>
@@ -52,16 +52,16 @@ import { SITE, OPERATOR, PARTNER, LEGAL_UPDATED } from '../site';
             <h2>4. Com quem partilhamos</h2>
             <ul>
                 <li>
-                    <strong>{PARTNER.name}</strong> ({PARTNER.legalName}, {PARTNER.registry}, {PARTNER.address}): recebe os dados da viagem para calcular os preços e, se escolher uma oferta, para preparar a subscrição. A partir daí, os dados que introduzir na plataforma da {PARTNER.name} (identificação, contactos, pagamento, eventuais dados de saúde) são tratados exclusivamente pela {PARTNER.name} e pelas seguradoras, nos termos das respetivas políticas de privacidade. A {PARTNER.name} informa-nos das vendas e anulações associadas à nossa referência (identificador da venda, seguradora, montantes e estado), sem dados pessoais do viajante.
+                    <strong>{PARTNER.name}</strong> ({PARTNER.legalName}, {PARTNER.registry}, {PARTNER.address}): recebe os dados da viagem para calcular os preços e, se escolher uma oferta, para preparar a contratação. A partir daí, os dados que introduzir na plataforma da {PARTNER.name} (identificação, contatos, pagamento, eventuais dados de saúde) são tratados exclusivamente pela {PARTNER.name} e pelas seguradoras, nos termos das respetivas políticas de privacidade. A {PARTNER.name} informa-nos das vendas e anulações associadas à nossa referência (identificador da venda, seguradora, montantes e estado), sem dados pessoais do viajante.
                 </li>
-                <li><strong>Prestadores de serviços</strong> que atuam por nossa conta (subcontratantes): alojamento do site e funções de servidor (Netlify), base de dados das estatísticas de visitas (Supabase), gestão de etiquetas e estatísticas com consentimento (Google Tag Manager / Google Analytics, Google Ireland Ltd.) e envio de emails de serviço (Resend).</li>
+                <li><strong>Prestadores de serviços</strong> que atuam por nossa conta (subcontratantes): hospedagem do site e funções de servidor (Netlify), base de dados das estatísticas de visitas (Supabase), gestão de etiquetas e estatísticas com consentimento (Google Tag Manager / Google Analytics, Google Ireland Ltd.) e envio de emails de serviço (Resend).</li>
                 <li><strong>Autoridades</strong>, quando a lei o exigir.</li>
             </ul>
             <p>Não vendemos dados pessoais.</p>
 
             <h2>5. Transferências para fora do Espaço Económico Europeu</h2>
             <p>
-                Alguns prestadores de serviços podem tratar dados fora do EEE, nomeadamente nos Estados Unidos. Nesses casos, as transferências assentam numa decisão de adequação da Comissão Europeia (incluindo o EU-US Data Privacy Framework, quando o prestador esteja certificado) ou em cláusulas contratuais-tipo aprovadas pela Comissão.
+                Alguns prestadores de serviços podem tratar dados fora do EEE, nomeadamente nos Estados Unidos. Nesses casos, as transferências assentam em uma decisão de adequação da Comissão Europeia (incluindo o EU-US Data Privacy Framework, quando o prestador esteja certificado) ou em cláusulas contratuais-tipo aprovadas pela Comissão.
             </p>
 
             <h2>6. Durante quanto tempo</h2>
@@ -69,7 +69,7 @@ import { SITE, OPERATOR, PARTNER, LEGAL_UPDATED } from '../site';
                 <li>Dados de uma comparação (viagem e referência): até 24 meses, para atribuição e reconciliação de vendas e remunerações com a {PARTNER.name}.</li>
                 <li>Registos de vendas e anulações comunicados pela {PARTNER.name}: pelo prazo legal de conservação de documentos contabilísticos (10 anos).</li>
                 <li>Emails: pelo tempo necessário para tratar o assunto e, depois, até 3 anos.</li>
-                <li>Registos técnicos do alojamento: pelos prazos do prestador, em regra curtos.</li>
+                <li>Registos técnicos do hospedagem: pelos prazos do prestador, em regra curtos.</li>
             </ul>
 
             <h2>7. Os seus direitos</h2>

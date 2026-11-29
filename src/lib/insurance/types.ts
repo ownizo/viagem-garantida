@@ -29,7 +29,7 @@ export const TRIP_PURPOSES: { value: TripPurpose; label: string }[] = [
     { value: 'estudos', label: 'Estudos ou estágio' },
     { value: 'working-holiday', label: 'Working Holiday (visto férias-trabalho)' },
     { value: 'cruzeiro', label: 'Cruzeiro' },
-    { value: 'nomada', label: 'Nómada digital / estadia longa' },
+    { value: 'nomada', label: 'Nômade digital / estadia longa' },
     { value: 'expatriacao', label: 'Expatriação' },
     { value: 'au-pair', label: 'Au pair' },
     { value: 'humanitaria', label: 'Missão humanitária / voluntariado' }
@@ -50,7 +50,7 @@ export interface TravelQuoteRequest {
     purpose: TripPurpose;
     travellers: Traveller[];
     cancellation: boolean;
-    /** Custo total da viagem para todo o grupo (EUR). Obrigatório com cancelamento. */
+    /** Custo total da viagem para todo o grupo na moeda da solicitação. Obrigatório com cancelamento. */
     tripPrice?: number;
     /** Data em que a viagem foi reservada (yyyy-mm-dd). */
     tripBookedDate?: string;
@@ -89,7 +89,7 @@ export interface Guarantee {
 
 export interface QuoteOffer {
     provider: string;
-    /** Identificador da oferta no fornecedor, necessário para avançar para a subscrição. */
+    /** Identificador da oferta no fornecedor, necessário para avançar para a contratação. */
     offerId: number;
     productName: string;
     plan?: string;
@@ -139,6 +139,6 @@ export interface InsuranceProvider {
     /** true quando as credenciais necessárias estão definidas e autorizadas neste ambiente. */
     isConfigured(): boolean;
     quote(request: TravelQuoteRequest, reference: string): Promise<ProviderQuote>;
-    /** Cria o link de subscrição para a oferta escolhida. */
+    /** Cria o link de contratação para a oferta escolhida. */
     checkout?(session: ProviderSession, offerId: number, clickRef?: string): Promise<CheckoutLink>;
 }

@@ -2,16 +2,16 @@
 country: 'Cuba'
 code: 'CU'
 region: caraibas
-title: 'Seguro de viagem para Cuba: é obrigatório e é verificado à chegada'
-seoTitle: "Seguro de viagem para Cuba: é obrigatório"
-description: 'O seguro de viagem é obrigatório para entrar em Cuba. O que deve constar do certificado, o que acontece se chegar sem seguro e as coberturas a comparar.'
+title: "Seguro viagem para Cuba para quem sai do Brasil"
+seoTitle: "Seguro viagem para Cuba"
+description: "Confira a validade do seguro médico em Cuba e como contatar a assistência a partir da ilha."
 mandatory: true
-summary: 'Sim. Desde 2010, Cuba exige a todos os turistas um seguro com cobertura de despesas médicas durante toda a estadia. Pode ser pedido no aeroporto.'
+summary: "Confira a validade do seguro médico em Cuba e como contatar a assistência a partir da ilha."
 checklist:
   - 'Cobertura de despesas médicas válida em Cuba durante todas as datas da estadia.'
   - 'Certificado do seguro impresso ou em formato digital, com nome do viajante, datas e coberturas.'
   - 'Seguradora sem ligação a entidades norte-americanas — apólices de seguradoras dos EUA podem não ser aceites.'
-  - 'Repatriamento e transporte sanitário: os melhores hospitais concentram-se em Havana.'
+  - 'Repatriação e transporte sanitário: os melhores hospitais concentram-se em Havana.'
   - 'Assistência 24h com capacidade de atuar em Cuba.'
   - 'Bagagem e cancelamento, sobretudo em pacotes com voos charter.'
 faqs:
@@ -22,9 +22,19 @@ faqs:
   - q: 'Qual o capital mínimo exigido?'
     a: 'As autoridades cubanas não publicam de forma consistente um capital mínimo e as fontes divergem. Escolha um capital de despesas médicas confortável e confirme os requisitos atuais junto da Embaixada de Cuba em Lisboa antes de viajar.'
 related: ['paises-que-exigem-seguro-de-viagem', 'coberturas-medicas-essenciais', 'seguro-cancelamento-viagem-guia']
-updatedDate: 2026-11-21
+updatedDate: 2026-11-29
 order: 3
 ---
+
+## Planejamento para residentes no Brasil
+
+Confira a validade do seguro médico em Cuba e como contatar a assistência a partir da ilha. [Como comparar para este destino](/blog/seguro-viagem-ilhas-caribe#guia-039).
+
+[Comparar para este roteiro](/cotacao?residencia=BR&destinos=CU) · [Conferir documentos e preparar a viagem](/planejar)
+
+## Contexto do guia original para quem viaja de Portugal
+
+As referências a passaporte português, documentação europeia e retorno a Portugal abaixo se aplicam a esse perfil. Para passaporte brasileiro, confira a lista da autoridade do destino para sua finalidade e datas.
 
 Cuba é um dos poucos destinos onde o seguro de viagem deixa de ser uma recomendação e passa a ser uma **condição de entrada**. Desde 2010 que as autoridades cubanas exigem a todos os turistas estrangeiros um seguro com cobertura de despesas médicas, válido durante toda a estadia.
 
@@ -47,7 +57,7 @@ Devido ao embargo dos Estados Unidos, apólices emitidas ou geridas por segurado
 Cuba tem médicos bem formados, mas os turistas são encaminhados para clínicas internacionais com faturação própria, e fora de Havana e de Varadero os recursos podem ser limitados — incluindo medicamentos. Por isso:
 
 - leve consigo os medicamentos habituais, em quantidade suficiente e na embalagem original;
-- dê importância ao capital de **transporte sanitário e repatriamento**;
+- dê importância ao capital de **transporte sanitário e repatriação**;
 - confirme que a assistência tem capacidade de atuar no país.
 
 ## Antes de partir

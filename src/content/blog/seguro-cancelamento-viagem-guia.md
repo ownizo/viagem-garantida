@@ -1,7 +1,7 @@
 ---
-title: 'Seguro de cancelamento de viagem: quando reembolsa, quando não, e quando subscrever'
+title: 'Seguro de cancelamento de viagem: quando reembolsa, quando não, e quando contratar'
 seoTitle: "Seguro de cancelamento de viagem: guia completo"
-description: 'Causas cobertas, exclusões, o momento certo para subscrever e a diferença entre o seguro e os direitos que já tem perante a companhia aérea ou a agência.'
+description: 'Causas cobertas, exclusões, o momento certo para contratar e a diferença entre o seguro e os direitos que já tem perante a companhia aérea ou a agência.'
 category: cancelamento
 pubDate: 2026-11-14
 readingTime: 8
@@ -13,7 +13,7 @@ Reservar com meses de antecedência é a forma de garantir o melhor voo, o hotel
 
 ## O que é o seguro de cancelamento
 
-É a cobertura que **reembolsa as despesas já pagas e não recuperáveis** — voos, alojamento, pacotes, cruzeiros, bilhetes para eventos — quando o segurado tem de cancelar a viagem por um **motivo previsto na apólice**.
+É a cobertura que **reembolsa as despesas já pagas e não recuperáveis** — voos, hospedagem, pacotes, cruzeiros, bilhetes para eventos — quando o segurado tem de cancelar a viagem por um **motivo previsto na apólice**.
 
 Pode ser contratado isoladamente ou integrado num seguro de viagem completo, com as coberturas médicas e de assistência.
 
@@ -38,14 +38,14 @@ As apólices mais abrangentes acrescentam causas como o cancelamento do acompanh
 ## O que normalmente não está coberto
 
 - **Mudança de ideias** ou de planos sem motivo coberto.
-- **Doenças preexistentes** que já justificavam o cancelamento quando o seguro foi subscrito.
-- Eventos **conhecidos no momento da subscrição** (uma greve já anunciada, uma tempestade já prevista).
+- **Doenças preexistentes** que já justificavam o cancelamento quando o seguro foi contratado.
+- Eventos **conhecidos no momento da contratação** (uma greve já anunciada, uma tempestade já prevista).
 - **Falta de documentação** de viagem obrigatória, como passaporte caducado ou visto recusado, salvo previsão específica.
 - Taxas que a companhia ou o operador **reembolsam por direito próprio** — essas devem ser reclamadas a eles.
 
-## Quando subscrever: no dia da reserva
+## Quando contratar: no dia da reserva
 
-É o ponto mais importante deste artigo. A cobertura de cancelamento só protege contra eventos que ocorram **depois** da subscrição. Se reservar em janeiro para uma viagem em agosto e só contratar o seguro em julho, perdeu seis meses de proteção — e qualquer problema de saúde que surja nesse intervalo poderá ser considerado preexistente.
+É o ponto mais importante deste artigo. A cobertura de cancelamento só protege contra eventos que ocorram **depois** da contratação. Se reservar em janeiro para uma viagem em agosto e só contratar o seguro em julho, perdeu seis meses de proteção — e qualquer problema de saúde que surja nesse intervalo poderá ser considerado preexistente.
 
 > Seguro de cancelamento compra-se com a viagem, não com as malas.
 
@@ -65,8 +65,14 @@ O seguro de cancelamento não substitui os direitos legais do viajante — compl
 
 1. Cancele a reserva **logo que o motivo ocorra**: o reembolso é calculado sobre as penalizações em vigor nesse momento.
 2. Comunique à seguradora dentro do prazo indicado na apólice.
-3. Reúna os comprovativos: faturas, condições de cancelamento, relatório médico ou documento que prova a causa.
+3. Reúna os comprovantes: faturas, condições de cancelamento, relatório médico ou documento que prova a causa.
 
 ## Compare com cancelamento
 
 [Compare seguros com cancelamento](/cotacao?cancelamento=1) indicando o custo total da viagem e a data da reserva, ou veja a nossa página sobre [seguro de cancelamento](/seguro-cancelamento). Na comparação, confirme a lista de causas cobertas e se o capital corresponde ao valor real da viagem.
+
+<span id="guia-241"></span>
+
+## Como cancelar a viagem por doença
+
+Ao cancelar por doença, solicite ao fornecedor o demonstrativo de multa e de valores devolvidos. Confirme quais documentos médicos o plano pede e envie-os em canal privado. Guarde as datas da compra, do evento e do cancelamento.

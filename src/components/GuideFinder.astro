@@ -1,0 +1,29 @@
+---
+import temas from '../data/temas.json';
+const groups = [[1,60,'Países'],[61,90,'Cidades e regiões'],[91,115,'Comparações'],[116,140,'Perfis de viajantes'],[141,170,'Coberturas e exclusões'],[171,185,'Cartões e alternativas'],[186,200,'Preço e duração'],[201,220,'Entrada e vistos'],[221,250,'Assistência e sinistros']] as const;
+---
+<section class="container-vg my-10" aria-labelledby="find-guide">
+<h2 id="find-guide">Encontre seu guia de seguro viagem</h2>
+<label class="field-label mt-4" for="guide-search">Buscar por destino ou assunto</label>
+<input type="search" class="field" id="guide-search" placeholder="Ex.: Orlando, bagagem, franquia" />
+<div class="mt-5">{groups.map(([min,max,label])=><details class="border-t border-ink/10 py-3" data-guide-group><summary class="cursor-pointer font-semibold">{label}</summary><ul class="grid gap-2 py-4 sm:grid-cols-2">{temas.filter(t=>t.id>=min&&t.id<=max).map(t=><li data-guide><a class="underline" href={t.url}>{t.title}</a></li>)}</ul></details>)}</div>
+<p id="guide-status" role="status"></p>
+</section>
+<script>
+const search=document.querySelector<HTMLInputElement>('#guide-search')!;
+const fold=(s:string)=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().trim();
+search.addEventListener('input',()=>{
+    const query=fold(search.value);
+    let count=0;
+    document.querySelectorAll<HTMLDetailsElement>('[data-guide-group]').forEach(group=>{
+        let found=false;
+        group.querySelectorAll<HTMLElement>('[data-guide]').forEach(item=>{
+            item.hidden=!fold(item.textContent??'').includes(query);
+            if(!item.hidden){found=true;count++;}
+        });
+        group.hidden=!found;
+        group.open=Boolean(query)&&found;
+    });
+    document.getElementById('guide-status')!.textContent=query?count+' resultados.':'';
+});
+</script>
