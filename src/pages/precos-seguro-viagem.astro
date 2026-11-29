@@ -1,0 +1,209 @@
+---
+import Layout from '../layouts/Layout.astro';
+import PageHeader from '../components/PageHeader.astro';
+import CtaBanner from '../components/CtaBanner.astro';
+import { SITE, PARTNER } from '../site';
+import { breadcrumbLd, faqLd } from '../lib/seo';
+import {
+    BASE_AGE,
+    INDEX_DESTINATIONS,
+    INDEX_DURATIONS,
+    SENIOR_AGE,
+    SENIOR_DURATION,
+    loadPriceIndex,
+    type IndexCell
+} from '../lib/insurance/price-index';
+
+// Página gerada a pedido: lê o último índice recolhido na API HelloSafe Atlas.
+export const prerender = false;
+
+const index = await loadPriceIndex();
+Astro.response.headers.set('Cache-Control', 'public, max-age=0, s-maxage=3600, stale-while-revalidate=86400');
+
+const brl = new Intl.NumberFormat('pt-BR', { style: 'currency', currency: 'BRL', maximumFractionDigits: 0 });
+const big = new Intl.NumberFormat('pt-BR', { maximumFractionDigits: 0 });
+const dateFmt = new Intl.DateTimeFormat('pt-BR', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'America/Sao_Paulo' });
+const collected = index ? dateFmt.format(new Date(index.collectedAt)) : null;
+
+const cell = (dest: string, days: number, age: number): IndexCell | undefined =>
+    index?.cells.find((c) => c.destination === dest && c.days === days && c.age === age);
+const money = (v: number | null | undefined) => (typeof v === 'number' ? brl.format(v) : '—');
+
+const rows = INDEX_DESTINATIONS.map((d) => ({ ...d, byDays: INDEX_DURATIONS.map((n) => cell(d.code, n, BASE_AGE)), senior: cell(d.code, SENIOR_DURATION, SENIOR_AGE) }));
+const ranked = rows
+    .map((r) => ({ name: r.name, slug: r.slug, v: r.byDays[1]?.median ?? null }))
+    .filter((r) => r.v !== null)
+    .sort((a, b) => (a.v as number) - (b.v as number));
+const cheapest = ranked[0];
+const priciest = ranked[ranked.length - 1];
+
+const faqs = index
+    ? [
+          {
+              q: 'Quanto custa um seguro viagem saindo do Brasil?',
+              a: `Na coleta de ${collected}, um seguro de 15 dias para um viajante de ${BASE_AGE} anos variou, em preço mediano, de ${money(cheapest?.v)} (${cheapest?.name}) a ${money(priciest?.v)} (${priciest?.name}), sem cobertura de cancelamento. O preço final depende das datas, da idade e das coberturas escolhidas.`
+          },
+          {
+              q: 'Por que o seguro para os Estados Unidos é mais caro?',
+              a: 'Porque os custos hospitalares nos Estados Unidos estão entre os mais altos do mundo. As seguradoras cobram mais por planos que incluem os EUA e o Canadá.'
+          },
+          {
+              q: 'A idade muda o preço do seguro viagem?',
+              a: `Sim. Na mesma coleta, comparamos ${SENIOR_DURATION} dias para ${BASE_AGE} e ${SENIOR_AGE} anos: o preço sobe com a idade, e algumas ofertas deixam de estar disponíveis acima de certos limites.`
+          }
+      ]
+    : [];
+
+const ld: Record<string, unknown>[] = [breadcrumbLd([['Início', '/'], ['Preços de seguro viagem', '/precos-seguro-viagem']])];
+if (index) {
+    ld.push({
+        '@context': 'https://schema.org',
+        '@type': 'Dataset',
+        name: 'Índice de preços de seguro viagem para residentes no Brasil',
+        description: `Preço mínimo e mediano, em reais, de seguros viagem para ${INDEX_DESTINATIONS.length} destinos, por duração e idade, a partir de cotações reais da ${PARTNER.name}.`,
+        url: `${SITE.url}/precos-seguro-viagem`,
+        dateModified: index.collectedAt,
+        temporalCoverage: index.collectedAt.slice(0, 10),
+        spatialCoverage: INDEX_DESTINATIONS.map((d) => d.name),
+        variableMeasured: ['Preço mínimo (BRL)', 'Preço mediano (BRL)', 'Número de ofertas'],
+        creator: { '@type': 'Organization', name: SITE.name, url: SITE.url },
+        inLanguage: 'pt-BR',
+        isAccessibleForFree: true
+    });
+    ld.push(faqLd(faqs));
+}
+---
+
+<Layout
+    title="Quanto custa seguro viagem: preços reais por destino"
+    description="Preços de seguro viagem em reais para residentes no Brasil, por destino, duração e idade, a partir de cotações reais. Atualizado toda semana."
+    jsonLd={ld}
+>
+    <PageHeader
+        eyebrow="Índice de preços"
+        title="Quanto custa um seguro viagem"
+        accent="saindo do Brasil"
+        intro={collected
+            ? `Preços em reais obtidos em cotações reais, coletadas em ${collected}, para ${INDEX_DESTINATIONS.length} dos destinos mais procurados por brasileiros. Atualizado toda semana.`
+            : 'Preços em reais obtidos em cotações reais para os destinos mais procurados por brasileiros. Os dados estão sendo atualizados.'}
+    />
+
+    <section class="container-vg space-y-12">
+        {
+            !index ? (
+                <div class="card max-w-2xl">
+                    <p class="font-semibold">O índice está sendo atualizado.</p>
+                    <p class="mt-2 text-ink-soft">Enquanto isso, compare os preços para a sua viagem em tempo real.</p>
+                    <a href="/cotacao" class="btn-sunset mt-5">Comparar seguros</a>
+                </div>
+            ) : (
+                <>
+                    <div class="prose-vg max-w-3xl">
+                        <p>
+                            Para cada destino, pedimos à {PARTNER.name} cotações de seguro viagem para um viajante residente no Brasil, com partida cerca de 45 dias depois da coleta e sem cobertura de cancelamento. Mostramos o <strong>preço mínimo</strong> e o <strong>preço mediano</strong> das ofertas devolvidas — metade das ofertas custa menos que a mediana e metade custa mais.
+                        </p>
+                        {cheapest && priciest && (
+                            <p>
+                                Para 15 dias e {BASE_AGE} anos, o destino mais barato desta coleta foi <a href={`/seguro-viagem/${cheapest.slug}`}>{cheapest.name}</a> (mediana de {money(cheapest.v)}) e o mais caro, <a href={`/seguro-viagem/${priciest.slug}`}>{priciest.name}</a> (mediana de {money(priciest.v)}).
+                            </p>
+                        )}
+                    </div>
+
+                    <div>
+                        <h2 class="text-2xl">Preço por destino e duração</h2>
+                        <p class="mt-2 text-sm text-ink-soft">Um viajante de {BASE_AGE} anos. Mínimo / mediana, em reais.</p>
+                        <div class="mt-6 overflow-x-auto">
+                            <table class="w-full min-w-[640px] text-left text-sm">
+                                <thead>
+                                    <tr class="border-b border-ink/15">
+                                        <th class="py-3 pr-4">Destino</th>
+                                        {INDEX_DURATIONS.map((n) => <th class="py-3 pr-4">{n} dias</th>)}
+                                        <th class="py-3 pr-4">Ofertas</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    {rows.map((r) => (
+                                        <tr class="border-b border-ink/10">
+                                            <th scope="row" class="py-3 pr-4 font-semibold"><a class="hover:text-sunset-deep" href={`/seguro-viagem/${r.slug}`}>{r.name}</a></th>
+                                            {r.byDays.map((c) => (
+                                                <td class="py-3 pr-4">{c?.min != null ? <>{money(c.min)} <span class="text-ink-soft">/ {money(c.median)}</span></> : '—'}</td>
+                                            ))}
+                                            <td class="py-3 pr-4 text-ink-soft">{r.byDays[1]?.offers ?? '—'}</td>
+                                        </tr>
+                                    ))}
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h2 class="text-2xl">Quanto a idade pesa no preço</h2>
+                        <p class="mt-2 text-sm text-ink-soft">{SENIOR_DURATION} dias, preço mediano em reais.</p>
+                        <div class="mt-6 overflow-x-auto">
+                            <table class="w-full min-w-[520px] text-left text-sm">
+                                <thead>
+                                    <tr class="border-b border-ink/15">
+                                        <th class="py-3 pr-4">Destino</th>
+                                        <th class="py-3 pr-4">{BASE_AGE} anos</th>
+                                        <th class="py-3 pr-4">{SENIOR_AGE} anos</th>
+                                        <th class="py-3 pr-4">Diferença</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    {rows.map((r) => {
+                                        const a = r.byDays[INDEX_DURATIONS.indexOf(SENIOR_DURATION)]?.median;
+                                        const b = r.senior?.median;
+                                        const diff = typeof a === 'number' && typeof b === 'number' && a > 0 ? Math.round(((b - a) / a) * 100) : null;
+                                        return (
+                                            <tr class="border-b border-ink/10">
+                                                <th scope="row" class="py-3 pr-4 font-semibold">{r.name}</th>
+                                                <td class="py-3 pr-4">{money(a)}</td>
+                                                <td class="py-3 pr-4">{money(b)}</td>
+                                                <td class="py-3 pr-4 text-ink-soft">{diff !== null ? `${diff > 0 ? '+' : ''}${diff}%` : '—'}</td>
+                                            </tr>
+                                        );
+                                    })}
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h2 class="text-2xl">Maior limite médico encontrado</h2>
+                        <p class="mt-2 text-sm text-ink-soft">Entre as ofertas de 15 dias para {BASE_AGE} anos, o maior limite de despesas médicas no exterior, na moeda da garantia.</p>
+                        <ul class="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+                            {rows.map((r) => {
+                                const m = r.byDays[INDEX_DURATIONS.indexOf(SENIOR_DURATION)]?.maxMedical;
+                                return (
+                                    <li class="card !p-5 text-sm">
+                                        <span class="font-semibold">{r.name}</span>
+                                        <span class="block text-ink-soft">{m ? `${big.format(m.value)} ${m.currency}` : 'Não informado'}</span>
+                                    </li>
+                                );
+                            })}
+                        </ul>
+                    </div>
+
+                    <div class="prose-vg max-w-3xl">
+                        <h2>Como ler estes preços</h2>
+                        <ul>
+                            <li>São preços de referência de uma data, não uma proposta. O preço da sua viagem depende das datas, das idades e das coberturas, e muda com o tempo.</li>
+                            <li>Não incluem cobertura de cancelamento, que costuma ser o item que mais pesa no preço. Veja <a href="/blog/quanto-custa-seguro-de-viagem">o que faz variar o preço</a>.</li>
+                            <li>O preço mais baixo nem sempre é o melhor: compare o limite de despesas médicas, a franquia e as exclusões. Veja os <a href="/blog/melhor-seguro-de-viagem">critérios que realmente contam</a>.</li>
+                            <li>Os seguros são comercializados pela {PARTNER.name}. A Viagem Garantida é uma plataforma de informação e não vende seguros.</li>
+                        </ul>
+                        <h2>Perguntas frequentes</h2>
+                        {faqs.map((f) => (
+                            <>
+                                <h3>{f.q}</h3>
+                                <p>{f.a}</p>
+                            </>
+                        ))}
+                    </div>
+                </>
+            )
+        }
+    </section>
+
+    <CtaBanner title="Veja o preço exato para a sua viagem" />
+</Layout>

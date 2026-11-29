@@ -36,6 +36,10 @@ O custo de um seguro de viagem varia muito: pode ser uma fração mínima do pre
 - Um capital de **bagagem** mais baixo, se viaja com pouco valor.
 - **Cancelamento** ajustado ao valor efetivamente não reembolsável — se o hotel é cancelável sem custos até à véspera, esse valor não precisa de ser seguro.
 
+## Preços de referência por destino
+
+O nosso [índice de preços de seguro viagem](/precos-seguro-viagem) mostra, todas as semanas, o preço mínimo e o mediano em reais para os destinos mais procurados por brasileiros, por duração e idade, a partir de cotações reais.
+
 ## Como saber o preço exato
 
 O preço só é exato com os dados da sua viagem. No [comparador](/cotacao), indique o destino, as datas, as idades e, se quiser, o valor da viagem para o cancelamento: verá as ofertas disponíveis com o preço e as coberturas lado a lado — ordenadas, por padrão, pela proteção médica. Leia também [qual é o melhor seguro de viagem](/blog/melhor-seguro-de-viagem).
