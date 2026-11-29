@@ -6,7 +6,7 @@ import CtaBanner from '../components/CtaBanner.astro';
 import { SITE } from '../site';
 import QuoteForm from '../components/QuoteForm.astro';
 
-const destinos = (await getCollection('destinos')).sort((a, b) => a.data.order - b.data.order);
+const destinos = (await getCollection('destinos')).filter((d) => d.data.code !== 'BR').sort((a, b) => a.data.order - b.data.order);
 
 const posts = (await getCollection('blog')).sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
 const featured = posts.filter((p) => p.data.featured).slice(0, 3);
@@ -29,7 +29,7 @@ const coverages = [
 
 const faqs = [
     ['Posso fazer a cotação em reais?', 'Sim. Ao selecionar Brasil como país de residência, você solicita os preços em reais. Cada oferta mostra a moeda do preço e a dos limites de cobertura.'],
-    ['Quanto custa comparar os seguros?', 'A cotação é gratuita. Se você contratar pela HelloSafe, a Viagem Garantida poderá receber uma comissão.'],
+    ['Quanto custa comparar os seguros?', 'Você pode consultar e comparar os planos gratuitamente.'],
     ['Como as ofertas são organizadas?', 'A lista começa pela cobertura de despesas médicas. Você também pode ordenar por preço. Quando há moedas diferentes, as ofertas são agrupadas por moeda.'],
     ['O que devo conferir antes de escolher?', 'Confira se o plano cobre todos os destinos, as datas e as atividades do seu roteiro. Depois compare os limites, as franquias e como acionar a assistência.'],
     ['Quando devo verificar a cobertura de cancelamento?', 'Ao reservar a viagem, consulte o prazo para contratar essa cobertura. Veja quais motivos o plano aceita e quanto você perderia se precisasse cancelar as reservas.'],
@@ -57,7 +57,7 @@ const faqLd = {
                     Informe seu destino, as datas e quem vai viajar. Compare o preço para o grupo, o limite para despesas médicas e as opções de bagagem e cancelamento.
                 </p>
                 <a href="#cotacao" class="btn mt-5 bg-[#00665c] text-white hover:bg-[#004e47] lg:hidden">Começar minha cotação</a>
-                <p class="mt-4 max-w-xl text-sm text-ink-soft">A comparação é gratuita. A HelloSafe comercializa os seguros e pode nos pagar uma comissão pela contratação.</p>
+                <p class="mt-4 max-w-xl text-sm text-ink-soft">Compare gratuitamente. Se escolher um plano, você contrata diretamente com a HelloSafe, nossa parceira comercial.</p>
             </div>
 
             <div id="cotacao" class="scroll-mt-28">
@@ -146,10 +146,10 @@ const faqLd = {
                 <p class="mt-3 max-w-md text-sm leading-relaxed text-ink-soft">Veja o que conferir antes do embarque e como comparar as coberturas para sua viagem.</p>
                 <span class="mt-8 inline-block text-sm font-semibold text-sea group-hover:underline">Ler o guia →</span>
             </a>
-            <a href="/blog/destinos-america-do-sul-em-alta" class="group relative overflow-hidden rounded-[2rem] bg-[#f3d9c4] p-10">
-                <p class="font-serif text-5xl italic text-sunset-deep/25 sm:text-6xl" aria-hidden="true">América do Sul</p>
-                <h3 class="mt-6 text-2xl">Peru, Colômbia, Argentina, Brasil e Patagônia</h3>
-                <p class="mt-3 max-w-md text-sm leading-relaxed text-ink-soft">Altitude, Amazônia, trilhas e grandes distâncias. As coberturas que fazem a diferença.</p>
+            <a href="/blog/seguro-viagem-cidades-estados-unidos" class="group relative overflow-hidden rounded-[2rem] bg-[#f3d9c4] p-10">
+                <p class="font-serif text-5xl italic text-sunset-deep/25 sm:text-6xl" aria-hidden="true">Estados Unidos</p>
+                <h3 class="mt-6 text-2xl">Seguro viagem para os Estados Unidos</h3>
+                <p class="mt-3 max-w-md text-sm leading-relaxed text-ink-soft">Vai aos parques de Orlando ou passear por Nova York? Veja como comparar a cobertura médica e conferir o que fazer em uma emergência.</p>
                 <span class="mt-8 inline-block text-sm font-semibold text-sunset-deep group-hover:underline">Ler o guia →</span>
             </a>
         </div>
