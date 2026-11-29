@@ -54,7 +54,7 @@ Atenção à **franquia**: muitas apólices deduzem uma percentagem ou um valor 
 O mais cedo possível. Duas razões:
 
 - muitas apólices exigem que a cobertura de cancelamento seja subscrita **dentro de um prazo após a reserva**;
-- o seguro nunca cobre um motivo que **já existia** quando subscreveu — se um familiar já estava doente, essa doença não conta.
+- o seguro nunca cobre um motivo que **já existia** quando você contratou — se um familiar já estava doente, essa doença não conta.
 
 No comparador, indique a **data da reserva**: é ela que a seguradora usa para avaliar estas condições.
 

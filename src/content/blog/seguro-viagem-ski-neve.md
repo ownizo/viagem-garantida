@@ -8,7 +8,7 @@ kicker: 'Neve'
 featured: true
 ---
 
-A época de esqui está a começar. Serra Nevada, Andorra, os Pirenéus, os Alpes — e cada vez mais portugueses a atravessar o mundo até ao Japão ou ao Canadá. O esqui e o snowboard são, porém, das atividades com mais sinistros em viagem, e muitos seguros de viagem standard **não os cobrem** ou cobrem-nos com limites.
+A temporada de esqui do Hemisfério Norte está começando. Bariloche, Valle Nevado e Portillo no inverno sul-americano; os Alpes, o Canadá, os Estados Unidos e o Japão a partir de dezembro — cada vez mais brasileiros viajam para a neve. O esqui e o snowboard são, porém, das atividades com mais sinistros em viagem, e muitos seguros de viagem standard **não os cobrem** ou cobrem-nos com limites.
 
 ## O seguro de viagem normal cobre esqui?
 
@@ -16,9 +16,9 @@ Muitas vezes não. É comum os esportes de inverno estarem na lista de exclusõe
 
 ## As coberturas que contam na neve
 
-**Resgate e busca na montanha.** O transporte desde a pista até ao centro médico — de moto de neve, maca ou helicóptero — é muitas vezes faturado à parte, e um resgate de helicóptero custa milhares de euros. Confirme se o seguro inclui **resgate em pista** e com que capital.
+**Resgate e busca na montanha.** O transporte desde a pista até o centro médico — de moto de neve, maca ou helicóptero — é muitas vezes faturado à parte, e um resgate de helicóptero custa milhares de dólares. Confirme se o seguro inclui **resgate em pista** e com que capital.
 
-**Despesas médicas.** Fraturas e lesões de joelho são as mais frequentes. Em França, Suíça ou Áustria, as clínicas de montanha são frequentemente privadas. Mesmo na Europa, com o Cartão Europeu de Seguro de Doença, pode ter de pagar o resgate e a clínica.
+**Despesas médicas.** Fraturas e lesões de joelho são as mais frequentes. Na França, na Suíça ou na Áustria, as clínicas de montanha são frequentemente privadas, e o visitante paga o resgate e a clínica.
 
 **Repatriação.** Uma fratura pode impedir o retorno no voo previsto. O seguro deve cobrir o retorno adaptado e, se necessário, o de um acompanhante.
 

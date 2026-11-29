@@ -2,66 +2,54 @@
 country: 'República Dominicana'
 code: 'DO'
 region: caraibas
-title: "Seguro viagem para República Dominicana para quem sai do Brasil"
-seoTitle: "Seguro viagem para República Dominicana"
-description: "Em Punta Cana ou outro resort, confirme a cobrança da clínica local e a autorização da central."
+title: "Seguro viagem para a República Dominicana: guia para quem sai do Brasil"
+seoTitle: "Seguro viagem para a República Dominicana"
+description: "e-Ticket, clínicas de resort e temporada de furacões: o que conferir no seguro viagem para Punta Cana e a República Dominicana."
 mandatory: false
 summary: "Em Punta Cana ou outro resort, confirme a cobrança da clínica local e a autorização da central."
 checklist:
-  - 'Despesas médicas com pagamento direto — as clínicas de resort cobram valores elevados.'
-  - 'Transporte sanitário e repatriação.'
-  - 'Cancelamento e interrupção, sobretudo na época de furacões.'
-  - 'Atividades aquáticas e excursões de buggy, se fizerem parte da viagem.'
+  - 'Despesas médicas com pagamento direto — as clínicas de resort cobram caro.'
+  - 'Remoção médica e repatriação para o Brasil.'
+  - 'Cancelamento e interrupção, sobretudo na temporada de furacões.'
+  - 'Atividades aquáticas e passeios de buggy, se fizerem parte da viagem.'
   - 'Bagagem e atraso de bagagem.'
   - 'Responsabilidade civil.'
 faqs:
-  - q: 'Preciso de seguro de viagem para a República Dominicana?'
-    a: 'Não é condição de entrada. O que é obrigatório é preencher o e-Ticket, o formulário eletrónico gratuito de entrada e saída, no portal oficial. O seguro é recomendado porque o atendimento nas zonas turísticas é privado.'
-  - q: 'O seguro de viagem cobre furacões?'
-    a: 'Depende da apólice. Algumas incluem despesas de prolongamento da estadia ou interrupção por catástrofe natural; o cancelamento por receio de um furacão raramente é coberto. Subscreva antes de haver um alerta.'
-  - q: 'O seguro incluído no pacote chega?'
-    a: 'Muitas vezes é um seguro básico, com capitais médicos baixos e sem cancelamento. Compare os capitais com um seguro próprio antes de partir.'
-related: ['seguro-cancelamento-viagem-guia', 'coberturas-medicas-essenciais', 'seguro-viagem-familias']
+  - q: "Brasileiro precisa de visto para a República Dominicana?"
+    a: "Não para turismo. É obrigatório preencher o e-Ticket, formulário eletrônico gratuito de entrada e saída, no portal oficial do governo dominicano."
+  - q: "O seguro viagem é obrigatório em Punta Cana?"
+    a: "Não é pedido na entrada. Mesmo assim, o atendimento nas zonas turísticas é privado e caro, e um seguro com pagamento direto evita adiantar a conta."
+  - q: "O seguro do pacote é suficiente?"
+    a: "Muitas vezes é um seguro básico, com limites médicos baixos e sem cancelamento. Compare os limites antes de dispensar um plano próprio."
+related: ['seguro-viagem-ilhas-caribe', 'seguro-cancelamento-viagem-guia', 'seguro-viagem-familias']
 updatedDate: 2026-11-29
-order: 15
+order: 11
 ---
 
-## Planejamento para residentes no Brasil
+Punta Cana, Bayahíbe e Samaná estão entre os destinos de praia internacionais preferidos de quem sai do Brasil, quase sempre em pacote com voo e resort tudo incluído. É uma viagem pensada para descansar, e é justamente por isso que muita gente esquece o seguro.
 
-Em Punta Cana ou outro resort, confirme a cobrança da clínica local e a autorização da central. [Como comparar para este destino](/blog/seguro-viagem-ilhas-caribe#guia-036).
+## Entrada com passaporte brasileiro
 
-[Comparar para este roteiro](/cotacao?residencia=BR&destinos=DO) · [Conferir documentos e preparar a viagem](/planejar)
-
-## Contexto do guia original para quem viaja de Portugal
-
-As referências a passaporte português, documentação europeia e retorno a Portugal abaixo se aplicam a esse perfil. Para passaporte brasileiro, confira a lista da autoridade do destino para sua finalidade e datas.
-
-Punta Cana, Bayahíbe, Samaná: a República Dominicana é o destino de praia de longo curso preferido de muitos portugueses, quase sempre em pacote com voo e resort tudo incluído. É uma viagem pensada para descansar — e é precisamente por isso que se esquece o seguro.
-
-## O e-Ticket é obrigatório; o seguro não
-
-Para entrar e sair do país, cada passageiro tem de preencher o **e-Ticket**, um formulário eletrónico gratuito no portal oficial. Use apenas o site do governo dominicano: há intermediários que cobram pelo mesmo formulário. O seguro de viagem não é pedido à entrada.
+- **Visto**: não é exigido para turismo.
+- **e-Ticket**: cada passageiro precisa preencher o formulário eletrônico gratuito de entrada e saída no [portal oficial](https://eticket.migracion.gob.do). Há intermediários que cobram pelo mesmo formulário.
+- O seguro viagem não é pedido na entrada.
 
 ## Saúde nos resorts: privada e cara
 
-Nas zonas turísticas, o atendimento é feito em **clínicas e hospitais privados** habituados a turistas, com faturas elevadas. É comum pedirem cartão de crédito ou garantia de pagamento antes de tratar. Uma intoxicação alimentar, uma infeção ou uma queda na piscina podem resultar em uma conta inesperada.
+Nas zonas turísticas, o atendimento é feito em **clínicas e hospitais privados** acostumados a turistas, com contas altas. É comum pedirem cartão de crédito ou garantia antes de tratar. Uma intoxicação alimentar, uma infecção ou uma queda na piscina podem gerar uma conta inesperada. Escolha **pagamento direto** e um limite médico confortável.
 
-Escolha um seguro com **pagamento direto** e um capital médico confortável — e não se fie no seguro básico incluído em alguns pacotes, que costuma ter capitais baixos.
+## Temporada de furacões
 
-## Época de furacões
+A temporada no Atlântico vai, em geral, de **junho a novembro**. Uma tempestade pode obrigar a prolongar a estadia, trocar de hotel ou antecipar a volta. Confira se o plano cobre prolongamento de estadia por catástrofe natural, interrupção e retorno antecipado, e em que condições o cancelamento se aplica. Contrate o seguro logo após a reserva.
 
-A época de furacões no Atlântico vai, em regra, de **junho a novembro**. Uma tempestade pode obrigar a prolongar a estadia, a mudar de hotel ou a antecipar o retorno. Confirme se a apólice cobre:
+## Passeios e mar
 
-- **prolongamento de estadia** por catástrofe natural;
-- **interrupção** e retorno antecipado;
-- **cancelamento** — e em que condições (raramente cobre o simples receio de viajar).
-
-Subscreva o seguro logo após a reserva, antes de existir qualquer alerta.
-
-## Excursões e mar
-
-Excursões de **buggy**, mergulho, parasailing e passeios de lancha às ilhas Saona e Catalina são muito populares. Algumas destas atividades podem estar excluídas da apólice base. Veja o guia de [exclusões](/blog/exclusoes-seguro-de-viagem).
+Buggy, mergulho, parasail e passeios de lancha às ilhas Saona e Catalina são muito populares. Algumas dessas atividades podem estar excluídas do plano básico. Veja o guia de [exclusões](/blog/exclusoes-seguro-de-viagem).
 
 ## Mosquitos e sol
 
-Use repelente, sobretudo ao fim do dia, e proteção solar elevada. A desidratação é uma das causas mais comuns de ida ao médico nos resorts.
+Use repelente, sobretudo no fim do dia, e protetor solar alto. A desidratação é uma das causas mais comuns de ida ao médico nos resorts. Veja também [como comparar para este destino](/blog/seguro-viagem-ilhas-caribe#guia-036).
+
+[Comparar seguros para a República Dominicana](/cotacao?residencia=BR&destinos=DO) · [Conferir documentos e preparar a viagem](/planejar)
+
+*Regras de entrada conferidas em novembro de 2026. Confirme na fonte oficial antes de embarcar.*

@@ -2,58 +2,50 @@
 country: 'Moçambique'
 code: 'MZ'
 region: africa
-title: "Seguro viagem para Moçambique para quem sai do Brasil"
+title: "Seguro viagem para Moçambique: guia para quem sai do Brasil"
 seoTitle: "Seguro viagem para Moçambique"
-description: "Em Moçambique, informe o roteiro entre o continente e as ilhas. Pergunte de onde a central consegue organizar transporte."
+description: "Visto pelo portal oficial, malária e evacuação para a África do Sul: o que conferir no seguro viagem para Moçambique saindo do Brasil."
 mandatory: false
 summary: "Em Moçambique, informe o roteiro entre o continente e as ilhas. Pergunte de onde a central consegue organizar transporte."
 checklist:
   - 'Despesas médicas com pagamento direto.'
-  - 'Transporte sanitário e evacuação médica com capital elevado — muitas vezes para a África do Sul.'
-  - 'Mergulho, com a profundidade que vai praticar.'
-  - 'Safari e atividades na natureza.'
+  - 'Remoção e evacuação médica com limite elevado — muitas vezes para a África do Sul.'
+  - 'Mergulho, com a profundidade que você vai praticar.'
+  - 'Safári e atividades na natureza.'
   - 'Bagagem e atraso.'
   - 'Cancelamento para viagens longas e caras.'
 faqs:
-  - q: 'Os portugueses precisam de visto para Moçambique?'
-    a: 'Os portugueses estão isentos de visto para estadias turísticas e de negócios até 30 dias, mas devem obter uma Autorização Eletrónica de Viagem (ETA) na plataforma oficial evisa.gov.mz pelo menos 48 horas antes da partida. Confirme as regras em vigor antes de viajar.'
-  - q: 'O seguro de viagem cobre o mergulho no Tofo?'
-    a: 'Depende da apólice. O mergulho com garrafa é muitas vezes excluído ou limitado a uma profundidade máxima. Escolha um seguro com esportes de aventura e confirme se cobre câmara hiperbárica.'
-  - q: 'Para onde é feita uma evacuação médica a partir de Moçambique?'
-    a: 'É a assistência que decide, com os médicos, o destino mais adequado. Em muitos casos é a África do Sul, pela proximidade e pela qualidade hospitalar; em outros, o retorno a Portugal.'
-related: ['coberturas-medicas-essenciais', 'exclusoes-seguro-de-viagem', 'o-que-fazer-emergencia-medica-estrangeiro']
+  - q: "Brasileiro precisa de visto para Moçambique?"
+    a: "O passaporte brasileiro comum não consta da lista de isenção de visto de Moçambique. O pedido é feito online no portal oficial evisa.gov.mz, que indica a categoria aplicável e os documentos exigidos. Confirme as regras em vigor antes de viajar."
+  - q: "Precisa de vacina de febre amarela para Moçambique?"
+    a: "Confira a lista da Anvisa e a orientação da representação de Moçambique: países africanos costumam exigir o CIVP de quem chega de países com risco, como o Brasil."
+  - q: "Por que a evacuação médica é tão importante em Moçambique?"
+    a: "Fora de Maputo, os recursos são limitados, e um caso grave costuma exigir transporte aéreo para a África do Sul, uma despesa muito alta."
+related: ['seguro-viagem-africa-oceania-brasil', 'exclusoes-seguro-de-viagem', 'o-que-fazer-emergencia-medica-estrangeiro']
 updatedDate: 2026-11-29
 order: 21
 ---
 
-## Planejamento para residentes no Brasil
+O arquipélago do Bazaruto, Vilankulo, o Tofo e suas raias-manta, a Ilha de Moçambique e as Quirimbas: Moçambique junta a língua portuguesa a algumas das praias mais bonitas da África. É uma viagem de natureza, longe dos grandes hospitais.
 
-Em Moçambique, informe o roteiro entre o continente e as ilhas. Pergunte de onde a central consegue organizar transporte.
+## Entrada com passaporte brasileiro
 
-[Comparar para este roteiro](/cotacao?residencia=BR&destinos=MZ) · [Conferir documentos e preparar a viagem](/planejar)
-
-## Contexto do guia original para quem viaja de Portugal
-
-As referências a passaporte português, documentação europeia e retorno a Portugal abaixo se aplicam a esse perfil. Para passaporte brasileiro, confira a lista da autoridade do destino para sua finalidade e datas.
-
-Moçambique junta laços familiares e históricos com Portugal a algumas das praias mais bonitas de África: o arquipélago do Bazaruto, Vilankulo, o Tofo e as suas raias-manta, a ilha de Moçambique e as Quirimbas. É uma viagem de natureza, longe dos grandes hospitais.
-
-## Entrada: isenção de visto com ETA
-
-Os portugueses estão **isentos de visto** para estadias até **30 dias**, mas precisam de obter uma **Autorização Eletrónica de Viagem (ETA)** na plataforma oficial **evisa.gov.mz**, pelo menos 48 horas antes da partida. A plataforma foi renovada em fevereiro de 2026. Confirme as regras em vigor antes de viajar e use apenas o site oficial.
+- **Visto**: o passaporte brasileiro comum não está na lista de isenção de Moçambique. O pedido é feito online no [portal oficial evisa.gov.mz](https://evisa.gov.mz), renovado em fevereiro de 2026, que indica a categoria e os documentos exigidos. Use apenas o site oficial.
+- **Febre amarela**: confira na [lista da Anvisa](https://www.gov.br/anvisa/pt-br/assuntos/paf/certificado-internacional-de-vacinacao/arquivos/lista-simplificada-de-paises-que-exigem-o-civp-febre-amarela) e leve o **CIVP**.
+- **Passaporte** com validade suficiente, passagem de volta e comprovante de hospedagem.
 
 ## Saúde: Maputo e depois longe
 
-Em Maputo existem clínicas privadas de bom nível, com preços privados. Nas zonas de praia e nas ilhas, os recursos são limitados. Um caso grave pode exigir **evacuação**, muitas vezes para a **África do Sul**. O capital de **transporte sanitário** deve ser elevado e a assistência deve ter rede na região.
+Em Maputo existem clínicas privadas de bom nível, com preços privados. Nas praias e nas ilhas, os recursos são limitados. Um caso grave pode exigir **evacuação**, muitas vezes para a **África do Sul**. O limite de **remoção médica** deve ser alto, e a assistência deve ter rede na região.
 
 ## Malária
 
-A malária existe em todo o país, incluindo as zonas de praia. Marque uma **consulta do viajante** com antecedência para a profilaxia e as vacinas recomendadas. Use repelente e redes mosquiteiras. Qualquer febre durante ou depois da viagem deve ser avaliada por um médico.
+A malária existe em todo o país, inclusive nas praias. Marque uma consulta de medicina do viajante com antecedência, use repelente e mosquiteiro. Qualquer febre durante ou depois da viagem deve ser avaliada por um médico.
 
 ## Mergulho e natureza
 
-O mergulho no Tofo, em Ponta do Ouro e no Bazaruto é de nível mundial. Confirme se o seguro inclui **mergulho com garrafa**, até que profundidade, e se cobre o tratamento em **câmara hiperbárica**. Para safaris nos parques nacionais, verifique se as atividades estão cobertas.
+O mergulho no Tofo, em Ponta do Ouro e no Bazaruto é de nível mundial. Confira se o seguro inclui **mergulho com cilindro**, até que profundidade, e se cobre tratamento em **câmara hiperbárica**. Para safáris nos parques nacionais, confira se as atividades estão cobertas. Veja também o guia de [roteiros na África e na Oceania](/blog/seguro-viagem-africa-oceania-brasil).
 
-## Visitas à família e negócios
+[Comparar seguros para Moçambique](/cotacao?residencia=BR&destinos=MZ) · [Conferir documentos e preparar a viagem](/planejar)
 
-Para viagens frequentes, compare um **[seguro anual multiviagem](/blog/seguro-viagem-anual-multiviagem)** com zona Mundo, confirmando o limite de dias por viagem.
+*Regras de entrada conferidas em novembro de 2026. Confirme na fonte oficial antes de embarcar.*

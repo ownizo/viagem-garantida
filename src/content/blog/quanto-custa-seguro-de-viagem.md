@@ -18,7 +18,7 @@ O custo de um seguro de viagem varia muito: pode ser uma fração mínima do pre
 
 **3. A idade dos viajantes.** O risco médico aumenta com a idade, e as seguradoras aplicam agravamentos a partir de certos limites. As crianças, pelo contrário, têm muitas vezes condições mais favoráveis.
 
-**4. O cancelamento.** É frequentemente a cobertura que mais pesa no prêmio, porque o capital acompanha o valor da viagem. Uma viagem de 5.000 € com cancelamento total custa mais a segurar do que uma de 800 €.
+**4. O cancelamento.** É frequentemente a cobertura que mais pesa no prêmio, porque o capital acompanha o valor da viagem. Uma viagem de R$ 25.000 com cancelamento total custa mais a segurar do que uma de R$ 4.000.
 
 **5. Os capitais e as franquias.** Capitais médicos mais elevados e franquias mais baixas custam mais — e valem mais quando é preciso.
 

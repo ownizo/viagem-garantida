@@ -2,60 +2,52 @@
 country: 'Egito'
 code: 'EG'
 region: africa
-title: "Seguro viagem para Egito para quem sai do Brasil"
-seoTitle: "Seguro viagem para Egito"
-description: "Em cruzeiros pelo Nilo, confira atendimento a bordo e traslado até um hospital em terra."
+title: "Seguro viagem para o Egito: guia para quem sai do Brasil"
+seoTitle: "Seguro viagem para o Egito"
+description: "Visto, certificado de febre amarela e cruzeiro no Nilo: o que conferir no seguro viagem para o Egito saindo do Brasil."
 mandatory: false
 summary: "Em cruzeiros pelo Nilo, confira atendimento a bordo e traslado até um hospital em terra."
 checklist:
-  - 'Despesas médicas com pagamento direto pela assistência.'
-  - 'Transporte sanitário e repatriação — de Abu Simbel ou de um barco no Nilo, o hospital fica longe.'
-  - 'Mergulho com garrafa, com o limite de profundidade que vai praticar.'
-  - 'Cancelamento para pacotes e cruzeiros.'
-  - 'Bagagem e atraso de bagagem.'
-  - 'Responsabilidade civil.'
+  - 'Despesas médicas com pagamento direto em clínicas privadas.'
+  - 'Remoção médica a partir do Nilo, de Abu Simbel e do deserto, e repatriação para o Brasil.'
+  - 'Mergulho no Mar Vermelho: profundidade coberta, certificação e câmara hiperbárica.'
+  - 'Cancelamento pelo valor total do pacote.'
+  - 'Bagagem e atraso.'
 faqs:
-  - q: 'Preciso de visto para o Egito?'
-    a: 'Sim. Os portugueses podem obter o visto de turismo à chegada ao aeroporto ou pedir antecipadamente o visto eletrónico. Os valores foram atualizados em 2026; confirme-os no portal oficial antes de viajar.'
-  - q: 'O seguro de viagem cobre mergulho no Mar Vermelho?'
-    a: 'Nem sempre. O mergulho com garrafa é muitas vezes excluído da apólice base ou limitado a uma profundidade máxima. Confirme e, se necessário, escolha um seguro com esportes de aventura.'
-  - q: 'O seguro cobre uma intoxicação alimentar durante o cruzeiro no Nilo?'
-    a: 'Sim, se for uma doença súbita durante a viagem, como é habitual. As despesas médicas e, se necessário, o transporte para um hospital estão cobertos dentro dos capitais da apólice.'
-related: ['seguro-viagem-cruzeiro', 'coberturas-medicas-essenciais', 'o-que-fazer-emergencia-medica-estrangeiro']
+  - q: "Brasileiro precisa de visto para o Egito?"
+    a: "Sim. O visto de turismo pode ser pedido antes pelo e-Visa oficial ou obtido na chegada aos principais aeroportos. As taxas foram revistas em 2026 e há novo aumento previsto para 2027; confira o valor no portal oficial."
+  - q: "Precisa de vacina de febre amarela para o Egito?"
+    a: "Quem viaja do Brasil deve apresentar o Certificado Internacional de Vacinação ou Profilaxia (CIVP) contra febre amarela. Tome a vacina com pelo menos 10 dias de antecedência."
+  - q: "O seguro viagem é obrigatório no Egito?"
+    a: "Não é pedido na entrada, mas é recomendado: o turista é atendido na rede privada e muitos passeios ficam longe de um hospital de referência."
+related: ['seguro-viagem-cruzeiro', 'seguro-viagem-africa-oceania-brasil', 'o-que-fazer-emergencia-medica-estrangeiro']
 updatedDate: 2026-11-29
 order: 14
 ---
 
-## Planejamento para residentes no Brasil
+As pirâmides de Gizé, o cruzeiro no Nilo entre Luxor e Assuã, Abu Simbel e uma semana de praia e mergulho em Hurghada ou Sharm el-Sheikh: o Egito é uma viagem de grandes contrastes, com riscos de saúde próprios.
 
-Em cruzeiros pelo Nilo, confira atendimento a bordo e traslado até um hospital em terra. [Como comparar para este destino](/blog/seguro-viagem-africa-oceania-brasil#guia-054).
+## Entrada com passaporte brasileiro
 
-[Comparar para este roteiro](/cotacao?residencia=BR&destinos=EG) · [Conferir documentos e preparar a viagem](/planejar)
+- **Visto de turismo**: obrigatório. Pode ser pedido antes pelo [e-Visa oficial](https://www.visa2egypt.gov.eg) ou obtido **na chegada** aos principais aeroportos. As taxas mudaram em 2026; confira o valor no portal e evite intermediários.
+- **Febre amarela**: quem chega do Brasil deve apresentar o **CIVP**, emitido pelo [gov.br](https://www.gov.br/pt-br/servicos/obter-o-certificado-internacional-de-vacinacao-e-profilaxia).
+- **Passaporte** com validade mínima de seis meses.
+- O seguro viagem não é pedido na entrada.
 
-## Contexto do guia original para quem viaja de Portugal
+## Saúde: privada e longe
 
-As referências a passaporte português, documentação europeia e retorno a Portugal abaixo se aplicam a esse perfil. Para passaporte brasileiro, confira a lista da autoridade do destino para sua finalidade e datas.
+O turista é atendido em **hospitais e clínicas privados**, de qualidade variável fora do Cairo e das principais praias do Mar Vermelho. Os roteiros levam a lugares onde o hospital de referência fica a horas de distância — um barco no Nilo, Abu Simbel, o deserto. Por isso, **remoção médica** e **repatriação** são coberturas centrais.
 
-O Egito voltou a estar entre os destinos mais vendidos pelas agências portuguesas: as pirâmides de Gizé, o cruzeiro no Nilo entre Luxor e Assuão, Abu Simbel e uma semana de praia e mergulho em Hurghada ou Sharm el-Sheikh. É uma viagem de grande contraste — e com riscos de saúde próprios.
-
-## Antes de partir
-
-Os portugueses precisam de **visto**, que pode ser obtido **à chegada** ao aeroporto ou pedido antecipadamente como **visto eletrónico**. As taxas foram revistas em 2026; confira o valor no portal oficial e evite intermediários. O seguro de viagem não é pedido à entrada.
-
-## Saúde: privado e longe
-
-O turista é atendido em **hospitais e clínicas privadas**, com qualidade variável fora do Cairo e das principais estâncias do Mar Vermelho. Os circuitos levam a zonas onde o hospital de referência fica a horas de distância — um barco no Nilo, Abu Simbel, o deserto. Por isso, o **transporte sanitário** e o **repatriação** são coberturas centrais.
-
-As queixas mais frequentes são as **intoxicações alimentares** e a **desidratação**. Beba água engarrafada, evite gelo e alimentos crus, e proteja-se do sol.
+As queixas mais frequentes são **intoxicação alimentar** e **desidratação**. Beba água mineral, evite gelo e alimentos crus e proteja-se do sol.
 
 ## Mergulho no Mar Vermelho
 
-Hurghada, Sharm el-Sheikh, Dahab e Marsa Alam são dos melhores locais de mergulho do mundo. O mergulho com garrafa é uma das atividades mais excluídas nos seguros base, ou coberto apenas até uma certa profundidade. Confirme:
-
-- se o mergulho está incluído e até que **profundidade**;
-- se exige **certificação** de mergulhador;
-- se cobre o tratamento em **câmara hiperbárica**.
+Hurghada, Sharm el-Sheikh, Dahab e Marsa Alam têm alguns dos melhores pontos de mergulho do mundo. O mergulho com cilindro é uma das atividades mais excluídas nos planos básicos. Confira se está incluído e até que **profundidade**, se exige **certificação** e se cobre tratamento em **câmara hiperbárica**.
 
 ## Cruzeiro no Nilo e pacotes
 
-A maioria das viagens ao Egito é vendida em pacote, com voos, cruzeiro e hotel. Confirme se o seguro incluído no pacote, quando existe, tem capitais suficientes e cancelamento pelo valor total. Para mais detalhes, veja o guia de [seguro para cruzeiros](/blog/seguro-viagem-cruzeiro).
+A maioria das viagens ao Egito é vendida em pacote. Confira se o seguro incluído no pacote, quando existe, tem limites suficientes e cancelamento pelo valor total. Veja o guia de [seguro para cruzeiros](/blog/seguro-viagem-cruzeiro) e [como comparar para este destino](/blog/seguro-viagem-africa-oceania-brasil#guia-054).
+
+[Comparar seguros para o Egito](/cotacao?residencia=BR&destinos=EG) · [Conferir documentos e preparar a viagem](/planejar)
+
+*Regras de entrada conferidas em novembro de 2026. Confirme na fonte oficial antes de embarcar.*

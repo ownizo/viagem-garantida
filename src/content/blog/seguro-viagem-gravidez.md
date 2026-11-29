@@ -21,7 +21,7 @@ Os seguros de viagem cobrem **doenças súbitas e acidentes**. Uma gravidez norm
 
 **Complicações cobertas.** Confirme se a apólice cobre complicações como hemorragias, hipertensão gestacional ou ameaça de parto prematuro, e com que capital.
 
-**Parto prematuro e recém-nascido.** Um parto prematuro no estrangeiro pode significar semanas de cuidados neonatais intensivos, com custos muito elevados. Poucos seguros cobrem os cuidados ao recém-nascido — confirme expressamente.
+**Parto prematuro e recém-nascido.** Um parto prematuro no exterior pode significar semanas de cuidados neonatais intensivos, com custos muito elevados. Poucos seguros cobrem os cuidados ao recém-nascido — confirme expressamente.
 
 **Gravidez de risco.** Gravidezes de risco já identificadas antes da viagem tendem a ser tratadas como condição preexistente. Fale com o seu médico antes de reservar.
 
@@ -35,7 +35,7 @@ Se engravidar depois de reservar, a gravidez em si não costuma ser motivo de ca
 
 ## Destinos a evitar ou a ponderar
 
-Algumas doenças transmitidas por mosquitos representam um risco particular na gravidez, e as autoridades de saúde desaconselham certos destinos a grávidas. Consulte uma consulta do viajante antes de escolher o destino.
+Algumas doenças transmitidas por mosquitos representam um risco particular na gravidez, e as autoridades de saúde desaconselham certos destinos a grávidas. Marque uma consulta de medicina do viajante antes de escolher o destino.
 
 ## Resumo
 
@@ -43,6 +43,6 @@ Algumas doenças transmitidas por mosquitos representam um risco particular na g
 2. Confirme o limite de semanas da apólice até à data de retorno.
 3. Confirme as complicações cobertas e o recém-nascido.
 4. Consulte as regras da companhia aérea.
-5. Na Europa, leve também o Cartão Europeu de Seguro de Doença.
+5. Em Portugal, na Itália ou em Cabo Verde, leve também o CDAM.
 
 Compare as coberturas no [comparador](/cotacao) e abra o IPID e as condições gerais de cada oferta para confirmar a cláusula de gravidez.

@@ -2,68 +2,59 @@
 country: 'França'
 code: 'FR'
 region: europa
-title: "Seguro viagem para França para quem sai do Brasil"
-seoTitle: "Seguro viagem para França"
-description: "Confira a cobertura para os trajetos de trem, a estadia em Paris e os esportes de inverno reservados."
+title: "Seguro viagem para a França: guia para quem sai do Brasil"
+seoTitle: "Seguro viagem para a França"
+description: "Regras Schengen, custos de saúde e esqui nos Alpes: o que conferir no seguro viagem para a França saindo do Brasil."
 mandatory: false
 summary: "Confira a cobertura para os trajetos de trem, a estadia em Paris e os esportes de inverno reservados."
 checklist:
-  - 'Despesas médicas, incluindo a parte que o sistema francês não reembolsa.'
-  - 'Repatriação e transporte sanitário para Portugal.'
-  - 'Resgate e esportes de neve para os Alpes e os Pirenéus.'
-  - 'Cancelamento para viagens com eventos, Disneyland ou pacotes.'
-  - 'Bagagem, com atenção aos furtos em transportes e zonas turísticas.'
-  - 'Responsabilidade civil.'
+  - 'Despesas médicas válidas em todo o espaço Schengen, com referência mínima de 30 mil euros.'
+  - 'Remoção médica e repatriação para o Brasil.'
+  - 'Pagamento direto em clínicas e hospitais, sem adiantar a conta.'
+  - 'Esportes de neve e resgate em pista, se você vai esquiar nos Alpes ou nos Pirineus.'
+  - 'Cancelamento ajustado a passagens, hotel e ingressos.'
+  - 'Bagagem, com atenção aos furtos em transporte público.'
 faqs:
-  - q: 'O Cartão Europeu de Seguro de Doença funciona na França?'
-    a: 'Sim, nos prestadores do sistema público francês. Mas na França é comum pagar a consulta e pedir depois o reembolso parcial, e uma parte dos custos fica sempre a cargo do doente. O cartão não cobre a repatriação para Portugal.'
-  - q: 'O resgate na neve está coberto pelo Cartão Europeu?'
-    a: 'Não. O resgate em pista e o transporte de helicóptero nas estâncias francesas são normalmente faturados ao sinistrado e não são abrangidos pelo cartão. Precisa de um seguro com esportes de neve e resgate.'
-  - q: 'Preciso de seguro para ir à Disneyland Paris?'
-    a: 'Não é obrigatório, mas para uma viagem de família com bilhetes e hotel pagos antecipadamente, a cobertura de cancelamento e as despesas médicas para as crianças fazem sentido.'
-related: ['cartao-europeu-seguro-doenca-vs-seguro-viagem', 'seguro-viagem-ski-neve', 'seguro-viagem-familias']
+  - q: "Brasileiro precisa de visto para a França?"
+    a: "Não para turismo de até 90 dias em cada 180 no espaço Schengen. Os territórios franceses fora da Europa, como a Guiana Francesa, têm regras próprias."
+  - q: "O seguro viagem é obrigatório na França?"
+    a: "É obrigatório para quem precisa de visto Schengen. Para o brasileiro isento de visto, a fronteira pode pedir comprovante de seguro, além de hospedagem, meios de subsistência e passagem de volta."
+  - q: "O resgate na neve está coberto?"
+    a: "Só se o plano incluir esportes de inverno e resgate. Nas estações francesas, o resgate em pista e o helicóptero são cobrados do acidentado."
+related: ['seguro-viagem-europa-brasileiros', 'seguro-viagem-ski-neve', 'seguro-viagem-cidades-europa']
 updatedDate: 2026-11-29
-order: 11
+order: 3
 ---
 
-## Planejamento para residentes no Brasil
+Paris, a Provença, a Côte d'Azur, os castelos do Loire e as estações de esqui dos Alpes fazem da França um dos destinos europeus preferidos de quem sai do Brasil, muitas vezes combinada com Itália, Suíça ou Portugal.
 
-Confira a cobertura para os trajetos de trem, a estadia em Paris e os esportes de inverno reservados. [Como comparar para este destino](/blog/seguro-roteiros-eua-europa-ocidental#guia-004).
+## Entrada com passaporte brasileiro
 
-[Comparar para este roteiro](/cotacao?residencia=BR&destinos=FR) · [Conferir documentos e preparar a viagem](/planejar)
+- **Sem visto** para turismo, por até **90 dias em cada 180** no espaço Schengen.
+- Na fronteira, podem ser pedidos **passagem de volta**, **hospedagem**, **meios de subsistência** e **seguro**. As orientações oficiais estão no portal [France-Visas](https://france-visas.gouv.fr).
+- Desde outubro de 2025, a entrada e a saída são registradas no sistema **EES**. O **ETIAS** ainda não está em funcionamento.
 
-## Contexto do guia original para quem viaja de Portugal
+## Saúde para o visitante
 
-As referências a passaporte português, documentação europeia e retorno a Portugal abaixo se aplicam a esse perfil. Para passaporte brasileiro, confira a lista da autoridade do destino para sua finalidade e datas.
+O sistema de saúde francês é bom, mas o visitante brasileiro não tem acesso a ele como residente: paga consultas, exames e internações. Médicos com honorários livres podem cobrar acima da tabela. O seguro viagem cobre essas despesas e, sobretudo, a **remoção** e o **retorno ao Brasil** quando o estado clínico exige.
 
-França tem uma ligação especial com Portugal: família emigrada, voos diretos para Paris, Lyon, Bordéus, Toulouse e Nice, e destinos de neve e de família muito procurados. O sistema de saúde é bom, mas o visitante não fica totalmente coberto só com o Cartão Europeu.
+## Esqui nos Alpes e nos Pirineus
 
-## Como funciona o Cartão Europeu na França
+As estações francesas estão entre as mais procuradas da Europa:
 
-Com o **Cartão Europeu de Seguro de Doença**, tem acesso aos médicos e hospitais do sistema público francês. Na prática:
-
-- é frequente **pagar a consulta** no momento e pedir o reembolso depois;
-- o reembolso é **parcial** — uma parte dos custos fica sempre a cargo do doente, tal como para os residentes;
-- médicos com honorários livres podem cobrar acima da tabela;
-- o cartão **não paga a repatriação** para Portugal.
-
-O seguro de viagem cobre a parte não reembolsada, os prestadores privados e, sobretudo, o retorno a casa quando o estado clínico o exige.
-
-## Esqui nos Alpes e nos Pirenéus
-
-As estâncias francesas estão entre as mais procuradas da Europa. Duas coisas a saber:
-
-- o **resgate em pista** e a evacuação de helicóptero são faturados ao sinistrado;
-- o esqui fora de pista e algumas atividades de montanha ficam excluídos de muitas apólices.
+- o **resgate em pista** e a remoção de helicóptero são cobrados do acidentado;
+- o esqui fora de pista e algumas atividades de montanha ficam excluídos de muitos planos.
 
 Escolha um seguro com **esportes de neve e resgate** e leia o [guia de seguro para esqui](/blog/seguro-viagem-ski-neve).
 
 ## Paris, eventos e família
 
-Para uma viagem a Paris com bilhetes de museus e espetáculos, ou uma ida à Disneyland com a família, o **cancelamento** pelo valor total da viagem é a cobertura que mais protege o orçamento. Veja o guia de [seguro de viagem para famílias](/blog/seguro-viagem-familias).
+Para uma viagem a Paris com ingressos de museus e espetáculos, ou uma ida à Disneyland com a família, o **cancelamento** pelo valor total é a cobertura que mais protege o orçamento. Nos transportes e nas áreas mais turísticas, furtos de carteira e celular são comuns: confira os **limites de bagagem** e registre a ocorrência na polícia no mesmo dia.
 
-Nos transportes e nas zonas mais turísticas, os furtos de carteira e celular são comuns. Confirme os **sublimites de bagagem** e faça sempre a participação à polícia no próprio dia.
+## Roteiro de trem
 
-## Visitas à família
+Se a viagem segue de trem para outros países, selecione todos os destinos na cotação. Veja também [como comparar para este destino](/blog/seguro-roteiros-eua-europa-ocidental#guia-004).
 
-Quem visita família na França várias vezes por ano pode poupar com um **[seguro anual multiviagem](/blog/seguro-viagem-anual-multiviagem)** com zona Europa.
+[Comparar seguros para a França](/cotacao?residencia=BR&destinos=FR) · [Conferir documentos e preparar a viagem](/planejar)
+
+*Regras de entrada conferidas em novembro de 2026. Confirme na fonte oficial antes de embarcar.*

@@ -2,54 +2,54 @@
 country: 'México'
 code: 'MX'
 region: americas
-title: "Seguro viagem para México para quem sai do Brasil"
-seoTitle: "Seguro viagem para México"
-description: "Para praias e mergulho, veja limites, atividades permitidas e condições de remoção."
+title: "Seguro viagem para o México: guia para quem sai do Brasil"
+seoTitle: "Seguro viagem para o México"
+description: "Visto eletrônico, hospitais privados e mergulho em cenotes: o que conferir no seguro viagem para o México saindo do Brasil."
 mandatory: false
 summary: "Para praias e mergulho, veja limites, atividades permitidas e condições de remoção."
 checklist:
-  - 'Despesas médicas com capital elevado e pagamento direto aos hospitais privados.'
-  - 'Mergulho em cenotes e no mar: profundidade coberta e certificação.'
-  - 'Cancelamento e interrupção em caso de furacão, se a apólice o incluir.'
-  - 'Repatriação para Portugal.'
-  - 'Bagagem e eletrônica.'
-  - 'Zona geográfica correta se fizer escala ou extensão nos Estados Unidos.'
+  - 'Despesas médicas com limite elevado e pagamento direto aos hospitais privados.'
+  - 'Mergulho em cenotes e no mar: profundidade coberta e certificação exigida.'
+  - 'Cancelamento e interrupção em caso de furacão, se o plano incluir.'
+  - 'Remoção médica e repatriação para o Brasil.'
+  - 'Bagagem e eletrônicos.'
+  - 'Território correto se houver conexão com saída do aeroporto nos Estados Unidos.'
 faqs:
-  - q: 'É obrigatório seguro de viagem para o México?'
-    a: 'Não, para turistas portugueses. É fortemente recomendado porque os hospitais privados das zonas turísticas são caros e pedem garantia de pagamento.'
-  - q: 'Se fizer escala nos Estados Unidos, o seguro tem de incluir os EUA?'
-    a: 'Se ficar apenas em trânsito no aeroporto, normalmente não. Mas se sair do aeroporto ou fizer uma extensão da viagem nos EUA, a zona geográfica da apólice tem de os incluir.'
-  - q: 'Quando é a época de furacões no México?'
-    a: 'Na costa das Caribe, sensivelmente de junho a novembro. Se viaja nesse período, leia as condições de cancelamento e interrupção por catástrofe natural.'
-related: ['coberturas-medicas-essenciais', 'seguro-cancelamento-viagem-guia', 'melhor-seguro-de-viagem']
+  - q: "Brasileiro precisa de visto para o México?"
+    a: "Sim, salvo exceções. Desde fevereiro de 2026, quem viaja de avião para turismo ou negócios pode pedir o visto eletrônico no portal oficial. Quem tem visto válido dos EUA, Canadá, Japão, Reino Unido ou de um país Schengen fica dispensado do visto mexicano."
+  - q: "O seguro viagem é obrigatório no México?"
+    a: "Não. É muito recomendado porque os hospitais privados das zonas turísticas são caros e costumam pedir garantia de pagamento."
+  - q: "Mergulho em cenote está coberto?"
+    a: "Depende do plano. O mergulho em caverna é atividade de alto risco e muitas vezes é excluído ou exige certificação. Confira as condições antes de reservar."
+related: ['seguro-roteiros-americas', 'coberturas-medicas-essenciais', 'seguro-cancelamento-viagem-guia']
 updatedDate: 2026-11-29
-order: 7
+order: 6
 ---
 
-## Planejamento para residentes no Brasil
+Cancún, Tulum, Playa del Carmen, Cidade do México e Oaxaca: o México é um dos destinos de praia e cultura mais procurados por quem sai do Brasil, muitas vezes em pacotes com resort tudo incluído.
 
-Para praias e mergulho, veja limites, atividades permitidas e condições de remoção. [Como comparar para este destino](/blog/seguro-roteiros-americas#guia-025).
+## Entrada com passaporte brasileiro
 
-[Comparar para este roteiro](/cotacao?residencia=BR&destinos=MX) · [Conferir documentos e preparar a viagem](/planejar)
-
-## Contexto do guia original para quem viaja de Portugal
-
-As referências a passaporte português, documentação europeia e retorno a Portugal abaixo se aplicam a esse perfil. Para passaporte brasileiro, confira a lista da autoridade do destino para sua finalidade e datas.
-
-Cancún, Tulum, Playa del Carmen, a Cidade do México, Oaxaca. O México é um destino de longo curso cada vez mais procurado pelos portugueses — muitas vezes em pacotes de praia com tudo incluído.
+- **Visto**: exigido para turismo. Desde 5 de fevereiro de 2026, quem viaja **de avião** pode pedir o **visto eletrônico** no portal oficial [visaelectronica.sre.gob.mx](https://visaelectronica.sre.gob.mx/). Para entrada por terra ou mar, vale o visto consular.
+- **Dispensa**: quem tem visto válido dos **Estados Unidos, Canadá, Japão, Reino Unido ou de um país Schengen**, ou residência nesses países, não precisa do visto mexicano.
+- Detalhes e documentos na [Embaixada do México no Brasil](https://embamex.sre.gob.mx/brasil/index.php/servicios-consulares/visas).
 
 ## Hospitais privados nas zonas turísticas
 
-Na Riviera Maya e nas grandes zonas turísticas, os turistas são encaminhados para hospitais privados com bom nível, preparados para estrangeiros e com preços que se aproximam dos norte-americanos. É comum pedirem cartão de crédito ou garantia de pagamento à entrada. Um seguro com **pagamento direto** evita adiantar milhares de euros.
+Na Riviera Maya e nas grandes áreas turísticas, o visitante é atendido em hospitais privados de bom nível, com preços próximos dos americanos. É comum pedirem cartão de crédito ou garantia na entrada. Um seguro com **pagamento direto** evita adiantar milhares de dólares.
 
 ## Cenotes, mergulho e natureza
 
-Os cenotes da península do Iucatão são únicos — e o mergulho em gruta é uma atividade de risco elevado que muitas apólices excluem ou só cobrem com certificação específica. O snorkeling e o mergulho recreativo no mar costumam estar incluídos dentro de certos limites de profundidade. Leia as exclusões.
+Os cenotes da península de Yucatán são únicos, e o mergulho em caverna é uma atividade de alto risco que muitos planos excluem ou só cobrem com certificação. Snorkel e mergulho recreativo no mar costumam ter limites de profundidade. Leia as exclusões.
 
-## Época de furacões
+## Temporada de furacões
 
-Entre junho e novembro, a costa das Caribe pode ser afetada por tempestades tropicais e furacões. Em reservas para esse período, dê atenção às condições de **cancelamento e interrupção** da viagem em caso de catástrofe natural, que variam muito entre seguradoras.
+Entre junho e novembro, a costa do Caribe pode ser atingida por tempestades tropicais. Para reservas nesse período, confira as condições de **cancelamento e interrupção** por catástrofe natural.
 
-## Escalas nos Estados Unidos
+## Conexões nos Estados Unidos
 
-Muitos voos para o México fazem escala nos EUA. Para isso precisa de ESTA. Se ficar apenas em trânsito, a zona geográfica do seguro normalmente não precisa de incluir os EUA — mas se sair do aeroporto, ou se combinar o México com uns dias em Miami ou Nova Iorque, precisa de uma apólice com zona "Mundo incluindo EUA".
+Se o voo faz conexão nos EUA, você precisa do visto americano para a escala. Se sair do aeroporto ou ficar alguns dias em Miami ou Nova York, inclua os Estados Unidos no seguro. Veja também [como comparar para este destino](/blog/seguro-roteiros-americas#guia-025).
+
+[Comparar seguros para o México](/cotacao?residencia=BR&destinos=MX) · [Conferir documentos e preparar a viagem](/planejar)
+
+*Regras de entrada conferidas em novembro de 2026. Confirme na fonte oficial antes de embarcar.*

@@ -21,7 +21,7 @@ Regra prática: se faz **três ou mais viagens por ano**, vale a pena comparar o
 
 - quem viaja **em trabalho** com frequência;
 - famílias que fazem várias escapadinhas e uma viagem grande por ano;
-- quem visita família no estrangeiro várias vezes;
+- quem visita família no exterior várias vezes;
 - quem reserva viagens em cima da hora e não quer pensar no seguro de cada vez.
 
 ## O que verificar antes de contratar

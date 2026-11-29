@@ -17,19 +17,19 @@ O que existe são critérios objetivos. São estes que usamos — e que recomend
 
 É a cobertura que decide quase tudo. Se adoecer ou tiver um acidente, é ela que paga consultas, exames, cirurgia e internação. O capital necessário depende do destino:
 
-- **Europa**: o Cartão Europeu de Seguro de Doença ajuda no sistema público, mas um seguro com despesas médicas próprias evita filas, permite ir ao privado e cobre o que o cartão não cobre.
+- **Europa**: a referência do espaço Schengen é de 30 mil euros de despesas médicas, válidos em todos os países do roteiro. Em Portugal e na Itália, o CDAM ajuda na rede pública, mas não cobre a rede privada nem a repatriação.
 - **Ásia, América Latina, África**: capitais elevados e pagamento direto.
-- **Estados Unidos, Canadá, Japão, Suíça**: os capitais mais elevados que conseguir. Nestes países uma internação pode custar dezenas ou centenas de milhares de euros.
+- **Estados Unidos, Canadá, Japão, Suíça**: os capitais mais elevados que conseguir. Nestes países uma internação pode custar dezenas ou centenas de milhares de dólares.
 
 Por isso, no comparador da Viagem Garantida, **as ofertas aparecem ordenadas por padrão pelo capital de despesas médicas** e não pelo preço.
 
 ## 2. Repatriação e transporte sanitário
 
-Ser levado para um hospital adequado — ou de volta a Portugal — pode custar mais do que o próprio tratamento, sobretudo se exigir avião-ambulância. Procure capitais elevados ou, idealmente, sem limite, e confirme que inclui o retorno de acompanhantes.
+Ser levado para um hospital adequado — ou de volta ao Brasil — pode custar mais do que o próprio tratamento, sobretudo se exigir avião-ambulância. Procure capitais elevados ou, idealmente, sem limite, e confirme que inclui o retorno de acompanhantes.
 
 ## 3. A assistência 24h e o pagamento direto
 
-Um bom seguro não é só um reembolso no fim. É uma equipe que atende o telefone às três da manhã, encaminha para o hospital certo e **paga diretamente ao prestador**, sem que tenha de adiantar milhares de euros no cartão. Confirme se a assistência funciona em português e se tem capacidade no país de destino.
+Um bom seguro não é só um reembolso no fim. É uma equipe que atende o telefone às três da manhã, encaminha para o hospital certo e **paga diretamente ao prestador**, sem que você precise adiantar milhares de dólares no cartão. Confirme se a assistência funciona em português e se tem capacidade no país de destino.
 
 ## 4. A zona geográfica
 
@@ -57,7 +57,7 @@ Todas constam do IPID — o documento normalizado de informação sobre o produt
 
 ## 7. Cancelamento ajustado ao valor da viagem
 
-Se a viagem custou 4.000 €, um capital de cancelamento de 1.000 € deixa 3.000 € em risco. Ajuste o capital ao valor das despesas não reembolsáveis e confirme a **lista de motivos cobertos**. E lembre-se: o seguro de cancelamento deve ser contratado **no dia da reserva**.
+Se a viagem custou R$ 20.000, um limite de cancelamento de R$ 5.000 deixa R$ 15.000 em risco. Ajuste o capital ao valor das despesas não reembolsáveis e confirme a **lista de motivos cobertos**. E lembre-se: o seguro de cancelamento deve ser contratado **no dia da reserva**.
 
 ## E o preço?
 
@@ -72,7 +72,7 @@ O preço importa — mas depois de garantidos os critérios anteriores. Entre do
 5. Ajuste o cancelamento ao valor da viagem.
 6. Só então compare preços.
 
-Pode fazer tudo isto no [comparador](/cotacao): indique o destino, as datas e quem viaja, e veja as coberturas lado a lado. Se ainda está a escolher o destino, veja os nossos guias de [seguro de viagem por destino](/seguro-viagem).
+Pode fazer tudo isto no [comparador](/cotacao): indique o destino, as datas e quem viaja, e veja as coberturas lado a lado. Se ainda está escolhendo o destino, veja os nossos guias de [seguro de viagem por destino](/seguro-viagem).
 
 <span id="guia-109"></span>
 

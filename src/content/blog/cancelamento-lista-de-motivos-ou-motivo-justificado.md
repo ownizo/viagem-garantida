@@ -35,7 +35,7 @@ A apólice enumera os acontecimentos cobertos, um a um. Exemplos habituais:
 Em vez de uma lista fechada, a apólice aceita **qualquer acontecimento** que seja:
 
 - **exterior** e **alheio à sua vontade**,
-- **súbito** e **imprevisível** quando subscreveu,
+- **súbito** e **imprevisível** quando você contratou,
 - **comprovável** com documentos,
 - e a causa direta do cancelamento.
 

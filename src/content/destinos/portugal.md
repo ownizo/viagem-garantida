@@ -2,76 +2,64 @@
 country: 'Portugal'
 code: 'PT'
 region: europa
-title: "Seguro viagem para Portugal para quem sai do Brasil"
+title: "Seguro viagem para Portugal: guia para quem sai do Brasil"
 seoTitle: "Seguro viagem para Portugal"
-description: "Confira o CDAM, a assistência privada e a validade da apólice em outros países do roteiro."
+description: "CDAM (PB4), regras Schengen e meios de subsistência: o que conferir no seguro viagem para Portugal saindo do Brasil."
 mandatory: false
 summary: "Confira o CDAM, a assistência privada e a validade da apólice em outros países do roteiro."
 checklist:
-  - 'Despesas médicas de pelo menos 30 000 €, válidas em todo o espaço Schengen.'
-  - 'Repatriação por razões médicas e em caso de morte.'
-  - 'Certificado em nome do viajante, com as datas exatas da viagem.'
-  - 'Capital acima do mínimo para viajantes mais velhos ou estadias longas.'
-  - 'Cancelamento e bagagem, em uma viagem de longo curso.'
-  - 'Para quem se vai mudar: um seguro de estadia longa até ter acesso ao SNS.'
+  - 'Despesas médicas válidas em todo o espaço Schengen, se o roteiro incluir outros países.'
+  - 'Remoção médica e repatriação para o Brasil — o CDAM não cobre.'
+  - 'Atendimento em rede privada, com pagamento direto pela central de assistência.'
+  - 'Bagagem, atraso e cancelamento, que o CDAM também não cobre.'
+  - 'Para quem vai morar em Portugal: um seguro de estadia longa até ter acesso ao SNS como residente.'
 faqs:
-  - q: 'Brasileiro precisa de seguro viagem para entrar em Portugal?'
-    a: 'Os brasileiros estão isentos de visto para turismo até 90 dias, mas a fronteira pode pedir comprovante de seguro de viagem ou do PB4, além de meios de subsistência e passagem de volta. A referência é um seguro com 30 000 € de despesas médicas válido em todo o espaço Schengen.'
-  - q: 'O PB4 substitui o seguro viagem em Portugal?'
-    a: 'Não. O PB4, ou Certificado de Direito à Assistência Médica, dá acesso ao Serviço Nacional de Saúde nos termos do acordo Brasil–Portugal, mas não cobre hospitais privados, não paga a repatriação e não vale nos outros países europeus.'
-  - q: 'Quanto dinheiro é preciso mostrar na fronteira portuguesa?'
-    a: 'A lei portuguesa fixa os meios de subsistência em 75 € por cada entrada e 40 € por cada dia de permanência, valores que podem ser substituídos por um termo de responsabilidade de quem o recebe em Portugal.'
-  - q: 'Residentes em Angola, Cabo Verde ou Moçambique precisam de seguro?'
-    a: 'Sim, se precisarem de visto Schengen: o seguro com cobertura mínima de 30 000 €, válido em todo o espaço Schengen e durante toda a estadia, é um documento obrigatório do pedido de visto.'
-related: ['seguro-viagem-europa-brasileiros', 'seguro-visto-schengen', 'seguro-visto-residencia-portugal']
+  - q: "Brasileiro precisa de seguro viagem para entrar em Portugal?"
+    a: "O brasileiro é isento de visto para turismo por até 90 dias em cada 180, mas a fronteira pode pedir comprovante de seguro ou do CDAM (PB4), além de meios de subsistência, hospedagem e passagem de volta. A referência usada no espaço Schengen é um seguro com 30 mil euros de despesas médicas."
+  - q: "O CDAM (PB4) substitui o seguro viagem em Portugal?"
+    a: "Não. O CDAM dá acesso ao serviço público português nas condições de um residente, mas não cobre hospitais privados, repatriação para o Brasil, bagagem nem cancelamento."
+  - q: "Quanto dinheiro é preciso mostrar na fronteira portuguesa?"
+    a: "As orientações consulares indicam 75 euros por entrada mais 40 euros por dia de permanência. O valor pode ser substituído por um termo de responsabilidade de quem recebe o visitante em Portugal."
+  - q: "Quem precisa de visto Schengen precisa de seguro?"
+    a: "Sim. Para quem precisa de visto, o seguro com cobertura mínima de 30 mil euros, válido em todo o espaço Schengen e durante toda a estadia, é documento obrigatório do pedido."
+related: ['seguro-viagem-europa-brasileiros', 'seguro-visto-residencia-portugal', 'cartao-europeu-seguro-doenca-vs-seguro-viagem']
 updatedDate: 2026-11-29
-order: 23
+order: 2
 ---
 
-## Planejamento para residentes no Brasil
+Portugal é o destino europeu mais procurado pelos brasileiros e a porta de entrada na Europa para muitos roteiros. A língua é a mesma; as regras de entrada são as do espaço Schengen.
 
-Confira o CDAM, a assistência privada e a validade da apólice em outros países do roteiro. [Como comparar para este destino](/blog/seguro-roteiros-eua-europa-ocidental#guia-002).
-
-[Comparar para este roteiro](/cotacao?residencia=BR&destinos=PT) · [Conferir documentos e preparar a viagem](/planejar)
-
-## Contexto do guia original para quem viaja de Portugal
-
-As referências a passaporte português, documentação europeia e retorno a Portugal abaixo se aplicam a esse perfil. Para passaporte brasileiro, confira a lista da autoridade do destino para sua finalidade e datas.
-
-Portugal é o destino europeu mais procurado pelos brasileiros e a porta de entrada na Europa para muitos viajantes de Angola, Cabo Verde, Moçambique e outros países de língua portuguesa. A língua é a mesma; as regras de entrada são as do espaço Schengen. Esta página é para quem vem **de fora da Europa** visitar Portugal.
-
-## Brasileiros: sem visto, mas com seguro
+## Entrada com passaporte brasileiro
 
 Os brasileiros entram em Portugal **sem visto** para turismo, por até **90 dias em cada 180**. Na fronteira, podem ser pedidos:
 
-- passaporte válido e passagem de volta;
-- comprovante de hospedagem ou carta-convite;
-- **meios de subsistência** — a lei portuguesa fixa 75 € por entrada e 40 € por dia de permanência;
-- **seguro de viagem** ou **PB4**.
+- **passaporte** válido;
+- **passagem de volta** ou de continuação da viagem;
+- **comprovante de hospedagem** ou carta-convite;
+- **meios de subsistência** — as orientações consulares indicam 75 euros por entrada e 40 euros por dia;
+- **seguro viagem** ou o **CDAM (PB4)**.
 
-A referência para o seguro é a do espaço Schengen: **30 000 €** de despesas médicas, com repatriação, válido em todos os países Schengen. Explicamos tudo no [guia de seguro viagem Europa para brasileiros](/blog/seguro-viagem-europa-brasileiros).
+Desde outubro de 2025, o controle de fronteira registra a entrada e a saída de viajantes de fora da UE no sistema EES, com foto e impressões digitais. O **ETIAS**, autorização eletrônica prévia que será exigida dos brasileiros, ainda não está em funcionamento: a data de início será anunciada pela União Europeia no [portal oficial](https://travel-europe.europa.eu). Desconfie de sites que já cobram por ele.
 
-## O PB4 não chega
+A referência para o seguro é a do espaço Schengen: **30 mil euros** de despesas médicas, com repatriação, válido em todos os países Schengen. Explicamos tudo no [guia de seguro viagem Europa para brasileiros](/blog/seguro-viagem-europa-brasileiros).
 
-O **PB4** (CDAM) dá acesso ao Serviço Nacional de Saúde português nas condições do acordo entre os dois países. É útil, mas não cobre hospitais privados, não paga o retorno ao Brasil e não vale se a viagem continuar para Espanha, França ou Itália.
+## CDAM (PB4): útil, mas não basta
 
-## Residentes em África: o seguro é obrigatório para o visto
+O **Certificado de Direito à Assistência Médica**, emitido gratuitamente pelo Ministério da Saúde, dá acesso ao serviço público português nas mesmas condições de um residente. Peça-o antes da viagem no [gov.br](https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/s/saude-do-viajante/cdam). Ele não cobre:
 
-Quem reside em **Angola**, **Cabo Verde**, **Moçambique**, **Guiné-Bissau**, **São Tomé e Príncipe** e na maioria dos países fora da Europa precisa de **visto Schengen**. O seguro médico de viagem é um documento obrigatório do pedido:
+- **hospitais e clínicas privados**, onde o atendimento costuma ser mais rápido;
+- **remoção e repatriação** para o Brasil;
+- **bagagem, atraso e cancelamento**;
+- outros países do roteiro, como Espanha ou França.
 
-- cobertura mínima de **30 000 €**;
-- válido em **todo o espaço Schengen**;
-- para **toda a estadia**;
-- com assistência médica urgente, internação e repatriação.
+## Vai se mudar para Portugal?
 
-Veja o [guia do seguro para visto Schengen](/blog/seguro-visto-schengen).
-
-## Vai mudar-se para Portugal?
-
-Os vistos de estudo, trabalho, D7 e nômade digital têm regras próprias, e os cidadãos da CPLP podem ser dispensados do seguro em alguns tipos de visto. Leia o guia de [seguro para visto de residência em Portugal](/blog/seguro-visto-residencia-portugal).
+Os vistos de estudo, trabalho, D7 e nômade digital têm regras próprias, e cidadãos da CPLP podem ser dispensados do seguro em alguns tipos de visto. Leia o guia de [seguro para visto de residência em Portugal](/blog/seguro-visto-residencia-portugal).
 
 ## Como comparar
 
-No comparador, escolha o seu **país de residência** (por exemplo, Brasil ou Angola), Portugal e os outros países europeus do roteiro, e as datas. Se precisa de visto, escolha o tipo de viagem **Visto Schengen**.
+Se o roteiro inclui Espanha ou outro país, selecione todos os destinos. Veja também [como comparar para este destino](/blog/seguro-roteiros-eua-europa-ocidental#guia-002).
 
-[Comparar a partir do Brasil](/cotacao?residencia=BR&destinos=PT) · [Comparar para visto Schengen](/cotacao?purpose=schengen&destinos=PT)
+[Comparar seguros para Portugal](/cotacao?residencia=BR&destinos=PT) · [Conferir documentos e preparar a viagem](/planejar)
+
+*Regras de entrada conferidas em novembro de 2026. Confirme na fonte oficial antes de embarcar.*

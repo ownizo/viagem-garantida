@@ -9,13 +9,13 @@ kicker: 'Coberturas'
 featured: true
 faqs:
   - q: 'O que cobre um seguro de viagem básico?'
-    a: 'Um seguro de viagem básico cobre, em regra, despesas médicas e hospitalares no estrangeiro em caso de doença súbita ou acidente, repatriação e transporte sanitário, e assistência 24 horas. Cancelamento, bagagem e responsabilidade civil podem estar incluídos ou ser opcionais, consoante a apólice.'
+    a: 'Um seguro de viagem básico cobre, em regra, despesas médicas e hospitalares no exterior em caso de doença súbita ou acidente, repatriação e transporte sanitário, e assistência 24 horas. Cancelamento, bagagem e responsabilidade civil podem estar incluídos ou ser opcionais, consoante a apólice.'
   - q: 'O seguro de viagem cobre o cancelamento da viagem?'
     a: 'Só se a cobertura de cancelamento estiver incluída ou tiver sido contratada. Reembolsa as despesas já pagas e não recuperáveis quando o cancelamento se deve a um motivo coberto, como doença grave, acidente ou falecimento de um familiar.'
   - q: 'O seguro de viagem cobre perda de bagagem?'
     a: 'A maioria das apólices inclui uma cobertura de bagagem com um capital máximo e sublimites por objeto. Dinheiro, documentos e objetos deixados sem vigilância costumam estar excluídos.'
-  - q: 'O seguro de viagem funciona em Portugal?'
-    a: 'O seguro de viagem é pensado para viagens fora do país de residência. Algumas apólices cobrem também viagens dentro do país a partir de uma certa distância de casa, sobretudo para assistência e cancelamento, mas as despesas médicas em Portugal são, em regra, asseguradas pelo SNS.'
+  - q: 'O seguro viagem funciona dentro do Brasil?'
+    a: 'O seguro de viagem é pensado para viagens fora do país de residência. Algumas apólices cobrem também viagens dentro do país a partir de uma certa distância de casa, sobretudo para assistência e cancelamento, mas as despesas médicas no país de residência ficam, em regra, fora do seguro viagem.'
 ---
 
 "O seguro de viagem cobre o quê, exatamente?" é das perguntas mais pesquisadas — e com razão. Uma apólice tem dezenas de linhas de coberturas, com nomes técnicos e capitais diferentes. Este guia organiza-as por importância: primeiro as que protegem a saúde, depois as que protegem o dinheiro da viagem, e por fim as complementares.
@@ -24,13 +24,13 @@ faqs:
 
 ### Despesas médicas e hospitalares
 
-Paga consultas, exames, medicamentos, cirurgia e internação no estrangeiro em caso de **doença súbita ou acidente**. É a cobertura mais importante, e a que deve comparar primeiro. O capital deve acompanhar o custo da saúde no destino: na Europa, os custos são moderados; nos Estados Unidos, no Canadá, no Japão ou na Suíça, uma internação pode chegar a valores de seis dígitos.
+Paga consultas, exames, medicamentos, cirurgia e internação no exterior em caso de **doença súbita ou acidente**. É a cobertura mais importante, e a que deve comparar primeiro. O capital deve acompanhar o custo da saúde no destino: na Europa, os custos são moderados; nos Estados Unidos, no Canadá, no Japão ou na Suíça, uma internação pode chegar a valores de seis dígitos.
 
 Confirme também se a assistência **paga diretamente** ao hospital ou se terá de adiantar o valor e pedir reembolso. Desenvolvemos este tema no guia de [coberturas médicas essenciais](/blog/coberturas-medicas-essenciais).
 
 ### Repatriação e transporte sanitário
 
-Se o estado clínico o exigir, a seguradora organiza e paga o transporte para um hospital mais adequado ou o retorno a Portugal — de ambulância, voo comercial com acompanhamento médico ou avião-ambulância. Inclui normalmente a repatriação em caso de falecimento. É a cobertura mais cara de acionar e a mais subvalorizada na compra.
+Se o estado clínico o exigir, a seguradora organiza e paga o transporte para um hospital mais adequado ou o retorno ao Brasil — de ambulância, voo comercial com acompanhamento médico ou avião-ambulância. Inclui normalmente a repatriação em caso de falecimento. É a cobertura mais cara de acionar e a mais subvalorizada na compra.
 
 ### Assistência 24 horas
 
@@ -38,7 +38,7 @@ Uma linha permanente, com equipe médica, que orienta o viajante para o hospital
 
 ### Acompanhante e visita de familiar
 
-Despesas de um familiar que acompanha o doente internado, ou bilhete e hospedagem para um familiar visitar quem viaja sozinho e fica hospitalizado. Inclui frequentemente o prolongamento de estadia quando o médico não autoriza o retorno.
+Despesas de um familiar que acompanha o doente internado, ou passagem e hospedagem para um familiar visitar quem viaja sozinho e fica hospitalizado. Inclui frequentemente o prolongamento de estadia quando o médico não autoriza o retorno.
 
 ## As coberturas que protegem o dinheiro da viagem
 
@@ -80,7 +80,7 @@ Tão importante como as coberturas são as exclusões: doenças preexistentes, t
 
 | Viagem | O essencial |
 | --- | --- |
-| Fim de semana na Europa | Despesas médicas, repatriação, assistência 24h. O Cartão Europeu de Seguro de Doença ajuda, mas não chega. |
+| Viagem curta à Europa | Despesas médicas de pelo menos 30 mil euros, repatriação e assistência 24h. Em Portugal, o CDAM ajuda, mas não chega. |
 | Longo curso (EUA, Ásia, América do Sul) | Capital médico muito elevado, pagamento direto, transporte sanitário ilimitado ou elevado. |
 | Pacote ou viagem cara reservada com antecedência | Tudo o anterior e **cancelamento** pelo valor total da viagem. |
 | Esqui, mergulho, trekking | Extensão de esportes e resgate. |

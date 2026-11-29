@@ -20,27 +20,27 @@ Quando se compara seguros de viagem, a tentação é olhar primeiro para o preç
 - **O capital.** Deve ser proporcional ao custo dos cuidados de saúde no destino. Um internação com cirurgia nos Estados Unidos, no Canadá, no Japão ou na Suíça pode atingir valores de seis dígitos. Para estes destinos, procure capitais muito elevados; para a Europa, o capital pode ser mais moderado, mas nunca simbólico.
 - **Pagamento direto.** As melhores assistências pagam diretamente ao hospital. Sem isso, o viajante tem de adiantar o valor e pedir reembolso depois.
 - **Franquia.** Algumas apólices deduzem um valor fixo a cada sinistro. Confirme o montante.
-- **Despesas após o retorno.** Algumas apólices cobrem, durante um período limitado, tratamentos em Portugal relacionados com o acidente ocorrido na viagem.
+- **Despesas após o retorno.** Algumas apólices cobrem, durante um período limitado, tratamentos no Brasil relacionados ao acidente ocorrido na viagem.
 
 ## 2. Repatriação e transporte sanitário
 
-Se o estado clínico o exigir, a seguradora organiza e paga o transporte do doente — para um hospital mais adequado ou para Portugal — em ambulância, voo comercial com acompanhamento médico ou avião-ambulância.
+Se o estado clínico o exigir, a seguradora organiza e paga o transporte do doente — para um hospital mais adequado ou para o Brasil — em ambulância, voo comercial com acompanhamento médico ou avião-ambulância.
 
-É, muitas vezes, a cobertura mais cara de acionar e a que menos se valoriza na compra. Um avião-ambulância de outro continente pode custar dezenas de milhares de euros. **Prefira apólices em que esta cobertura seja ilimitada ou tenha um capital muito elevado**, e em que a decisão seja tomada pela equipe médica da assistência em conjunto com os médicos locais.
+É, muitas vezes, a cobertura mais cara de acionar e a que menos se valoriza na compra. Um avião-ambulância de outro continente pode custar dezenas de milhares de dólares. **Prefira apólices em que esta cobertura seja ilimitada ou tenha um capital muito elevado**, e em que a decisão seja tomada pela equipe médica da assistência em conjunto com os médicos locais.
 
 A mesma cobertura inclui geralmente o **repatriação em caso de falecimento**, um tema difícil mas que deixa as famílias sem resposta quando não está previsto.
 
 ## 3. Acompanhante e visita de familiar
 
 - **Acompanhante em caso de hospitalização**: hospedagem e despesas de um familiar que acompanha o doente.
-- **Visita de familiar**: bilhete de ida e volta e estadia para um familiar, quando o segurado viaja sozinho e fica internado mais do que um certo número de dias.
+- **Visita de familiar**: passagem de ida e volta e estadia para um familiar, quando o segurado viaja sozinho e fica internado mais do que um certo número de dias.
 - **Prolongamento de estadia**: hotel quando o médico não autoriza o retorno na data prevista.
 
 São coberturas discretas, mas essenciais para [famílias](/blog/seguro-viagem-familias) e para quem viaja sozinho.
 
 ## 4. Retorno antecipado
 
-Cobre a viagem de retorno quando um familiar próximo falece ou fica gravemente doente em Portugal, ou quando a habitação sofre um sinistro grave. Confirme quem é considerado "familiar" e se abrange os companheiros de viagem.
+Cobre a viagem de retorno quando um familiar próximo falece ou fica gravemente doente no Brasil, ou quando a habitação sofre um sinistro grave. Confirme quem é considerado "familiar" e se abrange os companheiros de viagem.
 
 ## 5. Assistência 24 horas
 
@@ -60,7 +60,7 @@ Normalmente com um capital baixo, cobre tratamentos urgentes para alívio da dor
 
 Nenhuma apólice cobre tudo. As exclusões mais relevantes nas coberturas médicas são:
 
-- **Doenças preexistentes** e crónicas, salvo agudização súbita prevista nas condições — e mesmo essa com limites.
+- **Doenças preexistentes** e crônicas, salvo agudização súbita prevista nas condições — e mesmo essa com limites.
 - **Gravidez** a partir de determinado número de semanas e partos.
 - **Esportes de risco** não declarados (esqui, mergulho, trekking em altitude, motos).
 - Sinistros sob efeito de **álcool ou drogas**.
@@ -69,9 +69,9 @@ Nenhuma apólice cobre tudo. As exclusões mais relevantes nas coberturas médic
 
 Declarar estas situações no pedido de cotação é a melhor forma de evitar uma recusa de sinistro.
 
-## E o Cartão Europeu de Seguro de Doença?
+## E o CDAM?
 
-Na Europa, o CESD dá acesso ao sistema público do país visitado, mas não cobre cuidados privados, repatriação nem o resto da assistência. É um complemento útil, não uma alternativa. Explicamos a diferença em detalhe em [Cartão Europeu de Seguro de Doença ou seguro de viagem?](/blog/cartao-europeu-seguro-doenca-vs-seguro-viagem).
+Em Portugal, na Itália e em Cabo Verde, o CDAM dá ao brasileiro acesso à rede pública, mas não cobre a rede privada, a remoção nem o resto da assistência. É um complemento útil, não uma alternativa. Explicamos a diferença em [Cartão Europeu de Saúde vale para brasileiros?](/blog/cartao-europeu-seguro-doenca-vs-seguro-viagem).
 
 ## Compare pela proteção
 
