@@ -12,30 +12,29 @@ const posts = (await getCollection('blog')).sort((a, b) => b.data.pubDate.valueO
 const featured = posts.filter((p) => p.data.featured).slice(0, 3);
 
 const audiences = [
-    { title: 'Famílias', text: 'Uma apólice para todos, com acompanhamento de menores, retorno antecipado e cancelamento de acordo com o custo do valor da viagem.', href: '/blog/seguro-viagem-familias', icon: 'M7 20a3 3 0 1 1 0-6 3 3 0 0 1 0 6Zm10 0a3 3 0 1 1 0-6 3 3 0 0 1 0 6ZM12 9a3 3 0 1 1 0-6 3 3 0 0 1 0 6Z' },
-    { title: 'Estudantes', text: 'Erasmus, intercâmbio, universidade ou estágio. Seguros de longa duração que cumprem os requisitos da instituição.', href: '/blog/seguro-viagem-estudantes-erasmus', icon: 'M3 9l9-5 9 5-9 5-9-5Zm4 3v4c0 1.5 2.5 3 5 3s5-1.5 5-3v-4' },
-    { title: 'Viagens internacionais', text: 'Ásia, América do Sul, Estados Unidos. Capitais médicos elevados e transporte sanitário de qualquer ponto do mundo.', href: '/seguro-viagem', icon: 'M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18Zm-9-9h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3Z' },
-    { title: 'Estadias longas', text: 'Sabáticas, nômades digitais e meses fora. Proteção contínua além dos limites de um seguro de férias.', href: '/cotacao?purpose=nomada', icon: 'M8 3v3m8-3v3M4 9h16M5 5h14a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1Z' }
+    { title: 'Famílias', text: 'Vai viajar com crianças? Confira quem pode acompanhar uma internação e o que acontece se a família precisar voltar antes.', href: '/blog/seguro-viagem-familias', icon: 'M7 20a3 3 0 1 1 0-6 3 3 0 0 1 0 6Zm10 0a3 3 0 1 1 0-6 3 3 0 0 1 0 6ZM12 9a3 3 0 1 1 0-6 3 3 0 0 1 0 6Z' },
+    { title: 'Estudantes', text: 'Vai fazer intercâmbio ou estágio? Compare as exigências da escola com as datas e as coberturas do plano.', href: '/blog/seguro-viagem-estudantes-erasmus', icon: 'M3 9l9-5 9 5-9 5-9-5Zm4 3v4c0 1.5 2.5 3 5 3s5-1.5 5-3v-4' },
+    { title: 'Viagens internacionais', text: 'Vai visitar mais de um país? Confira se o seguro cobre cada parada, inclusive os passeios fora das grandes cidades.', href: '/seguro-viagem', icon: 'M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18Zm-9-9h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3Z' },
+    { title: 'Estadias longas', text: 'Vai passar alguns meses fora? Confira por quantos dias seguidos o plano vale e como funciona uma prorrogação.', href: '/cotacao?purpose=nomada', icon: 'M8 3v3m8-3v3M4 9h16M5 5h14a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1Z' }
 ];
 
 const coverages = [
     ['Despesas médicas', 'Consultas, exames, cirurgia e internação por doença súbita ou acidente.'],
-    ['Repatriação', 'Transporte sanitário para o hospital adequado ou de retorno ao país de residência.'],
-    ['Assistência 24h', 'Uma equipe que atende, encaminha e paga diretamente aos prestadores.'],
-    ['Cancelamento', 'Reembolso das despesas já pagas quando um motivo coberto o impede de viajar.'],
+    ['Repatriação', 'Retorno ao país de residência por indicação médica, conforme as condições do plano.'],
+    ['Assistência 24h', 'Central para orientar você sobre onde buscar atendimento e como acionar o seguro.'],
+    ['Cancelamento', 'Reembolso das despesas já pagas quando você precisa cancelar por um motivo previsto no plano.'],
     ['Bagagem', 'Perda, roubo ou atraso da bagagem e compras de primeira necessidade.'],
     ['Responsabilidade civil', 'Danos causados involuntariamente a terceiros durante a viagem.']
 ];
 
 const faqs = [
-    ['O que é um comparador de seguros de viagem?', 'É um serviço que reúne, em uma única pesquisa, as ofertas de várias seguradoras para a mesma viagem, com as coberturas e os preços lado a lado. Na Viagem Garantida, as ofertas aparecem ordenadas por padrão pelo capital de despesas médicas, para que compare primeiro a proteção e depois o preço.'],
-    ['Comparar seguros na Viagem Garantida tem custos?', 'Não. A comparação é gratuita e sem compromisso. Você paga pelo seguro escolhido ao contratá-lo na HelloSafe. A Viagem Garantida recebe uma comissão da HelloSafe pelos seguros contratados a partir do site.'],
-    ['Qual é o melhor seguro de viagem?', 'O que tem o capital de despesas médicas e de repatriação adequado ao seu destino, a zona geográfica certa, assistência 24h com pagamento direto e exclusões compatíveis com a sua viagem. Só depois disso vale a pena comparar o preço. Explicamos os critérios no guia sobre o melhor seguro de viagem.'],
-    ['Posso cotar seguro viagem em reais?', 'Sim. Se você selecionar Brasil como país de residência, a cotação é solicitada em reais. Confira a moeda indicada em cada oferta e nos limites das coberturas.'],
-    ['Quando devo contratar o seguro de cancelamento?', 'No momento da reserva. A cobertura de cancelamento só protege contra eventos que ocorram depois da contratação.'],
-    ['Que capital de despesas médicas devo escolher?', 'Depende do destino. Nos Estados Unidos, Canadá, Japão ou Suíça os cuidados de saúde são muito caros e justificam capitais muito elevados; para a Europa podem ser mais moderados.'],
-    ['Os seguros cobrem doenças preexistentes?', 'Regra geral, não, ou apenas em situações de agudização súbita e com limites. Confirme no IPID e nas condições gerais de cada oferta e declare-as no momento da contratação.'],
-    ['Quem vende os seguros?', 'A Viagem Garantida é uma plataforma de informação e comparação e não vende seguros. Os seguros são comercializados pela HelloSafe (HELLO SAFE SAS), intermediário de seguros registrado na França no ORIAS, junto de quem se faz a contratação, o pagamento e o apoio ao cliente.']
+    ['Posso fazer a cotação em reais?', 'Sim. Ao selecionar Brasil como país de residência, você solicita os preços em reais. Cada oferta mostra a moeda do preço e a dos limites de cobertura.'],
+    ['Quanto custa comparar os seguros?', 'A cotação é gratuita. Se você contratar pela HelloSafe, a Viagem Garantida poderá receber uma comissão.'],
+    ['Como as ofertas são organizadas?', 'A lista começa pela cobertura de despesas médicas. Você também pode ordenar por preço. Quando há moedas diferentes, as ofertas são agrupadas por moeda.'],
+    ['O que devo conferir antes de escolher?', 'Confira se o plano cobre todos os destinos, as datas e as atividades do seu roteiro. Depois compare os limites, as franquias e como acionar a assistência.'],
+    ['Quando devo verificar a cobertura de cancelamento?', 'Ao reservar a viagem, consulte o prazo para contratar essa cobertura. Veja quais motivos o plano aceita e quanto você perderia se precisasse cancelar as reservas.'],
+    ['E se eu já tiver uma doença antes de viajar?', 'Procure a cláusula sobre doenças preexistentes. Confira se o plano prevê atendimento de urgência em caso de piora, qual é o limite e quais situações ficam de fora.'],
+    ['Onde concluo a contratação?', 'Depois de escolher uma oferta, você segue para a HelloSafe para conferir as condições, o preço final e o pagamento. A seguradora responsável aparece na proposta.']
 ];
 
 const faqLd = {
@@ -48,25 +47,17 @@ const faqLd = {
 <Layout title={SITE.name} jsonLd={faqLd}>
     <!-- HERO -->
     <section class="paper-grain relative overflow-hidden">
-        <div class="container-vg grid items-start gap-12 pb-20 pt-12 lg:grid-cols-[0.9fr_1.25fr] lg:pt-16">
+        <div class="container-vg grid items-start gap-6 pb-16 pt-7 lg:gap-12 lg:grid-cols-[0.9fr_1.25fr] lg:pt-16">
             <div class="lg:sticky lg:top-28">
                 <span class="eyebrow">Seguro viagem internacional</span>
                 <h1 class="mt-6">
                     Compare seguro viagem <span class="accent">em reais</span>
                 </h1>
                 <p class="mt-5 max-w-xl text-base leading-relaxed text-ink-soft sm:mt-7 sm:text-lg">
-                    Mora no Brasil? Informe seu destino e compare as ofertas disponíveis em reais. Confira despesas médicas, bagagem e cancelamento antes de contratar pela HelloSafe.
+                    Informe seu destino, as datas e quem vai viajar. Compare o preço para o grupo, o limite para despesas médicas e as opções de bagagem e cancelamento.
                 </p>
-                <ol class="mt-9 hidden space-y-4 text-sm leading-relaxed text-ink-soft lg:block">
-                    <li class="flex gap-3"><span class="font-serif text-2xl italic leading-none text-sunset">1</span>Indique o destino, as datas e quem viaja.</li>
-                    <li class="flex gap-3"><span class="font-serif text-2xl italic leading-none text-sunset">2</span>Compare as coberturas, ordenadas pela proteção médica ou pelo preço.</li>
-                    <li class="flex gap-3"><span class="font-serif text-2xl italic leading-none text-sunset">3</span>Escolha o seguro e conclua a contratação na HelloSafe, que comercializa os seguros.</li>
-                </ol>
-                <ul class="mt-10 hidden flex-wrap gap-x-8 gap-y-3 text-sm text-ink-soft lg:flex">
-                    <li class="flex items-center gap-2"><span class="h-1.5 w-1.5 rounded-full bg-sea"></span>Comparação gratuita</li>
-                    <li class="flex items-center gap-2"><span class="h-1.5 w-1.5 rounded-full bg-sea"></span>Várias seguradoras</li>
-                    <li class="flex items-center gap-2"><span class="h-1.5 w-1.5 rounded-full bg-sea"></span>Sem compromisso</li>
-                </ul>
+                <a href="#cotacao" class="btn mt-5 bg-[#00665c] text-white hover:bg-[#004e47] lg:hidden">Começar minha cotação</a>
+                <p class="mt-4 max-w-xl text-sm text-ink-soft">A comparação é gratuita. A HelloSafe comercializa os seguros e pode nos pagar uma comissão pela contratação.</p>
             </div>
 
             <div id="cotacao" class="scroll-mt-28">
@@ -83,19 +74,16 @@ const faqLd = {
         </div>
         <div class="container-vg grid gap-10 pb-16 pt-10 md:grid-cols-3">
             <div>
-                <p class="font-serif text-5xl italic text-sunset">01</p>
                 <h3 class="mt-3">Proteção antes de preço</h3>
                 <p class="mt-2 text-sm leading-relaxed text-ink-soft">Por padrão, a lista começa pela proteção médica. Você também pode ordenar as ofertas por preço.</p>
             </div>
             <div>
-                <p class="font-serif text-5xl italic text-sunset">02</p>
                 <h3 class="mt-3">Coberturas lado a lado</h3>
-                <p class="mt-2 text-sm leading-relaxed text-ink-soft">Veja os capitais de cada cobertura, o documento de informação (IPID) e as condições gerais antes de decidir.</p>
+                <p class="mt-2 text-sm leading-relaxed text-ink-soft">Confira o limite de cada cobertura, a franquia e os documentos do plano antes de escolher.</p>
             </div>
             <div>
-                <p class="font-serif text-5xl italic text-sunset">03</p>
                 <h3 class="mt-3">Guias por destino e por viagem</h3>
-                <p class="mt-2 text-sm leading-relaxed text-ink-soft">Regras de entrada, riscos e coberturas de cada país, e guias para famílias, estudantes, idosos, esqui e cruzeiros. Tudo o que verificar antes de partir.</p>
+                <p class="mt-2 text-sm leading-relaxed text-ink-soft">Veja o que conferir em uma viagem em família, um intercâmbio ou um cruzeiro. Consulte também os documentos para o seu destino.</p>
             </div>
         </div>
     </section>
@@ -117,7 +105,7 @@ const faqLd = {
                         </span>
                         <h3 class="mt-6">{a.title}</h3>
                         <p class="mt-2 text-sm leading-relaxed text-ink-soft">{a.text}</p>
-                        <span class="mt-auto pt-6 text-sm font-semibold text-sunset-deep">Saber mais →</span>
+                        <span class="mt-auto pt-6 text-sm font-semibold text-sunset-deep">Ver guia →</span>
                     </a>
                 ))
             }
@@ -129,8 +117,8 @@ const faqLd = {
         <div class="container-vg grid gap-14 lg:grid-cols-[1fr_1.6fr]">
             <div>
                 <span class="eyebrow !text-sunset">Coberturas</span>
-                <h2 class="mt-4 text-paper">O que um bom seguro de viagem <span class="accent !text-sunset">tem de fazer</span></h2>
-                <p class="mt-6 text-paper/70">Seis coberturas decidem quase tudo. São as que deve comparar em cada oferta.</p>
+                <h2 class="mt-4 text-paper">Quais coberturas <span class="accent !text-sunset">comparar?</span></h2>
+                <p class="mt-6 text-paper/70">Use seu roteiro para escolher o que conferir nas condições de cada plano.</p>
                 <a href="/coberturas" class="btn mt-8 border border-paper/30 text-paper hover:bg-paper hover:text-ink">Ver todas as coberturas</a>
             </div>
             <div class="grid gap-px overflow-hidden rounded-3xl bg-paper/10 sm:grid-cols-2">
@@ -191,13 +179,13 @@ const faqLd = {
                 <span class="eyebrow">Cancelamento</span>
                 <h2 class="mt-4">A viagem começa <span class="accent">no dia da reserva</span></h2>
                 <p class="mt-5 leading-relaxed text-ink-soft">
-                    Entre a reserva e a partida podem passar meses. Se um motivo coberto — doença, acidente, um problema familiar — o impedir de viajar, o seguro de cancelamento reembolsa o que já pagou e não consegue recuperar.
+                    Passagens, hospedagem e passeios podem ter multas diferentes. Some os valores que os fornecedores deixariam de devolver e confira quais motivos de cancelamento o plano cobre.
                 </p>
                 <a href="/seguro-cancelamento" class="btn-primary mt-8">Como funciona</a>
             </div>
             <ol class="space-y-4">
                 {
-                    ['Reserva a viagem', 'Contrata o seguro no mesmo dia', 'Surge um motivo coberto', 'Recebe o reembolso das despesas não recuperáveis'].map((s, i) => (
+                    ['Confira as regras de cada reserva', 'Some os valores não reembolsáveis', 'Verifique o prazo para contratar', 'Compare os motivos cobertos e o limite de reembolso'].map((s, i) => (
                         <li class="flex items-center gap-5 rounded-2xl bg-white/80 p-5">
                             <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-ink font-semibold text-paper">{i + 1}</span>
                             <span class="font-medium">{s}</span>
@@ -213,7 +201,7 @@ const faqLd = {
         <div class="flex flex-wrap items-end justify-between gap-6">
             <div>
                 <span class="eyebrow">Guias</span>
-                <h2 class="mt-4">Antes de partir, <span class="accent">leia isto</span></h2>
+                <h2 class="mt-4">Guias para <span class="accent">planejar sua viagem</span></h2>
             </div>
             <a href="/blog" class="btn-ghost">Todos os guias</a>
         </div>

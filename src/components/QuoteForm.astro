@@ -26,17 +26,17 @@ const TABS = [
             {TABS.map((t) => <button type="button" data-purpose-tab={t.value} class="purpose-tab rounded-full border border-ink/15 px-4 py-2 text-sm font-medium transition">{t.label}</button>)}
         </div>
         <div>
-            <label class="field-label" for="residence">País de residência (origem)</label>
+            <label class="field-label" for="residence">Em que país você mora?</label>
             <select class="field" id="residence" name="residence" required>
                 <optgroup label="Língua portuguesa">{featured.map((c) => <option value={c.code} selected={c.code === DEFAULT_RESIDENCE}>{c.name}</option>)}</optgroup>
                 <optgroup label="Todos os países">{COUNTRIES.map((c) => <option value={c.code}>{c.name}</option>)}</optgroup>
             </select>
-            <p id="schengen-hint" class="mt-2 hidden text-xs leading-relaxed text-ink-soft">O seguro para visto Schengen destina-se a quem reside fora do espaço Schengen e precisa de o apresentar no consulado ou na fronteira.</p>
+            <p id="schengen-hint" class="mt-2 hidden text-xs leading-relaxed text-ink-soft">O seguro para visto Schengen destina-se a quem reside fora do espaço Schengen e precisa apresentar o seguro no consulado ou na fronteira.</p>
         </div>
         <div>
-            <label class="field-label" for="dest-input">País(es) de destino</label>
+            <label class="field-label" for="dest-input">Para onde você vai?</label>
             <div class="flex gap-2">
-                <input class="field" id="dest-input" list="countries-list" placeholder="Escreva e escolha um país" autocomplete="off" />
+                <input class="field" id="dest-input" list="countries-list" placeholder="Digite o nome do país" autocomplete="off" />
                 <button type="button" id="dest-add" class="btn-ghost shrink-0 !px-5">Adicionar</button>
             </div>
             <datalist id="countries-list">{COUNTRIES.map((c) => <option value={c.name} />)}</datalist>
@@ -44,11 +44,11 @@ const TABS = [
         </div>
         <div class="grid gap-5 sm:grid-cols-2">
             <div>
-                <label class="field-label" for="departureDate">Partida</label>
+                <label class="field-label" for="departureDate">Data de ida</label>
                 <input class="field" type="date" id="departureDate" name="departureDate" required />
             </div>
             <div>
-                <label class="field-label" for="returnDate">Retorno</label>
+                <label class="field-label" for="returnDate">Data de volta</label>
                 <input class="field" type="date" id="returnDate" name="returnDate" required />
             </div>
             <div class="sm:col-span-2">
@@ -64,7 +64,7 @@ const TABS = [
         <legend class="mb-4 flex items-center gap-3 text-lg font-bold">
             <span class="flex h-8 w-8 items-center justify-center rounded-full bg-sunset text-sm text-white">2</span> Quem viaja
         </legend>
-        <p class="-mt-2 text-sm text-ink-soft">Indique a idade de cada viajante na data de partida.</p>
+        <p class="-mt-2 text-sm text-ink-soft">Informe a idade de cada pessoa na data de ida.</p>
         <div id="travellers" class="flex flex-wrap gap-3"></div>
         <button type="button" id="add-traveller" class="btn-ghost !py-2 text-xs">+ Adicionar viajante</button>
         <label class="flex cursor-pointer items-start gap-3 text-sm leading-relaxed">
@@ -81,7 +81,7 @@ const TABS = [
             <input type="checkbox" id="cancellation" class="mt-1 h-5 w-5 accent-[#E2600F]" />
             <span class="text-sm leading-relaxed">
                 <strong class="block text-ink">Quero cobertura de cancelamento</strong>
-                Reembolso das despesas já pagas se tiver de cancelar por um motivo coberto (doença, acidente, falecimento de familiar, entre outros).
+                Confira as opções para despesas não reembolsáveis se você precisar cancelar por um motivo coberto.
             </span>
         </label>
         <div id="cancel-wrap" class="hidden grid gap-5 sm:grid-cols-2">
@@ -104,7 +104,7 @@ const TABS = [
 
     <div class="flex flex-col gap-4 border-t border-ink/10 pt-6 sm:flex-row sm:items-center sm:justify-between">
         <p class="max-w-sm text-xs leading-relaxed text-ink-soft">Comparação gratuita e sem dados pessoais. Os dados da viagem são enviados à HelloSafe para calcular os preços. <a href="/privacidade" class="underline">Privacidade</a></p>
-        <button type="submit" class="btn-sunset px-8 py-4 text-base" id="submit-btn">Ver seguros</button>
+        <button type="submit" class="btn bg-[#00665c] text-white hover:bg-[#004e47] px-8 py-4 text-base" id="submit-btn">Comparar planos</button>
     </div>
 </form>
 
@@ -528,7 +528,7 @@ const TABS = [
             errorBox.classList.remove('hidden');
         } finally {
             submitBtn.disabled = false;
-            submitBtn.textContent = 'Ver seguros';
+            submitBtn.textContent = 'Comparar planos';
         }
     });
 </script>
