@@ -23,7 +23,7 @@ faqs:
     a: "As autoridades não publicam de forma consistente um valor mínimo e as fontes divergem. Escolha um limite confortável e confirme os requisitos atuais com a companhia aérea ou a agência antes de viajar."
 related: ['paises-que-exigem-seguro-de-viagem', 'seguro-viagem-ilhas-caribe', 'coberturas-medicas-essenciais']
 updatedDate: 2026-11-29
-order: 12
+order: 22
 ---
 
 Cuba é um dos poucos destinos em que o seguro viagem deixa de ser recomendação e passa a ser **condição de entrada**. As autoridades cubanas exigem de todos os turistas estrangeiros um seguro com despesas médicas válido durante toda a estadia.

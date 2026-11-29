@@ -22,7 +22,7 @@ faqs:
     a: "Muitos planos básicos excluem quadriciclo e outras atividades motorizadas. Confira as exclusões e marque esportes de aventura no comparador."
 related: ['seguro-viagem-africa-oceania-brasil', 'exclusoes-seguro-de-viagem', 'o-que-fazer-emergencia-medica-estrangeiro']
 updatedDate: 2026-11-29
-order: 15
+order: 25
 ---
 
 Marrakech, Fez, Chefchaouen, as praias de Essaouira e Agadir e os passeios ao deserto de Merzouga e às montanhas do Atlas fazem do Marrocos um destino cada vez mais procurado por brasileiros, muitas vezes combinado com Portugal ou a Espanha.

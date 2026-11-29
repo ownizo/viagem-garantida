@@ -23,7 +23,7 @@ faqs:
     a: "Muitos planos de lazer excluem trabalho manual ou atividades de risco. Em viagens a trabalho, informe a finalidade correta na cotação e confira as condições."
 related: ['seguro-viagem-africa-oceania-brasil', 'seguro-viagem-anual-multiviagem', 'o-que-fazer-emergencia-medica-estrangeiro']
 updatedDate: 2026-11-29
-order: 20
+order: 30
 ---
 
 Luanda, a ilha do Mussulo, Benguela e o deserto do Namibe: Angola recebe brasileiros em viagens de negócios, visitas à família e, cada vez mais, turismo. A língua comum faz a viagem parecer simples. A saúde é o ponto em que não é.

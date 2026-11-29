@@ -23,7 +23,7 @@ faqs:
     a: "Depende do plano. O mergulho em caverna é atividade de alto risco e muitas vezes é excluído ou exige certificação. Confira as condições antes de reservar."
 related: ['seguro-roteiros-americas', 'coberturas-medicas-essenciais', 'seguro-cancelamento-viagem-guia']
 updatedDate: 2026-11-29
-order: 6
+order: 9
 ---
 
 Cancún, Tulum, Playa del Carmen, Cidade do México e Oaxaca: o México é um dos destinos de praia e cultura mais procurados por quem sai do Brasil, muitas vezes em pacotes com resort tudo incluído.

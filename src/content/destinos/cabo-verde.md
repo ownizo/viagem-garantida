@@ -22,7 +22,7 @@ faqs:
     a: "Nas ilhas mais turísticas, os recursos para casos graves são limitados. Um acidente sério pode exigir transporte para outra ilha ou para fora do país."
 related: ['seguro-viagem-africa-oceania-brasil', 'coberturas-medicas-essenciais', 'seguro-viagem-familias']
 updatedDate: 2026-11-29
-order: 19
+order: 29
 ---
 
 Sal e Boa Vista, com hotéis de praia e vento para o kitesurf, e Santo Antão, para quem busca montanha: Cabo Verde tem a língua portuguesa e voos que o ligam ao Brasil e à Europa. A proximidade cultural leva muitos a dispensar o seguro. É justamente o tipo de viagem em que ele faz falta.

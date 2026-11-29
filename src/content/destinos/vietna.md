@@ -23,7 +23,7 @@ faqs:
     a: "Hanói, Ho Chi Minh e Da Nang têm hospitais e clínicas internacionais com preços privados. No resto do país, os recursos são limitados e um caso grave pode exigir remoção."
 related: ['seguro-viagem-asia-oriente-medio', 'exclusoes-seguro-de-viagem', 'seguro-medico-de-viagem']
 updatedDate: 2026-11-29
-order: 18
+order: 28
 ---
 
 Hanói, a baía de Ha Long, Hoi An, Ho Chi Minh, o delta do Mekong e as montanhas do norte: o Vietnã é uma viagem longa, de norte a sul, com muitos deslocamentos — e é aí que estão os riscos.

@@ -23,7 +23,7 @@ faqs:
     a: "Muitos planos excluem acidentes quando o condutor não tem habilitação de moto válida, não usa capacete ou está sob efeito de álcool."
 related: ['seguro-viagem-asia-oriente-medio', 'exclusoes-seguro-de-viagem', 'coberturas-medicas-essenciais']
 updatedDate: 2026-11-29
-order: 17
+order: 27
 ---
 
 Os arrozais de Ubud, o surf em Uluwatu e Canggu, o mergulho em Nusa Penida e nas Gili e o vulcão Batur ao nascer do sol: Bali é o grande sonho de longa distância de muitos brasileiros. A Indonésia tem muito mais — Java, Lombok, Komodo —, mas é em Bali que acontece a maioria das viagens e dos sinistros.

@@ -22,7 +22,7 @@ faqs:
     a: "Não é pedido na entrada, mas é recomendado: o turista é atendido na rede privada e muitos passeios ficam longe de um hospital de referência."
 related: ['seguro-viagem-cruzeiro', 'seguro-viagem-africa-oceania-brasil', 'o-que-fazer-emergencia-medica-estrangeiro']
 updatedDate: 2026-11-29
-order: 14
+order: 24
 ---
 
 As pirâmides de Gizé, o cruzeiro no Nilo entre Luxor e Assuã, Abu Simbel e uma semana de praia e mergulho em Hurghada ou Sharm el-Sheikh: o Egito é uma viagem de grandes contrastes, com riscos de saúde próprios.

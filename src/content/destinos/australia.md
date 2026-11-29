@@ -23,7 +23,7 @@ faqs:
     a: "Alguns vistos trazem a condição 8501, que exige manter seguro de saúde adequado durante a estadia. Confira a carta de concessão do seu visto."
 related: ['seguro-viagem-africa-oceania-brasil', 'coberturas-medicas-essenciais', 'seguro-exigido-universidades-estrangeiro']
 updatedDate: 2026-11-29
-order: 16
+order: 26
 ---
 
 Sydney, Melbourne, a Grande Barreira de Corais, Uluru e a Great Ocean Road: a Austrália é a viagem de uma vida para muitos brasileiros e um destino forte de intercâmbio e Working Holiday. É também um dos países onde um problema de saúde sai mais caro ao visitante.

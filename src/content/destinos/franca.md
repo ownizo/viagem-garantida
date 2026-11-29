@@ -23,7 +23,7 @@ faqs:
     a: "Só se o plano incluir esportes de inverno e resgate. Nas estações francesas, o resgate em pista e o helicóptero são cobrados do acidentado."
 related: ['seguro-viagem-europa-brasileiros', 'seguro-viagem-ski-neve', 'seguro-viagem-cidades-europa']
 updatedDate: 2026-11-29
-order: 3
+order: 5
 ---
 
 Paris, a Provença, a Côte d'Azur, os castelos do Loire e as estações de esqui dos Alpes fazem da França um dos destinos europeus preferidos de quem sai do Brasil, muitas vezes combinada com Itália, Suíça ou Portugal.

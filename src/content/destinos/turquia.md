@@ -22,7 +22,7 @@ faqs:
     a: "Depende do plano. O voo de balão pode estar excluído ou ter limites. Confira as condições e marque esportes de aventura no comparador."
 related: ['seguro-roteiros-europa-norte-central', 'exclusoes-seguro-de-viagem', 'coberturas-medicas-essenciais']
 updatedDate: 2026-11-29
-order: 13
+order: 23
 ---
 
 A Turquia junta numa só viagem Istambul, as paisagens da Capadócia, as piscinas de Pamukkale e as praias da costa turquesa, de Antália a Bodrum. Muitas vezes é visitada numa conexão longa a caminho da Europa ou da Ásia.

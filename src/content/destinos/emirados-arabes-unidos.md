@@ -22,7 +22,7 @@ faqs:
     a: "Os Emirados controlam rigorosamente alguns medicamentos comuns no Brasil. Leve receita médica, a embalagem original e só a quantidade necessária, e confira a lista de substâncias controladas antes de viajar."
 related: ['seguro-viagem-asia-oriente-medio', 'exclusoes-seguro-de-viagem', 'seguro-viagem-conexao-perdida']
 updatedDate: 2026-11-29
-order: 9
+order: 15
 ---
 
 Dubai deixou de ser apenas uma escala a caminho da Ásia: é um destino com sol, compras, praias e deserto, ao qual se soma Abu Dhabi. É também um dos destinos onde a saúde sai mais cara ao turista.

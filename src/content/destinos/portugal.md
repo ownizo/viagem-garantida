@@ -24,7 +24,7 @@ faqs:
     a: "Sim. Para quem precisa de visto, o seguro com cobertura mínima de 30 mil euros, válido em todo o espaço Schengen e durante toda a estadia, é documento obrigatório do pedido."
 related: ['seguro-viagem-europa-brasileiros', 'seguro-visto-residencia-portugal', 'cartao-europeu-seguro-doenca-vs-seguro-viagem']
 updatedDate: 2026-11-29
-order: 2
+order: 3
 ---
 
 Portugal é o destino europeu mais procurado pelos brasileiros e a porta de entrada na Europa para muitos roteiros. A língua é a mesma; as regras de entrada são as do espaço Schengen.
