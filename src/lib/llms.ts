@@ -1,5 +1,5 @@
 import { getCollection } from 'astro:content';
-import { CATEGORIES, OPERATOR, PARTNER, SITE } from '../site';
+import { CATEGORIES, PARTNER, SITE } from '../site';
 
 export const PAGES = [
     { path: '/planejar', title: 'Planejador de viagem', desc: 'Calculadora de cancelamento, verificação de documentos, comparação de benefícios e checklist.' },
@@ -8,7 +8,7 @@ export const PAGES = [
     { path: '/seguro-viagem', title: 'Seguro de viagem por destino', desc: 'Requisitos de entrada e coberturas a comparar por país: Estados Unidos, Brasil, Cuba, Japão, Tailândia, Cabo Verde, México, Canadá, Reino Unido.' },
     { path: '/coberturas', title: 'Coberturas', desc: 'Despesas médicas, repatriação, assistência 24h, cancelamento, bagagem, responsabilidade civil e acidentes pessoais.' },
     { path: '/seguro-cancelamento', title: 'Seguro de cancelamento', desc: 'O que cobre, exclusões habituais e porque deve ser contratado no dia da reserva.' },
-    { path: '/sobre', title: 'Quem somos', desc: 'Plataforma de informação e marketing da Ownizo, Unipessoal Lda.; os seguros são comercializados pela HelloSafe.' },
+    { path: '/sobre', title: 'Quem somos', desc: 'Plataforma de informação e marketing; os seguros são comercializados pela HelloSafe.' },
     { path: '/termos', title: 'Termos e condições', desc: 'Natureza do serviço, quem vende os seguros, critérios de ordenação, remuneração e reclamações.' },
     { path: '/privacidade', title: 'Política de privacidade', desc: 'Dados tratados na comparação e papel da HelloSafe como responsável independente.' }
 ];
@@ -22,7 +22,6 @@ export function header(): string {
 
 > ${SITE.name} (${SITE.url}) compara seguros de viagem com foco em residentes no Brasil. A cotação é solicitada em BRL para residentes no Brasil e em EUR para os demais. Entre as coberturas estão despesas médicas, repatriação, assistência 24h e cancelamento.
 
-- Operador: ${OPERATOR.legalName} (${OPERATOR.address}). Serviço online.
 - A ${SITE.name} é uma plataforma de informação e marketing: não é seguradora, não vende seguros e não atua como mediador nos contratos apresentados.
 - Os seguros são comercializados pela ${PARTNER.legalName} (${PARTNER.name}), intermediário de seguros registrado na França no ORIAS com o n.º ${PARTNER.orias}; a contratação, o pagamento e o apoio ao cliente decorrem na plataforma da ${PARTNER.name}.
 - A ${SITE.name} é remunerada pela ${PARTNER.name} por cada seguro contratado através do site.

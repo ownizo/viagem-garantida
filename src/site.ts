@@ -15,8 +15,7 @@ export const SOCIAL = [{ network: 'instagram', label: 'Instagram', href: 'https:
 
 /** Entidade que explora a plataforma (marketing e informação; não vende seguros neste site). */
 export const OPERATOR = {
-    legalName: 'Ownizo, Unipessoal Lda.',
-    address: 'Av. do Atlântico 16, Esc. 5.07, 1990-019 Lisboa, Portugal'
+    legalName: 'Ownizo, Unipessoal Lda.'
 } as const;
 
 /** Parceiro que comercializa os seguros (contratação, pagamento e apoio pós-venda). */

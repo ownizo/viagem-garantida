@@ -1,7 +1,7 @@
 ---
 import Logo from './Logo.astro';
 import { getCollection } from 'astro:content';
-import { SITE, OPERATOR, CATEGORIES, SOCIAL } from '../site';
+import { SITE, CATEGORIES, SOCIAL } from '../site';
 
 const destinos = (await getCollection('destinos')).sort((a, b) => a.data.order - b.data.order).slice(0, 6);
 
@@ -80,16 +80,13 @@ const year = new Date().getFullYear();
                 <li><a class="hover:text-sunset" href="/privacidade">Política de privacidade</a></li>
                 <li><a class="hover:text-sunset" href="/cookies">Política de cookies</a></li>
                 <li><button type="button" data-cookie-settings class="hover:text-sunset">Preferências de cookies</button></li>
-                <li>
-                    <a class="hover:text-sunset" href="https://www.livroreclamacoes.pt" target="_blank" rel="noopener">Livro de Reclamações</a>
-                </li>
             </ul>
         </div>
     </div>
 
     <div class="border-t border-paper/10">
         <div class="container-vg py-8 text-xs leading-relaxed text-paper/55">
-            <p>© {year} {OPERATOR.legalName}. Todos os direitos reservados.</p>
+            <p>© {year} {SITE.name}. Todos os direitos reservados.</p>
         </div>
     </div>
 </footer>
