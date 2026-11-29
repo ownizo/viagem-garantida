@@ -8,7 +8,7 @@ export const prerender = false;
 const json = (body: unknown, status = 200) =>
     new Response(JSON.stringify(body), { status, headers: { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store' } });
 
-/** O viajante escolheu uma oferta: cria o link de subscrição atribuído ao parceiro e devolve-o. */
+/** O viajante escolheu uma oferta: cria o link de contratação atribuído ao parceiro e devolve-o. */
 export const POST: APIRoute = async ({ request }) => {
     let body: unknown;
     try {
@@ -25,11 +25,11 @@ export const POST: APIRoute = async ({ request }) => {
     } catch (err) {
         if (err instanceof CheckoutError) return json({ ok: false, error: err.message }, err.status);
         if (err instanceof AtlasError) {
-            console.error('[checkout] Atlas', err.status, err.code, err.detail);
+            console.error('[checkout] Atlas', err.status, err.code);
             const msg =
                 err.code === 'BAD_OFFER_ID'
                     ? 'Esta oferta já não está disponível. Atualize a cotação.'
-                    : 'Não foi possível abrir a subscrição. Tente novamente dentro de instantes.';
+                    : 'Não foi possível abrir a contratação. Tente novamente dentro de instantes.';
             return json({ ok: false, error: msg }, 502);
         }
         console.error('[checkout]', err);

@@ -29,7 +29,7 @@ export const quoteRequestSchema = z
         website: z.string().max(0).optional()
     })
     .refine((d) => d.returnDate >= d.departureDate, {
-        message: 'A data de regresso tem de ser igual ou posterior à de partida',
+        message: 'A data de retorno tem de ser igual ou posterior à de partida',
         path: ['returnDate']
     })
     .refine((d) => d.departureDate >= new Date().toISOString().slice(0, 10), {

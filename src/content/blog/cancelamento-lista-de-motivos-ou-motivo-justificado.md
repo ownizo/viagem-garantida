@@ -1,7 +1,7 @@
 ---
 title: 'Cancelamento: lista de motivos, qualquer motivo justificado ou sem motivo?'
 seoTitle: "Cancelamento: lista de motivos ou motivo justificado?"
-description: 'As três formas de cobertura de cancelamento comparadas: o que reembolsa cada uma, franquia, comprovativos pedidos e como escolher.'
+description: 'As três formas de cobertura de cancelamento comparadas: o que reembolsa cada uma, franquia, comprovantes pedidos e como escolher.'
 category: cancelamento
 pubDate: 2026-11-27
 readingTime: 6
@@ -13,7 +13,7 @@ faqs:
   - q: 'O que significa "qualquer motivo justificado"?'
     a: 'Qualquer acontecimento exterior, súbito, imprevisível, alheio à sua vontade e que possa comprovar com documentos. É muito mais amplo do que uma lista, mas não é um cancelamento livre.'
   - q: 'Qual tem a franquia mais alta?'
-    a: 'Em geral, quanto mais ampla a cobertura, mais alta a franquia. O "qualquer motivo justificado" tem muitas vezes uma franquia em percentagem, e o cancelamento sem comprovativo ainda mais.'
+    a: 'Em geral, quanto mais ampla a cobertura, mais alta a franquia. O "qualquer motivo justificado" tem muitas vezes uma franquia em percentagem, e o cancelamento sem comprovante ainda mais.'
 ---
 
 Duas apólices podem dizer "cancelamento incluído" e comportar-se de forma muito diferente no dia em que precisa delas. A diferença está em **que motivos** dão direito a reembolso.
@@ -27,7 +27,7 @@ A apólice enumera os acontecimentos cobertos, um a um. Exemplos habituais:
 - danos graves na habitação ou no local de trabalho;
 - despedimento ou convocatória judicial.
 
-**Vantagens:** prémio mais baixo, franquia baixa ou nula nos motivos médicos.
+**Vantagens:** prêmio mais baixo, franquia baixa ou nula nos motivos médicos.
 **Desvantagem:** se o seu motivo não estiver na lista — uma urgência profissional, um engarrafamento a caminho do aeroporto, uma doença ligeira que mesmo assim o impede de viajar —, é recusado. As listas variam muito entre apólices.
 
 ## 2. Qualquer motivo justificado
@@ -43,7 +43,7 @@ Cobre muitas situações que uma lista esquece. Mas a palavra que conta é **jus
 
 ## 3. Cancelamento por qualquer motivo (cancel for any reason)
 
-Não é preciso motivo nem comprovativo, mas o reembolso é **parcial** — normalmente entre 50% e 75% — e os prazos são rigorosos. Veja o [guia do cancelamento por qualquer motivo](/blog/seguro-cancelamento-qualquer-motivo).
+Não é preciso motivo nem comprovante, mas o reembolso é **parcial** — normalmente entre 50% e 75% — e os prazos são rigorosos. Veja o [guia do cancelamento por qualquer motivo](/blog/seguro-cancelamento-qualquer-motivo).
 
 ## Lado a lado
 
@@ -65,3 +65,9 @@ Não é preciso motivo nem comprovativo, mas o reembolso é **parcial** — norm
 Na Viagem Garantida, cada oferta mostra **"Lista de motivos"** ou **"Qualquer motivo justificado"** na cobertura de cancelamento, com ligação para o IPID e as condições gerais.
 
 [Comparar seguros com cancelamento](/cotacao?cancelamento=1) · [Só cancelamento](/cotacao?purpose=cancelamento)
+
+<span id="guia-242"></span>
+
+## Cancelamento por motivo familiar
+
+Quando o motivo envolve familiar, confira quem se enquadra na definição do contrato. Peça ao plano a lista de provas do vínculo e da ocorrência e guarde os comprovantes de cada reserva afetada.

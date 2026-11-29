@@ -2,15 +2,15 @@
 country: 'Emirados Árabes Unidos'
 code: 'AE'
 region: medio-oriente
-title: 'Seguro de viagem para o Dubai e os Emirados: saúde privada e regras de medicamentos'
-seoTitle: "Seguro de viagem para o Dubai e os Emirados"
-description: 'Seguro de viagem para o Dubai e Abu Dhabi: hospitais privados caros, regras para levar medicamentos, escalas longas, deserto e as coberturas a comparar.'
+title: "Seguro viagem para Emirados Árabes Unidos para quem sai do Brasil"
+seoTitle: "Seguro viagem para Emirados Árabes Unidos"
+description: "Separe os requisitos da sua categoria de visto das coberturas para passeios e atividades no deserto."
 mandatory: false
-summary: 'Não é exigido aos portugueses para estadias turísticas. Mas a saúde é privada e cara, e alguns medicamentos comuns na Europa estão sujeitos a regras estritas.'
+summary: "Separe os requisitos da sua categoria de visto das coberturas para passeios e atividades no deserto."
 checklist:
   - 'Despesas médicas com capital elevado e pagamento direto — os custos são altos.'
-  - 'Repatriamento e transporte sanitário.'
-  - 'Atividades no deserto (dune bashing, quad) e desportos aquáticos.'
+  - 'Repatriação e transporte sanitário.'
+  - 'Atividades no deserto (dune bashing, quad) e esportes aquáticos.'
   - 'Cancelamento e atraso, sobretudo em viagens com escala no Dubai.'
   - 'Bagagem e perda de ligação.'
   - 'Responsabilidade civil.'
@@ -22,9 +22,19 @@ faqs:
   - q: 'O seguro cobre uma escala no Dubai?'
     a: 'Sim, se o Dubai estiver dentro da zona geográfica da apólice e as datas cobrirem toda a viagem. Indique os Emirados como destino no comparador se vai sair do aeroporto.'
 related: ['coberturas-medicas-essenciais', 'exclusoes-seguro-de-viagem', 'melhor-seguro-de-viagem']
-updatedDate: 2026-11-25
+updatedDate: 2026-11-29
 order: 16
 ---
+
+## Planejamento para residentes no Brasil
+
+Separe os requisitos da sua categoria de visto das coberturas para passeios e atividades no deserto. [Como comparar para este destino](/blog/seguro-viagem-asia-oriente-medio#guia-051).
+
+[Comparar para este roteiro](/cotacao?residencia=BR&destinos=AE) · [Conferir documentos e preparar a viagem](/planejar)
+
+## Contexto do guia original para quem viaja de Portugal
+
+As referências a passaporte português, documentação europeia e retorno a Portugal abaixo se aplicam a esse perfil. Para passaporte brasileiro, confira a lista da autoridade do destino para sua finalidade e datas.
 
 O Dubai deixou de ser apenas uma escala a caminho da Ásia: é um destino de inverno com sol garantido, compras, praias e deserto, a que se junta Abu Dhabi. É também um dos destinos onde a saúde sai mais cara ao turista.
 
@@ -34,7 +44,7 @@ Os portugueses entram nos Emirados **sem pedir visto antecipadamente** para esta
 
 ## Saúde privada, faturas altas
 
-Os hospitais do Dubai e de Abu Dhabi são modernos, mas o visitante paga tarifas privadas elevadas. Uma ida às urgências com exames pode custar várias centenas de euros e um internamento rapidamente chega a milhares. Escolha um **capital médico elevado** e **pagamento direto** pela assistência.
+Os hospitais do Dubai e de Abu Dhabi são modernos, mas o visitante paga tarifas privadas elevadas. Uma ida às urgências com exames pode custar várias centenas de euros e uma internação rapidamente chega a milhares. Escolha um **capital médico elevado** e **pagamento direto** pela assistência.
 
 ## Medicamentos: atenção às regras
 
@@ -46,8 +56,8 @@ Os Emirados têm regras estritas para alguns medicamentos que na Europa são com
 
 ## Deserto, mar e calor
 
-O **dune bashing** em 4x4, os passeios de quad e de camelo, o jet ski e o mergulho são as atividades mais procuradas. Algumas podem estar excluídas da apólice base: assinale desportos de aventura no comparador. No verão, as temperaturas extremas tornam as insolações e a desidratação riscos sérios.
+O **dune bashing** em 4x4, os passeios de quad e de camelo, o jet esqui e o mergulho são as atividades mais procuradas. Algumas podem estar excluídas da apólice base: assinale esportes de aventura no comparador. No verão, as temperaturas extremas tornam as insolações e a desidratação riscos sérios.
 
 ## Escalas longas
 
-Muitas viagens para a Ásia e a Oceânia passam pelo Dubai. Se fizer uma escala longa e sair do aeroporto, inclua os Emirados nos destinos do seguro. As coberturas de **atraso** e **perda de ligação** ganham importância em viagens com escala.
+Muitas viagens para a Ásia e a Oceania passam pelo Dubai. Se fizer uma escala longa e sair do aeroporto, inclua os Emirados nos destinos do seguro. As coberturas de **atraso** e **perda de ligação** ganham importância em viagens com escala.

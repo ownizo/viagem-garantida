@@ -2,14 +2,14 @@
 country: 'Turquia'
 code: 'TR'
 region: medio-oriente
-title: 'Seguro de viagem para a Turquia: Istambul, Capadócia e hospitais privados'
-seoTitle: "Seguro de viagem para a Turquia: o que cobrir"
-description: 'Seguro de viagem para a Turquia: hospitais privados caros para turistas, balões na Capadócia, turismo de saúde e as coberturas a comparar antes de partir.'
+title: "Seguro viagem para Turquia para quem sai do Brasil"
+seoTitle: "Seguro viagem para Turquia"
+description: "Confira as condições para passeios de balão, voos internos e mudanças no itinerário."
 mandatory: false
-summary: 'Não é exigido aos portugueses, que entram sem visto em estadias turísticas curtas. Mas o Cartão Europeu não funciona e os hospitais privados que atendem turistas cobram valores elevados.'
+summary: "Confira as condições para passeios de balão, voos internos e mudanças no itinerário."
 checklist:
   - 'Despesas médicas com pagamento direto — os hospitais privados pedem garantia.'
-  - 'Repatriamento e transporte sanitário.'
+  - 'Repatriação e transporte sanitário.'
   - 'Atividades como voo de balão, parapente e mergulho, se fizerem parte da viagem.'
   - 'Cancelamento para circuitos e pacotes.'
   - 'Bagagem e furto em zonas turísticas.'
@@ -22,11 +22,21 @@ faqs:
   - q: 'O seguro de viagem cobre um transplante capilar ou tratamento dentário na Turquia?'
     a: 'Não. O seguro de viagem cobre urgências por doença súbita ou acidente. Tratamentos programados, estéticos ou dentários, e as suas complicações, estão normalmente excluídos.'
 related: ['exclusoes-seguro-de-viagem', 'coberturas-medicas-essenciais', 'seguro-medico-de-viagem']
-updatedDate: 2026-11-25
+updatedDate: 2026-11-29
 order: 13
 ---
 
-A Turquia junta numa só viagem uma das grandes cidades do mundo, Istambul, as paisagens da Capadócia, as termas de Pamukkale e as praias da costa turquesa, de Antália a Bodrum. É também um dos destinos com melhor relação qualidade-preço para os portugueses. A saúde é o ponto em que convém não poupar.
+## Planejamento para residentes no Brasil
+
+Confira as condições para passeios de balão, voos internos e mudanças no itinerário. [Como comparar para este destino](/blog/seguro-roteiros-europa-norte-central#guia-023).
+
+[Comparar para este roteiro](/cotacao?residencia=BR&destinos=TR) · [Conferir documentos e preparar a viagem](/planejar)
+
+## Contexto do guia original para quem viaja de Portugal
+
+As referências a passaporte português, documentação europeia e retorno a Portugal abaixo se aplicam a esse perfil. Para passaporte brasileiro, confira a lista da autoridade do destino para sua finalidade e datas.
+
+A Turquia junta em uma só viagem uma das grandes cidades do mundo, Istambul, as paisagens da Capadócia, as termas de Pamukkale e as praias da costa turquesa, de Antália a Bodrum. É também um dos destinos com melhor relação qualidade-preço para os portugueses. A saúde é o ponto em que convém não poupar.
 
 ## Entrada simples, saúde à parte
 
@@ -40,7 +50,7 @@ Um seguro com **pagamento direto** e capital de despesas médicas confortável r
 
 ## Balões, parapente e mergulho
 
-Na Capadócia, o voo de balão ao nascer do sol é quase obrigatório; em Ölüdeniz, o parapente é uma das atividades mais procuradas; na costa, há bom mergulho. Estas atividades podem estar excluídas ou limitadas na apólice base. Assinale **desportos de aventura** no comparador e confirme os limites nas condições gerais.
+Na Capadócia, o voo de balão ao nascer do sol é quase obrigatório; em Ölüdeniz, o parapente é uma das atividades mais procuradas; na costa, há bom mergulho. Estas atividades podem estar excluídas ou limitadas na apólice base. Assinale **esportes de aventura** no comparador e confirme os limites nas condições gerais.
 
 ## Turismo de saúde: não é para o seguro de viagem
 

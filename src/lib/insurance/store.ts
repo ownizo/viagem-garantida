@@ -41,8 +41,9 @@ export async function loadQuote(reference: string): Promise<StoredQuote | null> 
     }
 }
 
-export async function saveSaleEvent(id: string, event: unknown): Promise<void> {
-    await store(SALES).setJSON(id, event);
+export async function saveSaleEvent(id: string, event: unknown): Promise<boolean> {
+    const result = await store(SALES).setJSON(id, event, { onlyIfNew: true });
+    return result.modified;
 }
 
 export function newReference(): string {

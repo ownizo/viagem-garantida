@@ -9,7 +9,7 @@ kicker: 'Multiviagem'
 featured: false
 ---
 
-Quem faz várias viagens por ano — trabalho, fins de semana fora, visitas à família — acaba por subscrever vários seguros temporários. O seguro de viagem **anual**, também chamado **multiviagem**, protege todas as viagens feitas durante 12 meses com uma única apólice.
+Quem faz várias viagens por ano — trabalho, fins de semana fora, visitas à família — acaba por contratar vários seguros temporários. O seguro de viagem **anual**, também chamado **multiviagem**, protege todas as viagens feitas durante 12 meses com uma única apólice.
 
 ## Como funciona
 
@@ -17,14 +17,14 @@ Em vez de cobrir uma viagem com datas definidas, a apólice anual cobre **todas 
 
 ## Quando compensa
 
-Regra prática: se faz **três ou mais viagens por ano**, vale a pena comparar o prémio anual com a soma dos seguros temporários. Compensa especialmente para:
+Regra prática: se faz **três ou mais viagens por ano**, vale a pena comparar o prêmio anual com a soma dos seguros temporários. Compensa especialmente para:
 
 - quem viaja **em trabalho** com frequência;
 - famílias que fazem várias escapadinhas e uma viagem grande por ano;
 - quem visita família no estrangeiro várias vezes;
 - quem reserva viagens em cima da hora e não quer pensar no seguro de cada vez.
 
-## O que verificar antes de subscrever
+## O que verificar antes de contratar
 
 **Duração máxima por viagem.** É o ponto mais importante. Se uma viagem ultrapassar o limite, os dias a mais — ou a viagem inteira, consoante a apólice — podem ficar sem cobertura. Para viagens longas, um seguro temporário específico é mais adequado.
 
@@ -45,4 +45,4 @@ Regra prática: se faz **três ou mais viagens por ano**, vale a pena comparar o
 | Uma viagem de vários meses | Seguro de longa duração |
 | Viagens frequentes aos EUA | Anual com zona Mundo incluindo EUA |
 
-Indique no [comparador](/cotacao) as datas da próxima viagem para ver as opções disponíveis — e compare sempre o prémio com o que pagaria em seguros avulsos.
+Indique no [comparador](/cotacao) as datas da próxima viagem para ver as opções disponíveis — e compare sempre o prêmio com o que pagaria em seguros avulsos.

@@ -2,11 +2,11 @@
 country: 'Angola'
 code: 'AO'
 region: africa
-title: 'Seguro de viagem para Angola: isenção de visto, saúde privada e evacuação'
-seoTitle: "Seguro de viagem para Angola: saúde e evacuação"
-description: "Seguro de viagem para Angola: isenção de visto, saúde privada em Luanda e evacuação médica. As coberturas a escolher antes de viajar."
+title: "Seguro viagem para Angola para quem sai do Brasil"
+seoTitle: "Seguro viagem para Angola"
+description: "Em viagem de trabalho a Angola, confira o local de atuação, o prestador indicado e quem organiza uma remoção."
 mandatory: false
-summary: 'Não é exigido para entrar. Os portugueses estão isentos de visto de turismo até 30 dias por entrada. Mas a saúde de qualidade é privada e cara, e um caso grave pode exigir evacuação para Portugal ou para a África do Sul.'
+summary: "Em viagem de trabalho a Angola, confira o local de atuação, o prestador indicado e quem organiza uma remoção."
 checklist:
   - 'Despesas médicas com pagamento direto — as clínicas privadas de Luanda pedem garantia.'
   - 'Transporte sanitário e evacuação médica com capital elevado.'
@@ -20,11 +20,21 @@ faqs:
   - q: 'Que seguro preciso para viajar em negócios para Angola?'
     a: 'Um seguro com despesas médicas elevadas, pagamento direto e evacuação médica. Se viaja várias vezes por ano, compare um seguro anual multiviagem com zona Mundo.'
   - q: 'É preciso a vacina da febre amarela para Angola?'
-    a: 'O certificado deixou de ser exigido aos portugueses que entram com isenção de visto de turismo em 2023, mas a vacina e a prevenção da malária continuam a ser temas a tratar numa consulta do viajante antes de partir.'
+    a: 'O certificado deixou de ser exigido aos portugueses que entram com isenção de visto de turismo em 2023, mas a vacina e a prevenção da malária continuam a ser temas a tratar em uma consulta do viajante antes de partir.'
 related: ['seguro-viagem-anual-multiviagem', 'coberturas-medicas-essenciais', 'o-que-fazer-emergencia-medica-estrangeiro']
-updatedDate: 2026-11-25
+updatedDate: 2026-11-29
 order: 20
 ---
+
+## Planejamento para residentes no Brasil
+
+Em viagem de trabalho a Angola, confira o local de atuação, o prestador indicado e quem organiza uma remoção.
+
+[Comparar para este roteiro](/cotacao?residencia=BR&destinos=AO) · [Conferir documentos e preparar a viagem](/planejar)
+
+## Contexto do guia original para quem viaja de Portugal
+
+As referências a passaporte português, documentação europeia e retorno a Portugal abaixo se aplicam a esse perfil. Para passaporte brasileiro, confira a lista da autoridade do destino para sua finalidade e datas.
 
 Angola continua a ser um destino importante para os portugueses, sobretudo em viagens de negócios, visitas à família e, cada vez mais, turismo — Luanda, a ilha do Mussulo, Benguela, o deserto do Namibe. As ligações familiares e linguísticas fazem parecer a viagem simples. A saúde é o ponto em que não é.
 

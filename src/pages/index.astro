@@ -12,30 +12,30 @@ const posts = (await getCollection('blog')).sort((a, b) => b.data.pubDate.valueO
 const featured = posts.filter((p) => p.data.featured).slice(0, 3);
 
 const audiences = [
-    { title: 'Famílias', text: 'Uma apólice para todos, com acompanhamento de menores, regresso antecipado e cancelamento à medida do valor da viagem.', href: '/blog/seguro-viagem-familias', icon: 'M7 20a3 3 0 1 1 0-6 3 3 0 0 1 0 6Zm10 0a3 3 0 1 1 0-6 3 3 0 0 1 0 6ZM12 9a3 3 0 1 1 0-6 3 3 0 0 1 0 6Z' },
+    { title: 'Famílias', text: 'Uma apólice para todos, com acompanhamento de menores, retorno antecipado e cancelamento de acordo com o custo do valor da viagem.', href: '/blog/seguro-viagem-familias', icon: 'M7 20a3 3 0 1 1 0-6 3 3 0 0 1 0 6Zm10 0a3 3 0 1 1 0-6 3 3 0 0 1 0 6ZM12 9a3 3 0 1 1 0-6 3 3 0 0 1 0 6Z' },
     { title: 'Estudantes', text: 'Erasmus, intercâmbio, universidade ou estágio. Seguros de longa duração que cumprem os requisitos da instituição.', href: '/blog/seguro-viagem-estudantes-erasmus', icon: 'M3 9l9-5 9 5-9 5-9-5Zm4 3v4c0 1.5 2.5 3 5 3s5-1.5 5-3v-4' },
-    { title: 'Longo curso', text: 'Ásia, América do Sul, Estados Unidos. Capitais médicos elevados e transporte sanitário de qualquer ponto do mundo.', href: '/seguro-viagem', icon: 'M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18Zm-9-9h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3Z' },
-    { title: 'Estadias longas', text: 'Sabáticas, nómadas digitais e meses fora. Proteção contínua para além dos limites de um seguro de férias.', href: '/cotacao?purpose=nomada', icon: 'M8 3v3m8-3v3M4 9h16M5 5h14a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1Z' }
+    { title: 'Viagens internacionais', text: 'Ásia, América do Sul, Estados Unidos. Capitais médicos elevados e transporte sanitário de qualquer ponto do mundo.', href: '/seguro-viagem', icon: 'M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18Zm-9-9h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3Z' },
+    { title: 'Estadias longas', text: 'Sabáticas, nômades digitais e meses fora. Proteção contínua além dos limites de um seguro de férias.', href: '/cotacao?purpose=nomada', icon: 'M8 3v3m8-3v3M4 9h16M5 5h14a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1Z' }
 ];
 
 const coverages = [
-    ['Despesas médicas', 'Consultas, exames, cirurgia e internamento por doença súbita ou acidente.'],
-    ['Repatriamento', 'Transporte sanitário para o hospital adequado ou de regresso a Portugal.'],
-    ['Assistência 24h', 'Uma equipa que atende, encaminha e paga diretamente aos prestadores.'],
+    ['Despesas médicas', 'Consultas, exames, cirurgia e internação por doença súbita ou acidente.'],
+    ['Repatriação', 'Transporte sanitário para o hospital adequado ou de retorno ao país de residência.'],
+    ['Assistência 24h', 'Uma equipe que atende, encaminha e paga diretamente aos prestadores.'],
     ['Cancelamento', 'Reembolso das despesas já pagas quando um motivo coberto o impede de viajar.'],
     ['Bagagem', 'Perda, roubo ou atraso da bagagem e compras de primeira necessidade.'],
     ['Responsabilidade civil', 'Danos causados involuntariamente a terceiros durante a viagem.']
 ];
 
 const faqs = [
-    ['O que é um comparador de seguros de viagem?', 'É um serviço que reúne, numa única pesquisa, as ofertas de várias seguradoras para a mesma viagem, com as coberturas e os preços lado a lado. Na Viagem Garantida, as ofertas aparecem ordenadas por omissão pelo capital de despesas médicas, para que compare primeiro a proteção e depois o preço.'],
-    ['Comparar seguros na Viagem Garantida tem custos?', 'Não. A comparação é gratuita e sem compromisso. Paga apenas o prémio do seguro que escolher, ao subscrevê-lo na HelloSafe. A Viagem Garantida é remunerada pela HelloSafe por cada seguro subscrito através do site.'],
-    ['Qual é o melhor seguro de viagem?', 'O que tem o capital de despesas médicas e de repatriamento adequado ao seu destino, a zona geográfica certa, assistência 24h com pagamento direto e exclusões compatíveis com a sua viagem. Só depois disso vale a pena comparar o preço. Explicamos os critérios no guia sobre o melhor seguro de viagem.'],
-    ['Preciso de seguro de viagem se tenho o Cartão Europeu de Seguro de Doença?', 'O cartão dá acesso ao sistema público dos países europeus, mas não cobre hospitais privados, repatriamento, assistência, bagagem nem cancelamento. Os dois complementam-se.'],
-    ['Quando devo contratar o seguro de cancelamento?', 'No momento da reserva. A cobertura de cancelamento só protege contra eventos que ocorram depois da subscrição.'],
+    ['O que é um comparador de seguros de viagem?', 'É um serviço que reúne, em uma única pesquisa, as ofertas de várias seguradoras para a mesma viagem, com as coberturas e os preços lado a lado. Na Viagem Garantida, as ofertas aparecem ordenadas por padrão pelo capital de despesas médicas, para que compare primeiro a proteção e depois o preço.'],
+    ['Comparar seguros na Viagem Garantida tem custos?', 'Não. A comparação é gratuita e sem compromisso. Você paga pelo seguro escolhido ao contratá-lo na HelloSafe. A Viagem Garantida recebe uma comissão da HelloSafe pelos seguros contratados a partir do site.'],
+    ['Qual é o melhor seguro de viagem?', 'O que tem o capital de despesas médicas e de repatriação adequado ao seu destino, a zona geográfica certa, assistência 24h com pagamento direto e exclusões compatíveis com a sua viagem. Só depois disso vale a pena comparar o preço. Explicamos os critérios no guia sobre o melhor seguro de viagem.'],
+    ['Posso cotar seguro viagem em reais?', 'Sim. Se você selecionar Brasil como país de residência, a cotação é solicitada em reais. Confira a moeda indicada em cada oferta e nos limites das coberturas.'],
+    ['Quando devo contratar o seguro de cancelamento?', 'No momento da reserva. A cobertura de cancelamento só protege contra eventos que ocorram depois da contratação.'],
     ['Que capital de despesas médicas devo escolher?', 'Depende do destino. Nos Estados Unidos, Canadá, Japão ou Suíça os cuidados de saúde são muito caros e justificam capitais muito elevados; para a Europa podem ser mais moderados.'],
-    ['Os seguros cobrem doenças preexistentes?', 'Regra geral, não, ou apenas em situações de agudização súbita e com limites. Confirme no IPID e nas condições gerais de cada oferta e declare-as no momento da subscrição.'],
-    ['Quem vende os seguros?', 'A Viagem Garantida é uma plataforma de informação e comparação e não vende seguros. Os seguros são comercializados pela HelloSafe (HELLO SAFE SAS), intermediário de seguros registado em França no ORIAS, junto de quem se faz a subscrição, o pagamento e o apoio ao cliente.']
+    ['Os seguros cobrem doenças preexistentes?', 'Regra geral, não, ou apenas em situações de agudização súbita e com limites. Confirme no IPID e nas condições gerais de cada oferta e declare-as no momento da contratação.'],
+    ['Quem vende os seguros?', 'A Viagem Garantida é uma plataforma de informação e comparação e não vende seguros. Os seguros são comercializados pela HelloSafe (HELLO SAFE SAS), intermediário de seguros registrado na França no ORIAS, junto de quem se faz a contratação, o pagamento e o apoio ao cliente.']
 ];
 
 const faqLd = {
@@ -50,17 +50,17 @@ const faqLd = {
     <section class="paper-grain relative overflow-hidden">
         <div class="container-vg grid items-start gap-12 pb-20 pt-12 lg:grid-cols-[0.9fr_1.25fr] lg:pt-16">
             <div class="lg:sticky lg:top-28">
-                <span class="eyebrow">Comparador de seguros de viagem</span>
+                <span class="eyebrow">Seguro viagem internacional</span>
                 <h1 class="mt-6">
-                    Compare seguros de viagem.<br /><span class="accent">Volte protegido.</span>
+                    Compare seguro viagem <span class="accent">em reais</span>
                 </h1>
                 <p class="mt-5 max-w-xl text-base leading-relaxed text-ink-soft sm:mt-7 sm:text-lg">
-                    O comparador que ordena as ofertas pela proteção médica, não pelo preço. Compare despesas médicas, repatriamento, cancelamento e assistência 24h de várias seguradoras — grátis e sem compromisso.
+                    Mora no Brasil? Informe seu destino e compare as ofertas disponíveis em reais. Confira despesas médicas, bagagem e cancelamento antes de contratar pela HelloSafe.
                 </p>
                 <ol class="mt-9 hidden space-y-4 text-sm leading-relaxed text-ink-soft lg:block">
                     <li class="flex gap-3"><span class="font-serif text-2xl italic leading-none text-sunset">1</span>Indique o destino, as datas e quem viaja.</li>
                     <li class="flex gap-3"><span class="font-serif text-2xl italic leading-none text-sunset">2</span>Compare as coberturas, ordenadas pela proteção médica ou pelo preço.</li>
-                    <li class="flex gap-3"><span class="font-serif text-2xl italic leading-none text-sunset">3</span>Escolha o seguro e conclua a subscrição na HelloSafe, que comercializa os seguros.</li>
+                    <li class="flex gap-3"><span class="font-serif text-2xl italic leading-none text-sunset">3</span>Escolha o seguro e conclua a contratação na HelloSafe, que comercializa os seguros.</li>
                 </ol>
                 <ul class="mt-10 hidden flex-wrap gap-x-8 gap-y-3 text-sm text-ink-soft lg:flex">
                     <li class="flex items-center gap-2"><span class="h-1.5 w-1.5 rounded-full bg-sea"></span>Comparação gratuita</li>
@@ -78,14 +78,14 @@ const faqLd = {
     <!-- POSICIONAMENTO -->
     <section class="border-y border-ink/10 bg-white/50">
         <div class="container-vg pt-16">
-            <span class="eyebrow">Porquê a Viagem Garantida</span>
-            <h2 class="mt-4 max-w-3xl">Um comparador feito para <span class="accent">proteger</span>, não para vender o mais barato</h2>
+            <span class="eyebrow">Por que usar a Viagem Garantida</span>
+            <h2 class="mt-4 max-w-3xl">Compare o que cada seguro <span class="accent">cobre</span></h2>
         </div>
         <div class="container-vg grid gap-10 pb-16 pt-10 md:grid-cols-3">
             <div>
                 <p class="font-serif text-5xl italic text-sunset">01</p>
                 <h3 class="mt-3">Proteção antes de preço</h3>
-                <p class="mt-2 text-sm leading-relaxed text-ink-soft">Por omissão, as ofertas aparecem ordenadas pelo capital de despesas médicas. O prémio mais baixo raramente é o seguro que funciona.</p>
+                <p class="mt-2 text-sm leading-relaxed text-ink-soft">Por padrão, a lista começa pela proteção médica. Você também pode ordenar as ofertas por preço.</p>
             </div>
             <div>
                 <p class="font-serif text-5xl italic text-sunset">02</p>
@@ -95,7 +95,7 @@ const faqLd = {
             <div>
                 <p class="font-serif text-5xl italic text-sunset">03</p>
                 <h3 class="mt-3">Guias por destino e por viagem</h3>
-                <p class="mt-2 text-sm leading-relaxed text-ink-soft">Regras de entrada, riscos e coberturas de cada país, e guias para famílias, estudantes, seniores, ski e cruzeiros. Tudo o que verificar antes de partir.</p>
+                <p class="mt-2 text-sm leading-relaxed text-ink-soft">Regras de entrada, riscos e coberturas de cada país, e guias para famílias, estudantes, idosos, esqui e cruzeiros. Tudo o que verificar antes de partir.</p>
             </div>
         </div>
     </section>
@@ -149,31 +149,32 @@ const faqLd = {
 
     <!-- DESTINOS -->
     <section class="container-vg mt-24">
-        <span class="eyebrow">Destinos em alta</span>
-        <h2 class="mt-4 max-w-2xl">Para onde os portugueses <span class="accent">estão a viajar</span></h2>
+        <span class="eyebrow">Guias por destino</span>
+        <h2 class="mt-4 max-w-2xl">Planeje sua viagem <span class="accent">ao exterior</span></h2>
         <div class="mt-12 grid gap-5 md:grid-cols-2">
-            <a href="/blog/destinos-asiaticos-em-alta" class="group relative overflow-hidden rounded-[2rem] bg-[#d6e8e4] p-10">
-                <p class="font-serif text-6xl italic text-sea/30 sm:text-7xl" aria-hidden="true">Ásia</p>
-                <h3 class="mt-6 text-2xl">Japão, Coreia do Sul, Tailândia, Vietname e Bali</h3>
-                <p class="mt-3 max-w-md text-sm leading-relaxed text-ink-soft">Custos médicos privados, motas, mergulho e ilhas remotas. O que confirmar antes de partir.</p>
+            <a href="/blog/seguro-viagem-europa-brasileiros" class="group relative overflow-hidden rounded-[2rem] bg-[#d6e8e4] p-10">
+                <p class="font-serif text-6xl italic text-sea/30 sm:text-7xl" aria-hidden="true">Europa</p>
+                <h3 class="mt-6 text-2xl">Seguro viagem Europa para brasileiros</h3>
+                <p class="mt-3 max-w-md text-sm leading-relaxed text-ink-soft">Veja o que conferir antes do embarque e como comparar as coberturas para sua viagem.</p>
                 <span class="mt-8 inline-block text-sm font-semibold text-sea group-hover:underline">Ler o guia →</span>
             </a>
             <a href="/blog/destinos-america-do-sul-em-alta" class="group relative overflow-hidden rounded-[2rem] bg-[#f3d9c4] p-10">
                 <p class="font-serif text-5xl italic text-sunset-deep/25 sm:text-6xl" aria-hidden="true">América do Sul</p>
-                <h3 class="mt-6 text-2xl">Peru, Colômbia, Argentina, Brasil e Patagónia</h3>
-                <p class="mt-3 max-w-md text-sm leading-relaxed text-ink-soft">Altitude, Amazónia, trilhos e grandes distâncias. As coberturas que fazem a diferença.</p>
+                <h3 class="mt-6 text-2xl">Peru, Colômbia, Argentina, Brasil e Patagônia</h3>
+                <p class="mt-3 max-w-md text-sm leading-relaxed text-ink-soft">Altitude, Amazônia, trilhas e grandes distâncias. As coberturas que fazem a diferença.</p>
                 <span class="mt-8 inline-block text-sm font-semibold text-sunset-deep group-hover:underline">Ler o guia →</span>
             </a>
         </div>
         <div class="mt-10">
-            <h3 class="text-lg">Seguro de viagem por destino</h3>
+            <h3 class="text-lg">Seguro viagem por destino</h3>
+            <p class="mt-3"><a class="underline" href="/blog/seguro-viagem-cidades-estados-unidos#guia-061">Orlando e Disney</a> · <a class="underline" href="/blog/seguro-viagem-neve-praia-deserto#guia-083">Neve em Bariloche</a> · <a class="underline" href="/blog/seguro-viagem-neve-praia-deserto#guia-087">Cancún</a> · <a class="underline" href="/blog/seguro-viagem-ilhas-caribe#guia-037">Aruba</a></p>
             <ul class="mt-5 flex flex-wrap gap-3">
                 {
                     destinos.map((d) => (
                         <li>
                             <a href={`/seguro-viagem/${d.id}`} class="inline-block rounded-full border border-ink/15 bg-white/70 px-5 py-2.5 text-sm font-medium hover:border-sunset hover:text-sunset-deep">
                                 {d.data.country}
-                                {d.data.mandatory && <span class="ml-2 text-[11px] font-semibold uppercase tracking-wider text-sunset-deep">obrigatório</span>}
+                                
                             </a>
                         </li>
                     ))
@@ -196,7 +197,7 @@ const faqLd = {
             </div>
             <ol class="space-y-4">
                 {
-                    ['Reserva a viagem', 'Subscreve o seguro no mesmo dia', 'Surge um motivo coberto', 'Recebe o reembolso das despesas não recuperáveis'].map((s, i) => (
+                    ['Reserva a viagem', 'Contrata o seguro no mesmo dia', 'Surge um motivo coberto', 'Recebe o reembolso das despesas não recuperáveis'].map((s, i) => (
                         <li class="flex items-center gap-5 rounded-2xl bg-white/80 p-5">
                             <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-ink font-semibold text-paper">{i + 1}</span>
                             <span class="font-medium">{s}</span>

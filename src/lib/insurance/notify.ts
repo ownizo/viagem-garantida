@@ -20,7 +20,7 @@ export async function sendInternalEmail(subject: string, rows: [string, string][
             headers: { Authorization: `Bearer ${apiKey}`, 'Content-Type': 'application/json' },
             body: JSON.stringify({ from, to: to.split(',').map((s) => s.trim()), ...(replyTo ? { reply_to: replyTo } : {}), subject, html })
         });
-        if (!res.ok) console.warn('[notify] Resend respondeu', res.status, await res.text());
+        if (!res.ok) console.warn('[notify] Resend respondeu', res.status);
     } catch (err) {
         console.warn('[notify] Falha ao enviar email:', (err as Error).message);
     }

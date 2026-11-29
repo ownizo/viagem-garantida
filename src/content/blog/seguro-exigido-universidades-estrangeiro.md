@@ -8,19 +8,19 @@ readingTime: 6
 kicker: 'Universidades'
 ---
 
-Para muitos estudantes portugueses, o primeiro contacto com o tema dos seguros surge num email da universidade de acolhimento: *"proof of health insurance required before enrolment"*. A partir daí, há prazos, formulários e, por vezes, uma inscrição automática num plano da própria instituição. Este artigo explica o que as universidades costumam pedir e como garantir que o seguro escolhido é aceite.
+Para muitos estudantes portugueses, o primeiro contato com o tema dos seguros surge num email da universidade de acolhimento: *"proof of health insurance required before enrolment"*. A partir daí, há prazos, formulários e, por vezes, uma inscrição automática num plano da própria instituição. Este artigo explica o que as universidades costumam pedir e como garantir que o seguro escolhido é aceite.
 
 ## O que as universidades normalmente exigem
 
 Os requisitos variam de instituição para instituição, mas repetem-se alguns padrões:
 
 - **Capital mínimo de despesas médicas**, por vezes por doença ou acidente, por vezes por ano.
-- **Repatriamento** e **evacuação médica** com capitais próprios.
+- **Repatriação** e **evacuação médica** com capitais próprios.
 - **Franquia máxima** — algumas instituições não aceitam apólices com franquias acima de um determinado valor.
 - **Cobertura durante toda a estadia**, sem interrupções, incluindo períodos de férias académicas.
 - **Responsabilidade civil**, sobretudo em residências universitárias e programas com laboratórios.
 - **Seguradora com presença ou representação** reconhecida, ou com classificação de solidez financeira mínima.
-- **Certificado em inglês** (ou na língua local) com o nome do estudante, datas, capitais e contactos de assistência.
+- **Certificado em inglês** (ou na língua local) com o nome do estudante, datas, capitais e contatos de assistência.
 
 ## O sistema de *waiver*: recusar o plano da universidade
 
@@ -32,11 +32,11 @@ O nosso conselho é simples: **peça a lista de critérios antes de contratar** 
 
 ## Vistos de estudante
 
-Em vários países, o seguro não é apenas um requisito académico mas também **migratório**. É o caso, por exemplo, dos programas de intercâmbio nos Estados Unidos ao abrigo do visto J-1, em que as autoridades norte-americanas fixam capitais mínimos para despesas médicas, repatriamento e evacuação. Outros países pedem prova de seguro no pedido de visto ou à chegada. Confirme sempre os requisitos atualizados no consulado do país de destino e no [Portal das Comunidades Portuguesas](https://portaldascomunidades.mne.gov.pt).
+Em vários países, o seguro não é apenas um requisito académico mas também **migratório**. É o caso, por exemplo, dos programas de intercâmbio nos Estados Unidos ao abrigo do visto J-1, em que as autoridades norte-americanas fixam capitais mínimos para despesas médicas, repatriação e evacuação. Outros países pedem prova de seguro no pedido de visto ou à chegada. Confirme sempre os requisitos atualizados no consulado do país de destino e no [Portal das Comunidades Portuguesas](https://portaldascomunidades.mne.gov.pt).
 
 ## Dentro da Europa
 
-Para mobilidades na União Europeia, as universidades aceitam geralmente o **Cartão Europeu de Seguro de Doença** como base, mas muitas pedem também **responsabilidade civil** e **acidentes pessoais**, e recomendam um seguro complementar que inclua repatriamento. Programas como o Erasmus+ têm regras próprias para estágios, em que a instituição de envio, a de acolhimento e o estudante partilham responsabilidades de seguro. Leia o acordo de aprendizagem ou de estágio com atenção: é aí que está escrito quem segura o quê.
+Para mobilidades na União Europeia, as universidades aceitam geralmente o **Cartão Europeu de Seguro de Doença** como base, mas muitas pedem também **responsabilidade civil** e **acidentes pessoais**, e recomendam um seguro complementar que inclua repatriação. Programas como o Erasmus+ têm regras próprias para estágios, em que a instituição de envio, a de acolhimento e o estudante partilham responsabilidades de seguro. Leia o acordo de aprendizagem ou de estágio com atenção: é aí que está escrito quem segura o quê.
 
 ## Erros comuns que levam à rejeição do seguro
 
@@ -49,6 +49,12 @@ Para mobilidades na União Europeia, as universidades aceitam geralmente o **Car
 
 ## Como comparar com os requisitos na mão
 
-Antes de subscrever, tenha consigo a lista de requisitos da universidade e confirme cada critério no IPID e nas condições gerais da oferta: capitais, franquia, repatriamento, evacuação médica, duração e zona geográfica. Depois da subscrição, peça o certificado no formato exigido à HelloSafe, que comercializa os seguros apresentados na Viagem Garantida.
+Antes de contratar, tenha consigo a lista de requisitos da universidade e confirme cada critério no IPID e nas condições gerais da oferta: capitais, franquia, repatriação, evacuação médica, duração e zona geográfica. Depois da contratação, peça o certificado no formato exigido à HelloSafe, que comercializa os seguros apresentados na Viagem Garantida.
 
 [Compare seguros para a sua mobilidade](/cotacao), escolhendo "Estudos ou estágio" como tipo de viagem. Para conhecer as coberturas recomendadas para estudantes, leia também [Seguro para estudantes no estrangeiro](/blog/seguro-viagem-estudantes-erasmus).
+
+<span id="guia-210"></span>
+
+## Seguro viagem para intercâmbio nos EUA
+
+Nos EUA, confirme a categoria com a organização do intercâmbio. Para participantes J-1 e dependentes J-2, consulte as regras de seguro do programa e peça ao patrocinador que verifique a documentação. [Departamento de Estado dos EUA](https://j1visa.state.gov/participants/how-to-apply/eligibility-and-fees/)

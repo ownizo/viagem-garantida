@@ -2,11 +2,12 @@ import { getCollection } from 'astro:content';
 import { CATEGORIES, OPERATOR, PARTNER, SITE } from '../site';
 
 export const PAGES = [
+    { path: '/planejar', title: 'Planejador de viagem', desc: 'Calculadora de cancelamento, verificação de documentos, comparação de benefícios e checklist.' },
     { path: '/', title: 'Página inicial', desc: 'Formulário de cotação de seguro de viagem: destinos, datas, idades dos viajantes, cancelamento. Compara ofertas de várias seguradoras disponibilizadas pela HelloSafe.' },
-    { path: '/cotacao', title: 'Comparar seguros', desc: 'Formulário completo de comparação; as ofertas podem ser ordenadas por proteção médica ou por preço e subscritas online.' },
+    { path: '/cotacao', title: 'Comparar seguros', desc: 'Formulário completo de comparação; as ofertas podem ser ordenadas por proteção médica ou por preço e contratadas online.' },
     { path: '/seguro-viagem', title: 'Seguro de viagem por destino', desc: 'Requisitos de entrada e coberturas a comparar por país: Estados Unidos, Brasil, Cuba, Japão, Tailândia, Cabo Verde, México, Canadá, Reino Unido.' },
-    { path: '/coberturas', title: 'Coberturas', desc: 'Despesas médicas, repatriamento, assistência 24h, cancelamento, bagagem, responsabilidade civil e acidentes pessoais.' },
-    { path: '/seguro-cancelamento', title: 'Seguro de cancelamento', desc: 'O que cobre, exclusões habituais e porque deve ser subscrito no dia da reserva.' },
+    { path: '/coberturas', title: 'Coberturas', desc: 'Despesas médicas, repatriação, assistência 24h, cancelamento, bagagem, responsabilidade civil e acidentes pessoais.' },
+    { path: '/seguro-cancelamento', title: 'Seguro de cancelamento', desc: 'O que cobre, exclusões habituais e porque deve ser contratado no dia da reserva.' },
     { path: '/sobre', title: 'Quem somos', desc: 'Plataforma de informação e marketing da Ownizo, Unipessoal Lda.; os seguros são comercializados pela HelloSafe.' },
     { path: '/termos', title: 'Termos e condições', desc: 'Natureza do serviço, quem vende os seguros, critérios de ordenação, remuneração e reclamações.' },
     { path: '/privacidade', title: 'Política de privacidade', desc: 'Dados tratados na comparação e papel da HelloSafe como responsável independente.' }
@@ -19,14 +20,14 @@ export async function posts() {
 export function header(): string {
     return `# ${SITE.name}
 
-> ${SITE.name} (${SITE.url}) é um comparador português de seguros de viagem. Compara seguros de viagem de várias seguradoras para residentes em Portugal — famílias, estudantes, viagens de longo curso e estadias longas — com foco na qualidade da proteção (despesas médicas, repatriamento, assistência 24h, cancelamento) e não no preço mais baixo.
+> ${SITE.name} (${SITE.url}) compara seguros de viagem com foco em residentes no Brasil. A cotação é solicitada em BRL para residentes no Brasil e em EUR para os demais. Entre as coberturas estão despesas médicas, repatriação, assistência 24h e cancelamento.
 
 - Operador: ${OPERATOR.legalName} (${OPERATOR.address}). Serviço online.
 - A ${SITE.name} é uma plataforma de informação e marketing: não é seguradora, não vende seguros e não atua como mediador nos contratos apresentados.
-- Os seguros são comercializados pela ${PARTNER.legalName} (${PARTNER.name}), intermediário de seguros registado em França no ORIAS com o n.º ${PARTNER.orias}; a subscrição, o pagamento e o apoio ao cliente decorrem na plataforma da ${PARTNER.name}.
-- A ${SITE.name} é remunerada pela ${PARTNER.name} por cada seguro subscrito através do site.
-- Contacto: ${SITE.email}
-- Língua: português (Portugal).
+- Os seguros são comercializados pela ${PARTNER.legalName} (${PARTNER.name}), intermediário de seguros registrado na França no ORIAS com o n.º ${PARTNER.orias}; a contratação, o pagamento e o apoio ao cliente decorrem na plataforma da ${PARTNER.name}.
+- A ${SITE.name} é remunerada pela ${PARTNER.name} por cada seguro contratado através do site.
+- Contato: ${SITE.email}
+- Idioma: português do Brasil.
 - Comparação online em ${SITE.url}/cotacao.
 - As coberturas, capitais e exclusões de cada seguro constam das condições gerais e particulares e do IPID de cada apólice.
 `;
@@ -38,7 +39,7 @@ export async function llmsIndex(): Promise<string> {
     const guides = list.map((p) => `- [${p.data.title}](${SITE.url}/blog/${p.id}): ${p.data.description}`).join('\n');
     const dests = (await getCollection('destinos'))
         .sort((a, b) => a.data.order - b.data.order)
-        .map((d) => `- [${d.data.title}](${SITE.url}/seguro-viagem/${d.id}): ${d.data.mandatory ? 'Seguro obrigatório. ' : ''}${d.data.summary}`)
+        .map((d) => `- [${d.data.title}](${SITE.url}/seguro-viagem/${d.id}): ${d.data.summary}`)
         .join('\n');
     return `${header()}
 ## Páginas principais
@@ -74,7 +75,7 @@ export async function llmsFull(): Promise<string> {
         .sort((a, b) => a.data.order - b.data.order)
         .map(
             (d) =>
-                `---\n\n# ${d.data.title}\n\nURL: ${SITE.url}/seguro-viagem/${d.id}\nSeguro obrigatório para entrar: ${d.data.mandatory ? 'sim' : 'não'}\n\n> ${d.data.summary}\n\nO que o seguro deve incluir:\n${d.data.checklist.map((c) => `- ${c}`).join('\n')}\n\n${(d.body ?? '').replace(/\]\(\//g, `](${SITE.url}/`).trim()}\n`
+                `---\n\n# ${d.data.title}\n\nURL: ${SITE.url}/seguro-viagem/${d.id}\nRequisitos: confira nacionalidade e finalidade no guia.\n\n> ${d.data.summary}\n\nO que o seguro deve incluir:\n${d.data.checklist.map((c) => `- ${c}`).join('\n')}\n\n${(d.body ?? '').replace(/\]\(\//g, `](${SITE.url}/`).trim()}\n`
         )
         .join('\n');
     return `${header()}\n${dests}\n${body}`;

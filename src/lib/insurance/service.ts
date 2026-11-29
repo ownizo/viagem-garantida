@@ -10,7 +10,7 @@ const PROVIDERS: Record<string, InsuranceProvider> = {
 };
 
 /**
- * Fornecedor ativo: INSURANCE_PROVIDER (por omissão "hellosafe").
+ * Fornecedor ativo: INSURANCE_PROVIDER (por padrão "hellosafe").
  * Sem credenciais válidas para o ambiente, devolve "sem ofertas" (o site não faz propostas manuais).
  */
 export function activeProvider(): InsuranceProvider {
@@ -32,12 +32,12 @@ export async function requestQuote(request: TravelQuoteRequest): Promise<QuoteRe
         result = quote.result;
         session = quote.session;
     } catch (err) {
-        // Falha da API: o utilizador vê "sem ofertas de momento" e pode tentar de novo.
+        // Falha da API: o usuário vê "sem ofertas de momento" e pode tentar de novo.
         error = (err as Error).message;
         console.error(`[quote] ${provider.id} falhou:`, error);
     }
 
-    await saveQuote({
+    const saved = await saveQuote({
         reference,
         createdAt,
         provider: provider.id,
@@ -46,6 +46,7 @@ export async function requestQuote(request: TravelQuoteRequest): Promise<QuoteRe
         session,
         error
     });
+    if (error || provider.id === 'lead-capture' || (session && !saved)) throw new Error('Cotação indisponível');
     return result;
 }
 
@@ -63,7 +64,7 @@ export async function startCheckout(reference: string, offerId: number): Promise
     if (!record?.session) throw new CheckoutError(404, 'Cotação não encontrada ou expirada. Peça uma nova cotação.');
 
     const provider = PROVIDERS[record.session.provider];
-    if (!provider?.checkout || !provider.isConfigured()) throw new CheckoutError(503, 'Subscrição online temporariamente indisponível.');
+    if (!provider?.checkout || !provider.isConfigured()) throw new CheckoutError(503, 'Contratação online temporariamente indisponível.');
 
     const link = await provider.checkout(record.session, offerId, reference);
     record.checkouts = [...(record.checkouts ?? []), { offerId, orderRef: link.orderRef, at: new Date().toISOString() }];

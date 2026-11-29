@@ -17,23 +17,23 @@ Os navios de cruzeiro têm centros médicos, mas funcionam como **clínicas priv
 
 ## Evacuação e desembarque médico
 
-Se a situação for grave, o doente pode ter de ser desembarcado no porto seguinte ou, em casos extremos, evacuado de helicóptero. Depois, há o hospital local, o alojamento de um acompanhante e o regresso a casa — tudo fora do itinerário. Este é o cenário em que um seguro com bons capitais de **transporte sanitário e repatriamento** se paga a si próprio.
+Se a situação for grave, o doente pode ter de ser desembarcado no porto seguinte ou, em casos extremos, evacuado de helicóptero. Depois, há o hospital local, o hospedagem de um acompanhante e o retorno a casa — tudo fora do itinerário. Este é o cenário em que um seguro com bons capitais de **transporte sanitário e repatriação** se paga a si próprio.
 
 ## Coberturas específicas a procurar
 
 - **Despesas médicas a bordo** e em terra, nas escalas.
 - **Evacuação** do navio e transporte sanitário.
-- **Regresso antecipado** e reencontro com o navio no porto seguinte, se perder a partida por causa coberta.
+- **Retorno antecipado** e reencontro com o navio no porto seguinte, se perder a partida por causa coberta.
 - **Escalas perdidas** e **interrupção do cruzeiro**, em algumas apólices.
 - **Cancelamento** com capital à medida do valor do cruzeiro — muitas vezes elevado.
 - **Bagagem**, incluindo atraso na entrega no início do cruzeiro.
 
 ## Zona geográfica
 
-Um cruzeiro no Mediterrâneo pode exigir uma zona "Europa" com países do Norte de África ou da Turquia. Um cruzeiro nas Caraíbas que parte de Miami exige a zona **Mundo incluindo EUA**. Confirme o itinerário completo, incluindo o porto de embarque.
+Um cruzeiro no Mediterrâneo pode exigir uma zona "Europa" com países do Norte de África ou da Turquia. Um cruzeiro nas Caribe que parte de Miami exige a zona **Mundo incluindo EUA**. Confirme o itinerário completo, incluindo o porto de embarque.
 
 ## O seguro da companhia de cruzeiros
 
-Muitas companhias vendem o seu próprio seguro. Pode ser cómodo, mas compare: os capitais médicos e de repatriamento são por vezes modestos, e o cancelamento pode estar limitado a determinados motivos. Algumas companhias recomendam ou exigem seguro para determinados itinerários, como os polares — leia as condições de reserva.
+Muitas companhias vendem o seu próprio seguro. Pode ser cómodo, mas compare: os capitais médicos e de repatriação são por vezes modestos, e o cancelamento pode estar limitado a determinados motivos. Algumas companhias recomendam ou exigem seguro para determinados itinerários, como os polares — leia as condições de reserva.
 
 Indique no [comparador](/cotacao) todos os países do itinerário e as datas do cruzeiro para ver as ofertas com a zona geográfica certa.

@@ -2,17 +2,17 @@
 country: 'México'
 code: 'MX'
 region: americas
-title: 'Seguro de viagem para o México: Riviera Maya, cenotes e hospitais privados'
-seoTitle: "Seguro de viagem para o México: o que cobrir"
-description: 'Seguro de viagem para o México: hospitais privados caros na Riviera Maya, mergulho em cenotes, furacões e as coberturas a confirmar antes de partir.'
+title: "Seguro viagem para México para quem sai do Brasil"
+seoTitle: "Seguro viagem para México"
+description: "Para praias e mergulho, veja limites, atividades permitidas e condições de remoção."
 mandatory: false
-summary: 'Não é exigido para entrar. Nas zonas turísticas, os turistas são tratados em hospitais privados que faturam ao preço norte-americano ou perto disso.'
+summary: "Para praias e mergulho, veja limites, atividades permitidas e condições de remoção."
 checklist:
   - 'Despesas médicas com capital elevado e pagamento direto aos hospitais privados.'
   - 'Mergulho em cenotes e no mar: profundidade coberta e certificação.'
   - 'Cancelamento e interrupção em caso de furacão, se a apólice o incluir.'
-  - 'Repatriamento para Portugal.'
-  - 'Bagagem e eletrónica.'
+  - 'Repatriação para Portugal.'
+  - 'Bagagem e eletrônica.'
   - 'Zona geográfica correta se fizer escala ou extensão nos Estados Unidos.'
 faqs:
   - q: 'É obrigatório seguro de viagem para o México?'
@@ -20,11 +20,21 @@ faqs:
   - q: 'Se fizer escala nos Estados Unidos, o seguro tem de incluir os EUA?'
     a: 'Se ficar apenas em trânsito no aeroporto, normalmente não. Mas se sair do aeroporto ou fizer uma extensão da viagem nos EUA, a zona geográfica da apólice tem de os incluir.'
   - q: 'Quando é a época de furacões no México?'
-    a: 'Na costa das Caraíbas, sensivelmente de junho a novembro. Se viaja nesse período, leia as condições de cancelamento e interrupção por catástrofe natural.'
+    a: 'Na costa das Caribe, sensivelmente de junho a novembro. Se viaja nesse período, leia as condições de cancelamento e interrupção por catástrofe natural.'
 related: ['coberturas-medicas-essenciais', 'seguro-cancelamento-viagem-guia', 'melhor-seguro-de-viagem']
-updatedDate: 2026-11-21
+updatedDate: 2026-11-29
 order: 7
 ---
+
+## Planejamento para residentes no Brasil
+
+Para praias e mergulho, veja limites, atividades permitidas e condições de remoção. [Como comparar para este destino](/blog/seguro-roteiros-americas#guia-025).
+
+[Comparar para este roteiro](/cotacao?residencia=BR&destinos=MX) · [Conferir documentos e preparar a viagem](/planejar)
+
+## Contexto do guia original para quem viaja de Portugal
+
+As referências a passaporte português, documentação europeia e retorno a Portugal abaixo se aplicam a esse perfil. Para passaporte brasileiro, confira a lista da autoridade do destino para sua finalidade e datas.
 
 Cancún, Tulum, Playa del Carmen, a Cidade do México, Oaxaca. O México é um destino de longo curso cada vez mais procurado pelos portugueses — muitas vezes em pacotes de praia com tudo incluído.
 
@@ -38,7 +48,7 @@ Os cenotes da península do Iucatão são únicos — e o mergulho em gruta é u
 
 ## Época de furacões
 
-Entre junho e novembro, a costa das Caraíbas pode ser afetada por tempestades tropicais e furacões. Em reservas para esse período, dê atenção às condições de **cancelamento e interrupção** da viagem em caso de catástrofe natural, que variam muito entre seguradoras.
+Entre junho e novembro, a costa das Caribe pode ser afetada por tempestades tropicais e furacões. Em reservas para esse período, dê atenção às condições de **cancelamento e interrupção** da viagem em caso de catástrofe natural, que variam muito entre seguradoras.
 
 ## Escalas nos Estados Unidos
 

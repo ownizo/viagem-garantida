@@ -1,7 +1,7 @@
 ---
 title: 'Seguro de cancelamento por qualquer motivo (cancel for any reason): como funciona'
 seoTitle: "Seguro de cancelamento por qualquer motivo (CFAR)"
-description: 'O que reembolsa o cancelamento por qualquer motivo (CFAR), os prazos para subscrever e para cancelar, quanto custa e quando compensa.'
+description: 'O que reembolsa o cancelamento por qualquer motivo (CFAR), os prazos para contratar e para cancelar, quanto custa e quando compensa.'
 category: cancelamento
 pubDate: 2026-11-27
 readingTime: 7
@@ -10,7 +10,7 @@ featured: false
 faqs:
   - q: 'O cancelamento por qualquer motivo reembolsa 100% da viagem?'
     a: 'Não. O "cancel for any reason" reembolsa normalmente entre 50% e 75% das despesas pagas antecipadamente e não recuperáveis que foram seguradas. Só a cobertura de cancelamento clássica, por um motivo coberto, pode chegar aos 100%.'
-  - q: 'Até quando tenho de subscrever?'
+  - q: 'Até quando tenho de contratar?'
     a: 'Normalmente pouco depois do primeiro pagamento da viagem — com frequência entre 10 e 21 dias, conforme a seguradora. Depois desse prazo, a opção deixa de estar disponível para essa viagem.'
   - q: 'Posso cancelar na véspera da partida?'
     a: 'Em regra, não. A maioria das apólices exige que cancele pelo menos 48 a 72 horas antes da partida.'
@@ -45,9 +45,9 @@ Generoso nos motivos, o CFAR é rigoroso nos prazos:
 
 ## Quanto custa
 
-Como é uma opção adicional, **aumenta o prémio** do seguro base. Compensa conforme a probabilidade de mudar de planos e o valor da viagem que não é reembolsável.
+Como é uma opção adicional, **aumenta o prêmio** do seguro base. Compensa conforme a probabilidade de mudar de planos e o valor da viagem que não é reembolsável.
 
-Um teste rápido: se cancelar, recupera normalmente entre 50% e 75%. Compare isso com o acréscimo de prémio e com as condições de cancelamento das suas reservas — uma tarifa de hotel flexível ou um bilhete alterável podem sair mais baratos.
+Um teste rápido: se cancelar, recupera normalmente entre 50% e 75%. Compare isso com o acréscimo de prêmio e com as condições de cancelamento das suas reservas — uma tarifa de hotel flexível ou um bilhete alterável podem sair mais baratos.
 
 ## Quando faz sentido
 
@@ -59,12 +59,12 @@ Um teste rápido: se cancelar, recupera normalmente entre 50% e 75%. Compare iss
 
 - Viagens baratas ou em grande parte reembolsáveis.
 - Quando o seu maior receio é doença ou acidente: a **cobertura clássica reembolsa até 100%**.
-- Reservas de última hora: o prazo para subscrever muitas vezes já passou.
+- Reservas de última hora: o prazo para contratar muitas vezes já passou.
 
 ## Onde encontrar
 
-O CFAR está muito difundido no mercado norte-americano e é menos comum na Europa, onde as seguradoras oferecem mais vezes o cancelamento por **qualquer motivo justificado**. Algumas começaram a lançar cancelamento **sem comprovativo**, normalmente com uma franquia bem mais alta.
+O CFAR está muito difundido no mercado norte-americano e é menos comum na Europa, onde as seguradoras oferecem mais vezes o cancelamento por **qualquer motivo justificado**. Algumas começaram a lançar cancelamento **sem comprovante**, normalmente com uma franquia bem mais alta.
 
-Na Viagem Garantida, cada oferta mostra como funciona o cancelamento: **"Lista de motivos"** ou **"Qualquer motivo justificado"**. Confirme sempre no IPID e nas condições gerais a franquia, o prazo para subscrever e as exclusões.
+Na Viagem Garantida, cada oferta mostra como funciona o cancelamento: **"Lista de motivos"** ou **"Qualquer motivo justificado"**. Confirme sempre no IPID e nas condições gerais a franquia, o prazo para contratar e as exclusões.
 
 [Comparar seguros com cancelamento](/cotacao?cancelamento=1) · [Só cancelamento](/cotacao?purpose=cancelamento)

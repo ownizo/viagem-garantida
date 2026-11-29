@@ -9,7 +9,7 @@ export const prerender = false;
 /**
  * Webhook de vendas HelloSafe Atlas (sale.confirmed / sale.cancelled).
  * Configurar no painel HelloSafe → Técnico → Webhooks com o URL
- * https://viagemgarantida.com/api/webhooks/hellosafe e guardar o segredo em ATLAS_WEBHOOK_SECRET.
+ * https://viagemgarantida.com/api/webhooks/hellosafe e salvar o segredo em ATLAS_WEBHOOK_SECRET.
  * Responder 2xx em menos de 10 s; entregas repetidas são deduplicadas pelo id do evento.
  */
 export const POST: APIRoute = async ({ request }) => {
@@ -30,16 +30,17 @@ export const POST: APIRoute = async ({ request }) => {
     const id = String(event?.id ?? request.headers.get('x-atlas-event-id') ?? '');
     if (!id) return new Response('Evento sem id', { status: 400 });
 
-    await saveSaleEvent(id, { receivedAt: new Date().toISOString(), ...event });
+    const firstDelivery = await saveSaleEvent(id, { receivedAt: new Date().toISOString(), ...event });
+    if (!firstDelivery) return new Response('ok', { status: 200 });
 
     const d = event.data ?? {};
-    const fmt = (m?: { amount?: number; currency?: string }) => (m ? `${m.amount} ${m.currency}` : '—');
+    const fmt = (m?: { amount?: number; currency?: string }) => (typeof m?.amount === 'number' && /^[A-Z]{3}$/.test(m.currency ?? '') ? new Intl.NumberFormat('pt-BR', { style: 'currency', currency: m.currency }).format(m.amount) : '—');
     await sendInternalEmail(`HelloSafe: ${event.type}${event.liveMode === false ? ' (teste)' : ''}`, [
         ['Evento', `${event.type} · ${id}`],
-        ['Encomenda', String(d.orderId ?? '—')],
+        ['Pedido', String(d.orderId ?? '—')],
         ['Referência da cotação', String(d.clickRef ?? '—')],
         ['Seguradora', String(d.insurer ?? '—')],
-        ['Prémio', fmt(d.premium)],
+        ['Prêmio', fmt(d.premium)],
         ['Pago pelo cliente', fmt(d.paid)],
         ['Comissão', fmt(d.commission)],
         ['Estado', `${d.status ?? '—'}${d.reason ? ` (${d.reason})` : ''}`],

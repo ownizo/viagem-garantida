@@ -2,7 +2,7 @@
 import Layout from '../layouts/Layout.astro';
 import PageHeader from '../components/PageHeader.astro';
 import CtaBanner from '../components/CtaBanner.astro';
-import { OPERATOR, PARTNER } from '../site';
+import { OPERATOR, PARTNER, SITE } from '../site';
 ---
 
 <Layout title="Quem somos" description="A Viagem Garantida é uma plataforma de informação e comparação de seguros de viagem. Os seguros são comercializados pela HelloSafe.">
@@ -11,15 +11,16 @@ import { OPERATOR, PARTNER } from '../site';
     <section class="container-vg grid gap-14 lg:grid-cols-2">
         <div class="prose-vg">
             <p>
-                A Viagem Garantida é uma <strong>plataforma de informação e marketing</strong> sobre seguros de viagem, explorada pela {OPERATOR.legalName}. Publicamos guias práticos e permitimos comparar, numa só página, as coberturas e os preços de seguros de viagem de várias seguradoras.
+                A Viagem Garantida é uma <strong>plataforma de informação e marketing</strong> sobre seguros de viagem, explorada pela {OPERATOR.legalName}. Publicamos guias práticos e permitimos comparar, em uma só página, as coberturas e os preços de seguros de viagem de várias seguradoras.
             </p>
             <p>
-                <strong>Não vendemos seguros.</strong> Os seguros apresentados são comercializados pela {PARTNER.legalName} («{PARTNER.name}»), intermediário de seguros registado em França no ORIAS com o n.º {PARTNER.orias}. Quando escolhe uma oferta, a subscrição, o pagamento e o apoio ao cliente decorrem na plataforma da {PARTNER.name}, e o contrato é celebrado com a seguradora indicada.
+                <strong>Não vendemos seguros.</strong> Os seguros apresentados são comercializados pela {PARTNER.legalName} («{PARTNER.name}»), intermediário de seguros registrado na França no ORIAS com o n.º {PARTNER.orias}. Quando escolhe uma oferta, a contratação, o pagamento e o apoio ao cliente decorrem na plataforma da {PARTNER.name}, e o contrato é celebrado com a seguradora indicada.
             </p>
             <p>
-                Somos remunerados pela {PARTNER.name} por cada seguro subscrito a partir do site. Essa remuneração não altera a ordenação das ofertas: por omissão, aparecem ordenadas pelo capital de despesas médicas, e pode reordená-las por preço. Saiba mais nos <a href="/termos">termos e condições</a>.
+                Somos remunerados pela {PARTNER.name} por cada seguro contratado a partir do site. Essa remuneração não altera a ordenação das ofertas: por padrão, aparecem ordenadas pelo capital de despesas médicas, e pode reordená-las por preço. Saiba mais nos <a href="/termos">termos e condições</a>.
             </p>
         </div>
+        <section class="prose-vg" id="metodologia"><h2>Como comparamos as ofertas</h2><p>O comparador solicita ofertas à HelloSafe com as datas, os destinos e as idades informadas. A lista permite comparar preço e proteção médica. Quando há moedas diferentes, os valores são agrupados por moeda antes da ordenação. A comparação abrange as ofertas retornadas para o roteiro.</p><h2>Política editorial</h2><p>A Viagem Garantida publica os guias sob responsabilidade da marca operada pela Ownizo. Para regras de entrada, consulte a fonte oficial indicada e confira o passaporte e a finalidade da viagem. Para coberturas, vale a documentação do plano selecionado. Pedidos de correção editorial podem ser enviados a <a href={"mailto:"+SITE.email}>{SITE.email}</a>, com a URL e o trecho a revisar.</p></section>
         <div class="grid gap-5 sm:grid-cols-2">
             <div class="card">
                 <h3 class="text-base">Informação independente</h3>
@@ -35,7 +36,7 @@ import { OPERATOR, PARTNER } from '../site';
             </div>
             <div class="card">
                 <h3 class="text-base">Venda pela {PARTNER.name}</h3>
-                <p class="mt-2 text-sm text-ink-soft">Subscrição, pagamento e apoio pós-venda na plataforma da {PARTNER.name}.</p>
+                <p class="mt-2 text-sm text-ink-soft">Contratação, pagamento e apoio pós-venda na plataforma da {PARTNER.name}.</p>
             </div>
         </div>
     </section>

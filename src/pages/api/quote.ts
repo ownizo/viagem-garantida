@@ -28,8 +28,12 @@ export const POST: APIRoute = async ({ request }) => {
     // Honeypot preenchido: responde como sucesso sem processar.
     if (parsed.data.website) return json({ ok: true, result: { status: 'received', reference: 'VG-OK' } });
 
-    const result = await requestQuote(toDomain(parsed.data));
-    return json({ ok: true, result });
+    try {
+        const result = await requestQuote(toDomain(parsed.data));
+        return json({ ok: true, result });
+    } catch {
+        return json({ ok: false, error: 'Cotação temporariamente indisponível.' }, 503);
+    }
 };
 
 export const ALL: APIRoute = () => json({ ok: false, error: 'Método não permitido' }, 405);

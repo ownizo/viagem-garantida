@@ -1,19 +1,19 @@
 ---
-title: 'Seguro de viagem para seniores: idade, doenças preexistentes e coberturas'
-seoTitle: "Seguro de viagem para seniores: idade e coberturas"
+title: 'Seguro de viagem para idosos: idade, doenças preexistentes e coberturas'
+seoTitle: "Seguro de viagem para idosos: idade e coberturas"
 description: 'Seguro de viagem para maiores de 65 ou 70 anos: limites de idade, agravamentos, doenças preexistentes, medicação e o que comparar para viajar tranquilo.'
 category: tipos
 pubDate: 2026-11-21
 readingTime: 7
-kicker: 'Seniores'
+kicker: 'Idosos'
 featured: false
 ---
 
-Os viajantes seniores são dos que mais viajam — e dos que mais precisam de um seguro bem escolhido. Com a idade, a probabilidade de precisar de cuidados médicos aumenta, e as seguradoras refletem isso nas condições. Saber o que procurar evita surpresas.
+Os viajantes idosos são dos que mais viajam — e dos que mais precisam de um seguro bem escolhido. Com a idade, a probabilidade de precisar de cuidados médicos aumenta, e as seguradoras refletem isso nas condições. Saber o que procurar evita surpresas.
 
 ## Limites de idade e agravamentos
 
-Muitos seguros de viagem têm uma **idade máxima de subscrição** ou aplicam **agravamentos de prémio** a partir de certas idades. Os limites variam muito entre seguradoras e entre produtos — as apólices anuais costumam ser mais restritivas do que as temporárias. No comparador, indique a idade de cada viajante: as ofertas apresentadas já refletem esses limites.
+Muitos seguros de viagem têm uma **idade máxima de contratação** ou aplicam **agravamentos de prêmio** a partir de certas idades. Os limites variam muito entre seguradoras e entre produtos — as apólices anuais costumam ser mais restritivas do que as temporárias. No comparador, indique a idade de cada viajante: as ofertas apresentadas já refletem esses limites.
 
 ## Doenças preexistentes: o ponto crítico
 
@@ -23,13 +23,13 @@ O que fazer:
 
 - leia com atenção a definição de **doença preexistente** nas condições gerais;
 - confirme se a apólice cobre **agudizações súbitas** e com que limite;
-- **declare** as condições de saúde quando a subscrição o pedir — uma declaração incompleta pode levar à recusa de um sinistro.
+- **declare** as condições de saúde quando a contratação o pedir — uma declaração incompleta pode levar à recusa de um sinistro.
 
 ## Coberturas a privilegiar
 
-**Despesas médicas e repatriamento com capitais elevados.** São as mais importantes em qualquer idade, e ainda mais aqui.
+**Despesas médicas e repatriação com capitais elevados.** São as mais importantes em qualquer idade, e ainda mais aqui.
 
-**Regresso de acompanhante.** Se um dos viajantes for hospitalizado, a apólice deve cobrir a estadia e o regresso do companheiro de viagem.
+**Retorno de acompanhante.** Se um dos viajantes for hospitalizado, a apólice deve cobrir a estadia e o retorno do companheiro de viagem.
 
 **Cancelamento por doença.** Confirme se inclui doença grave de familiares próximos e se as doenças preexistentes estão excluídas também no cancelamento.
 
@@ -37,7 +37,7 @@ O que fazer:
 
 ## Cruzeiros e circuitos organizados
 
-Cruzeiros e circuitos são populares entre viajantes seniores. A bordo, o centro médico do navio fatura à parte — veja o guia de [seguro para cruzeiros](/blog/seguro-viagem-cruzeiro). Nos circuitos, confirme se o seguro incluído no pacote tem capitais suficientes.
+Cruzeiros e circuitos são populares entre viajantes idosos. A bordo, o centro médico do navio fatura à parte — veja o guia de [seguro para cruzeiros](/blog/seguro-viagem-cruzeiro). Nos circuitos, confirme se o seguro incluído no pacote tem capitais suficientes.
 
 ## Medicação em viagem
 
@@ -46,3 +46,21 @@ Cruzeiros e circuitos são populares entre viajantes seniores. A bordo, o centro
 - Na Europa, leve o **Cartão Europeu de Seguro de Doença**.
 
 Para comparar, indique no [comparador](/cotacao) a idade exata de cada viajante — o resultado só mostra as ofertas a que pode efetivamente aceder.
+
+<span id="guia-119"></span>
+
+## Seguro viagem para Idosos acima de 60 anos
+
+Para quem tem mais de 60 anos, informe a idade exata no embarque. Compare a mesma proposta antes e depois de incluir os demais viajantes para conferir o custo total do grupo e os limites individuais.
+
+<span id="guia-120"></span>
+
+## Seguro viagem para Idosos acima de 70 anos
+
+Aos 70 anos ou mais, peça que a seguradora identifique possíveis limites por faixa etária e descreva o que ocorre se houver agravamento de condição anterior. Guarde o documento junto do telefone da central.
+
+<span id="guia-121"></span>
+
+## Seguro viagem para Idosos acima de 80 anos
+
+Para maiores de 80 anos, verifique primeiro se a oferta aceita a idade na data de início. Em uma viagem longa, confira qual data o contrato usa caso o aniversário ocorra durante a estadia.

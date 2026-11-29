@@ -2,14 +2,14 @@
 country: 'Egito'
 code: 'EG'
 region: africa
-title: 'Seguro de viagem para o Egito: cruzeiro no Nilo, Mar Vermelho e mergulho'
-seoTitle: "Seguro de viagem para o Egito: Nilo e mergulho"
-description: 'Seguro de viagem para o Egito: visto à chegada ou e-visa, hospitais privados, cruzeiros no Nilo, mergulho no Mar Vermelho e as coberturas a comparar.'
+title: "Seguro viagem para Egito para quem sai do Brasil"
+seoTitle: "Seguro viagem para Egito"
+description: "Em cruzeiros pelo Nilo, confira atendimento a bordo e traslado até um hospital em terra."
 mandatory: false
-summary: 'Não é exigido para entrar. Mas o turista recorre a hospitais privados, os circuitos levam a zonas remotas e o mergulho no Mar Vermelho exige uma cobertura própria.'
+summary: "Em cruzeiros pelo Nilo, confira atendimento a bordo e traslado até um hospital em terra."
 checklist:
   - 'Despesas médicas com pagamento direto pela assistência.'
-  - 'Transporte sanitário e repatriamento — de Abu Simbel ou de um barco no Nilo, o hospital fica longe.'
+  - 'Transporte sanitário e repatriação — de Abu Simbel ou de um barco no Nilo, o hospital fica longe.'
   - 'Mergulho com garrafa, com o limite de profundidade que vai praticar.'
   - 'Cancelamento para pacotes e cruzeiros.'
   - 'Bagagem e atraso de bagagem.'
@@ -18,13 +18,23 @@ faqs:
   - q: 'Preciso de visto para o Egito?'
     a: 'Sim. Os portugueses podem obter o visto de turismo à chegada ao aeroporto ou pedir antecipadamente o visto eletrónico. Os valores foram atualizados em 2026; confirme-os no portal oficial antes de viajar.'
   - q: 'O seguro de viagem cobre mergulho no Mar Vermelho?'
-    a: 'Nem sempre. O mergulho com garrafa é muitas vezes excluído da apólice base ou limitado a uma profundidade máxima. Confirme e, se necessário, escolha um seguro com desportos de aventura.'
+    a: 'Nem sempre. O mergulho com garrafa é muitas vezes excluído da apólice base ou limitado a uma profundidade máxima. Confirme e, se necessário, escolha um seguro com esportes de aventura.'
   - q: 'O seguro cobre uma intoxicação alimentar durante o cruzeiro no Nilo?'
     a: 'Sim, se for uma doença súbita durante a viagem, como é habitual. As despesas médicas e, se necessário, o transporte para um hospital estão cobertos dentro dos capitais da apólice.'
 related: ['seguro-viagem-cruzeiro', 'coberturas-medicas-essenciais', 'o-que-fazer-emergencia-medica-estrangeiro']
-updatedDate: 2026-11-25
+updatedDate: 2026-11-29
 order: 14
 ---
+
+## Planejamento para residentes no Brasil
+
+Em cruzeiros pelo Nilo, confira atendimento a bordo e traslado até um hospital em terra. [Como comparar para este destino](/blog/seguro-viagem-africa-oceania-brasil#guia-054).
+
+[Comparar para este roteiro](/cotacao?residencia=BR&destinos=EG) · [Conferir documentos e preparar a viagem](/planejar)
+
+## Contexto do guia original para quem viaja de Portugal
+
+As referências a passaporte português, documentação europeia e retorno a Portugal abaixo se aplicam a esse perfil. Para passaporte brasileiro, confira a lista da autoridade do destino para sua finalidade e datas.
 
 O Egito voltou a estar entre os destinos mais vendidos pelas agências portuguesas: as pirâmides de Gizé, o cruzeiro no Nilo entre Luxor e Assuão, Abu Simbel e uma semana de praia e mergulho em Hurghada ou Sharm el-Sheikh. É uma viagem de grande contraste — e com riscos de saúde próprios.
 
@@ -34,7 +44,7 @@ Os portugueses precisam de **visto**, que pode ser obtido **à chegada** ao aero
 
 ## Saúde: privado e longe
 
-O turista é atendido em **hospitais e clínicas privadas**, com qualidade variável fora do Cairo e das principais estâncias do Mar Vermelho. Os circuitos levam a zonas onde o hospital de referência fica a horas de distância — um barco no Nilo, Abu Simbel, o deserto. Por isso, o **transporte sanitário** e o **repatriamento** são coberturas centrais.
+O turista é atendido em **hospitais e clínicas privadas**, com qualidade variável fora do Cairo e das principais estâncias do Mar Vermelho. Os circuitos levam a zonas onde o hospital de referência fica a horas de distância — um barco no Nilo, Abu Simbel, o deserto. Por isso, o **transporte sanitário** e o **repatriação** são coberturas centrais.
 
 As queixas mais frequentes são as **intoxicações alimentares** e a **desidratação**. Beba água engarrafada, evite gelo e alimentos crus, e proteja-se do sol.
 

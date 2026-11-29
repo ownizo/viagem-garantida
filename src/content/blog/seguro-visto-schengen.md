@@ -1,7 +1,7 @@
 ---
 title: 'Seguro para visto Schengen: os requisitos dos 30 000 € explicados'
 seoTitle: "Seguro para visto Schengen: requisitos dos 30 000 €"
-description: "Seguro para visto Schengen: mínimo de 30 000 €, válido em todo o espaço Schengen e durante toda a estadia, com repatriamento. Como obter o certificado."
+description: "Seguro para visto Schengen: mínimo de 30 000 €, válido em todo o espaço Schengen e durante toda a estadia, com repatriação. Como obter o certificado."
 category: tipos
 pubDate: 2026-11-25
 readingTime: 7
@@ -9,9 +9,9 @@ kicker: 'Visto Schengen'
 featured: false
 faqs:
   - q: 'Que seguro é exigido para o visto Schengen?'
-    a: 'Um seguro médico de viagem válido em todos os Estados Schengen e durante toda a estadia prevista, com cobertura mínima de 30 000 €, que cubra assistência médica urgente, tratamento hospitalar de urgência e repatriamento por razões médicas ou em caso de morte. A regra está no artigo 15.º do Código de Vistos.'
+    a: 'Um seguro médico de viagem válido em todos os Estados Schengen e durante toda a estadia prevista, com cobertura mínima de 30 000 €, que cubra assistência médica urgente, tratamento hospitalar de urgência e repatriação por razões médicas ou em caso de morte. A regra está no artigo 15.º do Código de Vistos.'
   - q: 'Tenho de comprar o seguro antes de ter o visto?'
-    a: 'Sim. O comprovativo do seguro é entregue com o pedido de visto. Escolha um seguro com certificado emitido em nome do requerente e, se possível, com condições de reembolso em caso de recusa do visto.'
+    a: 'Sim. O comprovante do seguro é entregue com o pedido de visto. Escolha um seguro com certificado emitido em nome do requerente e, se possível, com condições de reembolso em caso de recusa do visto.'
   - q: 'Para um visto de múltiplas entradas, o seguro tem de cobrir o ano inteiro?'
     a: 'Em regra, para um visto de múltiplas entradas, o requerente demonstra o seguro para a primeira estadia prevista e compromete-se a ter seguro nas estadias seguintes. Confirme sempre a lista de documentos do consulado ou do centro de vistos.'
   - q: 'Os cidadãos da CPLP estão dispensados do seguro?'
@@ -27,7 +27,7 @@ O **artigo 15.º do Código de Vistos** da União Europeia define o seguro médi
 - ser válido em **todo o território dos Estados Schengen**;
 - cobrir **todo o período** da estadia prevista;
 - ter uma cobertura mínima de **30 000 €**;
-- cobrir as despesas de **repatriamento por razões médicas**, a **assistência médica urgente**, o **tratamento hospitalar de urgência** e o repatriamento em caso de morte.
+- cobrir as despesas de **repatriação por razões médicas**, a **assistência médica urgente**, o **tratamento hospitalar de urgência** e a repatriação em caso de morte.
 
 Os consulados e os centros de vistos (VFS, TLScontact) pedem o **certificado do seguro**: um documento em nome do requerente, com as datas, os capitais e a validade Schengen.
 
@@ -35,7 +35,7 @@ Os consulados e os centros de vistos (VFS, TLScontact) pedem o **certificado do 
 
 - **Datas que não batem** com o voo ou o itinerário.
 - Seguro válido só no país de entrada, e **não em todo o espaço Schengen**.
-- Capital abaixo de 30 000 € ou **sem repatriamento**.
+- Capital abaixo de 30 000 € ou **sem repatriação**.
 - **Nome** diferente do passaporte.
 - Franquias ou exclusões que o consulado considere incompatíveis.
 
@@ -45,7 +45,7 @@ Para um visto de múltiplas entradas, o requerente apresenta, em regra, o seguro
 
 ## E se o visto for recusado?
 
-Algumas apólices preveem o **reembolso** do prémio em caso de recusa do visto, mediante o comprovativo da recusa. É uma condição a comparar antes de comprar.
+Algumas apólices preveem o **reembolso** do prêmio em caso de recusa do visto, mediante o comprovante da recusa. É uma condição a comparar antes de comprar.
 
 ## Para lá do mínimo
 
@@ -53,10 +53,22 @@ O mínimo de 30 000 € é o que o consulado pede, não necessariamente o que a 
 
 ## Vistos nacionais e Acordo de Mobilidade da CPLP
 
-Os **vistos nacionais** portugueses (estudo, trabalho, residência) têm listas próprias de documentos, que incluem habitualmente um seguro de viagem com despesas médicas urgentes e repatriamento. Ao abrigo do **Acordo de Mobilidade da CPLP**, os cidadãos dos países da CPLP podem ser dispensados de alguns documentos, incluindo o seguro, em certos tipos de visto. Veja o guia de [seguro para visto de residência em Portugal](/blog/seguro-visto-residencia-portugal).
+Os **vistos nacionais** portugueses (estudo, trabalho, residência) têm listas próprias de documentos, que incluem habitualmente um seguro de viagem com despesas médicas urgentes e repatriação. Ao abrigo do **Acordo de Mobilidade da CPLP**, os cidadãos dos países da CPLP podem ser dispensados de alguns documentos, incluindo o seguro, em certos tipos de visto. Veja o guia de [seguro para visto de residência em Portugal](/blog/seguro-visto-residencia-portugal).
 
 ## Como comparar
 
-No comparador da Viagem Garantida, escolha o tipo de viagem **Visto Schengen**, o seu **país de residência** e os países que vai visitar. As ofertas mostram os capitais, o IPID e as condições gerais, e o certificado é emitido após a subscrição.
+No comparador da Viagem Garantida, escolha o tipo de viagem **Visto Schengen**, o seu **país de residência** e os países que vai visitar. As ofertas mostram os capitais, o IPID e as condições gerais, e o certificado é emitido após a contratação.
 
 [Comparar seguros para visto Schengen](/cotacao?purpose=schengen&destinos=PT)
+
+<span id="guia-218"></span>
+
+## Documentos de seguro para imigração
+
+Para imigração, prepare uma cópia offline com nome igual ao passaporte, seguradora, datas, território e limites requeridos. Guarde o contato da assistência e a versão que acompanhou o pedido de visto, quando houver.
+
+<span id="guia-219"></span>
+
+## Certificado de seguro em inglês
+
+Se o órgão pedir certificado em inglês, solicite uma versão à seguradora. Confira as datas, moeda e tradução dos termos de cobertura. Uma tradução própria do resumo comercial pode não atender ao requisito documental.

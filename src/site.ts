@@ -4,9 +4,9 @@
 export const SITE = {
     name: 'Viagem Garantida',
     url: 'https://viagemgarantida.com',
-    tagline: 'O comparador de seguros de viagem que ordena pela proteção, não pelo preço.',
+    tagline: 'Compare seguros viagem por cobertura e preço.',
     description:
-        'Comparador de seguros de viagem: compare online despesas médicas, repatriamento, cancelamento e assistência 24h de várias seguradoras. Grátis.',
+        'Compare seguro viagem internacional para residentes no Brasil. Veja preços em reais e confira as coberturas médicas, de bagagem e de cancelamento.',
     email: 'geral@viagemgarantida.com',
     phone: '+351 928 226 570',
     phoneHref: 'tel:+351928226570'
@@ -21,7 +21,7 @@ export const OPERATOR = {
     address: 'Av. do Atlântico 16, Esc. 5.07, 1990-019 Lisboa, Portugal'
 } as const;
 
-/** Parceiro que comercializa os seguros (subscrição, pagamento e apoio pós-venda). */
+/** Parceiro que comercializa os seguros (contratação, pagamento e apoio pós-venda). */
 export const PARTNER = {
     name: 'HelloSafe',
     legalName: 'HELLO SAFE SAS',
@@ -39,6 +39,7 @@ export const NAV = [
     { href: '/coberturas', label: 'Coberturas' },
     { href: '/seguro-cancelamento', label: 'Cancelamento' },
     { href: '/blog', label: 'Guias' },
+    { href: '/planejar', label: 'Planejar' },
     { href: '/sobre', label: 'Quem somos' }
 ] as const;
 
@@ -54,10 +55,10 @@ export const CATEGORIES = {
 export const REGIONS = {
     europa: 'Europa',
     americas: 'Américas',
-    caraibas: 'Caraíbas',
-    'medio-oriente': 'Médio Oriente',
+    caraibas: 'Caribe',
+    'medio-oriente': 'Oriente Médio',
     asia: 'Ásia',
-    oceania: 'Oceânia',
+    oceania: 'Oceania',
     africa: 'África'
 } as const;
 

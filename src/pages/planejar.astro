@@ -1,0 +1,80 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { COUNTRIES } from '../lib/countries';
+import { DEFAULT_RESIDENCE } from '../lib/insurance/currency';
+import { breadcrumbLd } from '../lib/seo';
+
+const profiles = [
+    ['lazer', 'Lazer', 'Compare o limite médico, a franquia e a forma de localizar atendimento.'],
+    ['estudos', 'Intercâmbio', 'Compare a vigência e o certificado com a carta da escola, incluindo férias e eventuais estágios.'],
+    ['cruzeiro', 'Cruzeiro', 'Verifique atendimento a bordo, remoção até o porto e proteção nas escalas.'],
+    ['esporte', 'Esportes de aventura', 'Compare a atividade pelo nome, altitude ou profundidade e veja quem autoriza o resgate.'],
+    ['trabalho', 'Viagem a trabalho', 'Confira se a atividade profissional e os dias extras de lazer estão cobertos.']
+];
+const sources = [
+    ['AR','Argentina','O art. 34 prevê declaração sobre seguro de saúde para o estrangeiro que solicita admissão. Confira o procedimento para a categoria da sua viagem.','https://www.argentina.gob.ar/normativa/nacional/92016/actualizacion'],
+    ['CL','Chile','Selecione sua nacionalidade e finalidade nas orientações consulares antes de confirmar os documentos de entrada.','https://www.consulado.gob.cl/quiero-viajar-a-chile'],
+    ['CU','Cuba','Verifique o comprovante de seguro médico válido em Cuba e a assistência aceita durante a estadia.','https://www.exteriores.gob.es/Embajadas/lahabana/es/ViajarA/Paginas/Sanidad.aspx'],
+    ['PT','Portugal','Para uso da rede pública, consulte elegibilidade e emissão do CDAM. Confira separadamente a documentação de entrada e do visto.','https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/s/saude-do-viajante/cdam'],
+    ['US','Estados Unidos','Para intercâmbio J-1/J-2, confira os requisitos do programa com o patrocinador. Outras categorias têm regras próprias.','https://j1visa.state.gov/participants/how-to-apply/eligibility-and-fees/'],
+    ['NZ','Nova Zelândia','O programa Working Holiday para brasileiros especifica seguro durante a estadia. Para turismo, consulte a categoria correspondente.','https://www.immigration.govt.nz/visas/brazil-working-holiday-visa/'],
+    ['AU','Austrália','Confira a carta de concessão. Se ela incluir a condição 8501, consulte a orientação oficial sobre seguro.','https://immi.homeaffairs.gov.au/visas/already-have-a-visa/check-visa-details-and-conditions/see-your-visa-conditions?cno=8501'],
+    ['AE','Emirados Árabes Unidos','Confira o tipo de visto e os documentos exigidos pela autoridade emissora para a sua finalidade.','https://u.ae/en/information-and-services/visa-and-emirates-id/residence-visas/tourist-visa']
+];
+const checks = ['Certificados e passaportes conferidos', 'Vigência e países do roteiro conferidos', 'Telefone de assistência salvo offline', 'Documentos de reserva e cancelamento guardados', 'Contato de emergência compartilhado'];
+---
+<Layout title="Planejador de seguro viagem" description="Compare coberturas por perfil, consulte fontes de entrada, estime o custo exposto ao cancelamento e monte seu checklist de viagem." jsonLd={breadcrumbLd([['Início','/'],['Planejador','/planejar']])}>
+<article class="container-vg max-w-4xl space-y-10 pt-12">
+<h1>Planeje seu seguro viagem</h1>
+<section class="card space-y-4">
+<h2>Que cobertura comparar?</h2>
+<label class="block">País de residência<select class="field" id="plan-res">{COUNTRIES.map(c=><option value={c.code} selected={c.code===DEFAULT_RESIDENCE}>{c.name}</option>)}</select></label>
+<label class="block">Destino<select class="field" id="plan-dest">{COUNTRIES.map(c=><option value={c.code} selected={c.code==='PT'}>{c.name}</option>)}</select></label>
+<label class="block">Tipo de viagem<select class="field" id="plan-profile">{profiles.map(([id,label,help])=><option value={id} data-help={help}>{label}</option>)}</select></label>
+<p id="plan-advice" aria-live="polite">{profiles[0][2]}</p>
+<h3>Documentos para o destino</h3>
+<p>As orientações abaixo consideram passaporte brasileiro. Residência, finalidade e duração podem mudar a documentação exigida. Fontes consultadas em 29 de novembro de 2026.</p>
+{sources.map(([code,name,advice,url])=><p data-country={code} hidden={code!=='PT'}>{advice} <a class="underline" href={url}>Fonte para {name}</a></p>)}
+<p id="plan-other" hidden>Confira as exigências da representação do destino para o seu passaporte e visto. <a class="underline" href="https://www.gov.br/mre/pt-br/assuntos/representacoes/estrangeiras-no-brasil">Representações estrangeiras no Brasil</a></p>
+<a class="btn-sunset" id="plan-quote" href="/cotacao?residencia=BR&destinos=PT">Comparar seguros para o roteiro</a>
+<p class="text-sm">A HelloSafe comercializa os seguros e remunera a Viagem Garantida por contratações atribuídas.</p>
+</section>
+<section class="card space-y-4"><h2>Calculadora de cancelamento</h2>
+<p>Informe apenas a parte que cada fornecedor deixaria de devolver. Use a moeda indicada e desconte créditos ou devoluções já confirmados. A soma estima sua exposição. O reembolso depende da apólice.</p>
+<fieldset class="grid gap-3 sm:grid-cols-2" id="plan-costs"><legend id="plan-unit">Valores em BRL</legend>{['Passagens','Hospedagem','Passeios','Outros serviços'].map(label=><label>{label}<input class="field" type="number" min="0" step="0.01" inputmode="decimal" /></label>)}</fieldset>
+<p>Valor não recuperável estimado <output id="plan-total" aria-live="polite">R$ 0,00</output></p></section>
+<section class="card space-y-4"><h2>Cartão de crédito ou seguro separado?</h2>
+<p>Abra o certificado do cartão e a proposta de seguro. Marque onde você encontrou confirmação escrita para cada item.</p>
+<table class="w-full text-left"><thead><tr><th>Critério</th><th>Cartão</th><th>Seguro</th></tr></thead><tbody>{['Todos os viajantes identificados','Datas e países cobertos','Franquia conhecida','Atividade prevista','Canal para acionar assistência'].map(label=><tr><th scope="row">{label}</th>{['Cartão','Seguro'].map(type=><td><input type="checkbox" aria-label={type+' — '+label} /></td>)}</tr>)}</tbody></table><p>Para cada campo em branco, peça a cláusula ao emissor ou à seguradora. <a class="underline" href="/blog/seguro-cartoes-bandeiras-certificado">Como conferir o certificado do cartão</a></p></section>
+<section class="card space-y-3"><h2>Checklist antes de embarcar</h2>{checks.map(label=><label class="block"><input type="checkbox" /> {label}</label>)}<label class="block">Lembrete para o seu roteiro<textarea class="field" placeholder="Ex.: baixar a confirmação da aula de esqui"></textarea></label><button id="plan-print" class="btn-primary" type="button">Imprimir minha lista</button><p><a class="underline" href="/blog/seguro-viagem-acionar-reembolso">Como acionar a assistência e organizar os documentos</a></p></section>
+</article></Layout>
+<script>
+import { quoteCurrency } from '../lib/insurance/currency';
+const select=(id:string)=>document.getElementById(id) as HTMLSelectElement;
+const residence=select('plan-res'), destination=select('plan-dest'), profile=select('plan-profile');
+const inputs=Array.from(document.querySelectorAll<HTMLInputElement>('#plan-costs input'));
+let currency=quoteCurrency(residence.value);
+function total(){
+    const valid=inputs.every(input=>input.validity.valid);
+    const cents=inputs.reduce((sum,input)=>sum+Math.round((input.valueAsNumber||0)*100),0);
+    document.getElementById('plan-total')!.textContent=valid?new Intl.NumberFormat('pt-BR',{style:'currency',currency}).format(cents/100):'Confira os valores informados.';
+}
+function refresh(){
+    const next=quoteCurrency(residence.value);
+    if(next!==currency) inputs.forEach(input=>input.value='');
+    currency=next;
+    document.getElementById('plan-unit')!.textContent='Valores em '+currency;
+    document.getElementById('plan-advice')!.textContent=profile.selectedOptions[0].dataset.help!;
+    const notes=Array.from(document.querySelectorAll<HTMLElement>('[data-country]'));
+    notes.forEach(note=>note.hidden=note.dataset.country!==destination.value);
+    document.getElementById('plan-other')!.hidden=notes.some(note=>!note.hidden);
+    const params=new URLSearchParams({residencia:residence.value,destinos:destination.value,purpose:profile.value==='esporte'?'lazer':profile.value});
+    if(profile.value==='esporte') params.set('aventura','1');
+    (document.getElementById('plan-quote') as HTMLAnchorElement).href='/cotacao?'+params;
+    total();
+}
+[residence,destination,profile].forEach(el=>el.addEventListener('change',refresh));
+inputs.forEach(input=>input.addEventListener('input',total));
+document.getElementById('plan-print')!.addEventListener('click',()=>window.print());
+refresh();
+</script>

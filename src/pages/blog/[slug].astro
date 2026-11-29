@@ -20,7 +20,7 @@ const related = all
     .sort((a, b) => Number(b.data.category === post.data.category) - Number(a.data.category === post.data.category))
     .slice(0, 3);
 
-const dateFmt = new Intl.DateTimeFormat('pt-PT', { day: 'numeric', month: 'long', year: 'numeric' });
+const dateFmt = new Intl.DateTimeFormat('pt-BR', { day: 'numeric', month: 'long', year: 'numeric' });
 const articleLd = {
     '@context': 'https://schema.org',
     '@type': 'Article',
@@ -28,7 +28,7 @@ const articleLd = {
     description: post.data.description,
     datePublished: post.data.pubDate.toISOString(),
     dateModified: (post.data.updatedDate ?? post.data.pubDate).toISOString(),
-    inLanguage: 'pt-PT',
+    inLanguage: 'pt-BR',
     mainEntityOfPage: `${SITE.url}/blog/${post.id}`,
     author: { '@type': 'Organization', name: SITE.name, url: SITE.url },
     publisher: { '@type': 'Organization', name: SITE.name, logo: { '@type': 'ImageObject', url: `${SITE.url}/brand/logo-viagem-garantida.png` } },
