@@ -1,5 +1,5 @@
 ---
-title: 'Emergência médica no estrangeiro: o que fazer, passo a passo'
+title: 'Emergência médica no exterior: o que fazer, passo a passo'
 description: 'Ficou doente ou teve um acidente em viagem? Os passos certos para ativar o seguro de viagem, evitar adiantar dinheiro e garantir que o sinistro é pago.'
 category: coberturas
 pubDate: 2026-11-21
@@ -15,8 +15,8 @@ Ninguém faz um seguro de viagem a pensar que vai usá-lo. Mas quando a emergên
 - Guarde o **número da assistência 24h** no celular e em uma nota em papel.
 - Leve o **certificado da apólice** (digital e impresso) e conheça o número da apólice.
 - Compartilhe estes dados com um **familiar no país de residência**.
-- Na Europa, leve o **Cartão Europeu de Seguro de Doença**.
-- Faça o **Registo Viajante** no Portal das Comunidades Portuguesas.
+- Em Portugal, na Itália ou em Cabo Verde, leve também o **CDAM**.
+- Anote o contato do **consulado brasileiro** mais próximo; em emergências, o Itamaraty mantém um plantão consular para brasileiros no exterior.
 
 ## Na emergência: passo a passo
 
@@ -26,7 +26,7 @@ Ninguém faz um seguro de viagem a pensar que vai usá-lo. Mas quando a emergên
 
 **3. Não assine compromissos de pagamento sem falar com a assistência.** Em hospitais privados, pode ser-lhe pedido um cartão de crédito à entrada. Informe que tem seguro e passe o contato da assistência.
 
-**4. Guarde tudo.** Relatórios médicos, receitas, faturas e recibos originais, comprovantes de pagamento, bilhetes. Fotografe tudo à medida que recebe.
+**4. Guarde tudo.** Relatórios médicos, receitas, faturas e recibos originais, comprovantes de pagamento, passagens. Fotografe tudo à medida que recebe.
 
 **5. Em caso de roubo ou acidente, faça queixa às autoridades.** O auto de ocorrência é normalmente exigido para sinistros de bagagem e responsabilidade civil.
 

@@ -2,61 +2,56 @@
 country: 'Espanha'
 code: 'ES'
 region: europa
-title: "Seguro viagem para Espanha para quem sai do Brasil"
-description: "Inclua cidades, ilhas e eventuais dias de esqui ao comparar território e atividades."
+title: "Seguro viagem para a Espanha: guia para quem sai do Brasil"
+seoTitle: "Seguro viagem para a Espanha"
+description: "Regras Schengen, documentos na fronteira e hospitais privados: o que conferir no seguro viagem para a Espanha saindo do Brasil."
 mandatory: false
 summary: "Inclua cidades, ilhas e eventuais dias de esqui ao comparar território e atividades."
 checklist:
-  - 'Despesas médicas com acesso a clínicas privadas, para não depender só do sistema público.'
-  - 'Repatriação e transporte sanitário para Portugal.'
-  - 'Cancelamento, sobretudo em viagens de família, eventos e concertos.'
-  - 'Esportes de neve se for à Serra Nevada ou aos Pirenéus.'
-  - 'Bagagem e responsabilidade civil.'
-  - 'Um seguro anual, se vai várias vezes por ano.'
+  - 'Despesas médicas válidas em todo o espaço Schengen, com referência mínima de 30 mil euros.'
+  - 'Remoção médica e repatriação para o Brasil.'
+  - 'Atendimento em rede privada com pagamento direto — nas zonas turísticas, o primeiro atendimento costuma ser privado.'
+  - 'Esportes de inverno, se o roteiro incluir Serra Nevada, Pirineus ou Andorra.'
+  - 'Cancelamento ajustado a passagens, hotel e ingressos de shows ou jogos.'
+  - 'Bagagem, com atenção às regras para furto em transporte público.'
 faqs:
-  - q: 'Preciso de seguro de viagem para ir a Espanha?'
-    a: 'Não é obrigatório para quem reside em Portugal. Leve o Cartão Europeu de Seguro de Doença, mas saiba que ele não cobre clínicas privadas nem a repatriação para Portugal, que é o que o seguro de viagem acrescenta.'
-  - q: 'O Cartão Europeu de Seguro de Doença funciona em Espanha?'
-    a: 'Sim, no sistema público, nas mesmas condições dos residentes. Nas zonas turísticas é frequente o primeiro atendimento ser em uma clínica privada, onde o cartão não é aceite e a fatura é paga pelo visitante.'
-  - q: 'Compensa um seguro anual para quem vai muitas vezes a Espanha?'
-    a: 'Muitas vezes sim. Quem faz três ou mais viagens por ano costuma pagar menos com um seguro anual multiviagem com zona Europa do que com vários seguros temporários.'
-related: ['cartao-europeu-seguro-doenca-vs-seguro-viagem', 'seguro-viagem-anual-multiviagem', 'seguro-viagem-ski-neve']
+  - q: "Brasileiro precisa de visto para a Espanha?"
+    a: "Não para turismo de até 90 dias em cada 180 no espaço Schengen. Na fronteira podem ser pedidos passagem de volta, hospedagem, meios de subsistência e seguro."
+  - q: "O seguro viagem é obrigatório na Espanha?"
+    a: "É obrigatório para quem precisa de visto Schengen. Para o brasileiro isento de visto, o seguro pode ser pedido na fronteira, e a referência usada é de 30 mil euros de despesas médicas válidos em todo o espaço Schengen."
+  - q: "O CDAM vale na Espanha?"
+    a: "Não. O CDAM só vale em Portugal, na Itália e em Cabo Verde. Na Espanha, o visitante brasileiro depende do seguro viagem ou paga o atendimento."
+related: ['seguro-viagem-europa-brasileiros', 'seguro-visto-schengen', 'seguro-viagem-cidades-europa']
 updatedDate: 2026-11-29
-order: 10
+order: 4
 ---
 
-## Planejamento para residentes no Brasil
+Madri, Barcelona, Sevilha, as praias da Andaluzia e as ilhas Baleares e Canárias estão entre os destinos europeus mais procurados por brasileiros, muitas vezes combinados com Portugal no mesmo roteiro.
 
-Inclua cidades, ilhas e eventuais dias de esqui ao comparar território e atividades. [Como comparar para este destino](/blog/seguro-roteiros-eua-europa-ocidental#guia-003).
+## Entrada com passaporte brasileiro
 
-[Comparar para este roteiro](/cotacao?residencia=BR&destinos=ES) · [Conferir documentos e preparar a viagem](/planejar)
+- **Sem visto** para turismo, por até **90 dias em cada 180** no espaço Schengen.
+- Na fronteira, podem ser pedidos **passagem de volta**, **comprovante de hospedagem** ou carta-convite, **meios de subsistência** e **seguro viagem**.
+- Desde outubro de 2025, a entrada e a saída são registradas no sistema **EES**, com foto e impressões digitais. O **ETIAS** ainda não está em funcionamento; a data será anunciada no [portal oficial da UE](https://travel-europe.europa.eu).
 
-## Contexto do guia original para quem viaja de Portugal
+## Saúde: o CDAM não vale aqui
 
-As referências a passaporte português, documentação europeia e retorno a Portugal abaixo se aplicam a esse perfil. Para passaporte brasileiro, confira a lista da autoridade do destino para sua finalidade e datas.
+Ao contrário de Portugal, a Espanha não tem acordo de assistência médica com o Brasil que dê ao turista acesso ao sistema público como residente. Nas zonas turísticas da costa, das ilhas e das estações de esqui, o primeiro atendimento costuma ser **privado**. Uma fratura, uma apendicite em Ibiza ou um acidente de carro na Andaluzia podem gerar uma conta alta e uma remoção para organizar.
 
-Espanha é o destino estrangeiro mais visitado pelos portugueses: fins de semana em Madrid e Sevilha, praias da Andaluzia e das Baleares, neve na Serra Nevada, concertos e jogos de futebol. A proximidade leva muitos a viajar sem seguro, contando com o Cartão Europeu de Seguro de Doença. Funciona — até certo ponto.
+Por isso, escolha um plano com **pagamento direto**, **remoção médica** e **repatriação**, válido em todos os países do roteiro.
 
-## O que o Cartão Europeu cobre, e o que não cobre
+## Shows, jogos e festivais
 
-Com o **Cartão Europeu de Seguro de Doença (CESD)**, é atendido nos centros de saúde e hospitais públicos espanhóis nas mesmas condições de um residente. Fica de fora:
-
-- **clínicas privadas** — e nas zonas turísticas da costa, das ilhas e de muitas estâncias, o primeiro atendimento é muitas vezes privado;
-- o **retorno a Portugal** em ambulância ou avião, se o estado clínico o exigir;
-- despesas de hospedagem prolongado e de acompanhante.
-
-Uma fratura em uma estância, uma apendicite em Ibiza ou um acidente de carro na Andaluzia podem acabar com uma fatura privada e um retorno a Portugal por organizar. É aí que entra o seguro. Veja a comparação completa em [Cartão Europeu ou seguro de viagem?](/blog/cartao-europeu-seguro-doenca-vs-seguro-viagem).
-
-## Viagens curtas, frequentes e com bilhetes caros
-
-Muitas viagens a Espanha têm algo em comum: bilhetes para um concerto, um jogo ou um festival, comprados com meses de antecedência. Se a viagem tem esse peso, a cobertura de **cancelamento** pelo valor total protege o investimento.
-
-Quem atravessa a fronteira várias vezes por ano — trabalho, família, escapadinhas — deve comparar um **[seguro anual multiviagem](/blog/seguro-viagem-anual-multiviagem)** com zona Europa.
+Muitas viagens à Espanha têm ingressos comprados com meses de antecedência. Se a viagem tem esse peso, a cobertura de **cancelamento** pelo valor total protege o investimento. Veja o [guia de cancelamento](/blog/seguro-cancelamento-viagem-guia).
 
 ## Neve e montanha
 
-A Serra Nevada, os Pirenéus aragoneses e catalães e Andorra, logo ao lado, recebem muitos portugueses no inverno. O resgate em pista e o esqui estão excluídos de muitas apólices base. Leia o nosso guia de [seguro para esqui](/blog/seguro-viagem-ski-neve) e assinale "esportes de aventura" no comparador.
+Serra Nevada, os Pirineus e Andorra recebem muitos visitantes no inverno. O esqui e o resgate em pista são excluídos de muitos planos básicos. Leia o guia de [seguro para esqui](/blog/seguro-viagem-ski-neve) e marque "esportes de aventura" no comparador.
 
-## De carro
+## Furtos
 
-Se vai de carro, o seguro automóvel trata dos danos do veículo e da responsabilidade civil rodoviária; o seguro de viagem trata das pessoas — despesas médicas, repatriação e assistência. São complementares.
+Em Barcelona e Madri, furtos de celular e carteira em metrô e áreas turísticas são frequentes. A cobertura de bagagem tem limites por objeto e costuma exigir boletim de ocorrência feito no mesmo dia. Veja também [como comparar para este destino](/blog/seguro-roteiros-eua-europa-ocidental#guia-003).
+
+[Comparar seguros para a Espanha](/cotacao?residencia=BR&destinos=ES) · [Conferir documentos e preparar a viagem](/planejar)
+
+*Regras de entrada conferidas em novembro de 2026. Confirme na fonte oficial antes de embarcar.*

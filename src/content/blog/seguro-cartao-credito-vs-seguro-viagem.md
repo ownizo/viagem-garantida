@@ -32,13 +32,13 @@ Os seguros associados a cartões são apólices de grupo, contratadas pelo banco
 
 1. Descarregue as **condições do seguro** do cartão no site do banco.
 2. Confirme se a cobertura depende de **pagar a viagem com o cartão**.
-3. Procure o capital de **despesas médicas no estrangeiro** e de **repatriação**.
+3. Procure o capital de **despesas médicas no exterior** e de **repatriação**.
 4. Veja se há **assistência 24h** com número de telefone e pagamento direto.
 5. Compare com o que precisa para o seu destino — veja o guia de [seguro de viagem por destino](/seguro-viagem).
 
 ## Quando o cartão pode chegar
 
-Em uma viagem curta na Europa, com o Cartão Europeu de Seguro de Doença, um cartão de crédito com boas coberturas de bagagem e atraso pode ser suficiente para alguns viajantes.
+Numa viagem curta, um cartão de crédito com boas coberturas pode bastar para alguns viajantes — desde que o certificado do cartão atenda ao que o destino pede, como os 30 mil euros de despesas médicas no espaço Schengen.
 
 ## Quando é preciso um seguro de viagem próprio
 

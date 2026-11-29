@@ -2,58 +2,53 @@
 country: 'Cabo Verde'
 code: 'CV'
 region: africa
-title: "Seguro viagem para Cabo Verde para quem sai do Brasil"
+title: "Seguro viagem para Cabo Verde: guia para quem sai do Brasil"
 seoTitle: "Seguro viagem para Cabo Verde"
-description: "Em roteiros com várias ilhas, pergunte como funciona a remoção até o local de atendimento."
+description: "Pré-registro EASE, CDAM e evacuação entre ilhas: o que conferir no seguro viagem para Cabo Verde saindo do Brasil."
 mandatory: false
 summary: "Em roteiros com várias ilhas, pergunte como funciona a remoção até o local de atendimento."
 checklist:
-  - 'Transporte sanitário e repatriação com capital elevado — é a cobertura mais importante neste destino.'
-  - 'Despesas médicas com pagamento direto pela assistência.'
-  - 'Esportes aquáticos (kitesurf, windsurf, mergulho) se fizerem parte da viagem.'
+  - 'Remoção médica e repatriação com limite elevado — é a cobertura mais importante neste destino.'
+  - 'Despesas médicas com pagamento direto pela central de assistência.'
+  - 'Esportes aquáticos (kitesurf, windsurf, mergulho), se fizerem parte da viagem.'
   - 'Bagagem e atraso de bagagem.'
   - 'Cancelamento, sobretudo em pacotes com voo e hotel tudo incluído.'
-  - 'Responsabilidade civil.'
 faqs:
-  - q: 'Preciso de seguro de viagem para ir a Cabo Verde?'
-    a: 'Não é condição de entrada para cidadãos portugueses. É recomendado porque, nas ilhas do Sal e da Boa Vista, os recursos médicos são limitados e uma evacuação médica pode custar dezenas de milhares de euros.'
-  - q: 'O que é o pré-registo EASE?'
-    a: 'É o registro online obrigatório para os visitantes, feito antes da viagem na plataforma oficial do governo de Cabo Verde, através do qual se paga a taxa de segurança aeroportuária. O valor foi atualizado em novembro de 2026 — confirme-o na plataforma oficial.'
-  - q: 'O seguro cobre kitesurf e mergulho?'
-    a: 'Depende da apólice. Esportes aquáticos de maior risco podem exigir uma extensão e o mergulho costuma ter limites de profundidade. Confirme antes de partir.'
-related: ['coberturas-medicas-essenciais', 'seguro-viagem-familias', 'seguro-cancelamento-viagem-guia']
+  - q: "Brasileiro precisa de visto para Cabo Verde?"
+    a: "Não para turismo de curta duração, de até 30 dias. É obrigatório fazer o pré-registro online na plataforma EASE e pagar a Taxa de Segurança Aeroportuária antes da viagem."
+  - q: "O CDAM vale em Cabo Verde?"
+    a: "Sim. O CDAM, emitido pelo Ministério da Saúde, dá acesso ao sistema público cabo-verdiano. Ele não cobre clínicas privadas nem evacuação, que são as despesas mais caras neste destino."
+  - q: "Por que a remoção médica é tão importante em Cabo Verde?"
+    a: "Nas ilhas mais turísticas, os recursos para casos graves são limitados. Um acidente sério pode exigir transporte para outra ilha ou para fora do país."
+related: ['seguro-viagem-africa-oceania-brasil', 'coberturas-medicas-essenciais', 'seguro-viagem-familias']
 updatedDate: 2026-11-29
-order: 6
+order: 19
 ---
 
-## Planejamento para residentes no Brasil
+Sal e Boa Vista, com hotéis de praia e vento para o kitesurf, e Santo Antão, para quem busca montanha: Cabo Verde tem a língua portuguesa e voos que o ligam ao Brasil e à Europa. A proximidade cultural leva muitos a dispensar o seguro. É justamente o tipo de viagem em que ele faz falta.
 
-Em roteiros com várias ilhas, pergunte como funciona a remoção até o local de atendimento. [Como comparar para este destino](/blog/seguro-viagem-africa-oceania-brasil#guia-060).
+## Entrada com passaporte brasileiro
 
-[Comparar para este roteiro](/cotacao?residencia=BR&destinos=CV) · [Conferir documentos e preparar a viagem](/planejar)
+- **Sem visto** para turismo de curta duração, de até **30 dias**.
+- **Pré-registro EASE**: obrigatório e feito online antes do voo na [plataforma oficial](https://www.ease.gov.cv), com pagamento da **Taxa de Segurança Aeroportuária (TSA)**, cujo valor foi atualizado em novembro de 2026.
+- **Febre amarela**: o CIVP é recomendado para quem parte do Brasil; confira na [lista da Anvisa](https://www.gov.br/anvisa/pt-br/assuntos/paf/certificado-internacional-de-vacinacao/arquivos/lista-simplificada-de-paises-que-exigem-o-civp-febre-amarela).
 
-## Contexto do guia original para quem viaja de Portugal
+## CDAM: rede pública sim, evacuação não
 
-As referências a passaporte português, documentação europeia e retorno a Portugal abaixo se aplicam a esse perfil. Para passaporte brasileiro, confira a lista da autoridade do destino para sua finalidade e datas.
-
-Cabo Verde é um dos destinos de sol favoritos dos portugueses: voos diretos, a mesma língua, hotéis de praia no Sal e na Boa Vista e, para quem procura natureza, as montanhas de Santo Antão. A proximidade cultural leva muitos a dispensar o seguro. É precisamente o tipo de viagem em que ele faz falta.
+O **CDAM**, emitido gratuitamente pelo Ministério da Saúde, dá acesso ao sistema público de Cabo Verde. Peça-o no [gov.br](https://www.gov.br/pt-br/servicos/obter-certificado-de-direito-a-assistencia-medica) antes da viagem. Ele não cobre clínicas privadas, remoção entre ilhas nem repatriação.
 
 ## Saúde nas ilhas
 
-Os principais hospitais do país ficam na Praia (Santiago) e no Mindelo (São Vicente). Nas ilhas mais turísticas — Sal e Boa Vista — existem clínicas e centros de saúde, mas os recursos para situações graves são limitados. Um acidente sério, um enfarte ou uma complicação que exija cirurgia pode obrigar a uma **evacuação**: para outra ilha, para as Canárias ou para Portugal continental.
-
-Uma evacuação médica aérea é das despesas mais caras que um viajante pode ter. É por isso que, em Cabo Verde, o capital de **transporte sanitário e repatriação** pesa mais do que em quase qualquer outro destino de curta duração.
-
-## Antes de partir
-
-- **Pré-registo EASE**: obrigatório para visitantes, feito online antes do voo na plataforma oficial, com pagamento da taxa de segurança aeroportuária. Use apenas o site oficial.
-- **Medicamentos**: leve os habituais em quantidade suficiente.
-- **Proteção solar e hidratação**: o vento constante disfarça a intensidade do sol.
+Os principais hospitais ficam em Praia (Santiago) e Mindelo (São Vicente). Em Sal e Boa Vista há clínicas e centros de saúde, mas os recursos para situações graves são limitados. Um acidente sério, um infarto ou uma complicação cirúrgica pode exigir **evacuação** para outra ilha ou para fora do país. Por isso, em Cabo Verde, o limite de **remoção e repatriação** pesa mais do que em quase qualquer outro destino de praia.
 
 ## Praia, vento e esporte
 
-O Sal e a Boa Vista são destinos de referência para kitesurf e windsurf, e há bom mergulho em várias ilhas. Correntes fortes em algumas praias também exigem atenção. Se a viagem inclui esportes aquáticos, confirme se a apólice os cobre ou se precisa de uma extensão.
+Sal e Boa Vista são referências em kitesurf e windsurf, e há bom mergulho em várias ilhas. Algumas praias têm correntes fortes. Se a viagem inclui esportes aquáticos, confira se o plano os cobre.
 
-## Viagens de família em pacote
+## Pacotes com tudo incluído
 
-Muitas famílias viajam para Cabo Verde em pacote com voo e hotel. Confirme se o seguro incluído no pacote — quando existe — tem capitais suficientes. Muitas vezes é um seguro básico, com despesas médicas baixas e sem cancelamento.
+Muitas famílias viajam a Cabo Verde em pacote. O seguro incluído, quando existe, costuma ser básico, com despesas médicas baixas e sem cancelamento. Compare os limites. Veja também [como comparar para este destino](/blog/seguro-viagem-africa-oceania-brasil#guia-060).
+
+[Comparar seguros para Cabo Verde](/cotacao?residencia=BR&destinos=CV) · [Conferir documentos e preparar a viagem](/planejar)
+
+*Regras de entrada conferidas em novembro de 2026. Confirme na fonte oficial antes de embarcar.*

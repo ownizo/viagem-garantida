@@ -9,7 +9,7 @@ kicker: 'Viajar em família'
 featured: true
 ---
 
-Uma viagem em família multiplica tudo: as malas, os bilhetes, as expectativas — e também os riscos. Basta uma otite na véspera do voo, uma queda na piscina do hotel ou um avô que precisa de regressar mais cedo para que o plano inteiro mude. O seguro de viagem certo não evita estes imprevistos, mas decide se se transformam em uma dor de cabeça financeira ou num episódio gerível.
+Uma viagem em família multiplica tudo: as malas, as passagens, as expectativas — e também os riscos. Basta uma otite na véspera do voo, uma queda na piscina do hotel ou um avô que precisa voltar mais cedo para que o plano inteiro mude. O seguro de viagem certo não evita estes imprevistos, mas decide se se transformam em uma dor de cabeça financeira ou num episódio gerível.
 
 Este guia explica o que deve procurar num seguro de viagem para famílias e onde estão as diferenças que os comparadores de preço raramente mostram.
 
@@ -27,7 +27,7 @@ Quando viajam avós, primos ou amigos, a lógica muda. Pessoas fora do agregado 
 
 ### Despesas médicas com capitais adequados ao destino
 
-As crianças adoecem com mais frequência em viagem: mudanças de clima, alimentação diferente, piscinas e parques. Uma consulta de urgência pediátrica num hospital privado pode custar várias centenas de euros na Europa e muito mais nos Estados Unidos ou em destinos onde o turista é encaminhado para o sistema privado. Escolha capitais de despesas médicas proporcionais ao destino e não ao preço do seguro. Leia o nosso guia sobre [coberturas médicas essenciais](/blog/coberturas-medicas-essenciais).
+As crianças adoecem com mais frequência em viagem: mudanças de clima, alimentação diferente, piscinas e parques. Uma consulta de urgência pediátrica num hospital privado pode custar centenas de euros na Europa e muito mais nos Estados Unidos ou em destinos onde o turista é encaminhado para o sistema privado. Escolha capitais de despesas médicas proporcionais ao destino e não ao preço do seguro. Leia o nosso guia sobre [coberturas médicas essenciais](/blog/coberturas-medicas-essenciais).
 
 ### Acompanhamento de menor hospitalizado
 
@@ -47,7 +47,7 @@ Carrinhos de bebé, cadeiras auto, medicação, leite em pó. A perda ou o atras
 
 ## Cancelamento: a cobertura que as famílias mais subestimam
 
-Em uma viagem de quatro ou cinco pessoas, o valor já pago (voos, hospedagem, pacotes, bilhetes de parques) é elevado. Basta um dos filhos ficar doente para que ninguém viaje. O [seguro de cancelamento](/seguro-cancelamento) reembolsa as despesas não recuperáveis quando o cancelamento resulta de um motivo coberto.
+Em uma viagem de quatro ou cinco pessoas, o valor já pago (voos, hospedagem, pacotes, ingressos de parques) é elevado. Basta um dos filhos ficar doente para que ninguém viaje. O [seguro de cancelamento](/seguro-cancelamento) reembolsa as despesas não recuperáveis quando o cancelamento resulta de um motivo coberto.
 
 Três cuidados específicos para famílias:
 
@@ -55,22 +55,22 @@ Três cuidados específicos para famílias:
 2. **Garanta que o capital cobre o valor total da viagem**, por pessoa, e não um montante fixo genérico.
 3. **Confirme quem conta como "familiar"** para efeitos de causas cobertas (pais, filhos, irmãos, avós, sogros).
 
-## Gravidez, doenças crónicas e medicação
+## Gravidez, doenças crônicas e medicação
 
-Viajar grávida, ou com um filho com asma, diabetes ou outra condição crónica, não impede a contratação de um seguro — mas obriga a ler as condições com atenção. Muitas apólices **excluem doenças preexistentes** ou cobrem apenas agudizações súbitas e imprevisíveis, e a gravidez tem frequentemente limites de semanas de gestação. Declare estas situações no pedido de cotação: é a forma de garantir que a proposta não falha quando for precisa.
+Viajar grávida, ou com um filho com asma, diabetes ou outra condição crônica, não impede a contratação de um seguro — mas obriga a ler as condições com atenção. Muitas apólices **excluem doenças preexistentes** ou cobrem apenas agudizações súbitas e imprevisíveis, e a gravidez tem frequentemente limites de semanas de gestação. Declare estas situações no pedido de cotação: é a forma de garantir que a proposta não falha quando for precisa.
 
 ## O que levar e o que fazer em caso de sinistro
 
 - Guarde no celular o **número de assistência 24h** e o número da apólice.
 - Entre em contato com a assistência **antes** de recorrer a um hospital, sempre que possível. Em muitos casos a seguradora paga diretamente ao prestador, evitando adiantamentos.
 - Guarde faturas, relatórios médicos e comprovantes de despesas.
-- Leve o **Cartão Europeu de Seguro de Doença** de cada membro da família para viagens na Europa; complementa o seguro, não o substitui. Explicamos a diferença em [Cartão Europeu de Seguro de Doença ou seguro de viagem?](/blog/cartao-europeu-seguro-doenca-vs-seguro-viagem).
+- Em viagens a Portugal ou à Itália, peça o **CDAM** de cada membro da família; complementa o seguro, não o substitui. Explicamos a diferença em [Cartão Europeu de Saúde vale para brasileiros?](/blog/cartao-europeu-seguro-doenca-vs-seguro-viagem).
 
 ## Em resumo
 
 > O melhor seguro para uma família não é o mais barato: é o que trata do acompanhante, do retorno das crianças e do cancelamento sem surpresas.
 
-Se está a planear uma viagem em família, [compare seguros](/cotacao) indicando as idades de todos os viajantes e, se quiser cancelamento, o custo total da viagem. Veja lado a lado as coberturas de acompanhamento, retorno de menores e cancelamento de cada oferta.
+Se está planejando uma viagem em família, [compare seguros](/cotacao) indicando as idades de todos os viajantes e, se quiser cancelamento, o custo total da viagem. Veja lado a lado as coberturas de acompanhamento, retorno de menores e cancelamento de cada oferta.
 
 <span id="guia-117"></span>
 

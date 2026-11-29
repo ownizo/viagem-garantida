@@ -13,7 +13,7 @@ Um cruzeiro parece a viagem mais protegida que existe: tudo organizado, médico 
 
 ## O centro médico de bordo não é gratuito
 
-Os navios de cruzeiro têm centros médicos, mas funcionam como **clínicas privadas**: consultas, medicação e exames são cobrados na conta de bordo, a preços elevados. O Cartão Europeu de Seguro de Doença não se aplica a bordo, mesmo em cruzeiros no Mediterrâneo. Confirme se o seu seguro cobre **despesas médicas a bordo**.
+Os navios de cruzeiro têm centros médicos, mas funcionam como **clínicas privadas**: consultas, medicação e exames são cobrados na conta de bordo, a preços elevados. Acordos de saúde pública, como o CDAM, não se aplicam a bordo, mesmo em cruzeiros pelo Mediterrâneo. Confirme se o seu seguro cobre **despesas médicas a bordo**.
 
 ## Evacuação e desembarque médico
 

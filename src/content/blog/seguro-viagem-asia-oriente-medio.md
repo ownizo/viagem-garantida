@@ -46,7 +46,7 @@ Na Tailândia, se cogitar alugar uma moto, verifique as exigências da habilita�
 
 No Vietnã, para seguir de Hanói até o sul em vários trechos, guarde o itinerário com datas. Em excursões de moto, confirme como a apólice trata a atividade mesmo quando você vai na garupa.
 
-[Guia do destino](/seguro-viagem/vietname) · [Cotar este roteiro](/cotacao?residencia=BR&destinos=VN)
+[Guia do destino](/seguro-viagem/vietna) · [Cotar este roteiro](/cotacao?residencia=BR&destinos=VN)
 
 <span id="guia-047"></span>
 

@@ -2,58 +2,54 @@
 country: 'Austrália'
 code: 'AU'
 region: oceania
-title: "Seguro viagem para Austrália para quem sai do Brasil"
-seoTitle: "Seguro viagem para Austrália"
-description: "Para estudo ou trabalho, compare a duração do seguro e as condições de saúde do visto concedido."
+title: "Seguro viagem para a Austrália: guia para quem sai do Brasil"
+seoTitle: "Seguro viagem para a Austrália"
+description: "Visto de visitante 600, custos de saúde e distâncias continentais: o que conferir no seguro viagem para a Austrália saindo do Brasil."
 mandatory: false
 summary: "Para estudo ou trabalho, compare a duração do seguro e as condições de saúde do visto concedido."
 checklist:
-  - 'Despesas médicas com capital elevado e pagamento direto.'
-  - 'Transporte sanitário e evacuação aérea — no interior, só de avião.'
-  - 'Mergulho na Grande Barreira de Coral e surf, se fizerem parte da viagem.'
-  - 'Condução em autocaravana ou 4x4 e responsabilidade civil.'
-  - 'Cancelamento e atraso, em uma viagem com voos longos e caros.'
-  - 'Para Working Holiday: um seguro próprio para estadias longas.'
+  - 'Despesas médicas com limite elevado e pagamento direto.'
+  - 'Remoção e evacuação aérea — no interior, só de avião.'
+  - 'Mergulho na Grande Barreira de Corais e surf, se fizerem parte da viagem.'
+  - 'Viagem de motorhome ou 4x4 e responsabilidade civil.'
+  - 'Cancelamento e atraso, numa viagem com voos longos e caros.'
+  - 'Para Working Holiday ou estudo: um seguro para estadias longas que atenda às condições do visto.'
 faqs:
-  - q: 'Os portugueses precisam de visto para a Austrália?'
-    a: 'Sim, mas para turismo basta o eVisitor (subclasse 651), um visto eletrónico gratuito pedido online no site do Departamento de Assuntos Internos australiano. Permite estadias até três meses por entrada, durante 12 meses.'
-  - q: 'O Medicare cobre os turistas portugueses?'
-    a: 'Não. A Austrália tem acordos de saúde recíprocos com alguns países europeus, mas Portugal não está entre eles. O turista português paga integralmente os cuidados de saúde.'
-  - q: 'Que seguro preciso para um Working Holiday na Austrália?'
-    a: 'Um seguro pensado para estadias longas, com despesas médicas e repatriação durante todo o período, e que cubra trabalho temporário. No comparador, escolha o tipo de viagem Working Holiday.'
-related: ['coberturas-medicas-essenciais', 'seguro-medico-de-viagem', 'seguro-viagem-estudantes-erasmus']
+  - q: "Brasileiro precisa de visto para a Austrália?"
+    a: "Sim. Para turismo, o brasileiro precisa do Visitor visa (subclasse 600), pedido online no ImmiAccount do Departamento de Assuntos Internos. Brasileiros não são elegíveis ao eVisitor nem à ETA australiana."
+  - q: "O Medicare cobre turistas brasileiros?"
+    a: "Não. O Brasil não tem acordo de saúde recíproco com a Austrália, e o turista paga integralmente os cuidados, a preços elevados."
+  - q: "O seguro é condição do visto australiano?"
+    a: "Alguns vistos trazem a condição 8501, que exige manter seguro de saúde adequado durante a estadia. Confira a carta de concessão do seu visto."
+related: ['seguro-viagem-africa-oceania-brasil', 'coberturas-medicas-essenciais', 'seguro-exigido-universidades-estrangeiro']
 updatedDate: 2026-11-29
-order: 19
+order: 16
 ---
 
-## Planejamento para residentes no Brasil
+Sydney, Melbourne, a Grande Barreira de Corais, Uluru e a Great Ocean Road: a Austrália é a viagem de uma vida para muitos brasileiros e um destino forte de intercâmbio e Working Holiday. É também um dos países onde um problema de saúde sai mais caro ao visitante.
 
-Para estudo ou trabalho, compare a duração do seguro e as condições de saúde do visto concedido. [Como comparar para este destino](/blog/seguro-viagem-africa-oceania-brasil#guia-057).
+## Entrada com passaporte brasileiro
 
-[Comparar para este roteiro](/cotacao?residencia=BR&destinos=AU) · [Conferir documentos e preparar a viagem](/planejar)
+- **Visitor visa (subclasse 600)**: obrigatório para turismo, pedido online no [Departamento de Assuntos Internos](https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/visitor-600). Brasileiros não têm acesso ao eVisitor nem à ETA.
+- **Condição 8501**: alguns vistos exigem manter seguro de saúde adequado. Veja a [orientação oficial](https://immi.homeaffairs.gov.au/visas/already-have-a-visa/check-visa-details-and-conditions/see-your-visa-conditions?cno=8501) e a sua carta de concessão.
+- **Febre amarela**: a Austrália pode exigir o CIVP de quem esteve em país com risco antes da chegada. Confira na [lista da Anvisa](https://www.gov.br/anvisa/pt-br/assuntos/paf/certificado-internacional-de-vacinacao/arquivos/lista-simplificada-de-paises-que-exigem-o-civp-febre-amarela).
 
-## Contexto do guia original para quem viaja de Portugal
+## Sem Medicare para brasileiros
 
-As referências a passaporte português, documentação europeia e retorno a Portugal abaixo se aplicam a esse perfil. Para passaporte brasileiro, confira a lista da autoridade do destino para sua finalidade e datas.
-
-A Austrália é a viagem de uma vida para muitos portugueses — Sydney, Melbourne, a Grande Barreira de Coral, o Uluru, a Great Ocean Road — e um destino crescente de Working Holiday. É também um dos países onde um problema de saúde sai mais caro ao visitante.
-
-## Entrada: eVisitor gratuito
-
-Os portugueses precisam de autorização para entrar, mas para turismo basta o **eVisitor (subclasse 651)**: um visto eletrónico **gratuito**, pedido online no site oficial do Departamento de Assuntos Internos, que permite estadias até três meses por entrada durante 12 meses. Cuidado com sites que cobram pelo mesmo pedido.
-
-## Sem Medicare para portugueses
-
-A Austrália tem acordos de saúde recíprocos com alguns países, mas **Portugal não está entre eles**. O turista português paga integralmente os cuidados de saúde, a preços elevados. O capital de despesas médicas deve estar ao nível de destinos como os Estados Unidos e o Canadá.
+A Austrália tem acordos de saúde recíprocos com alguns países, mas **o Brasil não está entre eles**. O turista brasileiro paga integralmente os cuidados de saúde. O limite de despesas médicas deve estar no nível dos Estados Unidos e do Canadá.
 
 ## Distâncias continentais
 
-A Austrália tem a dimensão de um continente. No interior e no norte, o hospital mais próximo pode estar a centenas de quilômetros, e a evacuação faz-se de **avião**. O capital de **transporte sanitário** é tão importante como o de despesas médicas. Se vai fazer uma road trip em autocaravana ou 4x4, confirme também a responsabilidade civil e as regras de condução.
+No interior e no norte, o hospital mais próximo pode ficar a centenas de quilômetros, e a remoção é feita de **avião**. O limite de **remoção médica** é tão importante quanto o de despesas médicas. Em viagens de motorhome ou 4x4, confira também a responsabilidade civil e as regras de trânsito — na Austrália, dirige-se pela esquerda.
 
 ## Mar, sol e vida selvagem
 
-O mergulho na Grande Barreira de Coral, o surf e os passeios no outback são o centro de muitas viagens. Confirme se o mergulho está incluído e até que profundidade. O sol australiano é intenso: as queimaduras solares graves são uma das causas comuns de ida ao médico. Respeite as indicações de praias vigiadas e a sinalização sobre fauna.
+Mergulho na Grande Barreira, surf e passeios no outback são o centro de muitas viagens. Confira se o mergulho está incluído e até que profundidade. Queimaduras solares graves são uma causa comum de ida ao médico; respeite as praias vigiadas e a sinalização sobre fauna.
 
-## Working Holiday
+## Working Holiday e intercâmbio
 
-Para estadias longas com trabalho temporário, um seguro de férias comum não chega. Escolha o tipo de viagem **Working Holiday** no comparador para ver ofertas pensadas para esse visto.
+Para estadias longas com estudo ou trabalho temporário, um seguro de férias comum não basta. Escolha o tipo de viagem correspondente no comparador e confira as condições do visto. Veja também [como comparar para este destino](/blog/seguro-viagem-africa-oceania-brasil#guia-057).
+
+[Comparar seguros para a Austrália](/cotacao?residencia=BR&destinos=AU) · [Conferir documentos e preparar a viagem](/planejar)
+
+*Regras de entrada conferidas em novembro de 2026. Confirme na fonte oficial antes de embarcar.*

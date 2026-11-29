@@ -2,64 +2,59 @@
 country: 'São Tomé e Príncipe'
 code: 'ST'
 region: africa
-title: "Seguro viagem para São Tomé e Príncipe para quem sai do Brasil"
+title: "Seguro viagem para São Tomé e Príncipe: guia para quem sai do Brasil"
 seoTitle: "Seguro viagem para São Tomé e Príncipe"
-description: "Entre São Tomé e Príncipe, confira a assistência disponível em cada ilha e a cobertura do deslocamento entre elas."
+description: "Isenção curta de visto, febre amarela e evacuação médica: o que conferir no seguro viagem para São Tomé e Príncipe saindo do Brasil."
 mandatory: false
 summary: "Entre São Tomé e Príncipe, confira a assistência disponível em cada ilha e a cobertura do deslocamento entre elas."
 checklist:
-  - 'Transporte sanitário e evacuação médica com capital elevado — é a cobertura decisiva.'
+  - 'Remoção e evacuação médica com limite elevado — é a cobertura decisiva.'
   - 'Despesas médicas com pagamento direto.'
-  - 'Assistência 24h com capacidade de organizar evacuações a partir de África.'
-  - 'Trilhos no parque natural e mergulho, se fizerem parte da viagem.'
-  - 'Atraso e perda de ligação — os voos são poucos.'
+  - 'Central de assistência 24h com experiência em evacuações a partir da África.'
+  - 'Trilhas no parque natural e mergulho, se fizerem parte da viagem.'
+  - 'Atraso e perda de conexão — os voos são poucos.'
   - 'Bagagem.'
 faqs:
-  - q: 'Os portugueses precisam de visto para São Tomé e Príncipe?'
-    a: 'Não, para estadias até 15 dias. Para estadias mais longas, é preciso visto. Confirme as condições em vigor antes de viajar.'
-  - q: 'Porque é tão importante a evacuação médica em São Tomé?'
-    a: 'Porque os recursos hospitalares para casos graves são limitados e os voos são poucos. Um acidente ou uma doença grave pode exigir transporte medicalizado para Portugal, uma despesa que pode chegar a dezenas de milhares de euros.'
-  - q: 'Há malária em São Tomé e Príncipe?'
-    a: 'Sim. Marque uma consulta do viajante antes de partir para tratar da prevenção e das vacinas recomendadas, e use repelente.'
-related: ['coberturas-medicas-essenciais', 'o-que-fazer-emergencia-medica-estrangeiro', 'seguro-medico-de-viagem']
+  - q: "Brasileiro precisa de visto para São Tomé e Príncipe?"
+    a: "Para estadias curtas de turismo, de até 15 dias, o brasileiro é isento de visto. Para estadias mais longas, é preciso visto. Não há embaixada de São Tomé e Príncipe no Brasil, por isso confirme as regras com a companhia aérea antes de viajar."
+  - q: "Precisa de vacina de febre amarela para São Tomé?"
+    a: "Sim. O certificado de febre amarela (CIVP) é exigido de quem chega de países com risco, como o Brasil."
+  - q: "Por que o seguro é tão importante em São Tomé e Príncipe?"
+    a: "Os recursos hospitalares para casos graves são limitados e os voos são poucos. Um acidente ou uma doença grave pode exigir evacuação em voo medicalizado."
+related: ['seguro-viagem-africa-oceania-brasil', 'coberturas-medicas-essenciais', 'o-que-fazer-emergencia-medica-estrangeiro']
 updatedDate: 2026-11-29
 order: 22
 ---
 
-## Planejamento para residentes no Brasil
+Floresta tropical, roças de cacau, praias desertas, a ilha do Príncipe como reserva da biosfera e a língua portuguesa: São Tomé e Príncipe é um destino especial, e um dos lugares onde o seguro viagem mais faz diferença, pela distância de um hospital preparado para casos graves.
 
-Entre São Tomé e Príncipe, confira a assistência disponível em cada ilha e a cobertura do deslocamento entre elas.
+## Entrada com passaporte brasileiro
 
-[Comparar para este roteiro](/cotacao?residencia=BR&destinos=ST) · [Conferir documentos e preparar a viagem](/planejar)
-
-## Contexto do guia original para quem viaja de Portugal
-
-As referências a passaporte português, documentação europeia e retorno a Portugal abaixo se aplicam a esse perfil. Para passaporte brasileiro, confira a lista da autoridade do destino para sua finalidade e datas.
-
-São Tomé e Príncipe é um dos destinos mais especiais para os portugueses: floresta tropical, roças de cacau, praias desertas, a ilha do Príncipe como reserva da biosfera — e a mesma língua. É também um dos destinos onde o seguro de viagem mais faz diferença, pela distância a que fica um hospital preparado para casos graves.
-
-## Entrada
-
-Os portugueses estão **isentos de visto** para estadias até **15 dias**. Para estadias mais longas, é preciso visto. Leve o passaporte com validade suficiente e o bilhete de retorno.
+- **Isenção de visto** para estadias curtas de turismo, de até **15 dias**. Para estadias mais longas, é preciso visto.
+- Não há embaixada de São Tomé e Príncipe no Brasil: confirme as regras com a companhia aérea ou a representação mais próxima.
+- **Febre amarela**: leve o **CIVP**, emitido pelo [gov.br](https://www.gov.br/pt-br/servicos/obter-o-certificado-internacional-de-vacinacao-e-profilaxia).
+- **Passaporte** válido e passagem de volta.
 
 ## Saúde: a evacuação é a cobertura central
 
-Os recursos hospitalares são limitados, sobretudo para cirurgia, cuidados intensivos e trauma. Num caso grave, a solução é quase sempre a **evacuação** para Portugal, em voo medicalizado. Os voos regulares são poucos, o que torna a operação complexa e cara.
+Os recursos hospitalares são limitados, sobretudo para cirurgia, terapia intensiva e trauma. Num caso grave, a solução costuma ser a **evacuação** em voo medicalizado. Com poucos voos regulares, a operação é complexa e cara. A ordem de prioridades é:
 
-Por isso, em São Tomé, a ordem de prioridades é:
-
-1. **Transporte sanitário e repatriação** com capital elevado ou ilimitado.
-2. **Assistência 24h** com experiência em evacuações a partir de África.
+1. **Remoção médica e repatriação** com limite elevado.
+2. **Assistência 24h** com experiência em evacuações a partir da África.
 3. **Despesas médicas** com pagamento direto.
 
 ## Malária e prevenção
 
-Há malária no país. Consulte uma **consulta do viajante** antes de partir para a profilaxia e as vacinas recomendadas, use repelente e durma com rede mosquiteira quando indicado.
+Há malária no país. Marque uma consulta de medicina do viajante antes de partir, use repelente e durma com mosquiteiro quando indicado.
 
 ## Natureza e mar
 
-Os trilhas no **Parque Natural Obô**, a subida ao Pico de São Tomé, a observação de tartarugas e baleias e o mergulho são o centro de muitas viagens. Confirme se as atividades estão cobertas e se o trekking em montanha tem limites na apólice.
+As trilhas no **Parque Natural Obô**, a subida ao Pico de São Tomé, a observação de tartarugas e baleias e o mergulho são o centro de muitas viagens. Confira se as atividades estão cobertas e se há limites para trilhas em montanha.
 
-## Voos e ligações
+## Voos e conexões
 
-Com poucos voos por semana, um atraso pode significar dias de espera. Coberturas de **atraso**, **perda de ligação** e **prolongamento de estadia** ganham importância.
+Com poucos voos por semana, um atraso pode significar dias de espera. As coberturas de **atraso**, **perda de conexão** e **prolongamento de estadia** ganham importância. Veja também o guia de [roteiros na África e na Oceania](/blog/seguro-viagem-africa-oceania-brasil).
+
+[Comparar seguros para São Tomé e Príncipe](/cotacao?residencia=BR&destinos=ST) · [Conferir documentos e preparar a viagem](/planejar)
+
+*Regras de entrada conferidas em novembro de 2026. Confirme na fonte oficial antes de embarcar.*

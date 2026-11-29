@@ -43,7 +43,7 @@ Cruzeiros e circuitos são populares entre viajantes idosos. A bordo, o centro m
 
 - Leve a medicação habitual em quantidade suficiente para toda a viagem e alguns dias extra, na embalagem original e na bagagem de mão.
 - Leve uma declaração médica com os princípios ativos, sobretudo se viaja para fora da Europa.
-- Na Europa, leve o **Cartão Europeu de Seguro de Doença**.
+- Em Portugal, na Itália ou em Cabo Verde, leve também o **CDAM**.
 
 Para comparar, indique no [comparador](/cotacao) a idade exata de cada viajante — o resultado só mostra as ofertas a que pode efetivamente aceder.
 

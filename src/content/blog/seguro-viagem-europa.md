@@ -1,60 +1,53 @@
 ---
-title: 'Seguro de viagem para a Europa: Cartão Europeu, Schengen e países fora da UE'
-seoTitle: "Seguro de viagem para a Europa: o que precisa"
-description: "Seguro de viagem para a Europa: o que o Cartão Europeu de Seguro de Doença cobre, as regras do visto Schengen e os países fora da UE."
+title: 'Seguro viagem para a Europa: Schengen, Reino Unido e roteiros por vários países'
+seoTitle: "Seguro viagem para a Europa: o que precisa"
+description: "Seguro viagem para a Europa saindo do Brasil: regras Schengen, CDAM, Reino Unido e países fora da UE, e como cobrir um roteiro por vários países."
 category: destinos
 pubDate: 2026-11-25
+updatedDate: 2026-11-29
 readingTime: 6
 kicker: 'Europa'
 featured: false
 faqs:
-  - q: 'Preciso de seguro de viagem para viajar na Europa?'
-    a: 'Para quem reside em Portugal, não é obrigatório. O Cartão Europeu de Seguro de Doença dá acesso ao sistema público dos países da UE, do EEE, da Suíça e do Reino Unido, mas não cobre clínicas privadas nem o retorno a Portugal. Para quem vem de fora da Europa, o seguro com cobertura mínima de 30 000 € é exigido para o visto Schengen e pode ser pedido na fronteira.'
+  - q: 'Preciso de seguro viagem para ir à Europa?'
+    a: 'Para quem precisa de visto Schengen, o seguro com cobertura mínima de 30 mil euros é obrigatório. O brasileiro é isento de visto para turismo, mas a fronteira pode pedir comprovante de seguro, além de hospedagem, meios de subsistência e passagem de volta.'
   - q: 'Um só seguro cobre vários países europeus na mesma viagem?'
-    a: 'Sim, desde que a zona geográfica da apólice seja a Europa e inclua todos os países do roteiro. No comparador pode indicar até 20 destinos.'
-  - q: 'Os países europeus fora da UE estão incluídos na zona Europa?'
-    a: 'Depende da apólice. A Suíça, o Reino Unido, a Noruega e os Balcãs costumam estar incluídos, mas países como a Turquia, a Rússia ou os do Cáucaso podem ser tratados de forma diferente. Confirme a lista de países da zona.'
+    a: 'Sim, desde que o território do plano seja a Europa e inclua todos os países do roteiro. No comparador você pode informar vários destinos.'
+  - q: 'Os países europeus fora da UE estão incluídos no plano Europa?'
+    a: 'Depende do plano. Suíça, Reino Unido, Noruega e Bálcãs costumam estar incluídos, mas Turquia, Rússia ou os países do Cáucaso podem ser tratados de forma diferente. Confira a lista de países.'
 ---
 
-"Europa" é a zona de seguro mais procurada pelos portugueses — e a mais mal compreendida. Muitos viajantes acreditam que o Cartão Europeu de Seguro de Doença resolve tudo. Outros, que vêm do Brasil ou de África, procuram o seguro de que precisam para entrar no espaço Schengen. Este guia serve os dois.
+"Europa" é o território de seguro mais procurado por quem sai do Brasil — e um dos mais mal compreendidos. Há quem ache que o seguro só importa para o visto, e há quem não saiba que o Reino Unido fica fora do espaço Schengen. Este guia organiza o essencial.
 
-## Para quem reside em Portugal
+## Entrada no espaço Schengen
 
-### O Cartão Europeu ajuda, mas não chega
+- O brasileiro é **isento de visto** para turismo por até **90 dias em cada 180** no conjunto dos países Schengen.
+- Na fronteira, podem ser pedidos **seguro viagem**, **meios de subsistência**, **hospedagem** e **passagem de volta**. A referência para o seguro é de **30 mil euros** de despesas médicas, com repatriação, válido em todos os países Schengen — veja o [guia para brasileiros](/blog/seguro-viagem-europa-brasileiros).
+- Quem precisa de **visto Schengen** tem de apresentar esse seguro no pedido — veja o [guia do seguro para visto Schengen](/blog/seguro-visto-schengen).
+- Desde outubro de 2025, a entrada e a saída são registradas no sistema **EES**. O **ETIAS**, autorização eletrônica prévia que será exigida dos brasileiros, ainda não está em funcionamento: a data será anunciada no [portal oficial da UE](https://travel-europe.europa.eu).
 
-O **Cartão Europeu de Seguro de Doença (CESD)** dá acesso ao sistema **público** dos países da União Europeia, Islândia, Liechtenstein, Noruega, Suíça e Reino Unido, nas mesmas condições dos residentes. Ficam de fora:
+## O CDAM só vale em três países
 
-- **clínicas e hospitais privados**, muito comuns nas zonas turísticas;
-- o **repatriação** e o transporte sanitário para Portugal;
-- os copagamentos e a parte não comparticipada, que em alguns países é significativa;
-- **bagagem**, **cancelamento** e **responsabilidade civil**.
+Em **Portugal e na Itália** (e em Cabo Verde, fora da Europa), o brasileiro pode pedir o **CDAM**, que dá acesso à rede pública como um residente. Ele não cobre a rede privada, a remoção nem a repatriação, e não vale nos outros países do roteiro. O Cartão Europeu de Seguro de Doença, por sua vez, é só para quem mora e está segurado na Europa. Comparação completa em [Cartão Europeu de Saúde vale para brasileiros?](/blog/cartao-europeu-seguro-doenca-vs-seguro-viagem).
 
-Comparação completa em [Cartão Europeu ou seguro de viagem?](/blog/cartao-europeu-seguro-doenca-vs-seguro-viagem).
+## Guias por país
 
-### Guias por país
+- [Portugal](/seguro-viagem/portugal) — CDAM, meios de subsistência e documentos na fronteira.
+- [Espanha](/seguro-viagem/espanha) — muitas clínicas privadas na costa e nas ilhas.
+- [França](/seguro-viagem/franca) — custos de saúde e resgate na neve cobrado à parte.
+- [Reino Unido](/seguro-viagem/reino-unido) — fora de Schengen e com ETA obrigatória.
 
-- [Espanha](/seguro-viagem/espanha) — o destino mais visitado, com muitas clínicas privadas na costa.
-- [França](/seguro-viagem/franca) — reembolso parcial e resgate na neve pago à parte.
-- [Reino Unido](/seguro-viagem/reino-unido) — o que muda depois do Brexit e a ETA.
+## Roteiros por vários países
 
-### Roteiros por vários países
+Um mochilão de trem, uma viagem de carro pelos Alpes ou um cruzeiro no Mediterrâneo passam por vários países. Escolha um plano com **território Europa** que inclua todos — sobretudo se houver países fora da União Europeia, como o Reino Unido ou a Turquia. Se você viaja várias vezes por ano, compare um **[seguro anual multiviagem](/blog/seguro-viagem-anual-multiviagem)**.
 
-Um interrail, uma road trip pelos Alpes ou um cruzeiro no Mediterrâneo cruzam vários países. Escolha uma apólice com **zona Europa** que inclua todos — sobretudo se houver países fora da União Europeia. Se viaja várias vezes por ano, compare um **[seguro anual multiviagem](/blog/seguro-viagem-anual-multiviagem)**.
+## Neve
 
-### Neve
-
-Esqui nos Alpes, nos Pirenéus ou em Andorra: o resgate em pista e o esqui estão excluídos de muitas apólices base. Veja o [guia de seguro para esqui](/blog/seguro-viagem-ski-neve).
-
-## Para quem vem de fora da Europa
-
-Para os residentes no Brasil, em Angola, em Cabo Verde, em Moçambique e em outros países, o seguro tem outro peso:
-
-- quem precisa de **visto Schengen** tem de apresentar um seguro com **pelo menos 30 000 €** de despesas médicas, válido em todo o espaço Schengen e durante toda a estadia — veja o [guia do seguro para visto Schengen](/blog/seguro-visto-schengen);
-- quem está **isento de visto**, como os brasileiros, pode ter de mostrar seguro e meios de subsistência na fronteira — veja o [guia para brasileiros](/blog/seguro-viagem-europa-brasileiros).
+Esqui nos Alpes, nos Pirineus ou em Andorra: o resgate em pista e o esqui são excluídos de muitos planos básicos. Veja o [guia de seguro para esqui](/blog/seguro-viagem-ski-neve).
 
 No comparador, escolha o seu **país de residência** e os países europeus do roteiro.
 
-[Comparar seguros de viagem para a Europa](/cotacao)
+[Comparar seguros viagem para a Europa](/cotacao?residencia=BR&destinos=PT,ES,FR)
 
 <span id="guia-093"></span>
 

@@ -2,57 +2,54 @@
 country: 'Canadá'
 code: 'CA'
 region: americas
-title: "Seguro viagem para Canadá para quem sai do Brasil"
-seoTitle: "Seguro viagem para Canadá"
-description: "Confira se a proposta inclui Canadá e Estados Unidos quando houver trechos nos dois países."
+title: "Seguro viagem para o Canadá: guia para quem sai do Brasil"
+seoTitle: "Seguro viagem para o Canadá"
+description: "eTA ou visto, custos de saúde e neve: o que conferir no seguro viagem para o Canadá saindo do Brasil."
 mandatory: false
 summary: "Confira se a proposta inclui Canadá e Estados Unidos quando houver trechos nos dois países."
 checklist:
-  - 'Zona geográfica que inclua expressamente o Canadá (muitas apólices agrupam EUA e Canadá).'
-  - 'Capital de despesas médicas muito elevado e pagamento direto.'
-  - 'Extensão para esportes de inverno, se vai fazer esqui em Whistler ou Banff.'
-  - 'Transporte sanitário a partir de zonas remotas.'
+  - 'Território que inclua expressamente o Canadá (muitos planos agrupam EUA e Canadá).'
+  - 'Limite de despesas médicas elevado e pagamento direto.'
+  - 'Cobertura para esportes de inverno, se você vai esquiar em Whistler ou Banff.'
+  - 'Remoção a partir de regiões remotas.'
   - 'Cancelamento ajustado ao valor da viagem.'
-  - 'Responsabilidade civil, sobretudo se vai conduzir.'
+  - 'Responsabilidade civil, sobretudo se você vai dirigir.'
 faqs:
-  - q: 'Preciso de seguro de viagem para entrar no Canadá?'
-    a: 'Não, para turismo de curta duração. Os cidadãos portugueses que viajam de avião precisam de passaporte válido e de uma autorização eTA aprovada. Alguns vistos e programas de longa duração exigem seguro.'
-  - q: 'O sistema de saúde canadiano é gratuito para turistas?'
-    a: 'Não. Os sistemas públicos provinciais são para residentes. Os visitantes pagam os tratamentos na totalidade, a preços muito elevados.'
-  - q: 'Um seguro "Europa" ou "Mundo exceto EUA" cobre o Canadá?'
-    a: 'Um seguro Europa não. E muitas apólices "Mundo exceto EUA" também excluem o Canadá. Confirme no IPID a definição exata da zona geográfica.'
-related: ['coberturas-medicas-essenciais', 'seguro-viagem-ski-neve', 'seguro-viagem-estudantes-erasmus']
+  - q: "Brasileiro precisa de visto para o Canadá?"
+    a: "Depende. Quem tem visto americano de não imigrante válido, ou teve visto canadense nos últimos 10 anos, pode pedir a eTA para chegar de avião. Os demais precisam do visto de visitante. A eTA só vale para entrada por via aérea."
+  - q: "O seguro viagem é obrigatório no Canadá?"
+    a: "Não para turismo de curta duração. Alguns programas de estudo, trabalho ou visitas longas exigem seguro de saúde com requisitos próprios."
+  - q: "O sistema de saúde canadense atende turistas?"
+    a: "Os sistemas públicos são provinciais e voltados a residentes. O turista paga o atendimento integralmente, a preços próximos dos americanos."
+related: ['coberturas-medicas-essenciais', 'seguro-viagem-ski-neve', 'seguro-exigido-universidades-estrangeiro']
 updatedDate: 2026-11-29
 order: 8
 ---
 
-## Planejamento para residentes no Brasil
+Toronto, Montreal, Vancouver, as Montanhas Rochosas e as estações de esqui de Whistler e Banff atraem cada vez mais brasileiros, em turismo, intercâmbio e visita à família.
 
-Confira se a proposta inclui Canadá e Estados Unidos quando houver trechos nos dois países. [Como comparar para este destino](/blog/seguro-roteiros-americas#guia-024).
+## Entrada com passaporte brasileiro
 
-[Comparar para este roteiro](/cotacao?residencia=BR&destinos=CA) · [Conferir documentos e preparar a viagem](/planejar)
+- **eTA**: autorização eletrônica para quem chega de avião e tem **visto americano de não imigrante válido** ou teve **visto canadense nos últimos 10 anos**. Peça apenas no [site oficial do governo do Canadá](https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/eta/apply-br.html).
+- **Visto de visitante**: necessário para quem não cumpre esses critérios ou entra por terra ou mar.
+- O seguro viagem não é exigido para turismo de curta duração.
 
-## Contexto do guia original para quem viaja de Portugal
+## Por que o Canadá pede um seguro forte
 
-As referências a passaporte português, documentação europeia e retorno a Portugal abaixo se aplicam a esse perfil. Para passaporte brasileiro, confira a lista da autoridade do destino para sua finalidade e datas.
+Os sistemas públicos de saúde são provinciais e reservados a residentes. O turista paga tudo, a preços entre os mais altos do mundo. Por isso muitas seguradoras colocam o Canadá na mesma zona dos Estados Unidos, com preço mais alto. **Confira o território**: um plano "Mundo exceto EUA" pode excluir também o Canadá.
 
-Toronto e Montreal, as Montanhas Rochosas, as estâncias de esqui de Whistler e Banff, e uma grande comunidade portuguesa: o Canadá recebe muitos viajantes portugueses, em turismo e em visita a família.
+## Inverno canadense
 
-## Porque o Canadá exige um seguro forte
+Para esqui e snowboard, confira a cobertura de **esportes de inverno**, as regras sobre fora de pista e heliesqui e os limites de busca e resgate. Em viagens de carro, o frio extremo e as estradas com neve aumentam o risco: revise a responsabilidade civil da locadora.
 
-O Canadá tem sistemas de saúde públicos, mas são provinciais e reservados a residentes. O turista paga tudo — e os preços estão entre os mais altos do mundo, perto dos norte-americanos. Por isso muitas seguradoras tratam o Canadá na mesma zona que os Estados Unidos, com prêmio mais elevado.
+## Intercâmbio e estadias longas
 
-**Confirme a zona geográfica**: uma apólice "Mundo exceto EUA" pode excluir também o Canadá.
+Estudantes e participantes de programas de trabalho podem ter de apresentar um seguro com requisitos da instituição ou do programa. Veja o guia de [seguro exigido por escolas e universidades](/blog/seguro-exigido-universidades-estrangeiro) e confira a duração máxima do plano.
 
-## Antes de partir
+## Como comparar
 
-- **eTA**: a autorização eletrônica de viagem é obrigatória para quem chega de avião. Peça-a apenas no site oficial do governo canadiano.
-- **Visita a família**: se vai ficar várias semanas ou meses, confirme a duração máxima da apólice.
+Se o roteiro inclui trechos nos Estados Unidos, selecione os dois países. Veja também [como comparar para este destino](/blog/seguro-roteiros-americas#guia-024).
 
-## Inverno canadiano
+[Comparar seguros para o Canadá](/cotacao?residencia=BR&destinos=CA) · [Conferir documentos e preparar a viagem](/planejar)
 
-O esqui no Canadá é uma das razões mais fortes para viajar no inverno. Para além da extensão de **esportes de inverno**, confirme as condições sobre fora-de-pista, heli-ski e os capitais de resgate. Em viagens de carro, o frio extremo e as estradas com neve aumentam o risco — reveja a responsabilidade civil do aluguer.
-
-## Estudantes e programas de trabalho
-
-Estudantes e participantes em programas de trabalho temporário podem ter de apresentar seguro de saúde com requisitos específicos da instituição ou do programa. Veja o nosso guia sobre seguros exigidos por universidades estrangeiras.
+*Regras de entrada conferidas em novembro de 2026. Confirme na fonte oficial antes de embarcar.*
