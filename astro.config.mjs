@@ -34,6 +34,7 @@ export default defineConfig({
     integrations: [
         react(),
         sitemap({
+            customPages: ['https://viagemgarantida.com/precos-seguro-viagem'],
             filter: (page) => !page.includes('/404'),
             serialize(item) {
                 const slug = item.url.match(/\/blog\/([^/]+)$/)?.[1];
