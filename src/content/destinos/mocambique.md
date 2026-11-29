@@ -23,7 +23,7 @@ faqs:
     a: "Fora de Maputo, os recursos são limitados, e um caso grave costuma exigir transporte aéreo para a África do Sul, uma despesa muito alta."
 related: ['seguro-viagem-africa-oceania-brasil', 'exclusoes-seguro-de-viagem', 'o-que-fazer-emergencia-medica-estrangeiro']
 updatedDate: 2026-11-29
-order: 21
+order: 31
 ---
 
 O arquipélago do Bazaruto, Vilankulo, o Tofo e suas raias-manta, a Ilha de Moçambique e as Quirimbas: Moçambique junta a língua portuguesa a algumas das praias mais bonitas da África. É uma viagem de natureza, longe dos grandes hospitais.

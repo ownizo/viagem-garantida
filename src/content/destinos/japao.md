@@ -23,7 +23,7 @@ faqs:
     a: "As despesas médicas decorrentes costumam estar cobertas. Já o cancelamento ou a interrupção por catástrofe natural depende das condições de cada plano."
 related: ['seguro-viagem-asia-oriente-medio', 'seguro-viagem-ski-neve', 'coberturas-medicas-essenciais']
 updatedDate: 2026-11-29
-order: 5
+order: 8
 ---
 
 Tóquio, Kyoto, Osaka, as cerejeiras na primavera e a neve de Hokkaido no inverno: desde a isenção de visto de 2023, o Japão entrou na lista de grandes viagens de muitos brasileiros. É um país muito seguro, mas caro quando é preciso ir ao hospital.

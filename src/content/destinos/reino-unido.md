@@ -22,7 +22,7 @@ faqs:
     a: "Nem sempre. O Reino Unido não faz parte do espaço Schengen. Inclua-o como destino na cotação."
 related: ['seguro-viagem-europa-brasileiros', 'seguro-exigido-universidades-estrangeiro', 'seguro-cancelamento-viagem-guia']
 updatedDate: 2026-11-29
-order: 7
+order: 10
 ---
 
 Londres é um dos destinos de cidade mais visitados por brasileiros, e o Reino Unido tem uma das maiores comunidades brasileiras da Europa. Desde 2026, a ETA passou a ser obrigatória para todos os visitantes brasileiros.

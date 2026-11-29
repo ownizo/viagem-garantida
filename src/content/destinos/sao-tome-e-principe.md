@@ -23,7 +23,7 @@ faqs:
     a: "Os recursos hospitalares para casos graves são limitados e os voos são poucos. Um acidente ou uma doença grave pode exigir evacuação em voo medicalizado."
 related: ['seguro-viagem-africa-oceania-brasil', 'coberturas-medicas-essenciais', 'o-que-fazer-emergencia-medica-estrangeiro']
 updatedDate: 2026-11-29
-order: 22
+order: 32
 ---
 
 Floresta tropical, roças de cacau, praias desertas, a ilha do Príncipe como reserva da biosfera e a língua portuguesa: São Tomé e Príncipe é um destino especial, e um dos lugares onde o seguro viagem mais faz diferença, pela distância de um hospital preparado para casos graves.

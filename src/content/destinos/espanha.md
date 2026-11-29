@@ -23,7 +23,7 @@ faqs:
     a: "Não. O CDAM só vale em Portugal, na Itália e em Cabo Verde. Na Espanha, o visitante brasileiro depende do seguro viagem ou paga o atendimento."
 related: ['seguro-viagem-europa-brasileiros', 'seguro-visto-schengen', 'seguro-viagem-cidades-europa']
 updatedDate: 2026-11-29
-order: 4
+order: 7
 ---
 
 Madri, Barcelona, Sevilha, as praias da Andaluzia e as ilhas Baleares e Canárias estão entre os destinos europeus mais procurados por brasileiros, muitas vezes combinados com Portugal no mesmo roteiro.

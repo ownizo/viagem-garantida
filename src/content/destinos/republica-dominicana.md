@@ -23,7 +23,7 @@ faqs:
     a: "Muitas vezes é um seguro básico, com limites médicos baixos e sem cancelamento. Compare os limites antes de dispensar um plano próprio."
 related: ['seguro-viagem-ilhas-caribe', 'seguro-cancelamento-viagem-guia', 'seguro-viagem-familias']
 updatedDate: 2026-11-29
-order: 11
+order: 19
 ---
 
 Punta Cana, Bayahíbe e Samaná estão entre os destinos de praia internacionais preferidos de quem sai do Brasil, quase sempre em pacote com voo e resort tudo incluído. É uma viagem pensada para descansar, e é justamente por isso que muita gente esquece o seguro.

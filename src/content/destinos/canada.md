@@ -23,7 +23,7 @@ faqs:
     a: "Os sistemas públicos são provinciais e voltados a residentes. O turista paga o atendimento integralmente, a preços próximos dos americanos."
 related: ['coberturas-medicas-essenciais', 'seguro-viagem-ski-neve', 'seguro-exigido-universidades-estrangeiro']
 updatedDate: 2026-11-29
-order: 8
+order: 12
 ---
 
 Toronto, Montreal, Vancouver, as Montanhas Rochosas e as estações de esqui de Whistler e Banff atraem cada vez mais brasileiros, em turismo, intercâmbio e visita à família.

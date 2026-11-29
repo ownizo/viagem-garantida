@@ -23,7 +23,7 @@ faqs:
     a: "Muitos planos cobrem, mas só se o condutor tiver habilitação válida para a categoria do veículo e usar capacete. Dirigir sem essas condições é uma das causas mais comuns de recusa de sinistros."
 related: ['seguro-viagem-asia-oriente-medio', 'exclusoes-seguro-de-viagem', 'o-que-fazer-emergencia-medica-estrangeiro']
 updatedDate: 2026-11-29
-order: 10
+order: 16
 ---
 
 Bangkok, o norte montanhoso de Chiang Mai e as ilhas do Golfo e do Mar de Andamão fazem da Tailândia a porta de entrada do Sudeste Asiático para muitos brasileiros. É também um dos destinos com mais sinistros de turistas, quase sempre evitáveis com o seguro certo.
