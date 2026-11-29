@@ -7,9 +7,7 @@ export const SITE = {
     tagline: 'Compare seguros viagem por cobertura e preço.',
     description:
         'Compare seguro viagem internacional para residentes no Brasil. Veja preços em reais e confira as coberturas médicas, de bagagem e de cancelamento.',
-    email: 'geral@viagemgarantida.com',
-    phone: '+351 928 226 570',
-    phoneHref: 'tel:+351928226570'
+    email: 'geral@viagemgarantida.com'
 } as const;
 
 /** Redes sociais oficiais (ícones no rodapé e sameAs nos dados estruturados). */

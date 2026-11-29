@@ -1,7 +1,7 @@
 ---
 import Logo from './Logo.astro';
 import { getCollection } from 'astro:content';
-import { SITE, OPERATOR, PARTNER, CATEGORIES, SOCIAL } from '../site';
+import { SITE, OPERATOR, CATEGORIES, SOCIAL } from '../site';
 
 const destinos = (await getCollection('destinos')).sort((a, b) => a.data.order - b.data.order).slice(0, 6);
 
@@ -15,7 +15,6 @@ const year = new Date().getFullYear();
             <p class="mt-5 max-w-sm text-sm leading-relaxed text-paper/70">{SITE.tagline}</p>
             <div class="mt-6 space-y-1 text-sm">
                 <p><a class="text-paper hover:text-sunset" href={`mailto:${SITE.email}`}>{SITE.email}</a></p>
-                <p><a class="text-paper hover:text-sunset" href={SITE.phoneHref}>{SITE.phone}</a></p>
             </div>
             <div class="mt-6 flex gap-3" aria-label="Viagem Garantida nas redes sociais">
                 {
@@ -90,14 +89,7 @@ const year = new Date().getFullYear();
 
     <div class="border-t border-paper/10">
         <div class="container-vg py-8 text-xs leading-relaxed text-paper/55">
-            <p>
-                {SITE.name} é uma marca da {OPERATOR.legalName} ({OPERATOR.address}) e uma plataforma de informação e marketing sobre seguros de viagem.
-                A {SITE.name} não é seguradora, não vende seguros e não atua como mediador nos contratos apresentados.
-                Os seguros são comercializados pela {PARTNER.legalName} ({PARTNER.name}), intermediário de seguros registrado na França no ORIAS com o n.º {PARTNER.orias},
-                que cuida da contratação, do pagamento e do atendimento ao cliente. A {SITE.name} é remunerada pela {PARTNER.name} por cada seguro contratado através do site.
-                As coberturas, capitais e exclusões de cada seguro constam do IPID e das condições gerais e particulares da respectiva apólice.
-            </p>
-            <p class="mt-4">© {year} {OPERATOR.legalName}. Todos os direitos reservados.</p>
+            <p>© {year} {OPERATOR.legalName}. Todos os direitos reservados.</p>
         </div>
     </div>
 </footer>
