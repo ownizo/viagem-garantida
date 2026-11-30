@@ -11,7 +11,11 @@ export const SITE = {
 } as const;
 
 /** Redes sociais oficiais (ícones no rodapé e sameAs nos dados estruturados). */
-export const SOCIAL = [{ network: 'instagram', label: 'Instagram', href: 'https://www.instagram.com/viagem.garantida.seguros/' }] as const;
+export const SOCIAL = [
+    { network: 'instagram', label: 'Instagram', href: 'https://www.instagram.com/viagem.garantida.seguros/' },
+    { network: 'facebook', label: 'Facebook', href: 'https://www.facebook.com/viagemgarantidaseguros' },
+    { network: 'linkedin', label: 'LinkedIn', href: 'https://www.linkedin.com/company/viagem-garantida/' }
+] as const;
 
 /** Entidade que explora a plataforma (marketing e informação; não vende seguros neste site). */
 export const OPERATOR = {
