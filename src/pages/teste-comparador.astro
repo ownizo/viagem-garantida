@@ -37,3 +37,14 @@ const src = `${BASE}?countryResidence=BR&${params}`;
     const f = document.getElementById('hs-widget') as HTMLIFrameElement | null;
     if (f && r && /^[A-Z]{2}$/.test(r)) f.src = `${f.dataset.base}?countryResidence=${r}&${f.dataset.params}`;
 </script>
+
+<script is:inline>
+    // Eventos do widget HelloSafe → dataLayer do GTM (hellosafe_<nome>).
+    window.addEventListener('message', function (event) {
+        if (event.origin !== 'https://hellosafe.com') return;
+        var msg = event.data;
+        if (!msg || msg.type !== 'hellosafe:embed:event') return;
+        window.dataLayer = window.dataLayer || [];
+        window.dataLayer.push(Object.assign({ event: 'hellosafe_' + msg.name }, msg.data));
+    });
+</script>
