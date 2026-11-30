@@ -35,7 +35,7 @@ export default defineConfig({
         react(),
         sitemap({
             customPages: ['https://viagemgarantida.com/precos-seguro-viagem'],
-            filter: (page) => !page.includes('/404') && !page.includes('/teste-comparador'),
+            filter: (page) => !page.includes('/404'),
             serialize(item) {
                 const slug = item.url.match(/\/blog\/([^/]+)$/)?.[1];
                 const dest = item.url.match(/\/seguro-viagem\/([^/]+)$/)?.[1];
