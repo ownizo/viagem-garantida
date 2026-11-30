@@ -2,41 +2,26 @@
 import Layout from '../layouts/Layout.astro';
 import PageHeader from '../components/PageHeader.astro';
 
-// Página de teste do widget (iframe) da HelloSafe: fora do sitemap e sem indexação.
-const BASE = 'https://hellosafe.com/pt/travel-insurance/app';
-const params = 'intent=forTourism&ref=5n8zk5e2-cqsqzubk&utm_source=hellosafe-widget&utm_medium=affiliate&utm_campaign=widget-forTourism&embed=1';
-const src = `${BASE}?countryResidence=BR&${params}`;
+// Página de teste do widget da HelloSafe (script oficial): fora do sitemap e sem indexação.
 ---
 
 <Layout title="Teste do comparador" description="Página de teste do comparador embutido." noindex>
     <PageHeader eyebrow="Teste" title="Comparador embutido" intro="Página interna de teste do widget da HelloSafe. Não está ligada a partir do site." />
     <section class="container-vg pb-16">
-        <p class="mb-4 text-sm text-ink-soft">
-            País de residência: <a href="?residencia=BR" class="underline">Brasil</a> · <a href="?residencia=PT" class="underline">Portugal</a>
-        </p>
-        <iframe
-            id="hs-widget"
-            src={src}
-            data-base={BASE}
-            data-params={params}
-            title="Comparador de seguros de viagem"
-            width="100%"
-            height="780"
-            style="border:0;border-radius:16px;max-width:100%"
-            loading="lazy"
-            allow="payment; clipboard-write"
-        ></iframe>
-        <p style="margin:8px 0 0;font-size:13px;line-height:1.4;opacity:.75;text-align:center">
-            Comparador de seguros de viagem fornecido pela <a href="https://hellosafe.com/pt/travel-insurance" style="text-decoration:underline">HelloSafe</a>
-        </p>
+        <script
+            is:inline
+            src="https://atlas.hellosafe.com/widget.js"
+            data-ref="5n8zk5e2-sbkjnhgg"
+            data-lang="pt"
+            data-residence="BR"
+            data-intent="forTourism"
+            data-bg="f6f1e7"
+            data-contact="off"
+            data-height="780"
+            data-offset-top="84"
+            async></script>
     </section>
 </Layout>
-
-<script>
-    const r = new URLSearchParams(location.search).get('residencia');
-    const f = document.getElementById('hs-widget') as HTMLIFrameElement | null;
-    if (f && r && /^[A-Z]{2}$/.test(r)) f.src = `${f.dataset.base}?countryResidence=${r}&${f.dataset.params}`;
-</script>
 
 <script is:inline>
     // Eventos do widget HelloSafe → dataLayer do GTM (hellosafe_<nome>).
