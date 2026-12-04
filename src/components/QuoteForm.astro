@@ -7,7 +7,8 @@ import { PARTNER } from '../site';
  * Cotação e contratação acontecem no próprio widget, nesta página.
  * País de residência: país do visitante (/api/geo, geolocalização do Netlify) → ?residencia= → Brasil.
  * Tipo de viagem: ?purpose= (ou ?cancelamento=1) → intent do widget.
- * Eventos do widget (hellosafe:embed:event) → dataLayer do GTM, só com consentimento de estatística.
+ * Eventos do widget (hellosafe:embed:event) → dataLayer do GTM e diretamente para o GA4 (gtag), como hellosafe_<nome>;
+ * uma venda confirmada vai também como o evento "purchase" do GA4. Só com consentimento de estatística.
  */
 interface Props {
     /** Tipo de viagem por omissão (valores de TRIP_PURPOSES). */
@@ -51,13 +52,44 @@ const { purpose = '' } = Astro.props;
         humanitaria: 'humanitarian'
     };
 
-    type AnalyticsWindow = Window & { vgConsent?: { analytics: boolean }; dataLayer?: unknown[] };
-    function track(event: string, fields: Record<string, unknown> = {}) {
+    type Payload = Record<string, unknown>;
+    type AnalyticsWindow = Window & { vgConsent?: { analytics: boolean }; dataLayer?: unknown[]; gtag?: (...args: unknown[]) => void };
+    function consented(): boolean {
         const w = window as AnalyticsWindow;
-        if (w.vgConsent?.analytics !== true) return;
+        if (w.vgConsent) return w.vgConsent.analytics === true;
+        try {
+            return JSON.parse(localStorage.getItem('vg-consent') ?? 'null')?.analytics === true;
+        } catch {
+            return false;
+        }
+    }
+    function send(event: string, fields: Payload) {
+        const w = window as AnalyticsWindow;
         w.dataLayer = w.dataLayer || [];
         w.dataLayer.push({ event, ...fields });
+        // Direto para o GA4, sem precisar de etiquetas extra no GTM.
+        if (typeof w.gtag === 'function') {
+            const { items, ...rest } = fields;
+            const flat: Payload = {};
+            for (const [k, v] of Object.entries(rest)) {
+                if (v === null || v === undefined) continue;
+                flat[k] = typeof v === 'object' ? JSON.stringify(v) : v;
+            }
+            if (Array.isArray(items)) flat.items = items;
+            w.gtag('event', event, flat);
+        }
     }
+    // Eventos anteriores à resposta ao banner só seguem se o visitante aceitar a estatística.
+    const queue: [string, Payload][] = [];
+    function track(event: string, fields: Payload = {}) {
+        if (consented()) send(event, fields);
+        else queue.push([event, fields]);
+    }
+    window.addEventListener('vg:consent', (e) => {
+        if ((e as CustomEvent).detail?.analytics) queue.splice(0).forEach(([ev, f]) => send(ev, f));
+        else queue.length = 0;
+    });
+    const pick = (d: Payload, keys: string[]) => keys.map((k) => d[k]).find((v) => v !== undefined && v !== null && v !== '');
 
     const root = document.getElementById('quote-widget');
     if (root && !root.dataset.mounted) {
@@ -136,7 +168,22 @@ const { purpose = '' } = Astro.props;
             hideLoader();
             const msg = event.data;
             if (!msg || msg.type !== 'hellosafe:embed:event' || !msg.name) return;
-            track(`hellosafe_${msg.name}`, { ...(msg.data ?? {}), purpose });
+            const data: Payload = msg.data ?? {};
+            track(`hellosafe_${msg.name}`, { ...data, purpose });
+            // Venda confirmada também como "purchase" do GA4 (conversão e receita).
+            if (msg.name === 'sale_confirmed') {
+                const value = Number(pick(data, ['amount', 'value', 'price', 'total', 'premium']));
+                const currency = pick(data, ['currency', 'currencyCode', 'currency_code']);
+                const transactionId = pick(data, ['orderNumber', 'order_number', 'orderId', 'order_id', 'reference', 'saleId', 'sale_id', 'id']);
+                const insurer = pick(data, ['insurer', 'insurerName', 'insurer_name', 'provider']);
+                track('purchase', {
+                    ...(transactionId ? { transaction_id: String(transactionId) } : {}),
+                    ...(Number.isFinite(value) ? { value } : {}),
+                    ...(currency ? { currency: String(currency).toUpperCase() } : {}),
+                    items: [{ item_name: 'Seguro viagem', ...(insurer ? { item_brand: String(insurer) } : {}), item_category: purpose || 'viagem' }],
+                    purpose
+                });
+            }
         });
     }
 </script>
