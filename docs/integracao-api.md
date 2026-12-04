@@ -7,7 +7,7 @@ A cotação e a contratação acontecem no widget oficial da HelloSafe, embutido
 - **País de residência:** país do visitante (`/api/geo`, geolocalização do Netlify, guardado por sessão) → `?residencia=XX` → Brasil.
 - **Tipo de viagem:** `?purpose=` (ou `?cancelamento=1`) → `intent` do widget: lazer/trabalho/cruzeiro → `forTourism`, anual → `annual`, schengen → `schengenArea`, cancelamento → `cancellation`, estudos → `studyInternship`, working-holiday → `whv`, nomada → `digitalNomad`, expatriacao → `expat`, au-pair → `auPair`, humanitaria → `humanitarian`. Valores que o widget não aceita são ignorados por ele.
 - **Altura:** inicial 900 px (mobile) / 1100 px; o widget ajusta-se sozinho por postMessage.
-- **Medição:** com consentimento de estatística, os eventos do widget (`hellosafe:embed:event`) vão para o dataLayer do GTM como `hellosafe_<nome>` (ex.: `hellosafe_quote_viewed`, `hellosafe_offer_clicked`, `hellosafe_sale_confirmed`), mais `widget_residence` com o país usado e a origem (`geo`, `param`, `default`).
+- **Medição:** com consentimento de estatística, os eventos do widget (`hellosafe:embed:event`) vão para o dataLayer do GTM e diretamente para o GA4 (`gtag('event', …)`) como `hellosafe_<nome>` (`hellosafe_quote_viewed`, `hellosafe_offer_clicked`, `hellosafe_sale_confirmed`), mais `widget_residence` com o país usado e a origem (`geo`, `param`, `default`). Cada venda confirmada vai também como `purchase` do GA4 (`transaction_id`, `value`, `currency`, `items`), que o GA4 conta como conversão e receita. Eventos anteriores à resposta ao banner ficam em espera e só seguem se o visitante aceitar.
 
 O país e a bandeira mostrados dentro do widget pertencem à HelloSafe (iframe de outro domínio) e não podem ser alterados por CSS do site.
 
