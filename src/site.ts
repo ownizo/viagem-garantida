@@ -33,7 +33,7 @@ export const PARTNER = {
     website: 'https://hellosafe.com'
 } as const;
 
-export const LEGAL_UPDATED = '20 de novembro de 2026';
+export const LEGAL_UPDATED = '4 de dezembro de 2026';
 
 export const NAV = [
     { href: '/seguro-viagem', label: 'Destinos' },

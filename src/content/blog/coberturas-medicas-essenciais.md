@@ -75,7 +75,7 @@ Em Portugal, na Itália e em Cabo Verde, o CDAM dá ao brasileiro acesso à rede
 
 ## Compare pela proteção
 
-Na Viagem Garantida, as ofertas aparecem por padrão ordenadas pelo capital de despesas médicas, com o IPID e as condições gerais à vista. [Compare seguros para a sua viagem](/cotacao) ou veja o resumo das [principais coberturas](/coberturas).
+Na Viagem Garantida, você compara o capital de despesas médicas de cada oferta, com o IPID e as condições gerais à vista. [Compare seguros para a sua viagem](/cotacao) ou veja o resumo das [principais coberturas](/coberturas).
 
 <span id="guia-107"></span>
 

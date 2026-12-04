@@ -42,7 +42,7 @@ O nosso [índice de preços de seguro viagem](/precos-seguro-viagem) mostra, tod
 
 ## Como saber o preço exato
 
-O preço só é exato com os dados da sua viagem. No [comparador](/cotacao), indique o destino, as datas, as idades e, se quiser, o valor da viagem para o cancelamento: verá as ofertas disponíveis com o preço e as coberturas lado a lado — ordenadas, por padrão, pela proteção médica. Leia também [qual é o melhor seguro de viagem](/blog/melhor-seguro-de-viagem).
+O preço só é exato com os dados da sua viagem. No [comparador](/cotacao), indique o destino, as datas, as idades e, se quiser, o valor da viagem para o cancelamento: verá as ofertas disponíveis com o preço e as coberturas lado a lado, e pode ordená-las por cobertura. Leia também [qual é o melhor seguro de viagem](/blog/melhor-seguro-de-viagem).
 
 <span id="guia-092"></span>
 

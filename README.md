@@ -2,7 +2,7 @@
 
 Comparador de seguros de viagem — [viagemgarantida.com](https://viagemgarantida.com). Marca da Ownizo, Unipessoal Lda.: plataforma de informação e marketing; os seguros são comercializados pela HelloSafe.
 
-Astro 6 + Tailwind 4, publicado na Netlify. Páginas estáticas; o endpoint `/api/quote` corre como função serverless.
+Astro 6 + Tailwind 4, publicado na Netlify. Páginas estáticas; o comparador é o widget da HelloSafe (ver `docs/integracao-api.md`). `/api/geo` e os webhooks correm como funções serverless.
 
 ## Comandos
 
