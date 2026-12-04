@@ -65,5 +65,17 @@
         };
         document.addEventListener('visibilitychange', () => document.visibilityState === 'hidden' && end());
         window.addEventListener('pagehide', end);
+
+        // Eventos do comparador HelloSafe (preços mostrados, oferta escolhida, venda confirmada) → funil do CRM,
+        // ligados a esta página vista. O widget não envia dados pessoais; o CRM descarta qualquer campo que o pareça.
+        window.addEventListener('message', (e) => {
+            if (e.origin !== 'https://hellosafe.com') return;
+            const msg = e.data;
+            if (!msg || msg.type !== 'hellosafe:embed:event' || !['quote_viewed', 'offer_clicked', 'sale_confirmed'].includes(msg.name)) return;
+            const widget = document.getElementById('quote-widget');
+            const p = new URLSearchParams(location.search);
+            const tripType = p.get('purpose') || (p.get('cancelamento') === '1' ? 'cancelamento' : '') || widget?.dataset.purpose || '';
+            send({ action: 'widget-event', event: msg.name, visitId, sessionId: sessionId(), path: location.pathname, url: location.href, tripType, data: msg.data ?? {} }, msg.name === 'sale_confirmed');
+        });
     }
 </script>

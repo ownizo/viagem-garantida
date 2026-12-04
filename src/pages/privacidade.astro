@@ -20,7 +20,7 @@ import { SITE, OPERATOR, PARTNER, LEGAL_UPDATED } from '../site';
             <h2>2. Que dados tratamos</h2>
             <h3>a) Comparação de seguros</h3>
             <p>
-                A comparação funciona num <strong>widget da {PARTNER.name} embutido na página</strong>. Os dados da viagem que indicar nele (residência, destinos, datas, idades e opções) são enviados diretamente à {PARTNER.name}, não à Viagem Garantida; se escolher uma oferta, a contratação é concluída no mesmo widget, na plataforma da {PARTNER.name}. A Viagem Garantida não recebe nem guarda os dados da sua viagem, nome, contatos, pagamento ou dados de saúde. Para sugerir o país de residência, o site consulta o país aproximado da ligação através do serviço de alojamento (Netlify), sem guardar o endereço IP.
+                A comparação funciona num <strong>widget da {PARTNER.name} embutido na página</strong>. Os dados da viagem que indicar nele (residência, destinos, datas, idades e opções) são enviados diretamente à {PARTNER.name}, não à Viagem Garantida; se escolher uma oferta, a contratação é concluída no mesmo widget, na plataforma da {PARTNER.name}. A Viagem Garantida não recebe nem guarda os seus destinos, datas, idades, nome, contatos, pagamento ou dados de saúde; o contador de visitas regista apenas a utilização do comparador, sem dados pessoais (ver alínea c). Para sugerir o país de residência, o site consulta o país aproximado da ligação através do serviço de alojamento (Netlify), sem guardar o endereço IP.
             </p>
             <h3>b) Dados técnicos</h3>
             <p>
@@ -28,7 +28,7 @@ import { SITE, OPERATOR, PARTNER, LEGAL_UPDATED } from '../site';
             </p>
             <h3>c) Estatísticas de visitas</h3>
             <p>
-                Um contador próprio, sem cookies, registra cada página vista: endereço da página, origem da visita (site de origem e parâmetros de campanha), país, tipo de dispositivo e tempo na página. Não guarda o endereço IP nem a identificação do navegador. Se aceitar a categoria «Estatística», é usado também um identificador de sessão aleatório para agrupar as páginas da mesma visita. Estes dados são guardados na base de dados interna da {OPERATOR.legalName}, alojada na União Europeia (Supabase, Irlanda), e conservados até 25 meses.
+                Um contador próprio, sem cookies, registra cada página vista: endereço da página, origem da visita (site de origem e parâmetros de campanha), país, tipo de dispositivo e tempo na página. Regista também a utilização do comparador (preços mostrados, oferta escolhida, contratação confirmada, com o tipo de viagem, a seguradora, o preço e a moeda, sem nenhum dado pessoal). Não guarda o endereço IP nem a identificação do navegador. Se aceitar a categoria «Estatística», é usado também um identificador de sessão aleatório para agrupar as páginas da mesma visita. Estes dados são guardados na base de dados interna da {OPERATOR.legalName}, alojada na União Europeia (Supabase, Irlanda), e conservados até 25 meses.
             </p>
             <h3>d) Contatos por email</h3>
             <p>Se nos escrever, tratamos os dados que nos enviar (nome, email e conteúdo da mensagem) para lhe responder.</p>
