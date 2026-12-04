@@ -21,7 +21,7 @@ O que existe são critérios objetivos. São estes que usamos — e que recomend
 - **Ásia, América Latina, África**: capitais elevados e pagamento direto.
 - **Estados Unidos, Canadá, Japão, Suíça**: os capitais mais elevados que conseguir. Nestes países uma internação pode custar dezenas ou centenas de milhares de dólares.
 
-Por isso, no comparador da Viagem Garantida, **as ofertas aparecem ordenadas por padrão pelo capital de despesas médicas** e não pelo preço.
+Por isso, no comparador da Viagem Garantida, **confira sempre o capital de despesas médicas de cada oferta**, e não só o preço.
 
 ## 2. Repatriação e transporte sanitário
 

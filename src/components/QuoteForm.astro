@@ -1,556 +1,142 @@
 ---
-import { COUNTRIES } from '../lib/countries';
 import { DEFAULT_RESIDENCE } from '../lib/insurance/currency';
-import { TRIP_PURPOSES } from '../lib/insurance/types';
+import { PARTNER } from '../site';
 
-// Países de residência destacados no topo da lista (mercados de língua portuguesa).
-const FEATURED = [DEFAULT_RESIDENCE, 'PT', 'AO', 'CV', 'MZ', 'GW', 'ST', 'TL'];
-const featured = FEATURED.map((code) => COUNTRIES.find((c) => c.code === code)!).filter(Boolean);
-const suggestedDestinations = ['US', 'PT', 'AR', 'CL'].map(code => COUNTRIES.find(country => country.code === code)!);
-// Separadores rápidos (o select "Tipo de viagem" tem a lista completa).
-const TABS = [
-    { value: 'lazer', label: 'Férias' },
-    { value: 'anual', label: 'Anual multiviagem' },
-    { value: 'schengen', label: 'Visto Schengen' },
-    { value: 'cancelamento', label: 'Só cancelamento' }
-];
-// Formulário de comparação. POST /api/quote → ofertas da API HelloSafe Atlas (sem dados pessoais).
-// A escolha de uma oferta chama /api/checkout e redireciona para a contratação na HelloSafe.
+/**
+ * Comparador da HelloSafe (iframe embutido, carregado por https://atlas.hellosafe.com/widget.js).
+ * Cotação e contratação acontecem no próprio widget, nesta página.
+ * País de residência: país do visitante (/api/geo, geolocalização do Netlify) → ?residencia= → Brasil.
+ * Tipo de viagem: ?purpose= (ou ?cancelamento=1) → intent do widget.
+ * Eventos do widget (hellosafe:embed:event) → dataLayer do GTM, só com consentimento de estatística.
+ */
+interface Props {
+    /** Tipo de viagem por omissão (valores de TRIP_PURPOSES). */
+    purpose?: string;
+}
+const { purpose = '' } = Astro.props;
 ---
 
-<form id="quote-form" class="card relative space-y-8 bg-white p-6 shadow-[0_30px_70px_-40px_rgba(20,33,61,0.45)] sm:p-10" novalidate>
-    <fieldset class="space-y-5">
-        <legend class="mb-4 flex items-center gap-3 text-lg font-bold">
-            <span class="flex h-8 w-8 items-center justify-center rounded-full bg-sunset text-sm text-white">1</span> A viagem
-        </legend>
-        <div class="flex flex-wrap gap-2" role="group" aria-label="Tipo de viagem">
-            {TABS.map((t) => <button type="button" data-purpose-tab={t.value} class="purpose-tab rounded-full border border-ink/15 px-4 py-2 text-sm font-medium transition">{t.label}</button>)}
-        </div>
-        <div>
-            <label class="field-label" for="residence">Em que país você mora?</label>
-            <select class="field" id="residence" name="residence" required>
-                <optgroup label="Língua portuguesa">{featured.map((c) => <option value={c.code} selected={c.code === DEFAULT_RESIDENCE}>{c.name}</option>)}</optgroup>
-                <optgroup label="Todos os países">{COUNTRIES.map((c) => <option value={c.code}>{c.name}</option>)}</optgroup>
-            </select>
-            <p id="schengen-hint" class="mt-2 hidden text-xs leading-relaxed text-ink-soft">O seguro para visto Schengen destina-se a quem reside fora do espaço Schengen e precisa apresentar o seguro no consulado ou na fronteira.</p>
-        </div>
-        <div>
-            <label class="field-label" for="dest-input">Para onde você vai?</label>
-            <div class="flex gap-2">
-                <input class="field" id="dest-input" list="countries-list" placeholder="Digite o nome do país" autocomplete="off" />
-                <button type="button" id="dest-add" class="btn-ghost shrink-0 !px-5">Adicionar</button>
-            </div>
-            <div class="mt-3 flex flex-wrap gap-2" role="group" aria-label="Atalhos de destino">
-                {suggestedDestinations.map(country => (
-                    <button type="button" data-destination={country.code}
-                        aria-label={`Adicionar ${country.name}`}
-                        class="min-h-11 rounded-full border border-ink/20 px-3 text-sm font-medium text-ink hover:border-ink disabled:border-transparent disabled:bg-sand disabled:text-ink-soft">
-                        {country.name}
-                    </button>
-                ))}
-            </div>
-            <datalist id="countries-list">{COUNTRIES.map((c) => <option value={c.name} />)}</datalist>
-            <div id="dest-chips" class="mt-3 flex flex-wrap gap-2" aria-live="polite"></div>
-        </div>
-        <div class="grid gap-5 sm:grid-cols-2">
-            <div>
-                <label class="field-label" for="departureDate">Data de ida</label>
-                <input class="field" type="date" id="departureDate" name="departureDate" required />
-            </div>
-            <div>
-                <label class="field-label" for="returnDate">Data de volta</label>
-                <input class="field" type="date" id="returnDate" name="returnDate" required />
-            </div>
-            <div class="sm:col-span-2">
-                <label class="field-label" for="purpose">Tipo de viagem</label>
-                <select class="field" id="purpose" name="purpose">
-                    {TRIP_PURPOSES.map((p) => <option value={p.value}>{p.label}</option>)}
-                </select>
-            </div>
-        </div>
-    </fieldset>
-
-    <fieldset class="space-y-5">
-        <legend class="mb-4 flex items-center gap-3 text-lg font-bold">
-            <span class="flex h-8 w-8 items-center justify-center rounded-full bg-sunset text-sm text-white">2</span> Quem viaja
-        </legend>
-        <p class="-mt-2 text-sm text-ink-soft">Informe a idade de cada pessoa na data de ida.</p>
-        <div id="travellers" class="flex flex-wrap gap-3"></div>
-        <button type="button" id="add-traveller" class="btn-ghost !py-2 text-xs">+ Adicionar viajante</button>
-        <label class="flex cursor-pointer items-start gap-3 text-sm leading-relaxed">
-            <input type="checkbox" id="extremeSports" class="mt-1 h-5 w-5 accent-[#E2600F]" />
-            <span>Vamos praticar esportes de aventura (esqui, mergulho, trekking em altitude…)</span>
-        </label>
-    </fieldset>
-
-    <fieldset class="space-y-5">
-        <legend class="mb-4 flex items-center gap-3 text-lg font-bold">
-            <span class="flex h-8 w-8 items-center justify-center rounded-full bg-sunset text-sm text-white">3</span> Cancelamento
-        </legend>
-        <label id="cancel-label" class="flex cursor-pointer items-start gap-3 rounded-2xl border border-ink/10 bg-paper/60 p-4">
-            <input type="checkbox" id="cancellation" class="mt-1 h-5 w-5 accent-[#E2600F]" />
-            <span class="text-sm leading-relaxed">
-                <strong class="block text-ink">Quero cobertura de cancelamento</strong>
-                Confira as opções para despesas não reembolsáveis se você precisar cancelar por um motivo coberto.
-            </span>
-        </label>
-        <div id="cancel-wrap" class="hidden grid gap-5 sm:grid-cols-2">
-            <div>
-                <label class="field-label" id="trip-price-label" for="tripPrice">Custo total da viagem (R$)</label>
-                <input class="field" type="number" min="0.01" max="1000000" step="0.01" id="tripPrice" name="tripPrice" placeholder="Ex.: 4800, para todo o grupo" />
-            </div>
-            <div>
-                <label class="field-label" for="tripBookedDate">Data da reserva</label>
-                <input class="field" type="date" id="tripBookedDate" name="tripBookedDate" />
-            </div>
-        </div>
-    </fieldset>
-
-    <div class="hidden" aria-hidden="true">
-        <label>Website <input name="website" tabindex="-1" autocomplete="off" /></label>
+<p class="mb-3 flex items-start gap-2 text-sm font-semibold text-ink sm:items-center">
+    <svg class="mt-0.5 shrink-0 text-[#00665c] sm:mt-0" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <rect x="4" y="10" width="16" height="11" rx="2.5" stroke="currentColor" stroke-width="2.2"></rect>
+        <path d="M8 10V7a4 4 0 0 1 8 0v3" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"></path>
+    </svg>
+    <span>Compare grátis aqui. Contratação online segura com a {PARTNER.name}, corretora de seguros registrada (ORIAS n.º {PARTNER.orias}).</span>
+</p>
+<div
+    id="quote-widget"
+    class="card relative min-h-[420px] overflow-hidden bg-white !p-1.5 shadow-[0_30px_70px_-40px_rgba(20,33,61,0.45)] sm:!p-4"
+    data-residence={DEFAULT_RESIDENCE}
+    data-purpose={purpose}
+>
+    <div data-loader class="pointer-events-none absolute inset-x-0 top-24 flex justify-center" aria-hidden="true">
+        <span class="h-8 w-8 animate-spin rounded-full border-[3px] border-sunset/20 border-t-sunset"></span>
     </div>
-
-    <div id="form-error" class="hidden rounded-2xl border border-red-200 bg-red-50 p-4 text-sm text-red-800" role="alert"></div>
-
-    <div class="flex flex-col gap-4 border-t border-ink/10 pt-6 sm:flex-row sm:items-center sm:justify-between">
-        <p class="max-w-sm text-xs leading-relaxed text-ink-soft">Comparação gratuita e sem dados pessoais. Os dados da viagem são enviados à HelloSafe para calcular os preços. <a href="/privacidade" class="underline">Privacidade</a></p>
-        <button type="submit" class="btn bg-[#00665c] text-white hover:bg-[#004e47] px-8 py-4 text-base" id="submit-btn">Comparar planos</button>
-    </div>
-</form>
-
-<!-- Sem ofertas disponíveis -->
-<div id="quote-received" class="card hidden bg-white p-10 text-center" role="status" aria-live="polite">
-    <div class="mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-sea/10">
-        <svg width="30" height="30" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7" stroke="#0F3360" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path></svg>
-    </div>
-    <h2 class="mt-6 text-2xl sm:text-3xl">Sem ofertas no momento</h2>
-    <p class="mx-auto mt-3 max-w-md text-ink-soft">Não foi possível obter ofertas para esta viagem neste momento. Experimente alterar as datas, os destinos ou as opções, ou tente novamente dentro de alguns minutos.</p>
-    <button type="button" id="retry-trip" class="btn-primary mt-6">Alterar os dados da viagem</button>
 </div>
 
-<!-- Ofertas -->
-<section id="quote-offers" class="hidden" aria-live="polite">
-    <div id="sandbox-banner" class="mb-6 hidden rounded-2xl border-2 border-dashed border-sunset bg-sunset/5 p-4 text-sm font-semibold text-sunset-deep">
-        Modo de teste. Os preços e as seguradoras são fictícios, e o checkout sandbox aceita apenas simulações.
-    </div>
-    <div class="flex flex-wrap items-end justify-between gap-4">
-        <div>
-            <h2 class="text-2xl sm:text-3xl"><span data-count></span> seguros para a sua viagem</h2>
-            <p class="mt-2 text-sm text-ink-soft">Referência <strong class="font-mono" data-ref></strong> · <span data-trip></span></p>
-        </div>
-        <div class="flex items-center gap-2 text-sm">
-            <span class="text-ink-soft">Ordenar por</span>
-            <button type="button" data-sort="protection" class="rounded-full bg-ink px-4 py-2 font-medium text-paper">Proteção médica</button>
-            <button type="button" data-sort="price" class="rounded-full border border-ink/15 px-4 py-2 font-medium">Preço</button>
-        </div>
-    </div>
-    <p id="currency-order" class="mt-3 text-sm text-ink-soft"></p>
-    <div id="offers-list" class="mt-8 space-y-5"></div>
-    <p class="mt-8 text-xs leading-relaxed text-ink-soft">
-        Ofertas e preços fornecidos em tempo real pela HelloSafe (HELLO SAFE SAS, intermediário de seguros registrado na França no ORIAS n.º 21008038), que comercializa estes seguros; a contratação e o pagamento são feitos na plataforma da HelloSafe. A Viagem Garantida não vende seguros e é remunerada pela HelloSafe por cada seguro contratado. A comparação não abrange todos os seguros do mercado. Leia o IPID e as condições gerais antes de contratar. <a href="/termos" class="underline">Termos</a>
-    </p>
-    <button type="button" id="edit-trip" class="btn-ghost mt-6">Alterar os dados da viagem</button>
-</section>
-
 <script>
-    import { quoteCurrency } from '../lib/insurance/currency';
-    type Guarantee = { state: string; value?: number | null; franchise?: number; franchiseDetails?: string };
-    type Offer = {
-        offerId: number;
-        productName: string;
-        plan?: string;
-        insurer: string;
-        imageUrl?: string | null;
-        price: { amount: number; currency: string; isStartingPrice: boolean };
-        guaranteeCurrency: string;
-        guarantees: Record<string, Guarantee>;
-        highlights: { included: string[]; excluded: string[] };
-        documents: { cgvUrl?: string | null; ipidUrl?: string | null };
-        position: number;
+    const REF = '5n8zk5e2-sbkjnhgg';
+    const INTENT: Record<string, string> = {
+        lazer: 'forTourism',
+        trabalho: 'forTourism',
+        cruzeiro: 'forTourism',
+        anual: 'annual',
+        schengen: 'schengenArea',
+        cancelamento: 'cancellation',
+        estudos: 'studyInternship',
+        'working-holiday': 'whv',
+        nomada: 'digitalNomad',
+        expatriacao: 'expat',
+        'au-pair': 'auPair',
+        humanitaria: 'humanitarian'
     };
 
-    const $ = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
-    const form = $<HTMLFormElement>('quote-form');
-    function track(event: string, fields: Record<string, string | number> = {}) {
-        const analyticsWindow = window as Window & { vgConsent?: { analytics: boolean }; dataLayer?: unknown[] };
-        if (analyticsWindow.vgConsent?.analytics === true) analyticsWindow.dataLayer?.push({ event, ...fields });
-    }
-    form.addEventListener('input', () => track('quote_start'), { once: true });
-    const travellersBox = $('travellers');
-    const cancel = $<HTMLInputElement>('cancellation');
-    const cancelWrap = $('cancel-wrap');
-    const errorBox = $('form-error');
-    const submitBtn = $<HTMLButtonElement>('submit-btn');
-    const destInput = $<HTMLInputElement>('dest-input');
-    const chips = $('dest-chips');
-    const residence = $<HTMLSelectElement>('residence');
-
-    // Mapa nome ↔ código a partir do select de residência (mesma lista de países)
-    const byName = new Map<string, string>();
-    const byCode = new Map<string, string>();
-    for (const o of Array.from(residence.options)) {
-        if (!o.value) continue;
-        byName.set(o.text.toLocaleLowerCase('pt-BR'), o.value);
-        byCode.set(o.value, o.text);
-    }
-    const destinations: string[] = [];
-
-    const shortcuts = form.querySelectorAll<HTMLButtonElement>('button[data-destination]');
-    function renderChips() {
-        for (const button of shortcuts) {
-            button.disabled = destinations.includes(button.dataset.destination!) || destinations.length >= 20;
-        }
-        chips.innerHTML = '';
-        for (const code of destinations) {
-            const chip = document.createElement('span');
-            chip.className = 'inline-flex items-center gap-2 rounded-full bg-ink px-4 py-1.5 text-sm text-paper';
-            chip.textContent = byCode.get(code) ?? code;
-            const x = document.createElement('button');
-            x.type = 'button';
-            x.className = 'text-paper/60 hover:text-paper';
-            x.setAttribute('aria-label', `Remover ${chip.textContent}`);
-            x.textContent = '×';
-            x.onclick = () => {
-                destinations.splice(destinations.indexOf(code), 1);
-                renderChips();
-            };
-            chip.appendChild(x);
-            chips.appendChild(chip);
-        }
-    }
-    function addDestination(value: string) {
-        const v = value.trim();
-        const code = byName.get(v.toLocaleLowerCase('pt-BR')) ?? (byCode.has(v.toUpperCase()) ? v.toUpperCase() : undefined);
-        if (!code) return false;
-        if (!destinations.includes(code) && destinations.length < 20) destinations.push(code);
-        destInput.value = '';
-        renderChips();
-        return true;
-    }
-    for (const button of shortcuts) {
-        button.addEventListener('click', () => {
-            const code = button.dataset.destination!;
-            addDestination(code);
-            form.dispatchEvent(new Event('input'));
-            track('destination_shortcut', { destination: code });
-        });
-    }
-    destInput.addEventListener('change', () => addDestination(destInput.value));
-    destInput.addEventListener('keydown', (e) => {
-        if (e.key === 'Enter') {
-            e.preventDefault();
-            addDestination(destInput.value);
-        }
-    });
-    $('dest-add').addEventListener('click', () => {
-        if (!addDestination(destInput.value)) destInput.focus();
-    });
-
-    function addTraveller(age = '') {
-        const n = travellersBox.children.length + 1;
-        const wrap = document.createElement('div');
-        wrap.className = 'flex items-center gap-2 rounded-2xl border border-ink/10 bg-paper/60 py-2 pl-4 pr-2';
-        wrap.innerHTML = `<label class="text-xs font-semibold text-ink-soft" for="age-${n}">Viajante ${n}</label>
-            <input id="age-${n}" class="field !w-24 !px-2 !py-2 text-center" type="number" min="0" max="120" placeholder="anos" data-age required value="${age}">
-            <button type="button" class="h-8 w-8 rounded-full text-ink/40 hover:bg-white hover:text-ink" aria-label="Remover viajante ${n}">×</button>`;
-        wrap.querySelector('button')!.addEventListener('click', () => travellersBox.children.length > 1 && wrap.remove());
-        travellersBox.appendChild(wrap);
+    type AnalyticsWindow = Window & { vgConsent?: { analytics: boolean }; dataLayer?: unknown[] };
+    function track(event: string, fields: Record<string, unknown> = {}) {
+        const w = window as AnalyticsWindow;
+        if (w.vgConsent?.analytics !== true) return;
+        w.dataLayer = w.dataLayer || [];
+        w.dataLayer.push({ event, ...fields });
     }
 
-    // Pré-preenchimento (mini-formulário da página inicial ou links internos)
-    const params = new URLSearchParams(location.search);
-    const today = new Date().toISOString().slice(0, 10);
-    const count = Math.min(Math.max(Number(params.get('viajantes')) || 1, 1), 10);
-    for (let i = 0; i < count; i++) addTraveller();
-    for (const c of (params.get('destinos') ?? '').split(',')) if (c) addDestination(c);
-    for (const key of ['departureDate', 'returnDate', 'purpose'] as const) {
-        const v = params.get(key);
-        const el = form.elements.namedItem(key) as HTMLInputElement | null;
-        if (v && el) el.value = v;
-    }
-    if (params.get('aventura') === '1') $<HTMLInputElement>('extremeSports').checked = true;
-    const resParam = (params.get('residencia') ?? '').trim().toUpperCase();
-    if (resParam && byCode.has(resParam)) residence.value = resParam;
-    if (params.get('cancelamento') === '1') cancel.checked = true;
-    for (const k of ['departureDate', 'returnDate']) (form.elements.namedItem(k) as HTMLInputElement).min = today;
-    (form.elements.namedItem('tripBookedDate') as HTMLInputElement).max = today;
-    $('add-traveller').addEventListener('click', () => travellersBox.children.length < 50 && addTraveller());
+    const root = document.getElementById('quote-widget');
+    if (root && !root.dataset.mounted) {
+        root.dataset.mounted = '1';
+        const params = new URLSearchParams(location.search);
+        const isCode = (c: unknown): c is string => typeof c === 'string' && /^[A-Z]{2}$/.test(c);
+        const residenceParam = (params.get('residencia') ?? '').trim().toUpperCase();
+        const purpose = params.get('purpose') || (params.get('cancelamento') === '1' ? 'cancelamento' : '') || root.dataset.purpose || '';
 
-    // Tipo de viagem: separadores rápidos ↔ select, e regras de cada tipo
-    const purposeSel = $<HTMLSelectElement>('purpose');
-    const tripPriceInput = $<HTMLInputElement>('tripPrice');
-    const tripPriceLabel = $('trip-price-label');
-    let tripPriceCurrency = quoteCurrency(residence.value);
-    const SCHENGEN = new Set(['AT', 'BE', 'BG', 'HR', 'CZ', 'DK', 'EE', 'FI', 'FR', 'DE', 'GR', 'HU', 'IS', 'IT', 'LV', 'LI', 'LT', 'LU', 'MT', 'NL', 'NO', 'PL', 'PT', 'RO', 'SK', 'SI', 'ES', 'SE', 'CH']);
-    let forcedCancel = false;
-    function syncPurpose() {
-        const p = purposeSel.value;
-        document.querySelectorAll<HTMLButtonElement>('[data-purpose-tab]').forEach((b) => {
-            const on = b.dataset.purposeTab === p;
-            b.classList.toggle('bg-ink', on);
-            b.classList.toggle('text-paper', on);
-            b.classList.toggle('border-ink', on);
-            b.setAttribute('aria-pressed', String(on));
-        });
-        const onlyCancel = p === 'cancelamento';
-        if (onlyCancel && !cancel.checked) {
-            cancel.checked = true;
-            forcedCancel = true;
-        } else if (!onlyCancel && forcedCancel) {
-            cancel.checked = false;
-            forcedCancel = false;
-        }
-        cancel.disabled = onlyCancel;
-        tripPriceInput.required = cancel.checked;
-        cancelWrap.classList.toggle('hidden', !cancel.checked);
-        $('schengen-hint').classList.toggle('hidden', !(p === 'schengen' && (!residence.value || SCHENGEN.has(residence.value))));
-    }
-    document.querySelectorAll<HTMLButtonElement>('[data-purpose-tab]').forEach((b) =>
-        b.addEventListener('click', () => {
-            purposeSel.value = b.dataset.purposeTab!;
-            syncPurpose();
-        })
-    );
-    purposeSel.addEventListener('change', syncPurpose);
-    function syncTripPriceCurrency() {
-        const currency = quoteCurrency(residence.value);
-        if (currency !== tripPriceCurrency) tripPriceInput.value = '';
-        tripPriceCurrency = currency;
-        tripPriceLabel.textContent = `Custo total da viagem (${currency === 'BRL' ? 'R$' : '€'})`;
-    }
-    residence.addEventListener('change', () => {
-        syncTripPriceCurrency();
-        syncPurpose();
-    });
-    syncTripPriceCurrency();
-    cancel.addEventListener('change', syncPurpose);
-    syncPurpose();
-
-    // ---------- Apresentação das ofertas ----------
-    const LABELS: [string, string][] = [
-        ['hospitalFeesAbroad', 'Despesas médicas no exterior'],
-        ['rapatriationAssistance', 'Repatriação'],
-        ['directBilling', 'Pagamento direto ao hospital'],
-        ['cancelTrip', 'Cancelamento'],
-        ['earlyReturn', 'Retorno antecipado'],
-        ['privateRc', 'Responsabilidade civil'],
-        ['suitcaseInsurance', 'Bagagem'],
-        ['preExistingConditions', 'Doenças preexistentes'],
-        ['extremeSports', 'Esportes radicais']
-    ];
-    const money = (v: number, cur: string) =>
-        new Intl.NumberFormat('pt-BR', { style: 'currency', currency: cur }).format(v);
-
-    function guaranteeText(g: Guarantee | undefined, cur: string): { text: string; ok: boolean } {
-        if (!g) return { text: '—', ok: false };
-        switch (g.state) {
-            case 'value':
-                return g.value != null ? { text: `Até ${money(g.value, cur)}`, ok: true } : { text: 'Incluído', ok: true };
-            case 'unlimited':
-                return { text: 'Ilimitado', ok: true };
-            case 'actual_costs':
-                return { text: 'Custos reais', ok: true };
-            case 'included':
-                return { text: 'Incluído', ok: true };
-            case 'per_day':
-                return { text: g.value != null ? `${money(g.value, cur)} / dia` : 'Por dia', ok: true };
-            case 'return_ticket':
-                return { text: 'Bilhete de retorno', ok: true };
-            case 'trip_price':
-                return { text: g.value != null ? `Até ${money(g.value, cur)}` : 'Até ao custo da viagem', ok: true };
-            case 'many_reasons':
-                return { text: 'Lista de motivos', ok: true };
-            case 'any_justified_reason':
-                return { text: 'Qualquer motivo justificado', ok: true };
-            case 'number':
-                return { text: String(g.value ?? ''), ok: true };
-            case 'percentage':
-                return { text: `${g.value ?? ''}%`, ok: true };
-            case 'not_available':
-                return { text: 'Não incluído', ok: false };
-            default:
-                return { text: 'Ver condições', ok: true };
-        }
-    }
-    // Pontuação para ordenar por proteção médica
-    const medicalScore = (o: Offer) => {
-        const g = o.guarantees.hospitalFeesAbroad;
-        if (!g || g.state === 'not_available') return 0;
-        if (g.state === 'unlimited' || g.state === 'actual_costs') return Number.MAX_SAFE_INTEGER;
-        return g.value ?? 1;
-    };
-
-    let offers: Offer[] = [];
-    let reference = '';
-
-    const escapeHtml = (s: string) => s.replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]!);
-    const safeUrl = (u?: string | null) => (u && /^https:\/\//.test(u) ? escapeHtml(u) : '');
-
-    function renderOffers(sort: 'protection' | 'price') {
-        const priceOrder = (a: Offer, b: Offer) =>
-            a.price.currency.localeCompare(b.price.currency) || a.price.amount - b.price.amount;
-        const list = [...offers].sort((a, b) => {
-            if (sort === 'price') return priceOrder(a, b);
-            return a.guaranteeCurrency.localeCompare(b.guaranteeCurrency) || medicalScore(b) - medicalScore(a) || priceOrder(a, b);
-        });
-        const currencies = new Set(offers.map(o => sort === 'price' ? o.price.currency : o.guaranteeCurrency));
-        $('currency-order').textContent = currencies.size > 1 ? 'Ofertas agrupadas por moeda para comparar valores na mesma unidade.' : '';
-        $('offers-list').innerHTML = list
-            .map((o) => {
-                const rows = LABELS.filter(([slug]) => o.guarantees[slug])
-                    .map(([slug, label]) => {
-                        const t = guaranteeText(o.guarantees[slug], o.guaranteeCurrency);
-                        const guarantee = o.guarantees[slug];
-                        const deductible = guarantee.franchise == null ? '' : 'Franquia: ' + money(guarantee.franchise, o.guaranteeCurrency);
-                        const fr = [deductible, guarantee.franchiseDetails].filter(Boolean).join(' · ');
-                        return `<li class="flex items-start justify-between gap-4 border-t border-ink/5 py-2 text-sm"><span class="text-ink-soft">${label}${
-                            fr ? `<span class="block text-xs text-ink/40">${escapeHtml(fr)}</span>` : ''
-                        }</span><span class="shrink-0 text-right font-semibold ${t.ok ? 'text-ink' : 'text-ink/35'}">${escapeHtml(t.text)}</span></li>`;
-                    })
-                    .join('');
-                const ipid = safeUrl(o.documents.ipidUrl);
-                const cgv = safeUrl(o.documents.cgvUrl);
-                const docs = [
-                    ipid ? `<a class="underline hover:text-sunset-deep" href="${ipid}" target="_blank" rel="noopener">Documento de informação (IPID)</a>` : '',
-                    cgv ? `<a class="underline hover:text-sunset-deep" href="${cgv}" target="_blank" rel="noopener">Condições gerais</a>` : ''
-                ]
-                    .filter(Boolean)
-                    .join(' · ');
-                const img = safeUrl(o.imageUrl);
-                const inc = o.highlights.included.slice(0, 3).map((h) => `<li>✓ ${escapeHtml(h)}</li>`).join('');
-                const exc = o.highlights.excluded.slice(0, 2).map((h) => `<li class="text-ink/45">✕ ${escapeHtml(h)}</li>`).join('');
-                return `<article class="grid gap-6 rounded-3xl border border-ink/10 bg-white p-6 sm:p-8 lg:grid-cols-[1.6fr_1fr]">
-                    <div>
-                        <div class="flex items-center gap-4">
-                            ${img ? `<img src="${img}" alt="" width="48" height="48" class="h-12 w-12 rounded-xl" loading="lazy">` : ''}
-                            <div>
-                                <h3 class="text-lg leading-tight">${escapeHtml(o.productName)}</h3>
-                                <p class="text-sm text-ink-soft">Seguradora: ${escapeHtml(o.insurer)}</p>
-                            </div>
-                        </div>
-                        <ul class="mt-5">${rows}</ul>
-                        ${inc || exc ? `<ul class="mt-4 space-y-1 text-xs text-ink-soft">${inc}${exc}</ul>` : ''}
-                    </div>
-                    <div class="flex flex-col justify-between gap-5 rounded-2xl bg-paper/70 p-6">
-                        <div>
-                            <p class="text-xs font-semibold uppercase tracking-[0.15em] text-ink-soft">${o.price.isStartingPrice ? 'A partir de' : 'Preço total'}</p>
-                            <p class="mt-1 text-4xl font-bold tracking-tight">${money(o.price.amount, o.price.currency)}</p>
-                            <p class="mt-1 text-xs text-ink-soft">para todos os viajantes</p>
-                        </div>
-                        <div>
-                            <button type="button" data-offer="${o.offerId}" class="btn-sunset w-full py-4">Escolher este seguro</button>
-                            ${docs ? `<p class="mt-3 text-xs leading-relaxed text-ink-soft">${docs}</p>` : ''}
-                        </div>
-                    </div>
-                </article>`;
-            })
-            .join('');
-        document.querySelectorAll<HTMLButtonElement>('[data-sort]').forEach((btn) => {
-            btn.className = `rounded-full px-4 py-2 font-medium ${btn.dataset.sort === sort ? 'bg-ink text-paper' : 'border border-ink/15'}`;
-        });
-    }
-
-    document.querySelectorAll<HTMLButtonElement>('[data-sort]').forEach((b) => b.addEventListener('click', () => renderOffers(b.dataset.sort as 'protection' | 'price')));
-
-    $('offers-list').addEventListener('click', async (e) => {
-        const btn = (e.target as HTMLElement).closest<HTMLButtonElement>('[data-offer]');
-        if (!btn) return;
-        const label = btn.textContent;
-        btn.disabled = true;
-        btn.textContent = 'Abrindo a contratação…';
-        try {
-            const res = await fetch('/api/checkout', {
-                method: 'POST',
-                headers: { 'Content-Type': 'application/json' },
-                body: JSON.stringify({ reference, offerId: Number(btn.dataset.offer) })
-            });
-            const data = await res.json();
-            if (!data.ok) throw new Error(data.error);
-            if (data.mode === 'live') track('quote_checkout');
-            window.location.href = data.url;
-        } catch (err) {
-            alert((err as Error).message || 'Não foi possível abrir a contratação.');
-            btn.disabled = false;
-            btn.textContent = label;
-        }
-    });
-
-    $('retry-trip').addEventListener('click', () => {
-        $('quote-received').classList.add('hidden');
-        form.classList.remove('hidden');
-        form.scrollIntoView({ behavior: 'smooth' });
-    });
-    $('edit-trip').addEventListener('click', () => {
-        $('quote-offers').classList.add('hidden');
-        form.classList.remove('hidden');
-        form.scrollIntoView({ behavior: 'smooth' });
-    });
-
-    // ---------- Envio ----------
-    form.addEventListener('submit', async (e) => {
-        e.preventDefault();
-        errorBox.classList.add('hidden');
-        if (destInput.value) addDestination(destInput.value);
-        if (!destinations.length) {
-            errorBox.textContent = 'Indique pelo menos um país de destino.';
-            errorBox.classList.remove('hidden');
-            destInput.focus();
-            return;
-        }
-        if (!form.reportValidity()) return;
-
-        const f = new FormData(form);
-        const source: Record<string, string> = { page: location.pathname };
-        for (const k of ['utm_source', 'utm_medium', 'utm_campaign']) if (params.get(k)) source[k] = params.get(k)!;
-        const payload = {
-            residence: residence.value,
-            destinations,
-            departureDate: f.get('departureDate') as string,
-            returnDate: f.get('returnDate') as string,
-            purpose: f.get('purpose'),
-            travellers: Array.from(travellersBox.querySelectorAll<HTMLInputElement>('[data-age]')).map((i) => ({ age: Number(i.value) })),
-            cancellation: cancel.checked || f.get('purpose') === 'cancelamento',
-            tripPrice: cancel.checked && f.get('tripPrice') ? Number(f.get('tripPrice')) : undefined,
-            tripBookedDate: cancel.checked && f.get('tripBookedDate') ? f.get('tripBookedDate') : undefined,
-            extremeSports: $<HTMLInputElement>('extremeSports').checked,
-            website: (f.get('website') as string) || undefined,
-            source
-        };
-
-        track('quote_submit', { destination: destinations.join(','), profile: purposeSel.value });
-        submitBtn.disabled = true;
-        submitBtn.textContent = 'Comparando seguros…';
-        try {
-            const res = await fetch('/api/quote', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(payload) });
-            const data = await res.json();
-            if (!res.ok && res.status >= 500) throw new Error('A cotação está temporariamente indisponível. Tente novamente em alguns minutos.');
-            if (!data.ok) throw new Error((data.fieldErrors ?? []).map((x: { message: string }) => x.message).join(' · ') || data.error);
-
-            reference = data.result.reference;
-            document.querySelectorAll('[data-ref]').forEach((el) => (el.textContent = reference));
-            form.classList.add('hidden');
-
-            if (data.result.status === 'offers') {
-                offers = data.result.offers;
-                if (data.result.mode === 'live') track('quote_offers', { count: offers.length });
-                document.querySelector('[data-count]')!.textContent = String(offers.length);
-                const fmt = (d: string) => new Date(d + 'T12:00:00').toLocaleDateString('pt-BR', { day: 'numeric', month: 'short' });
-                document.querySelector('[data-trip]')!.textContent = `${destinations.map((c) => byCode.get(c)).join(', ')} · ${fmt(payload.departureDate)} – ${fmt(payload.returnDate)} · ${payload.travellers.length} viajante(s)`;
-                $('sandbox-banner').classList.toggle('hidden', data.result.mode !== 'sandbox');
-                renderOffers('protection');
-                $('quote-offers').classList.remove('hidden');
-                $('quote-offers').scrollIntoView({ behavior: 'smooth' });
-            } else {
-                track('quote_no_offers');
-                $('quote-received').classList.remove('hidden');
-                $('quote-received').scrollIntoView({ behavior: 'smooth', block: 'center' });
+        // País de residência: país detetado (guardado por sessão) → ?residencia= → Brasil.
+        let source = 'default';
+        async function geoCountry(): Promise<string | null> {
+            try {
+                const cached = sessionStorage.getItem('vg-geo');
+                if (cached !== null) return isCode(cached) ? cached : null;
+            } catch {
+                /* armazenamento indisponível */
             }
-        } catch (err) {
-            errorBox.textContent = (err as Error).message || 'Ocorreu um erro. Tente novamente dentro de instantes.';
-            errorBox.classList.remove('hidden');
-        } finally {
-            submitBtn.disabled = false;
-            submitBtn.textContent = 'Comparar planos';
+            try {
+                const ctrl = new AbortController();
+                const timer = setTimeout(() => ctrl.abort(), 1500);
+                const res = await fetch('/api/geo', { signal: ctrl.signal, cache: 'no-store' });
+                clearTimeout(timer);
+                const country = res.ok ? (await res.json())?.country : null;
+                try {
+                    sessionStorage.setItem('vg-geo', isCode(country) ? country : '');
+                } catch {
+                    /* armazenamento indisponível */
+                }
+                return isCode(country) ? country : null;
+            } catch {
+                return null;
+            }
         }
-    });
+        async function detectResidence(): Promise<string> {
+            const geo = await geoCountry();
+            if (geo) {
+                source = 'geo';
+                return geo;
+            }
+            if (isCode(residenceParam)) {
+                source = 'param';
+                return residenceParam;
+            }
+            return root!.dataset.residence!;
+        }
+
+        const loader = root.querySelector('[data-loader]');
+        const hideLoader = () => loader?.remove();
+        setTimeout(hideLoader, 10000);
+        new MutationObserver((_, obs) => {
+            const frame = root.querySelector('iframe');
+            if (!frame) return;
+            obs.disconnect();
+            frame.addEventListener('load', hideLoader, { once: true });
+        }).observe(root, { childList: true, subtree: true });
+
+        detectResidence().then((residence) => {
+            const s = document.createElement('script');
+            s.src = 'https://atlas.hellosafe.com/widget.js';
+            s.async = true;
+            s.dataset.ref = REF;
+            s.dataset.lang = 'pt';
+            s.dataset.residence = residence;
+            if (INTENT[purpose]) s.dataset.intent = INTENT[purpose];
+            s.dataset.bg = 'transparent';
+            s.dataset.contact = 'off';
+            s.dataset.height = window.matchMedia('(max-width: 639px)').matches ? '900' : '1100';
+            root.appendChild(s);
+            track('widget_residence', { residence, source });
+        });
+
+        // Eventos do widget HelloSafe → dataLayer do GTM (hellosafe_<nome>).
+        window.addEventListener('message', (event) => {
+            if (event.origin !== 'https://hellosafe.com') return;
+            hideLoader();
+            const msg = event.data;
+            if (!msg || msg.type !== 'hellosafe:embed:event' || !msg.name) return;
+            track(`hellosafe_${msg.name}`, { ...(msg.data ?? {}), purpose });
+        });
+    }
 </script>

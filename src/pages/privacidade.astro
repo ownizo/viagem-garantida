@@ -20,7 +20,7 @@ import { SITE, OPERATOR, PARTNER, LEGAL_UPDATED } from '../site';
             <h2>2. Que dados tratamos</h2>
             <h3>a) Comparação de seguros</h3>
             <p>
-                Para lhe mostrar ofertas, o formulário de comparação pede apenas os <strong>dados da viagem</strong>: país de residência, países de destino, datas, tipo de viagem, idade de cada viajante e, se o indicar, o custo total da viagem, a data da reserva e a prática de esportes de aventura. Não pedimos nome, email, telefone, morada nem dados de saúde.
+                A comparação funciona num <strong>widget da {PARTNER.name} embutido na página</strong>. Os dados da viagem que indicar nele (residência, destinos, datas, idades e opções) são enviados diretamente à {PARTNER.name}, não à Viagem Garantida; se escolher uma oferta, a contratação é concluída no mesmo widget, na plataforma da {PARTNER.name}. A Viagem Garantida não recebe nem guarda os dados da sua viagem, nome, contatos, pagamento ou dados de saúde. Para sugerir o país de residência, o site consulta o país aproximado da ligação através do serviço de alojamento (Netlify), sem guardar o endereço IP.
             </p>
             <h3>b) Dados técnicos</h3>
             <p>
@@ -39,8 +39,8 @@ import { SITE, OPERATOR, PARTNER, LEGAL_UPDATED } from '../site';
             <table>
                 <thead><tr><th>Finalidade</th><th>Fundamento (RGPD)</th></tr></thead>
                 <tbody>
-                    <tr><td>Calcular e mostrar ofertas de seguro de viagem a seu pedido</td><td>Diligências a pedido do titular e interesse legítimo em prestar o serviço pedido (art. 6.º, n.º 1, al. b) e f))</td></tr>
-                    <tr><td>Encaminhar para a contratação na {PARTNER.name} e registrar a referência da comparação para atribuição e faturação da nossa remuneração</td><td>Interesse legítimo (art. 6.º, n.º 1, al. f))</td></tr>
+                    <tr><td>Mostrar o comparador da {PARTNER.name} no site, a seu pedido</td><td>Diligências a pedido do titular e interesse legítimo em prestar o serviço pedido (art. 6.º, n.º 1, al. b) e f))</td></tr>
+                    <tr><td>Receber da {PARTNER.name} as vendas associadas à nossa referência, para faturação da nossa remuneração</td><td>Interesse legítimo (art. 6.º, n.º 1, al. f))</td></tr>
                     <tr><td>Funcionamento, segurança e prevenção de fraude do site</td><td>Interesse legítimo (art. 6.º, n.º 1, al. f))</td></tr>
                     <tr><td>Responder a contatos</td><td>Interesse legítimo e diligências a pedido do titular</td></tr>
                     <tr><td>Contagem de visitas sem cookies e sem dados identificativos</td><td>Interesse legítimo em medir a audiência do site (art. 6.º, n.º 1, al. f))</td></tr>
@@ -52,7 +52,7 @@ import { SITE, OPERATOR, PARTNER, LEGAL_UPDATED } from '../site';
             <h2>4. Com quem partilhamos</h2>
             <ul>
                 <li>
-                    <strong>{PARTNER.name}</strong> ({PARTNER.legalName}, {PARTNER.registry}, {PARTNER.address}): recebe os dados da viagem para calcular os preços e, se escolher uma oferta, para preparar a contratação. A partir daí, os dados que introduzir na plataforma da {PARTNER.name} (identificação, contatos, pagamento, eventuais dados de saúde) são tratados exclusivamente pela {PARTNER.name} e pelas seguradoras, nos termos das respetivas políticas de privacidade. A {PARTNER.name} informa-nos das vendas e anulações associadas à nossa referência (identificador da venda, seguradora, montantes e estado), sem dados pessoais do viajante.
+                    <strong>{PARTNER.name}</strong> ({PARTNER.legalName}, {PARTNER.registry}, {PARTNER.address}): recebe diretamente, através do widget embutido no site, os dados da viagem que indicar para calcular os preços e, se escolher uma oferta, os dados necessários à contratação (identificação, contatos, pagamento, eventuais dados de saúde). Esses dados são tratados exclusivamente pela {PARTNER.name} e pelas seguradoras, nos termos das respetivas políticas de privacidade. A {PARTNER.name} informa-nos das vendas e anulações associadas à nossa referência (identificador da venda, seguradora, montantes e estado), sem dados pessoais do viajante.
                 </li>
                 <li><strong>Prestadores de serviços</strong> que atuam por nossa conta (subcontratantes): hospedagem do site e funções de servidor (Netlify), base de dados das estatísticas de visitas (Supabase), gestão de etiquetas e estatísticas com consentimento (Google Tag Manager / Google Analytics, Google Ireland Ltd.) e envio de emails de serviço (Resend).</li>
                 <li><strong>Autoridades</strong>, quando a lei o exigir.</li>
@@ -66,7 +66,6 @@ import { SITE, OPERATOR, PARTNER, LEGAL_UPDATED } from '../site';
 
             <h2>6. Durante quanto tempo</h2>
             <ul>
-                <li>Dados de uma comparação (viagem e referência): até 24 meses, para atribuição e reconciliação de vendas e remunerações com a {PARTNER.name}.</li>
                 <li>Registros de vendas e anulações comunicados pela {PARTNER.name}: pelo prazo legal de conservação de documentos contabilísticos (10 anos).</li>
                 <li>Emails: pelo tempo necessário para tratar o assunto e, depois, até 3 anos.</li>
                 <li>Registros técnicos da hospedagem do site: pelos prazos do prestador, em regra curtos.</li>
@@ -78,7 +77,7 @@ import { SITE, OPERATOR, PARTNER, LEGAL_UPDATED } from '../site';
             </p>
 
             <h2>8. Segurança</h2>
-            <p>O site usa ligação cifrada (HTTPS). As credenciais de acesso à plataforma da {PARTNER.name} ficam apenas no servidor e nunca são expostas no navegador.</p>
+            <p>O site usa ligação cifrada (HTTPS). O comparador é servido pela {PARTNER.name} em HTTPS; a Viagem Garantida não expõe no navegador nenhuma credencial de acesso à plataforma da {PARTNER.name}.</p>
 
             <h2>9. Alterações</h2>
             <p>Podemos atualizar esta política. A versão em vigor é sempre a publicada nesta página, com a data da última atualização.</p>

@@ -25,7 +25,7 @@ Se quiser incluir cancelamento, informe o custo total da viagem para todos os vi
 
 ## Revise o preço antes de contratar
 
-Ao escolher uma oferta, você segue para a HelloSafe. Confira o preço final, a moeda do pagamento e as condições da apólice antes de concluir. A HelloSafe comercializa os seguros e a Viagem Garantida recebe uma comissão pelos seguros contratados a partir do site. Consulte os [termos de uso](/termos).
+Ao escolher uma oferta, você contrata na mesma página, com pagamento seguro pela HelloSafe. Confira o preço final, a moeda do pagamento e as condições da apólice antes de concluir. A HelloSafe comercializa os seguros e a Viagem Garantida recebe uma comissão pelos seguros contratados a partir do site. Consulte os [termos de uso](/termos).
 
 <span id="guia-111"></span>
 

@@ -86,7 +86,7 @@ Tão importante como as coberturas são as exclusões: doenças preexistentes, t
 | Esqui, mergulho, trekking | Extensão de esportes e resgate. |
 | Várias viagens por ano | Um [seguro anual multiviagem](/blog/seguro-viagem-anual-multiviagem). |
 
-O passo seguinte é comparar ofertas reais com as coberturas lado a lado. No comparador, as ofertas aparecem ordenadas pela proteção médica, não pelo preço. [Ver seguros para a minha viagem](/cotacao).
+O passo seguinte é comparar ofertas reais com as coberturas lado a lado. No comparador, você vê o preço e o limite de despesas médicas de cada oferta e pode ordenar por cobertura. [Ver seguros para a minha viagem](/cotacao).
 
 <span id="guia-101"></span>
 

@@ -51,7 +51,7 @@ Por isso as seguradoras tratam os EUA à parte, e o preço de um plano com Estad
 
 ## Como comparar
 
-Informe os Estados Unidos como destino e a idade de todos os viajantes. As ofertas aparecem ordenadas pelo limite de despesas médicas, o critério que mais pesa nesta viagem. Veja também [como comparar para este destino](/blog/seguro-roteiros-eua-europa-ocidental#guia-001).
+Informe os Estados Unidos como destino e a idade de todos os viajantes. Ordene as ofertas por cobertura para ver primeiro os limites de despesas médicas mais altos, o critério que mais pesa nesta viagem. Veja também [como comparar para este destino](/blog/seguro-roteiros-eua-europa-ocidental#guia-001).
 
 [Comparar seguros para os Estados Unidos](/cotacao?residencia=BR&destinos=US) · [Conferir documentos e preparar a viagem](/planejar)
 

@@ -73,7 +73,7 @@ Deixámos o passo a passo detalhado em [emergência médica no exterior: o que f
 - Esportes ou atividades da viagem.
 - As [exclusões](/blog/exclusoes-seguro-de-viagem) da apólice.
 
-No comparador da Viagem Garantida, as ofertas aparecem **ordenadas pela proteção médica**: o capital de despesas médicas vem em primeiro lugar, e o preço em segundo. [Comparar seguros médicos de viagem](/cotacao).
+No comparador da Viagem Garantida, você pode **ordenar as ofertas por cobertura** e conferir o capital de despesas médicas antes do preço. [Comparar seguros médicos de viagem](/cotacao).
 
 <span id="guia-106"></span>
 
