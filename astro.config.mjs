@@ -25,6 +25,9 @@ const buildDate = new Date().toISOString();
 
 // https://astro.build/config
 export default defineConfig({
+    // A verificação de origem do Astro é feita em src/middleware.ts, para poder excluir /mcp (os assistentes de IA
+    // terminam a sessão com um DELETE sem Content-Type, que o Astro recusava com 403).
+    security: { checkOrigin: false },
     site: 'https://viagemgarantida.com',
     trailingSlash: 'never',
     build: { format: 'file' },

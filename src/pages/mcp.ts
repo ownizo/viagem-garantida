@@ -11,13 +11,16 @@ export const prerender = false;
  */
 const CORS = {
     'Access-Control-Allow-Origin': '*',
-    'Access-Control-Allow-Methods': 'GET, POST, OPTIONS',
+    'Access-Control-Allow-Methods': 'GET, POST, DELETE, OPTIONS',
     'Access-Control-Allow-Headers': 'Content-Type, Accept, Mcp-Session-Id, Mcp-Protocol-Version, Last-Event-ID, Authorization',
     'Access-Control-Expose-Headers': 'Mcp-Session-Id',
     'X-Robots-Tag': 'noindex'
 };
 
 export const OPTIONS: APIRoute = () => new Response(null, { status: 204, headers: CORS });
+
+/** Servidor stateless: não há sessão para terminar. Resposta prevista na especificação MCP (Streamable HTTP) para o DELETE de fim de sessão. */
+export const DELETE: APIRoute = () => new Response(null, { status: 405, headers: { ...CORS, Allow: 'GET, POST, OPTIONS' } });
 
 export const POST: APIRoute = async ({ request }) => {
     const raw = await request.text();
