@@ -8,6 +8,7 @@ export const PAGES = [
     { path: '/seguro-viagem', title: 'Seguro de viagem por destino', desc: 'Requisitos de entrada e coberturas a comparar por país: Estados Unidos, Brasil, Cuba, Japão, Tailândia, Cabo Verde, México, Canadá, Reino Unido.' },
     { path: '/coberturas', title: 'Coberturas', desc: 'Despesas médicas, repatriação, assistência 24h, cancelamento, bagagem, responsabilidade civil e acidentes pessoais.' },
     { path: '/seguro-cancelamento', title: 'Seguro de cancelamento', desc: 'O que cobre, exclusões habituais e porque deve ser contratado no dia da reserva.' },
+    { path: '/assistentes-ia', title: 'Viagem Garantida nos assistentes de IA (servidor MCP)', desc: 'Servidor MCP público em https://viagemgarantida.com/mcp (Streamable HTTP, sem autenticação): cotações HelloSafe em tempo real em reais, coberturas e franquias, link de contratação e guias. Passo a passo para Claude, ChatGPT, Grok e Cursor.' },
     { path: '/precos-seguro-viagem', title: 'Preços de seguro viagem', desc: 'Índice semanal de preços em reais (mínimo e mediana) por destino, duração e idade, a partir de cotações reais da HelloSafe.' },
     { path: '/sobre', title: 'Quem somos', desc: 'Plataforma de informação e marketing; os seguros são comercializados pela HelloSafe.' },
     { path: '/termos', title: 'Termos e condições', desc: 'Natureza do serviço, quem vende os seguros, critérios de ordenação, remuneração e reclamações.' },
@@ -29,6 +30,7 @@ export function header(): string {
 - Contato: ${SITE.email}
 - Idioma: português do Brasil.
 - Comparação online em ${SITE.url}/cotacao.
+- Servidor MCP para assistentes de IA: ${SITE.url}/mcp (Streamable HTTP, sem autenticação; instruções em ${SITE.url}/assistentes-ia).
 - As coberturas, capitais e exclusões de cada seguro constam das condições gerais e particulares e do IPID de cada apólice.
 `;
 }

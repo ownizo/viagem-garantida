@@ -1,0 +1,311 @@
+---
+// "Viagem Garantida no seu assistente de IA": o que o servidor MCP faz, o endereço e como ligá-lo ao Claude, ChatGPT,
+// Grok, Cursor e outros clientes MCP. Passos conferidos nas páginas oficiais de ajuda de cada assistente em 6 de dezembro de 2026.
+import Layout from '../layouts/Layout.astro';
+import PageHeader from '../components/PageHeader.astro';
+import CtaBanner from '../components/CtaBanner.astro';
+import { SITE, OPERATOR, PARTNER } from '../site';
+import { breadcrumbLd, faqLd } from '../lib/seo';
+
+const ENDPOINT = `${SITE.url}/mcp`;
+const REGISTRY_NAME = 'io.github.ownizo/viagem-garantida';
+const PATH = '/assistentes-ia';
+const seoTitle = 'Viagem Garantida no Claude, ChatGPT e Grok';
+const description =
+    'Conecte o Claude, o ChatGPT, o Grok, o Cursor ou outro cliente MCP à Viagem Garantida: compare seguro viagem em reais, veja coberturas e franquias e receba o link de contratação. Grátis, sem conta.';
+
+const JSON_REMOTE = `{
+  "mcpServers": {
+    "viagem-garantida": {
+      "url": "${ENDPOINT}"
+    }
+  }
+}`;
+const JSON_BRIDGE = `{
+  "mcpServers": {
+    "viagem-garantida": {
+      "command": "npx",
+      "args": ["-y", "mcp-remote", "${ENDPOINT}"]
+    }
+  }
+}`;
+
+const can: [string, string][] = [
+    ['Comparar cotações em tempo real', 'Os preços chegam na hora, de várias seguradoras, através da HelloSafe: em reais para quem mora no Brasil, para o seu destino, as suas datas e a idade de cada viajante.'],
+    ['Ver as coberturas e as franquias', 'Para cada oferta, o assistente lista todas as garantias com capital e franquia, o que está incluído e excluído, e o link para o IPID e as condições gerais.'],
+    ['Receber o link de contratação', 'Quando escolher uma oferta, o assistente entrega o link dessa apólice na HelloSafe. Os seus dados e o pagamento são preenchidos lá, nunca no chat.'],
+    ['Ler os guias da Viagem Garantida', 'O assistente pode pesquisar e ler os nossos guias por destino (Portugal, Europa, Estados Unidos, Argentina…) e sobre coberturas, e usá-los para responder.']
+];
+
+interface Client {
+    id: string;
+    name: string;
+    intro: string;
+    steps: string[];
+    note?: string;
+    code?: { caption: string; text: string };
+    code2?: { caption: string; text: string };
+}
+const clients: Client[] = [
+    {
+        id: 'claude',
+        name: 'Claude',
+        intro: 'No claude.ai, no Claude Desktop e nos apps, como conector personalizado.',
+        steps: [
+            'Abra o Claude e vá em Customize e depois Connectors.',
+            'Clique em “+ Add” e escolha “Add custom connector” (em planos Team e Enterprise: Custom e depois Web).',
+            `Cole o endereço ${ENDPOINT} e clique em Continue.`,
+            'Confira o nome (por exemplo “Viagem Garantida”) e, em Sign-in method, escolha “No sign-in”: a Viagem Garantida não pede conta.',
+            'Clique em Add. Numa conversa, ative o conector pelo botão “+” e depois Connectors.'
+        ],
+        note: 'Nos planos Team e Enterprise, um owner tem de adicionar primeiro o conector para a organização. Contas gratuitas podem adicionar um conector personalizado.',
+        code: { caption: 'Claude Code (terminal):', text: `claude mcp add --transport http viagem-garantida ${ENDPOINT}` }
+    },
+    {
+        id: 'chatgpt',
+        name: 'ChatGPT',
+        intro: 'No chatgpt.com (web), como servidor MCP personalizado.',
+        steps: [
+            'Abra o ChatGPT na web e vá em Plugins.',
+            'Clique no botão “+” e depois em “Add custom MCP server”.',
+            `Escreva o nome “Viagem Garantida”, uma descrição curta (opcional) e, em Connection, o URL ${ENDPOINT}.`,
+            'Em autenticação, escolha “No authentication”.',
+            'Marque “I understand and want to continue” e clique em “Create as a plugin”.',
+            'Instale o plugin se for pedido. Numa conversa, peça uma cotação ou escolha a Viagem Garantida nas ferramentas.'
+        ],
+        note: 'Adicionar um servidor personalizado só funciona na web e depende do plano; em workspaces Business, Enterprise e Edu, um admin tem de permitir.'
+    },
+    {
+        id: 'grok',
+        name: 'Grok e Grok Bot',
+        intro: 'O Grok tem uma página de conectores; o Grok Bot configura-se pelo chat.',
+        steps: [
+            `Grok: abra grok.com/connectors, clique em New Connector, escolha Custom e cole ${ENDPOINT}. Não é preciso login.`,
+            `Grok Bot: escreva em qualquer conversa “Adicione este servidor MCP: ${ENDPOINT}” e confirme o cartão que o Bot mostra.`,
+            'Peça uma cotação para conferir que funciona, por exemplo com um dos pedidos de exemplo abaixo.'
+        ],
+        note: 'Nos planos Grok Business e Enterprise, um admin da equipe pode ter de adicionar ou permitir o conector primeiro.'
+    },
+    {
+        id: 'cursor',
+        name: 'Cursor',
+        intro: 'No editor ou no agente, com um arquivo mcp.json.',
+        steps: [
+            'Abra (ou crie) ~/.cursor/mcp.json para todos os projetos, ou .cursor/mcp.json dentro de um projeto.',
+            'Adicione o servidor da Viagem Garantida como abaixo e salve.',
+            'Abra as definições de MCP do Cursor e confira que a Viagem Garantida está ativa, com as cinco ferramentas.'
+        ],
+        code: { caption: 'mcp.json:', text: JSON_REMOTE }
+    },
+    {
+        id: 'outros',
+        name: 'Outros clientes MCP',
+        intro: 'Qualquer cliente que aceite servidores MCP remotos por Streamable HTTP.',
+        steps: ['Procure “add MCP server”, “custom connector” ou o arquivo JSON de configuração do cliente.', `Use o URL ${ENDPOINT}, sem autenticação.`],
+        note: 'A maioria dos clientes aceita este JSON (alguns chamam o campo serverUrl ou pedem "type": "http").',
+        code: { caption: 'Servidor remoto:', text: JSON_REMOTE },
+        code2: { caption: 'Se o seu cliente só inicia programas locais (stdio), use a ponte mcp-remote (precisa de Node.js):', text: JSON_BRIDGE }
+    }
+];
+
+const tools: [string, string][] = [
+    ['search_travel_insurance', 'Compara cotações em tempo real para uma viagem: destinos, datas, idades dos viajantes, tipo de viagem e, se quiser, cancelamento. Residência padrão Brasil e preços em reais.'],
+    ['get_offer_details', 'Todas as coberturas de uma oferta: cada garantia com capital e franquia, o que está incluído e excluído, IPID e condições gerais.'],
+    ['get_purchase_link', 'O link HelloSafe para contratar a oferta escolhida.'],
+    ['search_travel_insurance_guides', 'Pesquisa os guias da Viagem Garantida por destino e por tema.'],
+    ['get_travel_insurance_guide', 'Lê um guia completo.']
+];
+
+const prompts = [
+    'Compare seguro viagem para dois adultos (35 e 33 anos) que moram em São Paulo e vão a Portugal de 10 a 24 de março.',
+    'Vou aos Estados Unidos com meus filhos de 6 e 9 anos por três semanas em julho. Quais seguros cobrem despesas médicas e quais são as franquias?',
+    'Quero um seguro com cancelamento para uma viagem de R$ 12.000 à Itália em maio. Depois me dê o link da oferta mais barata com pelo menos 30 mil euros de despesas médicas.',
+    'O seguro viagem é obrigatório para entrar na Europa saindo do Brasil? O que ele precisa cobrir?'
+];
+
+const faq = [
+    { q: 'O que é MCP?', a: 'O Model Context Protocol é um padrão aberto que permite aos assistentes de IA usar ferramentas e dados externos. Com a Viagem Garantida conectada, o seu assistente consulta ofertas de seguro reais em vez de responder de memória.' },
+    { q: 'Preciso de conta ou de chave de API?', a: `Não. O servidor em ${ENDPOINT} é público e não pede login. Só precisa de um assistente que aceite servidores MCP personalizados.` },
+    { q: 'O assistente contrata o seguro por mim?', a: 'Não. Ele entrega um link para a página de contratação da HelloSafe. Você confere a oferta, preenche os seus dados e paga diretamente na HelloSafe.' },
+    { q: 'Os preços vêm em reais?', a: 'Sim, para quem mora no Brasil as cotações são pedidas em reais (BRL). Para outros países de residência, em euros, salvo se pedir outra moeda.' },
+    { q: 'Que dados a Viagem Garantida recebe?', a: 'Só os dados da viagem necessários para cotar: países, datas, idades dos viajantes, tipo de viagem e, para cancelamento, o custo da viagem. Eles são enviados à HelloSafe para calcular os preços e guardados por até 6 horas para que a mesma pesquisa mostre os detalhes e o link. A Viagem Garantida não guarda a conversa. Veja a política de privacidade.' },
+    { q: 'O assistente mostra as franquias?', a: 'Sim. Os detalhes de cada oferta listam todas as garantias com capital e franquia. Alguns textos vêm da seguradora através da HelloSafe e podem estar em francês ou inglês, mesmo quando você pergunta em português; o assistente pode traduzi-los para você, mas eles nunca são omitidos. Confira sempre o IPID e as condições gerais antes de contratar.' },
+    { q: 'São todos os seguros do mercado?', a: 'Não. Você vê as ofertas que a HelloSafe disponibiliza para a sua viagem, não o mercado inteiro. A Viagem Garantida não escolhe a ordem e não dá aconselhamento personalizado.' },
+    { q: 'A conexão falha. O que conferir?', a: `Confira que o endereço é exatamente ${ENDPOINT}, com /mcp no fim, que o seu plano ou workspace permite conectores personalizados e que escolheu “sem autenticação” se isso for perguntado. Continua sem funcionar? Escreva para ${SITE.email}.` }
+];
+
+const pageLd = {
+    '@context': 'https://schema.org',
+    '@type': 'WebPage',
+    name: seoTitle,
+    description,
+    url: SITE.url + PATH,
+    inLanguage: 'pt-BR',
+    dateModified: '2026-12-06',
+    publisher: { '@type': 'Organization', name: SITE.name, url: SITE.url },
+    about: { '@id': `${SITE.url}${PATH}#mcp-server` }
+};
+const softwareLd = {
+    '@context': 'https://schema.org',
+    '@type': 'SoftwareApplication',
+    '@id': `${SITE.url}${PATH}#mcp-server`,
+    name: 'Servidor MCP da Viagem Garantida',
+    alternateName: REGISTRY_NAME,
+    description,
+    url: ENDPOINT,
+    applicationCategory: 'TravelApplication',
+    applicationSubCategory: 'Model Context Protocol server',
+    operatingSystem: 'Qualquer cliente MCP (Claude, ChatGPT, Grok, Cursor)',
+    inLanguage: 'pt-BR',
+    isAccessibleForFree: true,
+    offers: { '@type': 'Offer', price: '0', priceCurrency: 'BRL' },
+    featureList: tools.map(([name]) => name),
+    sameAs: ['https://github.com/ownizo/viagem-garantida'],
+    provider: { '@type': 'Organization', name: SITE.name, url: SITE.url },
+    publisher: { '@type': 'Organization', name: OPERATOR.legalName }
+};
+const crumbs = breadcrumbLd([
+    ['Início', '/'],
+    ['Assistentes de IA', PATH]
+]);
+---
+
+<Layout title={seoTitle} description={description} jsonLd={[pageLd, softwareLd, crumbs, faqLd(faq)]}>
+    <PageHeader
+        eyebrow="Assistentes de IA"
+        title="A Viagem Garantida no seu"
+        accent="assistente de IA"
+        intro="Adicione a Viagem Garantida ao Claude, ao ChatGPT, ao Grok ou ao Cursor e peça o seu seguro viagem em linguagem natural. O assistente compara ofertas em tempo real, explica coberturas e franquias e entrega o link para contratar. Grátis, sem conta, basta colar um endereço."
+    />
+
+    <section class="container-vg" aria-labelledby="pode">
+        <h2 id="pode" class="text-2xl">O que o seu assistente pode fazer com a Viagem Garantida</h2>
+        <div class="mt-8 grid grid-cols-1 gap-5 sm:grid-cols-2">
+            {
+                can.map(([title, text]) => (
+                    <div class="card">
+                        <h3 class="text-base">{title}</h3>
+                        <p class="mt-2 text-sm leading-relaxed text-ink-soft">{text}</p>
+                    </div>
+                ))
+            }
+        </div>
+    </section>
+
+    <section class="container-vg mt-16" aria-labelledby="endereco">
+        <div class="rounded-3xl bg-ink p-8 text-paper sm:p-10">
+            <h2 id="endereco" class="text-2xl text-paper">O endereço do servidor</h2>
+            <p class="mt-3 max-w-2xl text-paper/75">A Viagem Garantida tem um servidor MCP (Model Context Protocol) público. Cole este endereço onde o seu assistente pedir o URL do servidor:</p>
+            <p class="mt-5 overflow-x-auto rounded-2xl bg-paper/10 px-5 py-4 font-mono text-lg text-sunset sm:text-xl"><code>{ENDPOINT}</code></p>
+            <dl class="mt-6 grid gap-4 text-sm sm:grid-cols-3">
+                <div>
+                    <dt class="text-xs font-bold uppercase tracking-[0.18em] text-sunset">Transporte</dt>
+                    <dd class="mt-1 leading-relaxed text-paper/80">Streamable HTTP</dd>
+                </div>
+                <div>
+                    <dt class="text-xs font-bold uppercase tracking-[0.18em] text-sunset">Login</dt>
+                    <dd class="mt-1 leading-relaxed text-paper/80">Nenhum: sem conta e sem chave de API</dd>
+                </div>
+                <div>
+                    <dt class="text-xs font-bold uppercase tracking-[0.18em] text-sunset">Custo</dt>
+                    <dd class="mt-1 leading-relaxed text-paper/80">Grátis para você; a Viagem Garantida é paga pela HelloSafe quando um seguro é contratado pelos seus links</dd>
+                </div>
+            </dl>
+            <p class="mt-6 text-sm text-paper/70">Nome no registro oficial de servidores MCP: <code class="rounded bg-paper/10 px-1.5 py-0.5">{REGISTRY_NAME}</code></p>
+        </div>
+    </section>
+
+    <section class="container-vg mt-16" aria-labelledby="conectar">
+        <h2 id="conectar" class="text-2xl">Como conectar, passo a passo</h2>
+        <p class="mt-3 max-w-2xl text-ink-soft">Escolha o seu assistente. Leva cerca de um minuto.</p>
+        <nav class="mt-6 flex flex-wrap gap-2 text-sm" aria-label="Assistentes">
+            {clients.map((cl) => <a href={`#${cl.id}`} class="rounded-full border border-ink/15 px-4 py-2 font-semibold hover:border-ink hover:bg-white/60">{cl.name}</a>)}
+        </nav>
+        <div class="mt-8 grid grid-cols-1 gap-5 lg:grid-cols-2">
+            {
+                clients.map((cl) => (
+                    <article id={cl.id} class:list={['card min-w-0 scroll-mt-28', cl.id === 'outros' && 'lg:col-span-2']}>
+                        <h3 class="text-xl">{cl.name}</h3>
+                        <p class="mt-1 text-sm text-ink-soft">{cl.intro}</p>
+                        <div class="prose-vg mt-4 !text-[15px] !leading-relaxed">
+                            <ol>{cl.steps.map((s) => <li>{s}</li>)}</ol>
+                            {cl.note && <p class="text-sm text-ink/70">{cl.note}</p>}
+                        </div>
+                        {[cl.code, cl.code2].map(
+                            (code) =>
+                                code && (
+                                    <>
+                                        <p class="mt-4 text-sm font-semibold text-ink-soft">{code.caption}</p>
+                                        <pre class="mt-2 overflow-x-auto rounded-2xl bg-ink p-4 text-[13px] leading-relaxed text-paper"><code>{code.text}</code></pre>
+                                    </>
+                                )
+                        )}
+                    </article>
+                ))
+            }
+        </div>
+        <p class="mt-6 max-w-3xl text-sm leading-relaxed text-ink/60">Os nomes dos menus mudam de vez em quando e alguns planos ou workspaces limitam os conectores personalizados. Se a sua tela estiver diferente, procure “custom connector” ou “custom MCP server” nas definições ou na ajuda do assistente.</p>
+    </section>
+
+    <section class="container-vg mt-16 grid grid-cols-1 gap-10 lg:grid-cols-2" aria-labelledby="ferramentas">
+        <div>
+            <h2 id="ferramentas" class="text-2xl">As cinco ferramentas</h2>
+            <p class="mt-3 text-ink-soft">Você não precisa chamá-las: o assistente escolhe a certa a partir do seu pedido.</p>
+            <ul class="mt-6 divide-y divide-ink/10 border-y border-ink/10">
+                {
+                    tools.map(([name, text]) => (
+                        <li class="py-4">
+                            <code class="rounded bg-sand px-1.5 py-0.5 text-sm font-semibold text-ink">{name}</code>
+                            <p class="mt-2 text-sm leading-relaxed text-ink-soft">{text}</p>
+                        </li>
+                    ))
+                }
+            </ul>
+        </div>
+        <div>
+            <h2 class="text-2xl">Experimente estes pedidos</h2>
+            <p class="mt-3 text-ink-soft">Copie um para o seu assistente depois de conectar a Viagem Garantida.</p>
+            <ul class="mt-6 space-y-4">
+                {prompts.map((p) => <li class="card !p-5 text-[15px] leading-relaxed text-ink">“{p}”</li>)}
+            </ul>
+        </div>
+    </section>
+
+    <section class="container-vg mt-16">
+        <div class="rounded-3xl bg-sky p-8 sm:p-10">
+            <h2 class="text-2xl">Como funciona a contratação</h2>
+            <p class="mt-3 max-w-3xl leading-relaxed text-ink-soft">
+                O assistente mostra as ofertas que recebeu. Quando você escolhe uma, ele entrega o link para a página de contratação dessa apólice na HelloSafe. Lá você confere os detalhes, preenche os seus dados e paga. As ferramentas nunca pedem nome, contatos, dados de saúde ou número do cartão, e o preço é o mesmo da HelloSafe.
+            </p>
+        </div>
+    </section>
+
+    <div class="container-vg mt-16 max-w-[760px]">
+        <section aria-labelledby="faq">
+            <h2 id="faq" class="text-2xl">Perguntas frequentes</h2>
+            <div class="mt-6 divide-y divide-ink/10 border-y border-ink/10">
+                {
+                    faq.map(({ q, a }) => (
+                        <details class="group py-5">
+                            <summary class="flex cursor-pointer list-none items-center justify-between gap-6 font-bold">
+                                {q}
+                                <span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full border border-ink/15 transition group-open:rotate-45">+</span>
+                            </summary>
+                            <p class="mt-3 leading-relaxed text-ink-soft">{a}</p>
+                        </details>
+                    ))
+                }
+            </div>
+        </section>
+        <aside class="mt-12 rounded-3xl border border-ink/10 bg-white/70 p-6 text-sm leading-relaxed text-ink-soft">
+            <p class="font-bold text-ink">Quem está por trás da Viagem Garantida</p>
+            <p class="mt-2">
+                A {SITE.name} é uma plataforma de informação, marketing e comparação de seguros de viagem explorada pela {OPERATOR.legalName}; não vende seguros nem dá aconselhamento personalizado. As ofertas, a contratação, o pagamento, os dados pessoais e o atendimento pós-venda são da {PARTNER.legalName} ({PARTNER.name}), intermediário de seguros registrado na França no ORIAS sob o n.º {PARTNER.orias}. A {SITE.name} recebe uma comissão da {PARTNER.name} pelas apólices contratadas através dos seus links; o viajante paga o mesmo preço.
+                <a href="/sobre" class="font-semibold text-sunset-deep underline">Saiba mais sobre a Viagem Garantida</a>
+            </p>
+            <p class="mt-3"><a href="/privacidade" class="font-semibold text-sunset-deep underline">Política de privacidade</a></p>
+        </aside>
+    </div>
+
+    <CtaBanner />
+</Layout>

@@ -1,0 +1,25 @@
+{
+  "name": "viagem-garantida",
+  "title": "Viagem Garantida: seguro viagem",
+  "description": "Compare seguros viagem de várias seguradoras em tempo real, para residentes no Brasil e com preços em reais, e obtenha o link seguro de contratação HelloSafe. A Viagem Garantida é uma plataforma de marketing; os seguros são vendidos pela HELLO SAFE SAS (ORIAS 21008038).",
+  "version": "1.0.0",
+  "websiteUrl": "https://viagemgarantida.com",
+  "documentationUrl": "https://viagemgarantida.com/assistentes-ia",
+  "language": "pt-BR",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://viagemgarantida.com/mcp"
+    }
+  ],
+  "authentication": "none",
+  "tools": [
+    "search_travel_insurance",
+    "get_offer_details",
+    "get_purchase_link",
+    "search_travel_insurance_guides",
+    "get_travel_insurance_guide"
+  ],
+  "contact": "geral@viagemgarantida.com",
+  "registryName": "io.github.ownizo/viagem-garantida"
+}

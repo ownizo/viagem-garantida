@@ -51,3 +51,15 @@ export function newReference(): string {
     const rand = Math.random().toString(36).slice(2, 6).toUpperCase();
     return `VG-${date}-${rand}`;
 }
+
+/** Todos os eventos de venda HelloSafe guardados (usado pelo relatório de utilização do MCP em /api/mcp-usage). */
+export async function listSales<T>(): Promise<T[]> {
+    const st = store(SALES);
+    const { blobs } = await st.list();
+    const out: T[] = [];
+    for (const b of blobs) {
+        const value = (await st.get(b.key, { type: 'json' })) as T | null;
+        if (value) out.push(value);
+    }
+    return out;
+}

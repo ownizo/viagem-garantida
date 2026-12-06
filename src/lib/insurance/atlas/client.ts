@@ -73,7 +73,7 @@ export async function atlasRequest<T>(
         throw new AtlasError(res.status, 'NON_JSON_RESPONSE', text.slice(0, 200));
     }
     if (!res.ok || data?.ok === false) {
-        throw new AtlasError(res.status, String(data?.error ?? `HTTP_${res.status}`), data?.detail ?? data?.field);
+        throw new AtlasError(res.status, String(data?.error?.code ?? data?.error ?? data?.code ?? `HTTP_${res.status}`), data?.error?.message ?? data?.message ?? data?.detail ?? data?.field);
     }
     return { data: data as T, status: res.status, headers: res.headers };
 }
