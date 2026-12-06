@@ -158,7 +158,9 @@ function offerLine(o: Json): string {
 /** Uma linha por garantia: estado, capital e franquia (valor e detalhe), sem nada omitido. */
 function coverLines(o: Json): string[] {
     return Object.entries((o.cover ?? {}) as Json).map(([slug, g]) => {
-        const parts = [g.state, g.value !== undefined ? `capital ${money(g.value, o.cover_currency)}` : '', g.franchise !== undefined ? `franquia ${money(g.franchise, o.cover_currency)}` : '', g.franchiseDetails ? `detalhe da franquia: ${g.franchiseDetails}` : ''];
+        // state "value" = capital em dinheiro; "per_day" = por dia; outros estados ("number"…) trazem um número que não é dinheiro.
+        const amount = g.value === undefined ? '' : g.state === 'value' ? `capital ${money(g.value, o.cover_currency)}` : g.state === 'per_day' ? `${money(g.value, o.cover_currency)} por dia` : `valor ${money(g.value)}`;
+        const parts = [g.state === 'value' && amount ? '' : g.state, amount, g.franchise !== undefined ? `franquia ${money(g.franchise, o.cover_currency)}` : '', g.franchiseDetails ? `detalhe da franquia: ${g.franchiseDetails}` : ''];
         return `- ${slug}: ${parts.filter(Boolean).join(' · ')}`;
     });
 }
