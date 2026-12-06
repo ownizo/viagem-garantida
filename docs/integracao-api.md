@@ -16,9 +16,10 @@ O país e a bandeira mostrados dentro do widget pertencem à HelloSafe (iframe d
 A API (`https://atlas.hellosafe.com`) continua a ser usada só no servidor para:
 
 1. **Índice de preços** (`/precos-seguro-viagem`): `netlify/functions/indice-precos-*` pedem cotações reais para uma grelha fixa e guardam estatísticas agregadas em Netlify Blobs (`src/lib/insurance/price-index.ts`, `providers/hellosafe.ts`, `atlas/client.ts`).
-2. **Webhooks de vendas:** `POST /api/webhooks/hellosafe` (`sale.confirmed` / `sale.cancelled`), assinatura verificada, evento guardado em Blobs (`vendas`) e email interno.
+2. **Servidor MCP** (`/mcp`, assistentes de IA): cotações, detalhes e links de contratação pedidos por assistentes como Claude ou ChatGPT. Ver README, secção «Servidor MCP».
+3. **Webhooks de vendas:** `POST /api/webhooks/hellosafe` (`sale.confirmed` / `sale.cancelled`), assinatura verificada, evento guardado em Blobs (`vendas`) e email interno.
 
-Variáveis no Netlify: `ATLAS_KEY_ID`, `ATLAS_SIGNING_SECRET`, `ATLAS_WEBHOOK_SECRET` (ver `.env.example`).
+Variáveis no Netlify: `ATLAS_KEY_ID`, `ATLAS_SIGNING_SECRET`, `ATLAS_WEBHOOK_SECRET`, `REPORT_TOKEN` (relatório do MCP) e, opcionais, `MCP_SELFTEST_TOKEN` e `ATLAS_MCP_LINK_CODE` (ver `.env.example`).
 
 ```bash
 netlify blobs:list vendas

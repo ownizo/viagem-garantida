@@ -2,7 +2,7 @@
 
 Comparador de seguros de viagem — [viagemgarantida.com](https://viagemgarantida.com). Marca da Ownizo, Unipessoal Lda.: plataforma de informação e marketing; os seguros são comercializados pela HelloSafe.
 
-Astro 6 + Tailwind 4, publicado na Netlify. Páginas estáticas; o comparador é o widget da HelloSafe (ver `docs/integracao-api.md`). `/api/geo` e os webhooks correm como funções serverless.
+Astro 6 + Tailwind 4, publicado na Netlify. Páginas estáticas; o comparador é o widget da HelloSafe (ver `docs/integracao-api.md`). `/api/geo`, os webhooks e o servidor MCP (`/mcp`) correm como funções serverless.
 
 ## Comandos
 
@@ -11,6 +11,7 @@ Astro 6 + Tailwind 4, publicado na Netlify. Páginas estáticas; o comparador é
 | `npm install` | Instalar dependências |
 | `npm run dev` | Servidor local em `localhost:4321` |
 | `npm run build` | Build para `./dist/` |
+| `npm test` | Testes do servidor MCP (atribuição e contadores) |
 
 Para testar o Netlify Blobs localmente use `netlify dev`.
 
@@ -24,3 +25,22 @@ Para testar o Netlify Blobs localmente use `netlify dev`.
 ## Integração com seguradoras
 
 Integração com a API HelloSafe Atlas: ver [`docs/integracao-api.md`](docs/integracao-api.md) e [`.env.example`](.env.example).
+
+## Servidor MCP para assistentes de IA
+
+`https://viagemgarantida.com/mcp` é um servidor [Model Context Protocol](https://modelcontextprotocol.io) (Streamable HTTP, stateless, sem autenticação) que permite a assistentes de IA (Claude, ChatGPT, Grok, Cursor, agentes próprios) comparar ofertas reais e entregar ao viajante o link de contratação HelloSafe. Portado do servidor da Voyelis: mesmos nomes de ferramentas, descrições e respostas em português do Brasil, residência padrão BR e preços em BRL. Código: `src/pages/mcp.ts`, `src/lib/mcp/`.
+
+| Ferramenta | O que faz |
+| --- | --- |
+| `search_travel_insurance` | Cotações reais (`/api/v1/travel/quotes`), residência padrão BR, moeda BRL; devolve `session_id` e os guias do destino |
+| `get_offer_details` | Todas as garantias com capital e franquia (`franchise`, `franchiseDetails`), incluído/excluído, IPID e condições |
+| `get_purchase_link` | Link HelloSafe (`/api/v1/travel/links`, `clickRef` = `mcp:<assistente>:<aleatório>`, `utm_source=mcp`) |
+| `search_travel_insurance_guides` | Pesquisa nos guias (`src/content/blog`) e páginas de destino (`src/content/destinos`) |
+| `get_travel_insurance_guide` | Texto completo de um guia ou página de destino |
+
+- **Franquias:** nunca são omitidas nem resumidas; os textos da HelloSafe passam tal como chegam (às vezes em francês) com uma nota a dizer que o assistente pode traduzi-los.
+- **Credenciais:** as mesmas do índice de preços (`ATLAS_KEY_ID`, `ATLAS_SIGNING_SECRET`). Uma chave sandbox só é aceite em Deploy Previews com `ATLAS_ALLOW_SANDBOX=true`.
+- **Sessões de cotação:** Netlify Blobs `vg-mcp-quotes`, apagadas ao fim de 6 h por `netlify/functions/prune-mcp-quotes.mts`.
+- **Medição:** um blob por chamada em `vg-mcp-usage` (ferramenta, assistente, dia, códigos de país, língua, erro, `clickRef`; sem IP nem conversa), apagado ao fim de 400 dias (`prune-mcp-usage.mts`). Relatório: `GET /api/mcp-usage?days=7` com `Authorization: Bearer <REPORT_TOKEN>`, inclui as vendas por assistente (webhooks HelloSafe em `vendas`). Opcional: `ATLAS_MCP_LINK_CODE`.
+- **Verificação de saúde:** `/api/mcp-selftest?token=<MCP_SELFTEST_TOKEN>` (cotação real BR → Portugal, sem criar link).
+- **Descoberta:** `/.well-known/mcp.json`, `/llms.txt`, página `/assistentes-ia` e o registro oficial MCP como `io.github.ownizo/viagem-garantida` (`server.json`, publicado por `.github/workflows/mcp-registry.yml` via GitHub OIDC quando `server.json` muda na `main`; aumentar `version` em cada atualização).

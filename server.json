@@ -1,0 +1,34 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.ownizo/viagem-garantida",
+  "title": "Viagem Garantida: seguro viagem",
+  "description": "Compare seguro viagem para residentes no Brasil (preços em reais) e obtenha o link HelloSafe.",
+  "version": "1.0.0",
+  "websiteUrl": "https://viagemgarantida.com",
+  "icons": [
+    {
+      "src": "https://viagemgarantida.com/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    },
+    {
+      "src": "https://viagemgarantida.com/icon-192.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "192x192"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://viagemgarantida.com/mcp"
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/ownizo/viagem-garantida",
+    "source": "github"
+  }
+}

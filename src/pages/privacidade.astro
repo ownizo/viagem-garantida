@@ -1,11 +1,14 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import PageHeader from '../components/PageHeader.astro';
-import { SITE, OPERATOR, PARTNER, LEGAL_UPDATED } from '../site';
+import { SITE, OPERATOR, PARTNER } from '../site';
+
+// Atualizada a 6/12/2026 (servidor MCP para assistentes de IA); as outras páginas legais mantêm LEGAL_UPDATED.
+const PRIVACY_UPDATED = '6 de dezembro de 2026';
 ---
 
 <Layout title="Política de privacidade" description="Como a Viagem Garantida trata os dados de quem visita o site e compara seguros de viagem, e o papel da HelloSafe na contratação.">
-    <PageHeader eyebrow="Privacidade" title="Política de" accent="privacidade" intro={`Última atualização: ${LEGAL_UPDATED}.`} />
+    <PageHeader eyebrow="Privacidade" title="Política de" accent="privacidade" intro={`Última atualização: ${PRIVACY_UPDATED}.`} />
 
     <section class="container-vg">
         <div class="prose-vg max-w-3xl">
@@ -21,6 +24,9 @@ import { SITE, OPERATOR, PARTNER, LEGAL_UPDATED } from '../site';
             <h3>a) Comparação de seguros</h3>
             <p>
                 A comparação funciona num <strong>widget da {PARTNER.name} embutido na página</strong>. Os dados da viagem que indicar nele (residência, destinos, datas, idades e opções) são enviados diretamente à {PARTNER.name}, não à Viagem Garantida; se escolher uma oferta, a contratação é concluída no mesmo widget, na plataforma da {PARTNER.name}. A Viagem Garantida não recebe nem guarda os seus destinos, datas, idades, nome, contatos, pagamento ou dados de saúde; o contador de visitas regista apenas a utilização do comparador, sem dados pessoais (ver alínea c). Para sugerir o país de residência, o site consulta o país aproximado da ligação através do serviço de alojamento (Netlify), sem guardar o endereço IP.
+            </p>
+            <p>
+                <strong>Assistentes de IA (servidor MCP).</strong> Se usar a Viagem Garantida através de um assistente de IA ligado ao nosso servidor MCP (<a href="/assistentes-ia">viagemgarantida.com/assistentes-ia</a>), o assistente envia à Viagem Garantida os dados da viagem necessários para a cotação (países, datas, idades, tipo de viagem e, para cancelamento, o custo da viagem). A Viagem Garantida reencaminha-os à {PARTNER.name} para calcular os preços e guarda-os, com as ofertas devolvidas, por até 6 horas, para que a mesma pesquisa possa mostrar os detalhes de uma oferta e criar o link de contratação. Não é pedido nome, contato, pagamento nem dados de saúde, e a Viagem Garantida não guarda a conversa. A contratação é concluída na {PARTNER.name}. A Viagem Garantida também conta, de forma anónima, como o servidor é usado: em cada chamada de ferramenta regista apenas a ferramenta, o nome do assistente, a data, os códigos de país de residência e de destino e a língua, sem endereço IP, sem conversa e sem dados pessoais. O link de contratação leva uma referência aleatória com o nome do assistente, que a {PARTNER.name} nos devolve se houver uma venda, sem dados pessoais do viajante.
             </p>
             <h3>b) Dados técnicos</h3>
             <p>
@@ -43,6 +49,7 @@ import { SITE, OPERATOR, PARTNER, LEGAL_UPDATED } from '../site';
                     <tr><td>Receber da {PARTNER.name} as vendas associadas à nossa referência, para faturação da nossa remuneração</td><td>Interesse legítimo (art. 6.º, n.º 1, al. f))</td></tr>
                     <tr><td>Funcionamento, segurança e prevenção de fraude do site</td><td>Interesse legítimo (art. 6.º, n.º 1, al. f))</td></tr>
                     <tr><td>Responder a contatos</td><td>Interesse legítimo e diligências a pedido do titular</td></tr>
+                    <tr><td>Cotações pedidas através de um assistente de IA (servidor MCP) e contagem anónima da sua utilização</td><td>Diligências a pedido do titular e interesse legítimo em prestar e medir o serviço (art. 6.º, n.º 1, al. b) e f))</td></tr>
                     <tr><td>Contagem de visitas sem cookies e sem dados identificativos</td><td>Interesse legítimo em medir a audiência do site (art. 6.º, n.º 1, al. f))</td></tr>
                     <tr><td>Identificador de sessão para estatísticas e marketing (só se ativados)</td><td>Consentimento (art. 6.º, n.º 1, al. a)), dado no banner de cookies</td></tr>
                     <tr><td>Cumprimento de obrigações legais, fiscais e contabilísticas</td><td>Obrigação legal (art. 6.º, n.º 1, al. c))</td></tr>
@@ -66,6 +73,8 @@ import { SITE, OPERATOR, PARTNER, LEGAL_UPDATED } from '../site';
 
             <h2>6. Durante quanto tempo</h2>
             <ul>
+                <li>Dados da viagem recebidos através do servidor MCP (assistentes de IA): até 6 horas.</li>
+                <li>Contadores anónimos de utilização do servidor MCP (ferramenta, nome do assistente, data, códigos de país, língua): até 400 dias.</li>
                 <li>Registros de vendas e anulações comunicados pela {PARTNER.name}: pelo prazo legal de conservação de documentos contabilísticos (10 anos).</li>
                 <li>Emails: pelo tempo necessário para tratar o assunto e, depois, até 3 anos.</li>
                 <li>Registros técnicos da hospedagem do site: pelos prazos do prestador, em regra curtos.</li>
