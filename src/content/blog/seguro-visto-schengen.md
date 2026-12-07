@@ -72,3 +72,7 @@ Para imigração, prepare uma cópia offline com nome igual ao passaporte, segur
 ## Certificado de seguro em inglês
 
 Se o órgão pedir certificado em inglês, solicite uma versão à seguradora. Confira as datas, moeda e tradução dos termos de cobertura. Uma tradução própria do resumo comercial pode não atender ao requisito documental.
+
+## Guias em outros idiomas
+
+Para quem mora fora do Brasil ou prefere ler em inglês, francês, alemão ou espanhol, o comparador Voyelis, do mesmo grupo, tem um [guia do seguro para visto Schengen em inglês](https://voyelis.com/guides/schengen-visa-travel-insurance) e em [francês](https://voyelis.com/fr/guides/assurance-voyage-visa-schengen).
