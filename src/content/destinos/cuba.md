@@ -42,7 +42,7 @@ Leve o **certificado da apólice** em papel, porque a internet nem sempre funcio
 - as datas de início e fim, cobrindo toda a estadia;
 - a indicação de que cobre despesas médicas em Cuba.
 
-Quem chega sem seguro válido pode ter de contratar um no aeroporto, com uma entidade local, ao preço e com as coberturas apresentados.
+Quem chega sem seguro válido pode ter que contratar um no aeroporto, com uma entidade local, ao preço e com as coberturas apresentados.
 
 ## Seguradoras americanas
 

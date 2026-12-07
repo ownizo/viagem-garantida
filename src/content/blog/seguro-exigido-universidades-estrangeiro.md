@@ -44,13 +44,13 @@ picks:
 purpose: estudos
 ---
 
-Para muitos estudantes brasileiros, o primeiro contato com o tema dos seguros surge num email da universidade de acolhimento: *"proof of health insurance required before enrolment"*. A partir daí, há prazos, formulários e, por vezes, uma inscrição automática num plano da própria instituição. Este artigo explica o que as universidades costumam pedir e como garantir que o seguro escolhido é aceite.
+Para muitos estudantes brasileiros, o primeiro contato com o tema dos seguros surge em um email da universidade de destino: *"proof of health insurance required before enrolment"*. A partir daí, há prazos, formulários e, às vezes, uma inscrição automática em um plano da própria instituição. Este artigo explica o que as universidades costumam pedir e como garantir que o seguro escolhido é aceite.
 
 ## O que as universidades normalmente exigem
 
 Os requisitos variam de instituição para instituição, mas repetem-se alguns padrões:
 
-- **Capital mínimo de despesas médicas**, por vezes por doença ou acidente, por vezes por ano.
+- **Capital mínimo de despesas médicas**, às vezes por doença ou acidente, às vezes por ano.
 - **Repatriação** e **evacuação médica** com capitais próprios.
 - **Franquia máxima** — algumas instituições não aceitam apólices com franquias acima de um determinado valor.
 - **Cobertura durante toda a estadia**, sem interrupções, incluindo períodos de férias acadêmicas.
@@ -62,30 +62,30 @@ Os requisitos variam de instituição para instituição, mas repetem-se alguns 
 
 Nos Estados Unidos, e em algumas instituições do Canadá e da Ásia, os estudantes internacionais são inscritos automaticamente no plano de saúde da universidade e o custo é somado às mensalidades. Esse plano costuma ser completo, mas tem um preço elevado.
 
-É possível pedir a dispensa — o *waiver* — apresentando um seguro alternativo que cumpra **todos** os critérios definidos pela universidade. O processo é normalmente feito num portal online, dentro de um prazo curto no início de cada semestre. Se o prazo passar ou se faltar um critério, o estudante fica com o plano da universidade e com a fatura.
+É possível pedir a dispensa — o *waiver* — apresentando um seguro alternativo que cumpra **todos** os critérios definidos pela universidade. O processo é normalmente feito em um portal online, dentro de um prazo curto no início de cada semestre. Se o prazo passar ou se faltar um critério, o estudante fica com o plano da universidade e com a fatura.
 
 O nosso conselho é simples: **peça a lista de critérios antes de contratar** e compare-a, linha a linha, com as condições particulares da apólice proposta.
 
 ## Vistos de estudante
 
-Em vários países, o seguro não é apenas um requisito acadêmico mas também **migratório**. É o caso, por exemplo, dos programas de intercâmbio nos Estados Unidos ao abrigo do visto J-1, em que as autoridades norte-americanas fixam capitais mínimos para despesas médicas, repatriação e evacuação. Outros países pedem prova de seguro no pedido de visto ou à chegada. Confirme sempre os requisitos atualizados no consulado do país de destino e no [Portal das Comunidades Portuguesas](https://portaldascomunidades.mne.gov.pt).
+Em vários países, o seguro não é apenas um requisito acadêmico mas também **migratório**. É o caso, por exemplo, dos programas de intercâmbio nos Estados Unidos nos termos do visto J-1, em que as autoridades norte-americanas fixam capitais mínimos para despesas médicas, repatriação e evacuação. Outros países pedem prova de seguro no pedido de visto ou à chegada. Confirme sempre os requisitos atualizados no consulado do país de destino e no [Portal das Comunidades Portuguesas](https://portaldascomunidades.mne.gov.pt).
 
 ## Dentro da Europa
 
-Para estudar na Europa por mais de 90 dias, o brasileiro precisa de visto nacional de estudante, e os consulados costumam pedir um seguro com despesas médicas e repatriação válido durante toda a estadia. Muitas universidades pedem também **responsabilidade civil** e **acidentes pessoais**. Em Portugal e na Itália, o **CDAM** dá acesso à rede pública, mas não substitui o seguro. Em estágios, a instituição de envio, a de acolhimento e o estudante podem dividir responsabilidades de seguro: leia o termo de estágio com atenção, porque é ali que está escrito quem segura o quê.
+Para estudar na Europa por mais de 90 dias, o brasileiro precisa de visto nacional de estudante, e os consulados costumam pedir um seguro com despesas médicas e repatriação válido durante toda a estadia. Muitas universidades pedem também **responsabilidade civil** e **acidentes pessoais**. Em Portugal e na Itália, o **CDAM** dá acesso à rede pública, mas não substitui o seguro. Em estágios, a instituição de envio, a de destino e o estudante podem dividir responsabilidades de seguro: leia o termo de estágio com atenção, porque é ali que está escrito quem segura o quê.
 
 ## Erros comuns que levam à rejeição do seguro
 
 1. **Duração insuficiente**: o seguro termina antes do fim do semestre ou não cobre os dias de chegada.
 2. **Capitais por viagem em vez de anuais**, quando a universidade pede capitais por ano acadêmico.
-3. **Ausência de evacuação médica** como cobertura autónoma.
+3. **Ausência de evacuação médica** como cobertura autônoma.
 4. **Franquia acima do limite aceite**.
 5. **Certificado sem os dados pedidos** ou apenas em português.
 6. **Cobertura geográfica errada**: uma apólice "Europa" para uma mobilidade no Reino Unido, Suíça ou Turquia pode ter definições de zona diferentes do esperado.
 
 ## Como comparar com os requisitos na mão
 
-Antes de contratar, tenha consigo a lista de requisitos da universidade e confirme cada critério no IPID e nas condições gerais da oferta: capitais, franquia, repatriação, evacuação médica, duração e zona geográfica. Depois da contratação, peça o certificado no formato exigido à HelloSafe, que comercializa os seguros apresentados na Viagem Garantida.
+Antes de contratar, tenha em mãos a lista de requisitos da universidade e confirme cada critério no IPID e nas condições gerais da oferta: capitais, franquia, repatriação, evacuação médica, duração e zona geográfica. Depois da contratação, peça o certificado no formato exigido à HelloSafe, que comercializa os seguros apresentados na Viagem Garantida.
 
 [Compare seguros para a sua mobilidade](/cotacao), escolhendo "Estudos ou estágio" como tipo de viagem. Para conhecer as coberturas recomendadas para estudantes, leia também [Seguro para estudantes no exterior](/blog/seguro-viagem-estudantes-intercambio).
 

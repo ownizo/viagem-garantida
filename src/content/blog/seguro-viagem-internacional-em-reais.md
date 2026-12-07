@@ -53,7 +53,7 @@ Se você mora no Brasil, selecione **Brasil** como país de residência na cota�
 
 O preço é o valor do seguro. Já o limite de cobertura é o valor que a seguradora pode pagar por um evento previsto no contrato. Uma oferta pode mostrar o preço em reais e o limite de despesas médicas em dólares ou euros. Confira a moeda ao lado de cada limite e veja se existe franquia, que é a parcela da despesa que pode ficar por sua conta.
 
-Compare também a assistência disponível e as exclusões. Se pretende esquiar ou praticar outro esporte de aventura, informe isso na cotação e leia as condições da oferta para confirmar se a atividade está coberta.
+Compare também a assistência disponível e as exclusões. Se quer esquiar ou praticar outro esporte de aventura, informe isso na cotação e leia as condições da oferta para confirmar se a atividade está coberta.
 
 ## Informe o custo total da viagem para cotar cancelamento
 

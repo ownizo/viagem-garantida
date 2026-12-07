@@ -59,7 +59,7 @@ O custo de um seguro de viagem varia muito: pode ser uma fração mínima do pre
 
 **5. Os capitais e as franquias.** Capitais médicos mais elevados e franquias mais baixas custam mais — e valem mais quando é preciso.
 
-**6. Extensões.** Esportes de inverno, mergulho, aluguer de veículos ou eletrônica de valor podem acrescentar ao prêmio.
+**6. Extensões.** Esportes de inverno, mergulho, aluguel de veículos ou eletrônica de valor podem acrescentar ao prêmio.
 
 ## Onde não vale a pena poupar
 
@@ -71,7 +71,7 @@ O custo de um seguro de viagem varia muito: pode ser uma fração mínima do pre
 
 - Uma **franquia** um pouco mais alta, se puder suportá-la.
 - Um capital de **bagagem** mais baixo, se viaja com pouco valor.
-- **Cancelamento** ajustado ao valor efetivamente não reembolsável — se o hotel é cancelável sem custos até à véspera, esse valor não precisa de ser seguro.
+- **Cancelamento** ajustado ao valor efetivamente não reembolsável — se o hotel é cancelável sem custos até a véspera, esse valor não precisa ser seguro.
 
 ## Preços de referência por destino
 

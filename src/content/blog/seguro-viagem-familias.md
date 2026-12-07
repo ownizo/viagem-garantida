@@ -45,9 +45,9 @@ picks:
       note: "Mora fora do Brasil? O comparador mostra as ofertas do seu país de residência, que podem ser diferentes destas."
 ---
 
-Uma viagem em família multiplica tudo: as malas, as passagens, as expectativas — e também os riscos. Basta uma otite na véspera do voo, uma queda na piscina do hotel ou um avô que precisa voltar mais cedo para que o plano inteiro mude. O seguro de viagem certo não evita estes imprevistos, mas decide se se transformam em uma dor de cabeça financeira ou num episódio gerível.
+Uma viagem em família multiplica tudo: as malas, as passagens, as expectativas — e também os riscos. Basta uma otite na véspera do voo, uma queda na piscina do hotel ou um avô que precisa voltar mais cedo para que o plano inteiro mude. O seguro de viagem certo não evita estes imprevistos, mas decide se se transformam em uma dor de cabeça financeira ou em um episódio administrável.
 
-Este guia explica o que deve procurar num seguro de viagem para famílias e onde estão as diferenças que os comparadores de preço raramente mostram.
+Este guia explica o que deve procurar em um seguro de viagem para famílias e onde estão as diferenças que os comparadores de preço raramente mostram.
 
 ## Apólice familiar ou apólices individuais?
 
@@ -63,23 +63,23 @@ Quando viajam avós, primos ou amigos, a lógica muda. Pessoas fora do agregado 
 
 ### Despesas médicas com capitais adequados ao destino
 
-As crianças adoecem com mais frequência em viagem: mudanças de clima, alimentação diferente, piscinas e parques. Uma consulta de urgência pediátrica num hospital privado pode custar centenas de euros na Europa e muito mais nos Estados Unidos ou em destinos onde o turista é encaminhado para o sistema privado. Escolha capitais de despesas médicas proporcionais ao destino e não ao preço do seguro. Leia o nosso guia sobre [coberturas médicas essenciais](/blog/coberturas-medicas-essenciais).
+As crianças adoecem com mais frequência em viagem: mudanças de clima, alimentação diferente, piscinas e parques. Uma consulta de urgência pediátrica em um hospital privado pode custar centenas de euros na Europa e muito mais nos Estados Unidos ou em destinos onde o turista é encaminhado para o sistema privado. Escolha capitais de despesas médicas proporcionais ao destino e não ao preço do seguro. Leia o nosso guia sobre [coberturas médicas essenciais](/blog/coberturas-medicas-essenciais).
 
 ### Acompanhamento de menor hospitalizado
 
-Se uma criança for internada, um dos pais tem de ficar. Verifique se a apólice paga o **hospedagem e as despesas de estadia do acompanhante** e por quantos dias. É uma cobertura discreta na tabela, mas decisiva quando é precisa.
+Se uma criança for internada, um dos pais tem que ficar. Verifique se a apólice paga o **hospedagem e as despesas de estadia do acompanhante** e por quantos dias. É uma cobertura discreta na tabela, mas decisiva quando é precisa.
 
 ### Retorno de menores
 
-O cenário inverso também acontece: um dos pais é hospitalizado e as crianças precisam de regressar a casa. As boas apólices incluem o **retorno dos menores acompanhados** por um familiar ou por pessoal da assistência.
+O cenário inverso também acontece: um dos pais é hospitalizado e as crianças precisam voltar para casa. As boas apólices incluem o **retorno dos menores acompanhados** por um familiar ou por pessoal da assistência.
 
 ### Retorno antecipado
 
-Falecimento ou doença grave de um familiar no país de residência, um incêndio ou inundação na habitação: a cobertura de retorno antecipado suporta a viagem de volta. Confirme se abrange **todos os membros da família** ou apenas o segurado diretamente afetado.
+Falecimento ou doença grave de um familiar no país de residência, um incêndio ou inundação na residência: a cobertura de retorno antecipado suporta a viagem de volta. Confirme se abrange **todos os membros da família** ou apenas o segurado diretamente afetado.
 
 ### Bagagem e objetos essenciais
 
-Carrinhos de bebé, cadeiras auto, medicação, leite em pó. A perda ou o atraso da bagagem com uma criança pequena é mais do que um incómodo. Procure uma cobertura de **atraso de bagagem** que reembolse compras de primeira necessidade, e veja os sublimites por objeto na cobertura de perda ou roubo.
+Carrinhos de bebê, cadeiras auto, medicação, leite em pó. A perda ou o atraso da bagagem com uma criança pequena é mais do que um incômodo. Procure uma cobertura de **atraso de bagagem** que reembolse compras de primeira necessidade, e veja os sublimites por objeto na cobertura de perda ou roubo.
 
 ## Cancelamento: a cobertura que as famílias mais subestimam
 
@@ -87,8 +87,8 @@ Em uma viagem de quatro ou cinco pessoas, o valor já pago (voos, hospedagem, pa
 
 Três cuidados específicos para famílias:
 
-1. **Subscreva no momento da reserva.** A proteção de cancelamento só se aplica a eventos que ocorram depois da contratação.
-2. **Garanta que o capital cobre o valor total da viagem**, por pessoa, e não um montante fixo genérico.
+1. **Contrate no momento da reserva.** A proteção de cancelamento só se aplica a eventos que ocorram depois da contratação.
+2. **Garanta que o capital cobre o valor total da viagem**, por pessoa, e não um valor fixo genérico.
 3. **Confirme quem conta como "familiar"** para efeitos de causas cobertas (pais, filhos, irmãos, avós, sogros).
 
 ## Gravidez, doenças crônicas e medicação

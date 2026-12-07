@@ -36,7 +36,7 @@ O seguro viagem é contratado no **país de residência**. Na cotação, informe
 
 ## SUS ou hospital privado?
 
-O Sistema Único de Saúde é público e universal. Quem mora em Portugal, na Itália ou em Cabo Verde pode ainda ter acesso pelos acordos de previdência com o Brasil. Na prática, porém, a maioria dos visitantes acaba num **hospital ou clínica privada**: ficam perto da hospedagem, atendem mais rápido e são os indicados pelos hotéis. Aí, a conta é integralmente privada.
+O Sistema Único de Saúde é público e universal. Quem mora em Portugal, na Itália ou em Cabo Verde pode ainda ter acesso pelos acordos de previdência com o Brasil. Na prática, porém, a maioria dos visitantes acaba em um **hospital ou clínica privada**: ficam perto da hospedagem, atendem mais rápido e são os indicados pelos hotéis. Aí, a conta é integralmente privada.
 
 O seguro viagem permite ir ao privado sem adiantar dinheiro, ter uma central de assistência coordenando o atendimento e, se necessário, ser repatriado para o país de residência.
 

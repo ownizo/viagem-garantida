@@ -52,7 +52,7 @@ No Vietnã, para seguir de Hanói até o sul em vários trechos, guarde o itiner
 
 ## Indonésia
 
-Na Indonésia, descreva ao plano cada passeio que pretende fazer em Bali. Surf, mergulho e caminhada em vulcão são atividades distintas para consultar nas exclusões.
+Na Indonésia, descreva ao plano cada passeio que quer fazer em Bali. Surf, mergulho e caminhada em vulcão são atividades distintas para consultar nas exclusões.
 
 [Guia do destino](/seguro-viagem/indonesia) · [Cotar este roteiro](/cotacao?residencia=BR&destinos=ID)
 
@@ -60,7 +60,7 @@ Na Indonésia, descreva ao plano cada passeio que pretende fazer em Bali. Surf, 
 
 ## Singapura
 
-Em Singapura, uma parada de dois dias entre voos merece entrar na área de cobertura. Confira se os bilhetes estão em uma única reserva antes de comparar proteção para conexão perdida.
+Em Singapura, uma parada de dois dias entre voos merece entrar na área de cobertura. Confira se as passagens estão em uma única reserva antes de comparar proteção para conexão perdida.
 
 [Cotar este roteiro](/cotacao?residencia=BR&destinos=SG)
 

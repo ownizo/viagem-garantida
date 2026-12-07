@@ -11,9 +11,9 @@ faqs:
   - q: 'Que seguro é pedido para um visto de residência em Portugal?'
     a: 'As listas de documentos dos consulados portugueses pedem, em regra, um seguro de viagem válido que permita cobrir as despesas necessárias por razões médicas, incluindo assistência médica urgente e eventual repatriação. Confirme a lista do posto consular onde faz o pedido para o seu tipo de visto.'
   - q: 'Os brasileiros estão dispensados do seguro para o visto?'
-    a: 'Em vários tipos de visto ao abrigo do Acordo de Mobilidade da CPLP, os cidadãos da CPLP, incluindo os brasileiros, podem ser dispensados da apresentação de seguro. Noutros tipos de visto, o seguro continua a ser pedido. Confirme a lista oficial do seu visto.'
+    a: 'Em vários tipos de visto nos termos do Acordo de Mobilidade da CPLP, os cidadãos da CPLP, incluindo os brasileiros, podem ser dispensados da apresentação de seguro. Em outros tipos de visto, o seguro continua sendo pedido. Confirme a lista oficial do seu visto.'
   - q: 'Durante quanto tempo deve valer o seguro?'
-    a: 'Pelo menos o período de validade do visto, até à obtenção da autorização de residência e do acesso ao Serviço Nacional de Saúde. Muitos requerentes escolhem uma cobertura de vários meses para não ficar sem proteção durante a transição.'
+    a: 'Pelo menos o período de validade do visto, até a obtenção da autorização de residência e do acesso ao Serviço Nacional de Saúde. Muitos requerentes escolhem uma cobertura de vários meses para não ficar sem proteção durante a transição.'
   - q: 'Que tipo de seguro escolher no comparador?'
     a: 'Para estudo, escolha Estudos ou estágio; para nômades digitais e estadias longas sem atividade local, Nômade digital; para quem se muda para trabalhar ou viver, Expatriação. Indique o seu país de residência atual e Portugal como destino.'
 ---
@@ -28,9 +28,9 @@ Na prática, o consulado quer ver um certificado em nome do requerente, válido 
 
 ## Dispensa para cidadãos da CPLP
 
-Ao abrigo do **Acordo sobre a Mobilidade da CPLP**, os cidadãos de países da CPLP — Brasil, Angola, Cabo Verde, Moçambique, Guiné-Bissau, São Tomé e Príncipe, Timor-Leste e Guiné Equatorial — podem ser **dispensados da apresentação de seguro** em vários tipos de visto, como os de estudo, trabalho sazonal ou tratamento médico, entre outros. A dispensa depende do tipo de visto: confirme sempre a lista oficial.
+Nos termos do **Acordo sobre a Mobilidade da CPLP**, os cidadãos de países da CPLP — Brasil, Angola, Cabo Verde, Moçambique, Guiné-Bissau, São Tomé e Príncipe, Timor-Leste e Guiné Equatorial — podem ser **dispensados da apresentação de seguro** em vários tipos de visto, como os de estudo, trabalho sazonal ou tratamento médico, entre outros. A dispensa depende do tipo de visto: confirme sempre a lista oficial.
 
-Mesmo dispensado, o seguro continua a fazer sentido nos primeiros meses: até ter a autorização de residência e acesso ao SNS, qualquer urgência num hospital privado é paga por si.
+Mesmo dispensado, o seguro continua fazendo sentido nos primeiros meses: até ter a autorização de residência e acesso ao SNS, qualquer urgência em um hospital privado é paga por você.
 
 ## Quanto tempo de cobertura
 
@@ -53,6 +53,6 @@ Para brasileiros, o **PB4 / CDAM** dá acesso ao SNS nos termos do acordo Brasil
 
 ## Depois da autorização de residência
 
-Com a autorização de residência e o número de utente, passa a ter acesso ao SNS como qualquer residente. A partir daí, o seguro de viagem volta a ser o que é para os portugueses: proteção para as viagens fora do país.
+Com a autorização de residência e o número de usuário do SNS, passa a ter acesso ao SNS como qualquer residente. A partir daí, o seguro de viagem volta a ser o que é para os portugueses: proteção para as viagens fora do país.
 
 [Comparar seguros para estadias longas em Portugal](/cotacao?purpose=expatriacao&destinos=PT)

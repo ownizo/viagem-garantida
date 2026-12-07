@@ -28,7 +28,7 @@ Em Miami, quem sai de cruzeiro logo após o voo deve informar a data e o horári
 
 ## Nova York
 
-Em Nova York, confira o aeroporto de chegada e o da partida. Se comprou bilhetes separados ou precisa cruzar a cidade, descreva a troca ao perguntar sobre atraso e perda de conexão.
+Em Nova York, confira o aeroporto de chegada e o da partida. Se comprou passagens separadas ou precisa cruzar a cidade, descreva a troca ao perguntar sobre atraso e perda de conexão.
 
 [Guia do destino](/seguro-viagem/estados-unidos) · [Cotar este roteiro](/cotacao?residencia=BR&destinos=US)
 

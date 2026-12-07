@@ -45,7 +45,7 @@ picks:
       note: "Mora fora do Brasil? O comparador mostra as ofertas do seu país de residência, que podem ser diferentes destas."
 ---
 
-"Qual é o melhor seguro de viagem?" é das perguntas mais pesquisadas por quem vai viajar. A resposta honesta é que **não existe um melhor seguro de viagem universal**. Existe o seguro certo para um destino, uma duração, umas idades e um tipo de viagem. Um seguro excelente para um fim de semana em Madrid pode ser perigosamente insuficiente para três semanas nos Estados Unidos.
+"Qual é o melhor seguro de viagem?" é uma das perguntas mais pesquisadas por quem vai viajar. A resposta honesta é que **não existe um melhor seguro de viagem universal**. Existe o seguro certo para um destino, uma duração, umas idades e um tipo de viagem. Um seguro excelente para um fim de semana em Madrid pode ser perigosamente insuficiente para três semanas nos Estados Unidos.
 
 O que existe são critérios objetivos. São estes que usamos — e que recomendamos que use — para comparar.
 
@@ -69,7 +69,7 @@ Um bom seguro não é só um reembolso no fim. É uma equipe que atende o telefo
 
 ## 4. A zona geográfica
 
-Europa, Mundo exceto EUA e Canadá, Mundo inteiro: a zona define onde está protegido. Um seguro barato com a zona errada não vale nada. Se vai aos EUA, mesmo que só por uma escala com saída do aeroporto, a zona tem de os incluir.
+Europa, Mundo exceto EUA e Canadá, Mundo inteiro: a zona define onde está protegido. Um seguro barato com a zona errada não vale nada. Se vai aos EUA, mesmo que só por uma escala com saída do aeroporto, a zona tem que os incluir.
 
 ## 5. Franquias e limites por cobertura
 
@@ -108,7 +108,7 @@ O preço importa — mas depois de garantidos os critérios anteriores. Entre do
 5. Ajuste o cancelamento ao valor da viagem.
 6. Só então compare preços.
 
-Pode fazer tudo isto no [comparador](/cotacao): indique o destino, as datas e quem viaja, e veja as coberturas lado a lado. Se ainda está escolhendo o destino, veja os nossos guias de [seguro de viagem por destino](/seguro-viagem).
+Pode fazer tudo isso no [comparador](/cotacao): indique o destino, as datas e quem viaja, e veja as coberturas lado a lado. Se ainda está escolhendo o destino, veja os nossos guias de [seguro de viagem por destino](/seguro-viagem).
 
 <span id="guia-109"></span>
 

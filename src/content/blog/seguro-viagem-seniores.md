@@ -69,7 +69,7 @@ O que fazer:
 
 **Cancelamento por doença.** Confirme se inclui doença grave de familiares próximos e se as doenças preexistentes estão excluídas também no cancelamento.
 
-**Assistência 24h em português.** Num momento de aflição, falar com alguém na sua língua faz diferença.
+**Assistência 24h em português.** Em um momento de aflição, falar com alguém na sua língua faz diferença.
 
 ## Cruzeiros e circuitos organizados
 
@@ -81,7 +81,7 @@ Cruzeiros e circuitos são populares entre viajantes idosos. A bordo, o centro m
 - Leve uma declaração médica com os princípios ativos, sobretudo se viaja para fora da Europa.
 - Em Portugal, na Itália ou em Cabo Verde, leve também o **CDAM**.
 
-Para comparar, indique no [comparador](/cotacao) a idade exata de cada viajante — o resultado só mostra as ofertas a que pode efetivamente aceder.
+Para comparar, indique no [comparador](/cotacao) a idade exata de cada viajante — o resultado só mostra as ofertas a que pode efetivamente contratar.
 
 <span id="guia-119"></span>
 

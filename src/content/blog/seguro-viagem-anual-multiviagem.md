@@ -25,7 +25,7 @@ Quem faz várias viagens por ano — trabalho, fins de semana fora, visitas à f
 
 ## Como funciona
 
-Em vez de cobrir uma viagem com datas definidas, a apólice anual cobre **todas as viagens que fizer durante um ano**, desde que cada uma respeite um **limite de duração por viagem** — tipicamente algumas semanas, consoante a apólice. Não precisa de avisar a seguradora antes de cada viagem.
+Em vez de cobrir uma viagem com datas definidas, a apólice anual cobre **todas as viagens que fizer durante um ano**, desde que cada uma respeite um **limite de duração por viagem** — tipicamente algumas semanas, conforme a apólice. Não precisa avisar a seguradora antes de cada viagem.
 
 ## Quando compensa
 
@@ -38,7 +38,7 @@ Regra prática: se faz **três ou mais viagens por ano**, vale a pena comparar o
 
 ## O que verificar antes de contratar
 
-**Duração máxima por viagem.** É o ponto mais importante. Se uma viagem ultrapassar o limite, os dias a mais — ou a viagem inteira, consoante a apólice — podem ficar sem cobertura. Para viagens longas, um seguro temporário específico é mais adequado.
+**Duração máxima por viagem.** É o ponto mais importante. Se uma viagem ultrapassar o limite, os dias a mais — ou a viagem inteira, conforme a apólice — podem ficar sem cobertura. Para viagens longas, um seguro temporário específico é mais adequado.
 
 **Zona geográfica.** Uma anual "Europa" é bem mais barata do que uma "Mundo incluindo EUA". Escolha a zona pela viagem mais distante que prevê fazer no ano.
 

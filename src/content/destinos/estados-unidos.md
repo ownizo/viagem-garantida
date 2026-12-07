@@ -37,7 +37,7 @@ Nova York, Orlando, Miami, a Califórnia e os parques nacionais estão entre os 
 
 ## Por que os EUA são diferentes
 
-Não existe sistema público a que um turista possa recorrer. Hospitais e clínicas cobram preço privado, e muitos pedem garantia de pagamento antes de tratamentos que não sejam emergência imediata. Uma apendicite, uma fratura numa estação de esqui ou uma infecção com internação viram rapidamente contas de dezenas de milhares de dólares.
+Não existe sistema público a que um turista possa recorrer. Hospitais e clínicas cobram preço privado, e muitos pedem garantia de pagamento antes de tratamentos que não sejam emergência imediata. Uma apendicite, uma fratura em uma estação de esqui ou uma infecção com internação viram rapidamente contas de dezenas de milhares de dólares.
 
 Por isso as seguradoras tratam os EUA à parte, e o preço de um plano com Estados Unidos costuma ser mais alto. **Comparar só o preço, sem conferir o território coberto, é o erro mais comum** — e há quem só descubra no hospital que o plano "Mundo" excluía os EUA.
 

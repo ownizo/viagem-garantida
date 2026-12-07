@@ -49,7 +49,7 @@ faqs:
   - q: 'Que capital de despesas médicas devo escolher?'
     a: 'Depende do destino. Para o espaço Schengen, a referência mínima é de 30 mil euros, mas um limite maior dá margem real. Nos Estados Unidos, Canadá, Japão e Suíça, escolha o limite mais alto que o orçamento permitir, porque uma internação com cirurgia pode custar centenas de milhares de dólares.'
   - q: 'Tenho de adiantar dinheiro ao hospital?'
-    a: 'Depende da apólice e de ter contactado a assistência. Nas apólices com pagamento direto, a assistência garante o pagamento ao hospital. Em outras, paga primeiro e pede reembolso depois, com faturas e relatórios médicos.'
+    a: 'Depende da apólice e de ter contatado a assistência. Nas apólices com pagamento direto, a assistência garante o pagamento ao hospital. Em outras, paga primeiro e pede reembolso depois, com faturas e relatórios médicos.'
   - q: 'O seguro médico de viagem cobre doenças súbitas?'
     a: 'Sim, é precisamente o seu objetivo: doenças que surgem de forma inesperada durante a viagem e acidentes. O que costuma ficar excluído é o agravamento de doenças preexistentes, salvo se a apólice o cobrir expressamente.'
 ---
@@ -58,7 +58,7 @@ faqs:
 
 ## O que é, e o que não é
 
-Um seguro médico de viagem cobre **urgências**: doença súbita ou acidente durante a viagem. Paga, até ao capital contratado:
+Um seguro médico de viagem cobre **urgências**: doença súbita ou acidente durante a viagem. Paga, até o capital contratado:
 
 - consultas, urgências e exames;
 - medicamentos receitados no local;
@@ -95,7 +95,7 @@ Mais importante do que o número é o **pagamento direto**: a assistência garan
 1. **Ligue para a assistência** antes de qualquer despesa relevante (ou logo que possível, em uma urgência vital).
 2. A assistência indica o hospital adequado e, se possível, envia a **garantia de pagamento**.
 3. Guarde relatórios, faturas e receitas.
-4. Se o médico decidir que precisa de regressar ou ser transferido, é a assistência que organiza e paga, dentro do capital.
+4. Se o médico decidir que precisa voltar ou ser transferido, é a assistência que organiza e paga, dentro do capital.
 
 Deixámos o passo a passo detalhado em [emergência médica no exterior: o que fazer](/blog/o-que-fazer-emergencia-medica-estrangeiro).
 

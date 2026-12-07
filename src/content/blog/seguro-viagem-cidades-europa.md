@@ -84,7 +84,7 @@ Em Madri, se seguir de trem para outra cidade após o desembarque, guarde a rese
 
 ## Barcelona
 
-Em Barcelona, se pretende levar equipamento fotográfico, confira os limites por objeto e as condições de guarda. A soma segurada para uma mala pode ter um sublimite para determinados bens.
+Em Barcelona, se quer levar equipamento fotográfico, confira os limites por objeto e as condições de guarda. A soma segurada para uma mala pode ter um sublimite para determinados bens.
 
 [Guia do destino](/seguro-viagem/espanha) · [Cotar este roteiro](/cotacao?residencia=BR&destinos=ES)
 

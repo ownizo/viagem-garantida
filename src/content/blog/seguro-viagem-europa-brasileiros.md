@@ -52,7 +52,7 @@ O artigo 15 do Código de Vistos determina, para os pedidos de visto uniforme ab
 
 ## O que levar para Portugal
 
-Se você pretende usar a assistência pública prevista em acordo internacional, consulte no Ministério da Saúde os critérios do CDAM e peça o certificado aplicável antes de viajar. Observe o país indicado no documento. Para uma viagem que inclui Portugal e Espanha, avalie a proteção necessária em cada parada. [CDAM no Ministério da Saúde](https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/s/saude-do-viajante/cdam)
+Se você quer usar a assistência pública prevista em acordo internacional, consulte no Ministério da Saúde os critérios do CDAM e peça o certificado aplicável antes de viajar. Observe o país indicado no documento. Para uma viagem que inclui Portugal e Espanha, avalie a proteção necessária em cada parada. [CDAM no Ministério da Saúde](https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/s/saude-do-viajante/cdam)
 
 ## Como comparar o mesmo roteiro
 
@@ -64,7 +64,7 @@ Informe Brasil como residência, selecione todos os destinos e use as datas reai
 
 ## Melhor seguro viagem para Portugal
 
-Para Portugal, anote quais despesas pretende cobrir além de atendimento público. Compare nas duas propostas a repatriação, o acompanhamento de menor e a interrupção da viagem. Verifique os limites e exclusões para cada um desses itens.
+Para Portugal, anote quais despesas quer cobrir além de atendimento público. Compare nas duas propostas a repatriação, o acompanhamento de menor e a interrupção da viagem. Verifique os limites e exclusões para cada um desses itens.
 
 <span id="guia-206"></span>
 

@@ -40,7 +40,7 @@ O visitante paga o atendimento na rede privada. Em Assunção há clínicas de b
 
 ## Viagens curtas
 
-Mesmo um bate-volta pode terminar num pronto-socorro. Contrate um seguro com as **datas exatas** da viagem e confira se ele aceita estadias de um ou dois dias. Veja o guia sobre a [duração do seguro](/blog/seguro-viagem-duracao-dias-meses).
+Mesmo um bate-volta pode terminar em um pronto-socorro. Contrate um seguro com as **datas exatas** da viagem e confira se ele aceita estadias de um ou dois dias. Veja o guia sobre a [duração do seguro](/blog/seguro-viagem-duracao-dias-meses).
 
 ## Compras e furtos
 

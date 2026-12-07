@@ -41,7 +41,7 @@ faqs:
   - q: 'Que valor devo indicar como custo da viagem?'
     a: 'O custo total da viagem para todo o grupo: voos, hospedagem, pacote e atividades já pagas e não reembolsáveis. Se indicar menos, o reembolso fica limitado a esse valor.'
   - q: 'Quando devo contratar o seguro com cancelamento?'
-    a: 'O mais cedo possível, idealmente logo a seguir à reserva. Muitas apólices só aceitam a cobertura de cancelamento se for subscrita dentro de um prazo após a reserva e nunca cobrem um motivo que já existia na data da contratação.'
+    a: 'O mais cedo possível, idealmente logo depois da reserva. Muitas apólices só aceitam a cobertura de cancelamento se for contratada dentro de um prazo após a reserva e nunca cobrem um motivo que já existia na data da contratação.'
   - q: 'O seguro de cancelamento cobre se eu mudar de ideias?'
     a: 'Não. Só reembolsa pelos motivos previstos na apólice, como doença grave, acidente ou falecimento de familiar. Algumas apólices mais completas aceitam qualquer motivo justificado e documentado, mas mudar de ideias não é um deles.'
 ---
@@ -52,7 +52,7 @@ Muitas pesquisas por seguro de viagem acabam em uma pergunta mais específica: *
 
 **1. Seguro de viagem completo com cancelamento.** Despesas médicas, repatriação, bagagem e cancelamento em uma só apólice. É a escolha natural para uma viagem cara reservada com antecedência.
 
-**2. Seguro de viagem com cancelamento opcional.** A apólice base não inclui cancelamento; acrescenta-se com o capital da viagem. Permite ajustar o preço ao que realmente está em risco.
+**2. Seguro de viagem com cancelamento opcional.** A apólice base não inclui cancelamento; é acrescentado com o capital da viagem. Permite ajustar o preço ao que realmente está em risco.
 
 **3. Seguro só de cancelamento.** Protege apenas o dinheiro da reserva. Faz sentido para quem já tem proteção médica por outra via — um [seguro anual](/blog/seguro-viagem-anual-multiviagem) ou um [cartão de crédito com seguro de viagem](/blog/seguro-cartao-credito-vs-seguro-viagem) — e quer cobrir apenas o valor não reembolsável.
 
@@ -65,9 +65,9 @@ O seguro reembolsa as despesas **já pagas e não recuperáveis** se tiver de ca
 - doença grave ou acidente do segurado ou de um familiar próximo;
 - falecimento de um familiar;
 - complicações de gravidez;
-- danos graves na habitação;
+- danos graves na residência;
 - convocatória judicial ou para exames oficiais;
-- despedimento, em algumas apólices.
+- demissão, em algumas apólices.
 
 As apólices mais completas aceitam **qualquer motivo justificado** e documentado. Detalhamos as diferenças no [guia de seguro de cancelamento](/blog/seguro-cancelamento-viagem-guia). E se quer poder cancelar sem justificação, veja como funciona o [cancelamento por qualquer motivo](/blog/seguro-cancelamento-qualquer-motivo).
 
@@ -75,13 +75,13 @@ As apólices mais completas aceitam **qualquer motivo justificado** e documentad
 
 O capital de cancelamento é o custo total da viagem para **todo o grupo**: voos, hospedagem, pacote, atividades e transfers já pagos. Se indicar menos, o reembolso fica limitado a esse valor; se indicar mais, paga um prêmio maior sem benefício.
 
-Atenção à **franquia**: muitas apólices deduzem uma percentagem ou um valor fixo ao reembolso.
+Atenção à **franquia**: muitas apólices deduzem uma porcentagem ou um valor fixo ao reembolso.
 
 ## Quando contratar
 
 O mais cedo possível. Duas razões:
 
-- muitas apólices exigem que a cobertura de cancelamento seja subscrita **dentro de um prazo após a reserva**;
+- muitas apólices exigem que a cobertura de cancelamento seja contratada **dentro de um prazo após a reserva**;
 - o seguro nunca cobre um motivo que **já existia** quando você contratou — se um familiar já estava doente, essa doença não conta.
 
 No comparador, indique a **data da reserva**: é ela que a seguradora usa para avaliar estas condições.
@@ -91,7 +91,7 @@ No comparador, indique a **data da reserva**: é ela que a seguradora usa para a
 Antes de acionar o seguro, confirme os direitos que já tem:
 
 - **Voo cancelado pela companhia**: os direitos de reembolso, reencaminhamento e, em certos casos, compensação são da companhia aérea.
-- **Pacote turístico**: a lei das viagens organizadas dá direitos próprios em caso de alterações significativas ou circunstâncias excecionais no destino.
+- **Pacote turístico**: a lei das viagens organizadas dá direitos próprios em caso de alterações significativas ou circunstâncias excepcionais no destino.
 
 O seguro entra quando é **o viajante** que não pode viajar por um motivo coberto.
 

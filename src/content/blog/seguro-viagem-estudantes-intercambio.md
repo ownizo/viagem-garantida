@@ -86,7 +86,7 @@ A vida de intercambista inclui viagens de fim de semana, esqui, surf e trilhas. 
 
 ## Estágios e trabalho
 
-Num estágio ou programa de trabalho e estudo, confirme se o plano cobre **acidentes durante a atividade profissional**. Muitos seguros de estudante cobrem só a atividade acadêmica e o tempo livre.
+Em um estágio ou programa de trabalho e estudo, confirme se o plano cobre **acidentes durante a atividade profissional**. Muitos seguros de estudante cobrem só a atividade acadêmica e o tempo livre.
 
 ## Checklist antes de embarcar
 

@@ -43,10 +43,10 @@ faqs:
   - q: 'Posso cancelar na véspera da partida?'
     a: 'Em regra, não. A maioria das apólices exige que cancele pelo menos 48 a 72 horas antes da partida.'
   - q: 'É o mesmo que "qualquer motivo justificado"?'
-    a: 'Não. O "motivo justificado" continua a exigir um acontecimento imprevisível, alheio à sua vontade e comprovado. O cancelamento por qualquer motivo não pede justificação, mas só reembolsa uma parte.'
+    a: 'Não. O "motivo justificado" continua exigindo um acontecimento imprevisível, alheio à sua vontade e comprovado. O cancelamento por qualquer motivo não pede justificação, mas só reembolsa uma parte.'
 ---
 
-"Afinal já não me apetece ir." Nenhum seguro de cancelamento clássico paga por isto. O **cancelamento por qualquer motivo** — em inglês *cancel for any reason*, ou CFAR — foi pensado exatamente para esta situação, mas tem regras que convém conhecer antes de contar com ele.
+"Desisti, não quero mais ir." Nenhum seguro de cancelamento clássico paga por isso. O **cancelamento por qualquer motivo** — em inglês *cancel for any reason*, ou CFAR — foi pensado exatamente para esta situação, mas tem regras que vale a pena conhecer antes de contar com ele.
 
 ## O que é
 
@@ -66,7 +66,7 @@ As duas primeiras estão explicadas no guia [lista de motivos ou qualquer motivo
 
 Generoso nos motivos, o CFAR é rigoroso nos prazos:
 
-1. **Subscrever cedo.** Tem de ser contratado pouco depois do **primeiro pagamento** da viagem — muitas vezes nos 10 a 21 dias seguintes. Passado esse prazo, deixa de estar disponível.
+1. **Contratar cedo.** Tem que ser contratado pouco depois do **primeiro pagamento** da viagem — muitas vezes nos 10 a 21 dias seguintes. Passado esse prazo, deixa de estar disponível.
 2. **Segurar o custo total.** Em regra, é preciso segurar **100% das despesas pagas antecipadamente e não recuperáveis**.
 3. **Cancelar a tempo.** Na maioria das apólices, **pelo menos 48 a 72 horas antes da partida**.
 4. **Só a parte não recuperável.** Qualquer reembolso, vale ou crédito da companhia aérea ou do hotel é descontado.
@@ -75,13 +75,13 @@ Generoso nos motivos, o CFAR é rigoroso nos prazos:
 
 Como é uma opção adicional, **aumenta o prêmio** do seguro base. Compensa conforme a probabilidade de mudar de planos e o valor da viagem que não é reembolsável.
 
-Um teste rápido: se cancelar, recupera normalmente entre 50% e 75%. Compare isso com o acréscimo de prêmio e com as condições de cancelamento das suas reservas — uma tarifa de hotel flexível ou um bilhete alterável podem sair mais baratos.
+Um teste rápido: se cancelar, recupera normalmente entre 50% e 75%. Compare isso com o acréscimo de prêmio e com as condições de cancelamento das suas reservas — uma tarifa de hotel flexível ou uma passagem remarcável podem sair mais baratos.
 
 ## Quando faz sentido
 
 - **Viagens caras e não reembolsáveis**, reservadas com muita antecedência: safari, cruzeiro, lua de mel, viagens de grupo.
 - **Planos incertos**: mudança de emprego, situação familiar, um destino com situação instável.
-- Viagens em que é pouco provável aplicar-se um motivo da lista, mas em que quer ter uma saída.
+- Viagens em que é pouco provável que se aplique um motivo da lista, mas em que quer ter uma saída.
 
 ## Quando não faz
 
