@@ -37,11 +37,11 @@ picks:
       note: "Mora fora do Brasil? O comparador mostra as ofertas do seu país de residência, que podem incluir seguros só de cancelamento."
 faqs:
   - q: 'O que é a "lista de motivos"?'
-    a: 'São os motivos enumerados um a um na apólice: doença grave, acidente, falecimento de um familiar próximo, danos na habitação, despedimento… Se o seu motivo não estiver na lista, o pedido é recusado.'
+    a: 'São os motivos enumerados um a um na apólice: doença grave, acidente, falecimento de um familiar próximo, danos na residência, demissão… Se o seu motivo não estiver na lista, o pedido é recusado.'
   - q: 'O que significa "qualquer motivo justificado"?'
     a: 'Qualquer acontecimento exterior, súbito, imprevisível, alheio à sua vontade e que possa comprovar com documentos. É muito mais amplo do que uma lista, mas não é um cancelamento livre.'
   - q: 'Qual tem a franquia mais alta?'
-    a: 'Em geral, quanto mais ampla a cobertura, mais alta a franquia. O "qualquer motivo justificado" tem muitas vezes uma franquia em percentagem, e o cancelamento sem comprovante ainda mais.'
+    a: 'Em geral, quanto mais ampla a cobertura, mais alta a franquia. O "qualquer motivo justificado" tem muitas vezes uma franquia em porcentagem, e o cancelamento sem comprovante ainda mais.'
 ---
 
 Duas apólices podem dizer "cancelamento incluído" e comportar-se de forma muito diferente no dia em que precisa delas. A diferença está em **que motivos** dão direito a reembolso.
@@ -52,11 +52,11 @@ A apólice enumera os acontecimentos cobertos, um a um. Exemplos habituais:
 
 - doença grave, acidente ou falecimento do segurado, de um acompanhante ou de um familiar próximo;
 - complicações de gravidez;
-- danos graves na habitação ou no local de trabalho;
-- despedimento ou convocatória judicial.
+- danos graves na residência ou no local de trabalho;
+- demissão ou convocatória judicial.
 
 **Vantagens:** prêmio mais baixo, franquia baixa ou nula nos motivos médicos.
-**Desvantagem:** se o seu motivo não estiver na lista — uma urgência profissional, um engarrafamento a caminho do aeroporto, uma doença ligeira que mesmo assim o impede de viajar —, é recusado. As listas variam muito entre apólices.
+**Desvantagem:** se o seu motivo não estiver na lista — uma urgência profissional, um engarrafamento a caminho do aeroporto, uma doença ligeira que mesmo assim impede você de viajar —, é recusado. As listas variam muito entre apólices.
 
 ## 2. Qualquer motivo justificado
 
@@ -67,7 +67,7 @@ Em vez de uma lista fechada, a apólice aceita **qualquer acontecimento** que se
 - **comprovável** com documentos,
 - e a causa direta do cancelamento.
 
-Cobre muitas situações que uma lista esquece. Mas a palavra que conta é **justificado**, não "qualquer": é preciso um acontecimento real e provas. Mudar de ideias não está coberto. Aplica-se muitas vezes uma **franquia em percentagem**.
+Cobre muitas situações que uma lista esquece. Mas a palavra que conta é **justificado**, não "qualquer": é preciso um acontecimento real e provas. Mudar de ideias não está coberto. Muitas vezes se aplica uma **franquia em porcentagem**.
 
 ## 3. Cancelamento por qualquer motivo (cancel for any reason)
 
@@ -80,7 +80,7 @@ Não é preciso motivo nem comprovante, mas o reembolso é **parcial** — norma
 | Motivo exigido | Sim, da lista | Sim, qualquer acontecimento imprevisível | Não |
 | Comprovativo | Sim | Sim | Não |
 | Reembolso habitual | Até 100% menos franquia | Até 100% menos franquia | 50%–75% |
-| Franquia | Baixa | Muitas vezes em percentagem | Incluída no reembolso parcial |
+| Franquia | Baixa | Muitas vezes em porcentagem | Incluída no reembolso parcial |
 | Preço | O mais baixo | Mais alto | O mais alto |
 
 ## Como escolher

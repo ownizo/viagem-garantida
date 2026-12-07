@@ -44,7 +44,7 @@ Para esqui e snowboard, confira a cobertura de **esportes de inverno**, as regra
 
 ## Intercâmbio e estadias longas
 
-Estudantes e participantes de programas de trabalho podem ter de apresentar um seguro com requisitos da instituição ou do programa. Veja o guia de [seguro exigido por escolas e universidades](/blog/seguro-exigido-universidades-estrangeiro) e confira a duração máxima do plano.
+Estudantes e participantes de programas de trabalho podem ter que apresentar um seguro com requisitos da instituição ou do programa. Veja o guia de [seguro exigido por escolas e universidades](/blog/seguro-exigido-universidades-estrangeiro) e confira a duração máxima do plano.
 
 ## Como comparar
 

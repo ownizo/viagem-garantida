@@ -9,7 +9,7 @@ readingTime: 5
 kicker: 'Viajar na Europa'
 faqs:
   - q: 'Brasileiro pode pedir o Cartão Europeu de Seguro de Doença?'
-    a: 'Não, salvo se residir e estiver segurado num país da União Europeia, do Espaço Econômico Europeu ou na Suíça. O cartão é emitido pelos sistemas de saúde desses países para os seus segurados.'
+    a: 'Não, salvo se residir e estiver segurado em um país da União Europeia, do Espaço Econômico Europeu ou na Suíça. O cartão é emitido pelos sistemas de saúde desses países para os seus segurados.'
   - q: 'O que substitui o Cartão Europeu para quem mora no Brasil?'
     a: 'Em Portugal, na Itália e em Cabo Verde, o brasileiro pode pedir o CDAM, que dá acesso à rede pública como um residente. Nos demais países europeus, depende do seguro viagem ou paga o atendimento.'
   - q: 'O CDAM substitui o seguro viagem?'
@@ -22,7 +22,7 @@ faqs:
 
 É um cartão emitido gratuitamente pelos sistemas de saúde dos países da **União Europeia, do Espaço Econômico Europeu e da Suíça** para os seus segurados. Ele dá acesso aos cuidados de saúde **públicos** de outro desses países durante uma estadia temporária, nas mesmas condições dos residentes.
 
-Quem tem direito é quem está segurado num desses sistemas — em geral, quem **mora e contribui** num país europeu. Ter passaporte europeu, por si só, não basta: um brasileiro com cidadania italiana que mora em São Paulo não está segurado no sistema italiano.
+Quem tem direito é quem está segurado em um desses sistemas — em geral, quem **mora e contribui** em um país europeu. Ter passaporte europeu, por si só, não basta: um brasileiro com cidadania italiana que mora em São Paulo não está segurado no sistema italiano.
 
 ## O que o brasileiro pode usar: o CDAM
 
@@ -43,7 +43,7 @@ O Brasil tem acordos de previdência com **Portugal, Itália e Cabo Verde** que 
 
 ## O problema prático: a rede pública nem sempre é a porta de entrada
 
-Em zonas turísticas, é comum o viajante ser encaminhado — pelo hotel, por uma farmácia ou por uma pesquisa rápida no celular — para uma clínica privada. Aí o CDAM não é aceito. Em ilhas e regiões remotas, o hospital público mais próximo pode estar longe. E, numa doença grave, o retorno ao Brasil em condições clínicas adequadas fica inteiramente por conta do paciente.
+Em zonas turísticas, é comum o viajante ser encaminhado — pelo hotel, por uma farmácia ou por uma pesquisa rápida no celular — para uma clínica privada. Aí o CDAM não é aceito. Em ilhas e regiões remotas, o hospital público mais próximo pode estar longe. E, em uma doença grave, o retorno ao Brasil em condições clínicas adequadas fica inteiramente por conta do paciente.
 
 > O CDAM garante acesso à rede pública de três países. O seguro garante que alguém resolve o problema por você, em todo o roteiro.
 

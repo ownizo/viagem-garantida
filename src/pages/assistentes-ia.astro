@@ -56,9 +56,9 @@ const clients: Client[] = [
             'Clique em “+ Add” e escolha “Add custom connector” (em planos Team e Enterprise: Custom e depois Web).',
             `Cole o endereço ${ENDPOINT} e clique em Continue.`,
             'Confira o nome (por exemplo “Viagem Garantida”) e, em Sign-in method, escolha “No sign-in”: a Viagem Garantida não pede conta.',
-            'Clique em Add. Numa conversa, ative o conector pelo botão “+” e depois Connectors.'
+            'Clique em Add. Em uma conversa, ative o conector pelo botão “+” e depois Connectors.'
         ],
-        note: 'Nos planos Team e Enterprise, um owner tem de adicionar primeiro o conector para a organização. Contas gratuitas podem adicionar um conector personalizado.',
+        note: 'Nos planos Team e Enterprise, um owner tem que adicionar primeiro o conector para a organização. Contas gratuitas podem adicionar um conector personalizado.',
         code: { caption: 'Claude Code (terminal):', text: `claude mcp add --transport http viagem-garantida ${ENDPOINT}` }
     },
     {
@@ -71,9 +71,9 @@ const clients: Client[] = [
             `Escreva o nome “Viagem Garantida”, uma descrição curta (opcional) e, em Connection, o URL ${ENDPOINT}.`,
             'Em autenticação, escolha “No authentication”.',
             'Marque “I understand and want to continue” e clique em “Create as a plugin”.',
-            'Instale o plugin se for pedido. Numa conversa, peça uma cotação ou escolha a Viagem Garantida nas ferramentas.'
+            'Instale o plugin se for pedido. Em uma conversa, peça uma cotação ou escolha a Viagem Garantida nas ferramentas.'
         ],
-        note: 'Adicionar um servidor personalizado só funciona na web e depende do plano; em workspaces Business, Enterprise e Edu, um admin tem de permitir.'
+        note: 'Adicionar um servidor personalizado só funciona na web e depende do plano; em workspaces Business, Enterprise e Edu, um admin tem que permitir.'
     },
     {
         id: 'grok',
@@ -84,7 +84,7 @@ const clients: Client[] = [
             `Grok Bot: escreva em qualquer conversa “Adicione este servidor MCP: ${ENDPOINT}” e confirme o cartão que o Bot mostra.`,
             'Peça uma cotação para conferir que funciona, por exemplo com um dos pedidos de exemplo abaixo.'
         ],
-        note: 'Nos planos Grok Business e Enterprise, um admin da equipe pode ter de adicionar ou permitir o conector primeiro.'
+        note: 'Nos planos Grok Business e Enterprise, um admin da equipe pode ter que adicionar ou permitir o conector primeiro.'
     },
     {
         id: 'cursor',

@@ -12,7 +12,7 @@ Compare itinerários saindo do Brasil. Uma troca de aeroporto, uma travessia de 
 
 ## Estados Unidos
 
-Nos Estados Unidos, peça as instruções para localizar a rede perto do hotel. Em uma viagem em família, anote também se a central indica atendimento infantil. Confira em que situações o hospital cobra diretamente do plano e em quais você terá de apresentar uma fatura.
+Nos Estados Unidos, peça as instruções para localizar a rede perto do hotel. Em uma viagem em família, anote também se a central indica atendimento infantil. Confira em que situações o hospital cobra diretamente do plano e em quais você terá que apresentar uma fatura.
 
 [Guia do destino](/seguro-viagem/estados-unidos) · [Cotar este roteiro](/cotacao?residencia=BR&destinos=US)
 
@@ -20,7 +20,7 @@ Nos Estados Unidos, peça as instruções para localizar a rede perto do hotel. 
 
 ## Portugal
 
-Em Portugal, se pretende usar o CDAM, guarde o certificado junto da apólice. Compare separadamente atendimento na rede pública, assistência privada e retorno ao Brasil. A existência de um documento não informa o que o outro paga.
+Em Portugal, se quer usar o CDAM, guarde o certificado junto da apólice. Compare separadamente atendimento na rede pública, assistência privada e retorno ao Brasil. A existência de um documento não informa o que o outro paga.
 
 [Guia do destino](/seguro-viagem/portugal) · [Cotar este roteiro](/cotacao?residencia=BR&destinos=PT)
 

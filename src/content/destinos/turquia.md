@@ -25,7 +25,7 @@ updatedDate: 2026-11-29
 order: 23
 ---
 
-A Turquia junta numa só viagem Istambul, as paisagens da Capadócia, as piscinas de Pamukkale e as praias da costa turquesa, de Antália a Bodrum. Muitas vezes é visitada numa conexão longa a caminho da Europa ou da Ásia.
+A Turquia junta em uma só viagem Istambul, as paisagens da Capadócia, as piscinas de Pamukkale e as praias da costa turquesa, de Antália a Bodrum. Muitas vezes é visitada em uma conexão longa a caminho da Europa ou da Ásia.
 
 ## Entrada com passaporte brasileiro
 

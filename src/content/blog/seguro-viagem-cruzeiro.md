@@ -1,7 +1,7 @@
 ---
 title: 'Seguro de viagem para cruzeiros: o que muda quando a viagem é no mar'
 seoTitle: "Seguro de viagem para cruzeiros: o que muda"
-description: 'Num cruzeiro, o centro médico de bordo fatura à parte e uma evacuação no mar é cara. O que deve ter o seguro, do desembarque médico às escalas perdidas.'
+description: 'Em um cruzeiro, o centro médico de bordo fatura à parte e uma evacuação no mar é cara. O que deve ter o seguro, do desembarque médico às escalas perdidas.'
 category: tipos
 pubDate: 2026-11-21
 readingTime: 6
@@ -17,7 +17,7 @@ Os navios de cruzeiro têm centros médicos, mas funcionam como **clínicas priv
 
 ## Evacuação e desembarque médico
 
-Se a situação for grave, o doente pode ter de ser desembarcado no porto seguinte ou, em casos extremos, evacuado de helicóptero. Depois, há o hospital local, o hospedagem de um acompanhante e o retorno a casa — tudo fora do itinerário. Este é o cenário em que um seguro com bons capitais de **transporte sanitário e repatriação** se paga a si próprio.
+Se a situação for grave, o paciente pode ter que ser desembarcado no porto seguinte ou, em casos extremos, evacuado de helicóptero. Depois, há o hospital local, a hospedagem de um acompanhante e o retorno para casa — tudo fora do itinerário. Este é o cenário em que um seguro com bons capitais de **transporte sanitário e repatriação** é pago por você.
 
 ## Coberturas específicas a procurar
 
@@ -34,6 +34,6 @@ Um cruzeiro no Mediterrâneo pode exigir uma zona "Europa" com países do Norte 
 
 ## O seguro da companhia de cruzeiros
 
-Muitas companhias vendem o seu próprio seguro. Pode ser cómodo, mas compare: os capitais médicos e de repatriação são por vezes modestos, e o cancelamento pode estar limitado a determinados motivos. Algumas companhias recomendam ou exigem seguro para determinados itinerários, como os polares — leia as condições de reserva.
+Muitas companhias vendem o seu próprio seguro. Pode ser cômodo, mas compare: os capitais médicos e de repatriação são às vezes modestos, e o cancelamento pode estar limitado a determinados motivos. Algumas companhias recomendam ou exigem seguro para determinados itinerários, como os polares — leia as condições de reserva.
 
 Indique no [comparador](/cotacao) todos os países do itinerário e as datas do cruzeiro para ver as ofertas com a zona geográfica certa.

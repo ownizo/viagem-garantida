@@ -12,7 +12,7 @@ checklist:
   - 'Remoção e evacuação aérea — no interior, só de avião.'
   - 'Mergulho na Grande Barreira de Corais e surf, se fizerem parte da viagem.'
   - 'Viagem de motorhome ou 4x4 e responsabilidade civil.'
-  - 'Cancelamento e atraso, numa viagem com voos longos e caros.'
+  - 'Cancelamento e atraso, em uma viagem com voos longos e caros.'
   - 'Para Working Holiday ou estudo: um seguro para estadias longas que atenda às condições do visto.'
 faqs:
   - q: "Brasileiro precisa de visto para a Austrália?"
@@ -40,7 +40,7 @@ A Austrália tem acordos de saúde recíprocos com alguns países, mas **o Brasi
 
 ## Distâncias continentais
 
-No interior e no norte, o hospital mais próximo pode ficar a centenas de quilômetros, e a remoção é feita de **avião**. O limite de **remoção médica** é tão importante quanto o de despesas médicas. Em viagens de motorhome ou 4x4, confira também a responsabilidade civil e as regras de trânsito — na Austrália, dirige-se pela esquerda.
+No interior e no norte, o hospital mais próximo pode ficar a centenas de quilômetros, e a remoção é feita de **avião**. O limite de **remoção médica** é tão importante quanto o de despesas médicas. Em viagens de motorhome ou 4x4, confira também a responsabilidade civil e as regras de trânsito — na Austrália, a mão de direção é a esquerda.
 
 ## Mar, sol e vida selvagem
 

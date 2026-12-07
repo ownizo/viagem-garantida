@@ -22,9 +22,9 @@ Muitas vezes não. É comum os esportes de inverno estarem na lista de exclusõe
 
 **Repatriação.** Uma fratura pode impedir o retorno no voo previsto. O seguro deve cobrir o retorno adaptado e, se necessário, o de um acompanhante.
 
-**Responsabilidade civil.** Colidir com outro esquiador e causar-lhe uma lesão pode gerar um pedido de indemnização significativo. A responsabilidade civil cobre danos a terceiros.
+**Responsabilidade civil.** Colidir com outro esquiador e causar uma lesão a alguém pode gerar um pedido de indenização significativo. A responsabilidade civil cobre danos a terceiros.
 
-**Material e forfait.** Algumas extensões de neve reembolsam o forfait e as aulas não utilizadas por lesão, e cobrem roubo ou dano do material de esqui — próprio ou alugado.
+**Material e passe de esqui.** Algumas extensões de neve reembolsam o passe de esqui e as aulas não utilizadas por lesão, e cobrem roubo ou dano do material de esqui — próprio ou alugado.
 
 **Encerramento das pistas.** Há apólices que compensam dias sem esquiar por falta de neve ou encerramento das pistas. É uma cobertura menos comum; leia as condições.
 
@@ -41,7 +41,7 @@ Muitas apólices só cobrem esqui **dentro das pistas balizadas e abertas**. O f
 
 ## Destinos de neve com regras próprias
 
-Os destinos de esqui fora da Europa — [Japão](/seguro-viagem/japao), [Canadá](/seguro-viagem/canada), [Estados Unidos](/seguro-viagem/estados-unidos) — juntam o risco do esporte ao custo médico elevado. Aqui, o capital de despesas médicas tem de ser alto.
+Os destinos de esqui fora da Europa — [Japão](/seguro-viagem/japao), [Canadá](/seguro-viagem/canada), [Estados Unidos](/seguro-viagem/estados-unidos) — juntam o risco do esporte ao custo médico elevado. Aqui, o capital de despesas médicas tem que ser alto.
 
 No [comparador](/cotacao), indique o destino e as datas e confirme no IPID de cada oferta se os esportes de inverno estão incluídos ou se precisam de extensão.
 

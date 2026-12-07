@@ -99,7 +99,7 @@ const { purpose = '' } = Astro.props;
         const residenceParam = (params.get('residencia') ?? '').trim().toUpperCase();
         const purpose = params.get('purpose') || (params.get('cancelamento') === '1' ? 'cancelamento' : '') || root.dataset.purpose || '';
 
-        // País de residência: país detetado (guardado por sessão) → ?residencia= → Brasil.
+        // País de residência: país detectado (guardado por sessão) → ?residencia= → Brasil.
         let source = 'default';
         async function geoCountry(): Promise<string | null> {
             try {

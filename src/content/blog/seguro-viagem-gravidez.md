@@ -17,7 +17,7 @@ Os seguros de viagem cobrem **doenças súbitas e acidentes**. Uma gravidez norm
 
 ## O que confirmar nas condições
 
-**Limite de semanas.** Muitas apólices cobrem complicações da gravidez apenas até uma determinada semana de gestação. O limite varia entre seguradoras: leia a cláusula e conte as semanas até à **data de retorno**, não à de partida.
+**Limite de semanas.** Muitas apólices cobrem complicações da gravidez apenas até uma determinada semana de gestação. O limite varia entre seguradoras: leia a cláusula e conte as semanas até a **data de retorno**, não à de partida.
 
 **Complicações cobertas.** Confirme se a apólice cobre complicações como hemorragias, hipertensão gestacional ou ameaça de parto prematuro, e com que capital.
 
@@ -40,7 +40,7 @@ Algumas doenças transmitidas por mosquitos representam um risco particular na g
 ## Resumo
 
 1. Fale com o seu médico antes de reservar.
-2. Confirme o limite de semanas da apólice até à data de retorno.
+2. Confirme o limite de semanas da apólice até a data de retorno.
 3. Confirme as complicações cobertas e o recém-nascido.
 4. Consulte as regras da companhia aérea.
 5. Em Portugal, na Itália ou em Cabo Verde, leve também o CDAM.

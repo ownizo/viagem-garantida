@@ -78,7 +78,7 @@ No Mastercard Platinum, guarde a fatura que mostra como a passagem foi paga e co
 
 ## Mastercard Black
 
-No Mastercard Black, veja quem consta como segurado no bilhete emitido. Se pretende incluir dependentes, verifique se cada pessoa precisa de documento próprio e se deve viajar com o titular.
+No Mastercard Black, veja quem consta como segurado no bilhete emitido. Se quer incluir dependentes, verifique se cada pessoa precisa de documento próprio e se deve viajar com o titular.
 
 <span id="guia-177"></span>
 

@@ -37,7 +37,7 @@ Floresta tropical, roças de cacau, praias desertas, a ilha do Príncipe como re
 
 ## Saúde: a evacuação é a cobertura central
 
-Os recursos hospitalares são limitados, sobretudo para cirurgia, terapia intensiva e trauma. Num caso grave, a solução costuma ser a **evacuação** em voo medicalizado. Com poucos voos regulares, a operação é complexa e cara. A ordem de prioridades é:
+Os recursos hospitalares são limitados, sobretudo para cirurgia, terapia intensiva e trauma. Em um caso grave, a solução costuma ser a **evacuação** em voo medicalizado. Com poucos voos regulares, a operação é complexa e cara. A ordem de prioridades é:
 
 1. **Remoção médica e repatriação** com limite elevado.
 2. **Assistência 24h** com experiência em evacuações a partir da África.

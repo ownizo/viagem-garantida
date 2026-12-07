@@ -8,7 +8,7 @@ readingTime: 8
 kicker: 'Exclusões'
 featured: true
 faqs:
-  - q: 'Quais são as exclusões mais comuns num seguro de viagem?'
+  - q: 'Quais são as exclusões mais comuns em um seguro de viagem?'
     a: 'As mais frequentes são as doenças preexistentes não declaradas, os acidentes sob efeito de álcool ou drogas, os esportes de risco sem extensão, os tratamentos programados, as viagens a zonas desaconselhadas pelas autoridades e dirigir sem habilitação válida. A lista exata está sempre nas condições gerais e no IPID de cada apólice.'
   - q: 'Uma doença súbita está coberta se eu já tinha outro problema de saúde?'
     a: 'Em regra, sim, se a doença súbita não estiver relacionada com o problema que já existia. O que costuma ficar excluído é o agravamento de uma doença preexistente, salvo se a apólice o cobrir expressamente. Leia a definição de doença preexistente nas condições gerais.'
@@ -18,9 +18,9 @@ faqs:
     a: 'Muitas apólices excluem os sinistros ocorridos em países ou regiões para os quais as autoridades desaconselham viagens. Consulte os alertas do Portal Consular do Itamaraty e do governo do destino antes de reservar e confirme a regra na apólice.'
 ---
 
-Um seguro de viagem não é definido apenas pelo que cobre. É definido também pelo que **exclui**. É nas exclusões que estão a maioria das recusas de sinistro, e é também a parte que menos pessoas leem antes de contratar.
+Um seguro de viagem não é definido apenas pelo que cobre. É definido também pelo que **exclui**. É nas exclusões que está a maioria das recusas de sinistro, e é também a parte que menos pessoas leem antes de contratar.
 
-Este guia reúne as exclusões mais comuns no mercado. Não substitui as condições da sua apólice: cada seguradora tem a sua lista, e o que conta é o que está escrito no **IPID** (documento de informação) e nas **condições gerais**. Use-o como checklist.
+Este guia reúne as exclusões mais comuns no mercado. Não substitui as condições da sua apólice: cada seguradora tem a sua lista, e o que conta é o que está escrito no **IPID** (documento de informação) e nas **condições gerais**. Use esse documento como checklist.
 
 ## 1. Doenças preexistentes
 
@@ -28,7 +28,7 @@ Este guia reúne as exclusões mais comuns no mercado. Não substitui as condiç
 
 O que costuma acontecer:
 
-- **Agravamento de uma doença crônica** (diabetes, problemas cardíacos, respiratórios) fica excluído, salvo se a apólice o cobrir de forma expressa ou mediante declaração e sobreprémio.
+- **Agravamento de uma doença crônica** (diabetes, problemas cardíacos, respiratórios) fica excluído, salvo se a apólice o cobrir de forma expressa ou mediante declaração e prêmio adicional.
 - **Uma doença súbita sem relação** com o problema anterior continua, em regra, coberta.
 
 **O que verificar se existir risco de doença súbita:** a definição de "doença súbita" e de "doença preexistente", se o agravamento de condições crônicas está incluído, o capital de despesas médicas e se a assistência paga diretamente ao hospital. Para viajantes mais velhos, veja também o nosso guia de [seguro de viagem para idosos](/blog/seguro-viagem-seniores).
@@ -48,7 +48,7 @@ Quem viaja para fazer um procedimento no exterior — o chamado turismo de saúd
 
 Acidentes ocorridos sob o efeito de álcool acima dos limites legais, de estupefacientes ou de medicamentos não prescritos são excluídos em quase todas as apólices. O mesmo vale para lesões autoinfligidas, participação em rixas e atos ilegais.
 
-Na prática, é a razão pela qual muitos acidentes de scooter em férias acabam sem cobertura. Junte-lhe a exclusão seguinte e o risco é real.
+Na prática, é a razão pela qual muitos acidentes de scooter em férias acabam sem cobertura. Some a isso a próxima exclusão e o risco é real.
 
 ## 4. Condução sem habilitação válida
 
@@ -56,7 +56,7 @@ Conduzir um veículo — incluindo motos e scooters — sem a carta adequada par
 
 ## 5. Esportes de risco
 
-Esqui, mergulho com garrafa, escalada, trekking em altitude, rafting, kitesurf, paraquedismo: a maioria das apólices exclui-os na versão base ou cobre apenas uma parte. As soluções habituais:
+Esqui, mergulho com garrafa, escalada, trekking em altitude, rafting, kitesurf, paraquedismo: a maioria das apólices os exclui na versão base ou cobre apenas uma parte. As soluções habituais:
 
 - uma **extensão de esportes** ou um plano que os inclua;
 - confirmar **limites** concretos (profundidade no mergulho, altitude no trekking, esqui fora de pista).
@@ -75,10 +75,10 @@ A gravidez não é uma doença, mas tem regras próprias: limites de semanas de 
 
 As exclusões de bagagem são as que mais surpreendem:
 
-- objetos deixados **sem vigilância** ou num veículo à vista;
+- objetos deixados **sem vigilância** ou em um veículo à vista;
 - **dinheiro**, documentos e, muitas vezes, joias e eletrônica acima de um sublimite;
 - desgaste normal e danos em malas;
-- furto sem **participação policial** feita no próprio dia.
+- furto sem **boletim de ocorrência** feita no próprio dia.
 
 Se viaja com equipamento caro (câmera, notebook, equipamento de esporte), confirme o sublimite por objeto. Pode não chegar.
 
@@ -88,11 +88,11 @@ O seguro de cancelamento reembolsa apenas pelos **motivos listados** — doença
 
 ## 10. Despesas sem entrar em contato com a assistência
 
-Muitas apólices exigem que a assistência seja contactada **antes** de despesas relevantes: internação, transporte, cirurgia. Se avançar por conta própria quando podia ter ligado, o reembolso pode ser recusado ou limitado. Guarde o número da assistência no celular antes de partir e siga o nosso guia sobre [o que fazer em uma emergência médica no exterior](/blog/o-que-fazer-emergencia-medica-estrangeiro).
+Muitas apólices exigem que a assistência seja contatada **antes** de despesas relevantes: internação, transporte, cirurgia. Se avançar por conta própria quando podia ter ligado, o reembolso pode ser recusado ou limitado. Guarde o número da assistência no celular antes de partir e siga o nosso guia sobre [o que fazer em uma emergência médica no exterior](/blog/o-que-fazer-emergencia-medica-estrangeiro).
 
 ## Como ler as exclusões em cinco minutos
 
-1. Abra o **IPID** — tem uma secção "O que não está seguro".
+1. Abra o **IPID** — tem uma seção "O que não está seguro".
 2. Procure as palavras "preexistente", "esporte", "álcool", "programado" e "franquia".
 3. Confirme os **sublimites** de bagagem e de objetos de valor.
 4. Veja se há uma **lista de países excluídos**.

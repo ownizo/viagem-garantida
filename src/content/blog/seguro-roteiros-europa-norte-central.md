@@ -60,7 +60,7 @@ Na Hungria, para organizar atendimento em Budapeste, descubra antecipadamente co
 
 ## Noruega
 
-Na Noruega, se pretende dirigir entre fiordes, separe assistência ao carro de transporte médico do passageiro. Anote o contato da locadora e o da seguradora para acionar o serviço correspondente.
+Na Noruega, se quer dirigir entre fiordes, separe assistência ao carro de transporte médico do passageiro. Anote o contato da locadora e o da seguradora para acionar o serviço correspondente.
 
 [Cotar este roteiro](/cotacao?residencia=BR&destinos=NO)
 

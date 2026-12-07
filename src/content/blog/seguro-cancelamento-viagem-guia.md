@@ -41,13 +41,13 @@ Reservar com meses de antecedência é a forma de garantir o melhor voo, o hotel
 
 ## O que é o seguro de cancelamento
 
-É a cobertura que **reembolsa as despesas já pagas e não recuperáveis** — voos, hospedagem, pacotes, cruzeiros, bilhetes para eventos — quando o segurado tem de cancelar a viagem por um **motivo previsto na apólice**.
+É a cobertura que **reembolsa as despesas já pagas e não recuperáveis** — voos, hospedagem, pacotes, cruzeiros, ingressos para eventos — quando o segurado tem que cancelar a viagem por um **motivo previsto na apólice**.
 
-Pode ser contratado isoladamente ou integrado num seguro de viagem completo, com as coberturas médicas e de assistência.
+Pode ser contratado isoladamente ou integrado em um seguro de viagem completo, com as coberturas médicas e de assistência.
 
 ### Interrupção de viagem
 
-Muitas apólices incluem também a **interrupção**: se a viagem já começou e tem de regressar mais cedo por um motivo coberto, é reembolsada a parte não usufruída. São duas faces da mesma proteção.
+Muitas apólices incluem também a **interrupção**: se a viagem já começou e tem que voltar mais cedo por um motivo coberto, é reembolsada a parte não usufruída. São duas faces da mesma proteção.
 
 ## Causas normalmente cobertas
 
@@ -55,7 +55,7 @@ A lista exata depende da apólice, mas as causas mais comuns são:
 
 - **Doença grave, acidente ou falecimento** do segurado, do cônjuge ou de familiares próximos.
 - **Complicações de gravidez**.
-- **Danos graves na habitação** ou no local de trabalho (incêndio, inundação) que exijam a presença do segurado.
+- **Danos graves na residência** ou no local de trabalho (incêndio, inundação) que exijam a presença do segurado.
 - **Convocatória judicial** como testemunha ou jurado.
 - **Despedimento** do segurado, em algumas apólices.
 - **Convocatória para exames** de recurso ou para um novo emprego, em apólices mais completas.
@@ -68,14 +68,14 @@ As apólices mais abrangentes acrescentam causas como o cancelamento do acompanh
 - **Mudança de ideias** ou de planos sem motivo coberto.
 - **Doenças preexistentes** que já justificavam o cancelamento quando o seguro foi contratado.
 - Eventos **conhecidos no momento da contratação** (uma greve já anunciada, uma tempestade já prevista).
-- **Falta de documentação** de viagem obrigatória, como passaporte caducado ou visto recusado, salvo previsão específica.
+- **Falta de documentação** de viagem obrigatória, como passaporte vencido ou visto recusado, salvo previsão específica.
 - Taxas que a companhia ou o operador **reembolsam por direito próprio** — essas devem ser reclamadas a eles.
 
 ## Quando contratar: no dia da reserva
 
 É o ponto mais importante deste artigo. A cobertura de cancelamento só protege contra eventos que ocorram **depois** da contratação. Se reservar em janeiro para uma viagem em agosto e só contratar o seguro em julho, perdeu seis meses de proteção — e qualquer problema de saúde que surja nesse intervalo poderá ser considerado preexistente.
 
-> Seguro de cancelamento compra-se com a viagem, não com as malas.
+> Seguro de cancelamento se compra junto com a viagem, não com as malas.
 
 ## Que capital escolher
 
@@ -83,15 +83,15 @@ O capital deve corresponder ao **valor total não reembolsável da viagem, por p
 
 ## O seguro e os direitos que já tem
 
-O seguro de cancelamento não substitui os direitos legais do viajante — complementa-os:
+O seguro de cancelamento não substitui os direitos legais do viajante — ele os complementa:
 
-- **Cancelamento ou atraso de voos pela companhia aérea**: na União Europeia, o Regulamento (CE) n.º 261/2004 dá direito a assistência, reembolso ou reencaminhamento e, em certos casos, a compensação. Isto reclama-se à companhia.
-- **Viagens organizadas (pacotes)**: o regime das agências de viagens permite ao viajante rescindir sem penalização quando ocorrem circunstâncias inevitáveis e excecionais no destino. Isto reclama-se à agência ou ao operador.
+- **Cancelamento ou atraso de voos pela companhia aérea**: na União Europeia, o Regulamento (CE) n.º 261/2004 dá direito a assistência, reembolso ou reencaminhamento e, em certos casos, a compensação. Esse pedido é feito à companhia aérea.
+- **Viagens organizadas (pacotes)**: o regime das agências de viagens permite ao viajante rescindir sem multa quando ocorrem circunstâncias inevitáveis e excepcionais no destino. Esse pedido é feito à agência ou à operadora.
 - **Seguro de cancelamento**: cobre os motivos **pessoais** que impedem o viajante de partir — doença, acidente, família, casa, trabalho.
 
 ## Como acionar
 
-1. Cancele a reserva **logo que o motivo ocorra**: o reembolso é calculado sobre as penalizações em vigor nesse momento.
+1. Cancele a reserva **logo que o motivo ocorra**: o reembolso é calculado sobre as multas em vigor nesse momento.
 2. Comunique à seguradora dentro do prazo indicado na apólice.
 3. Reúna os comprovantes: faturas, condições de cancelamento, relatório médico ou documento que prova a causa.
 

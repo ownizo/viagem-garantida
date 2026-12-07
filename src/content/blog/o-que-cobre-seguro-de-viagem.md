@@ -45,7 +45,7 @@ picks:
       note: "Mora fora do Brasil? O comparador mostra as ofertas do seu país de residência, que podem ser diferentes destas."
 faqs:
   - q: 'O que cobre um seguro de viagem básico?'
-    a: 'Um seguro de viagem básico cobre, em regra, despesas médicas e hospitalares no exterior em caso de doença súbita ou acidente, repatriação e transporte sanitário, e assistência 24 horas. Cancelamento, bagagem e responsabilidade civil podem estar incluídos ou ser opcionais, consoante a apólice.'
+    a: 'Um seguro de viagem básico cobre, em regra, despesas médicas e hospitalares no exterior em caso de doença súbita ou acidente, repatriação e transporte sanitário, e assistência 24 horas. Cancelamento, bagagem e responsabilidade civil podem estar incluídos ou ser opcionais, conforme a apólice.'
   - q: 'O seguro de viagem cobre o cancelamento da viagem?'
     a: 'Só se a cobertura de cancelamento estiver incluída ou tiver sido contratada. Reembolsa as despesas já pagas e não recuperáveis quando o cancelamento se deve a um motivo coberto, como doença grave, acidente ou falecimento de um familiar.'
   - q: 'O seguro de viagem cobre perda de bagagem?'
@@ -54,7 +54,7 @@ faqs:
     a: 'O seguro de viagem é pensado para viagens fora do país de residência. Algumas apólices cobrem também viagens dentro do país a partir de uma certa distância de casa, sobretudo para assistência e cancelamento, mas as despesas médicas no país de residência ficam, em regra, fora do seguro viagem.'
 ---
 
-"O seguro de viagem cobre o quê, exatamente?" é das perguntas mais pesquisadas — e com razão. Uma apólice tem dezenas de linhas de coberturas, com nomes técnicos e capitais diferentes. Este guia organiza-as por importância: primeiro as que protegem a saúde, depois as que protegem o dinheiro da viagem, e por fim as complementares.
+"O seguro de viagem cobre o quê, exatamente?" é uma das perguntas mais pesquisadas — e com razão. Uma apólice tem dezenas de linhas de coberturas, com nomes técnicos e capitais diferentes. Este guia as organiza por importância: primeiro as que protegem a saúde, depois as que protegem o dinheiro da viagem, e por fim as complementares.
 
 ## As coberturas médicas: o núcleo do seguro
 
@@ -62,7 +62,7 @@ faqs:
 
 Paga consultas, exames, medicamentos, cirurgia e internação no exterior em caso de **doença súbita ou acidente**. É a cobertura mais importante, e a que deve comparar primeiro. O capital deve acompanhar o custo da saúde no destino: na Europa, os custos são moderados; nos Estados Unidos, no Canadá, no Japão ou na Suíça, uma internação pode chegar a valores de seis dígitos.
 
-Confirme também se a assistência **paga diretamente** ao hospital ou se terá de adiantar o valor e pedir reembolso. Desenvolvemos este tema no guia de [coberturas médicas essenciais](/blog/coberturas-medicas-essenciais).
+Confirme também se a assistência **paga diretamente** ao hospital ou se terá que adiantar o valor e pedir reembolso. Desenvolvemos este tema no guia de [coberturas médicas essenciais](/blog/coberturas-medicas-essenciais).
 
 ### Repatriação e transporte sanitário
 
@@ -74,7 +74,7 @@ Uma linha permanente, com equipe médica, que orienta o viajante para o hospital
 
 ### Acompanhante e visita de familiar
 
-Despesas de um familiar que acompanha o doente internado, ou passagem e hospedagem para um familiar visitar quem viaja sozinho e fica hospitalizado. Inclui frequentemente o prolongamento de estadia quando o médico não autoriza o retorno.
+Despesas de um familiar que acompanha o paciente internado, ou passagem e hospedagem para um familiar visitar quem viaja sozinho e fica hospitalizado. Inclui frequentemente o prolongamento de estadia quando o médico não autoriza o retorno.
 
 ## As coberturas que protegem o dinheiro da viagem
 
@@ -88,7 +88,7 @@ Paga o retorno antecipado e, em algumas apólices, os dias de viagem perdidos qu
 
 ### Atrasos e perdas de ligação
 
-Indemnizações ou despesas de refeição e hospedagem quando o voo se atrasa várias horas ou se perde uma ligação. Estas coberturas não substituem os direitos que já tem perante a companhia aérea ao abrigo das regras europeias; complementam-nos.
+Indenizações ou despesas de refeição e hospedagem quando o voo se atrasa várias horas ou se perde uma conexão. Estas coberturas não substituem os direitos que já tem perante a companhia aérea pelas regras europeias; complementam-nos.
 
 ## As coberturas complementares
 
@@ -98,7 +98,7 @@ Capital para perda, roubo ou dano da bagagem, com **sublimites** por objeto e ex
 
 ### Responsabilidade civil
 
-Cobre danos que cause involuntariamente a terceiros — partir um objeto em uma loja, um acidente de esqui que fere outra pessoa. É barata e pode evitar uma conta muito alta, sobretudo em países com indemnizações elevadas.
+Cobre danos que cause involuntariamente a terceiros — quebrar um objeto em uma loja, um acidente de esqui que fere outra pessoa. É barata e pode evitar uma conta muito alta, sobretudo em países com indenizações elevadas.
 
 ### Acidentes pessoais
 

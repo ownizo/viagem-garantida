@@ -20,11 +20,11 @@ Ninguém faz um seguro de viagem a pensar que vai usá-lo. Mas quando a emergên
 
 ## Na emergência: passo a passo
 
-**1. Em perigo de vida, ligue primeiro para a emergência local.** Na União Europeia, o número é o 112. Noutros países, confirme o número antes de partir. A vida está primeiro — o seguro trata-se a seguir.
+**1. Em risco de vida, ligue primeiro para a emergência local.** Na União Europeia, o número é o 112. Em outros países, confirme o número antes de partir. A vida vem primeiro — o seguro fica para depois.
 
 **2. Entre em contato com a assistência do seguro o mais cedo possível.** Assim que puder — ou peça a um acompanhante. A assistência indica o hospital adequado, emite a **garantia de pagamento** ao prestador e coordena o tratamento. Muitas apólices exigem contato prévio para despesas acima de determinado valor ou para a repatriação: ignorar este passo pode reduzir ou anular o reembolso.
 
-**3. Não assine compromissos de pagamento sem falar com a assistência.** Em hospitais privados, pode ser-lhe pedido um cartão de crédito à entrada. Informe que tem seguro e passe o contato da assistência.
+**3. Não assine compromissos de pagamento sem falar com a assistência.** Em hospitais privados, podem pedir um cartão de crédito na entrada. Informe que tem seguro e passe o contato da assistência.
 
 **4. Guarde tudo.** Relatórios médicos, receitas, faturas e recibos originais, comprovantes de pagamento, passagens. Fotografe tudo à medida que recebe.
 
@@ -32,11 +32,11 @@ Ninguém faz um seguro de viagem a pensar que vai usá-lo. Mas quando a emergên
 
 ## Se adiantou despesas
 
-Se pagou do seu bolso — por exemplo, uma consulta simples —, peça o reembolso à seguradora quando regressar, dentro do **prazo de participação** previsto na apólice, com as faturas e relatórios.
+Se pagou do seu bolso — por exemplo, uma consulta simples —, peça o reembolso à seguradora quando voltar, dentro do **prazo para comunicar o sinistro** previsto na apólice, com as faturas e relatórios.
 
 ## Repatriação
 
-Se não puder regressar no voo previsto, é a **equipe médica da assistência** que decide, com os médicos locais, quando e como deve ser o retorno. Não compre um voo por iniciativa própria sem acordo prévio — pode não ser reembolsado.
+Se não puder voltar no voo previsto, é a **equipe médica da assistência** que decide, com os médicos locais, quando e como deve ser o retorno. Não compre um voo por iniciativa própria sem acordo prévio — pode não ser reembolsado.
 
 ## Erros mais comuns
 

@@ -10,7 +10,7 @@ kicker: 'Ásia'
 featured: true
 ---
 
-A Ásia deixou de ser um destino exótico para muitos brasileiros e passou a entrar na lista das grandes viagens do ano. A isenção de visto para o Japão, prorrogada até 2029, e as conexões pelo Oriente Médio e pela Europa aproximaram o continente; a Coreia do Sul vive uma onda de popularidade puxada pela cultura pop e pela gastronomia, e o Sudeste Asiático continua a ser o grande destino de mochilão e de praia.
+A Ásia deixou de ser um destino exótico para muitos brasileiros e passou a entrar na lista das grandes viagens do ano. A isenção de visto para o Japão, prorrogada até 2029, e as conexões pelo Oriente Médio e pela Europa aproximaram o continente; a Coreia do Sul vive uma onda de popularidade puxada pela cultura pop e pela gastronomia, e o Sudeste Asiático continua sendo o grande destino de mochilão e de praia.
 
 Em comum, todos esses destinos têm duas coisas: **ficam longe** e **o turista brasileiro paga integralmente o atendimento de saúde**. Um seguro viagem bem escolhido é, aqui, indispensável.
 
@@ -35,13 +35,13 @@ Seul virou um dos destinos urbanos mais procurados. A saúde é moderna e eficie
 
 *Guia completo: [seguro viagem para a Tailândia](/seguro-viagem/tailandia).*
 
-O brasileiro entra **sem visto** por até 90 dias, preenche o cartão digital de chegada (TDAC) e precisa apresentar o **certificado de febre amarela**. Os hospitais privados de Bangkok, Phuket e Chiang Mai são de bom nível, mas a conta é privada e cresce rápido numa internação.
+O brasileiro entra **sem visto** por até 90 dias, preenche o cartão digital de chegada (TDAC) e precisa apresentar o **certificado de febre amarela**. Os hospitais privados de Bangkok, Phuket e Chiang Mai são de bom nível, mas a conta é privada e cresce rápido em uma internação.
 
 **Riscos típicos e coberturas a conferir:**
 
 - **Acidentes de moto e scooter**: são uma das principais causas de sinistros de turistas. Muitos planos só cobrem se o condutor tiver **habilitação válida para a categoria** e usar capacete.
 - **Mergulho**: até que profundidade está coberto e se é preciso certificação.
-- **Doenças transmitidas por mosquitos**, como a dengue, e infecções gastrointestinais: cobertas como doença súbita, mas convém ter bons limites de internação.
+- **Doenças transmitidas por mosquitos**, como a dengue, e infecções gastrointestinais: cobertas como doença súbita, mas vale a pena ter bons limites de internação.
 - **Remoção médica** a partir de ilhas mais remotas.
 
 ## Vietnã
@@ -69,6 +69,6 @@ O brasileiro obtém o **visto na chegada** ou o pede online antes. Bali reúne p
 
 ## A pergunta certa
 
-> Numa viagem à Ásia, a pergunta não é "quanto custa o seguro?", mas "quem me tira de uma ilha a seis horas do hospital mais próximo?".
+> Em uma viagem à Ásia, a pergunta não é "quanto custa o seguro?", mas "quem me tira de uma ilha a seis horas do hospital mais próximo?".
 
 [Compare seguros para a sua viagem](/cotacao?residencia=BR&destinos=JP,TH), informando todos os países do roteiro e marcando os esportes de aventura, e confira nas condições de cada oferta se ela cobre o que você vai fazer.

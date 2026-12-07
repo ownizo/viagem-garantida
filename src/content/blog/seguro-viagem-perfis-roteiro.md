@@ -56,7 +56,7 @@ Para voluntariado, descreva as tarefas e o local, inclusive se houver trabalho m
 
 ## Seguro viagem para Au pair
 
-Em programa de au pair, compare o acordo da família anfitriã e as exigências da organização com o certificado. Veja quando a cobertura começa e se inclui dias livres fora do país de acolhimento.
+Em programa de au pair, compare o acordo da família anfitriã e as exigências da organização com o certificado. Veja quando a cobertura começa e se inclui dias livres fora do país de destino.
 
 <span id="guia-140"></span>
 

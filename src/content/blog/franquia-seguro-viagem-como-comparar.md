@@ -18,4 +18,4 @@ Suponha uma despesa elegível de US$ 350, dentro do limite das duas propostas. P
 
 Leia a unidade usada na cláusula. Se o texto diz “por evento”, pergunte como o plano trata uma consulta inicial e um retorno pelo mesmo problema. Se a viagem é em família, confira a regra para dois viajantes que precisam de atendimento. O resumo de uma oferta pode destacar uma cobertura sem franquia enquanto outra tem dedução própria.
 
-Também confira como o atendimento é pago. Franquia zero, por si só, não informa se você terá de adiantar dinheiro e pedir reembolso depois. Localize o procedimento de acionamento e o canal da assistência antes de fechar a compra. [Veja como ler uma cotação em reais](/blog/seguro-viagem-internacional-em-reais)
+Também confira como o atendimento é pago. Franquia zero, por si só, não informa se você terá que adiantar dinheiro e pedir reembolso depois. Localize o procedimento de acionamento e o canal da assistência antes de fechar a compra. [Veja como ler uma cotação em reais](/blog/seguro-viagem-internacional-em-reais)
