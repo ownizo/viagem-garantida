@@ -4,9 +4,37 @@ seoTitle: "Seguro de cancelamento de viagem: guia completo"
 description: 'Causas cobertas, exclusões, o momento certo para contratar e a diferença entre o seguro e os direitos que já tem perante a companhia aérea ou a agência.'
 category: cancelamento
 pubDate: 2026-11-14
+updatedDate: 2026-12-07
 readingTime: 8
 kicker: 'Cancelamento'
 featured: true
+picks:
+  title: "Seguros com cancelamento no nosso comparador"
+  intro: "Para residentes no Brasil, o cancelamento vem incluído em alguns seguros de viagem. Estes são os que o comparador mostra hoje."
+  button: "Comparar seguros com cancelamento"
+  groups:
+    - market: br
+      items:
+        - name: "WorldSecure Platinum"
+          insurer: "MGEN"
+          badge: "Cancelamento incluído"
+          points:
+            - "Cancelamento até o valor da viagem, no máximo 9.000 €"
+            - "Qualquer motivo justificado, com comprovação"
+            - "Despesas médicas até 300.000 €"
+            - "Para viajantes até 65 anos"
+        - name: "World Travel"
+          insurer: "Mutuaide"
+          badge: "Até 84 anos"
+          points:
+            - "Reembolsa a passagem até 1.500 € se não puder viajar"
+            - "Motivos listados: hospitalização, falecimento, primeira recusa de visto, entre outros"
+            - "Despesas médicas até 300.000 €"
+            - "Para viajantes até 84 anos"
+      note: "Para residentes no Brasil, o comparador não mostra hoje seguro só de cancelamento nem cobertura “por qualquer motivo” (CFAR). Compare como viagem de lazer e escolha um destes planos: o cancelamento já vem incluído."
+    - market: intl
+      items: []
+      note: "Mora fora do Brasil? O comparador mostra as ofertas do seu país de residência, que podem incluir seguros só de cancelamento."
 ---
 
 Reservar com meses de antecedência é a forma de garantir o melhor voo, o hotel certo e, muitas vezes, um preço mais baixo. Mas também significa pagar hoje por uma viagem que só acontece daqui a muito tempo — e muito pode mudar até lá. O seguro de cancelamento existe para essa janela entre a reserva e a partida.
@@ -69,7 +97,7 @@ O seguro de cancelamento não substitui os direitos legais do viajante — compl
 
 ## Compare com cancelamento
 
-[Compare seguros com cancelamento](/cotacao?cancelamento=1) indicando o custo total da viagem e a data da reserva, ou veja a nossa página sobre [seguro de cancelamento](/seguro-cancelamento). Na comparação, confirme a lista de causas cobertas e se o capital corresponde ao valor real da viagem.
+[Compare seguros com cancelamento](/cotacao) (escolha viagem de lazer: o cancelamento vem incluído em alguns planos), ou veja a nossa página sobre [seguro de cancelamento](/seguro-cancelamento). Na comparação, confirme a lista de causas cobertas e se o capital corresponde ao valor real da viagem.
 
 <span id="guia-241"></span>
 

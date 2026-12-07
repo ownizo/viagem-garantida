@@ -4,8 +4,44 @@ seoTitle: "Seguro exigido por universidades estrangeiras"
 description: 'Requisitos mínimos, waivers, certificados em inglês e vistos de estudante. O que as universidades pedem e como provar que o seu seguro cumpre.'
 category: estudantes
 pubDate: 2026-11-18
+updatedDate: 2026-12-07
 readingTime: 6
 kicker: 'Universidades'
+picks:
+  title: "Seguros para estudantes no nosso comparador"
+  intro: "Para estudos, estágio ou intercâmbio, o comparador mostra hoje estes planos a residentes no Brasil."
+  button: "Comparar seguros para estudantes"
+  groups:
+    - market: br
+      items:
+        - name: "World Student"
+          insurer: "Groupama"
+          badge: "Até 34 anos"
+          points:
+            - "Despesas médicas a partir de 200.000 € (500.000 € nos EUA, Canadá, Japão e outros)"
+            - "Certificado para visto e universidade"
+            - "Para estudantes até 34 anos"
+            - "Sem cobertura de cancelamento"
+        - name: "Schengen Campus"
+          insurer: "AIG"
+          badge: "Visto Schengen de estudante"
+          points:
+            - "Cumpre os 30.000 € exigidos para o visto Schengen"
+            - "Doenças preexistentes indicadas como cobertas (com condições)"
+            - "Certificado para a universidade"
+            - "Para estudantes até 38 anos"
+        - name: "WorldSecure Basic"
+          insurer: "MGEN"
+          badge: "Até 39 anos"
+          points:
+            - "Despesas médicas até 300.000 €"
+            - "Estadias longas até 12 meses"
+            - "Certificado para visto"
+            - "Sem cobertura de cancelamento"
+    - market: intl
+      items: []
+      note: "Mora fora do Brasil? O comparador mostra as ofertas do seu país de residência, que podem ser diferentes destas."
+purpose: estudos
 ---
 
 Para muitos estudantes brasileiros, o primeiro contato com o tema dos seguros surge num email da universidade de acolhimento: *"proof of health insurance required before enrolment"*. A partir daí, há prazos, formulários e, por vezes, uma inscrição automática num plano da própria instituição. Este artigo explica o que as universidades costumam pedir e como garantir que o seguro escolhido é aceite.

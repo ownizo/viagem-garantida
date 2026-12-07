@@ -4,9 +4,45 @@ seoTitle: "Seguro de viagem para idosos: idade e coberturas"
 description: 'Seguro de viagem para maiores de 65 ou 70 anos: limites de idade, agravamentos, doenças preexistentes, medicação e o que comparar para viajar tranquilo.'
 category: tipos
 pubDate: 2026-11-21
+updatedDate: 2026-12-07
 readingTime: 7
 kicker: 'Idosos'
 featured: false
+picks:
+  title: "Seguros para idosos no nosso comparador"
+  intro: "O limite de idade é o primeiro filtro. Estes são os planos que o comparador mostra hoje para residentes no Brasil."
+  button: "Ver seguros para a minha idade"
+  groups:
+    - market: br
+      items:
+        - name: "World Travel"
+          insurer: "Mutuaide"
+          badge: "Até 84 anos"
+          points:
+            - "Reembolsa a passagem até 1.500 € se não puder viajar"
+            - "Motivos listados: hospitalização, falecimento, primeira recusa de visto, entre outros"
+            - "Despesas médicas até 300.000 €"
+            - "Para viajantes até 84 anos"
+        - name: "Go Explore +"
+          insurer: "MGEN"
+          badge: "Mais despesas médicas"
+          points:
+            - "Despesas médicas até 500.000 €"
+            - "Repatriação pelo custo real e teleconsulta"
+            - "Para viajantes até 79 anos"
+            - "Sem cobertura de cancelamento"
+        - name: "WorldSecure Platinum"
+          insurer: "MGEN"
+          badge: "Cancelamento incluído"
+          points:
+            - "Cancelamento até o valor da viagem, no máximo 9.000 €"
+            - "Qualquer motivo justificado, com comprovação"
+            - "Despesas médicas até 300.000 €"
+            - "Para viajantes até 65 anos"
+      note: "Nenhum destes planos cobre doenças preexistentes: declare tudo o que for perguntado e leia as exclusões no IPID antes de contratar."
+    - market: intl
+      items: []
+      note: "Mora fora do Brasil? O comparador mostra as ofertas do seu país de residência; na União Europeia há seguros que aceitam viajantes até 99 anos."
 ---
 
 Os viajantes idosos são dos que mais viajam — e dos que mais precisam de um seguro bem escolhido. Com a idade, a probabilidade de precisar de cuidados médicos aumenta, e as seguradoras refletem isso nas condições. Saber o que procurar evita surpresas.

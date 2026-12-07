@@ -1,0 +1,44 @@
+---
+// Barra fixa no telemóvel com a chamada à ação principal da página. Repete o link e o texto do botão principal
+// da página (data-cta="hero" | "picks" | "aside"), para abrir o comparador com o tipo de viagem certo.
+// Fica escondida enquanto o comparador está no ecrã, depois de o visitante o usar e com o aviso de cookies aberto.
+---
+
+<div id="mobile-cta" class="fixed inset-x-0 bottom-0 z-30 translate-y-full border-t border-ink/10 bg-paper/95 px-4 pb-[calc(0.75rem+env(safe-area-inset-bottom))] pt-3 backdrop-blur-md transition-transform duration-300 md:hidden">
+    <a href="/cotacao" data-cta="mobile-bar" class="btn-sunset w-full whitespace-nowrap px-4 py-3.5 text-[clamp(0.8rem,4.1vw,1rem)]">Comparar seguros</a>
+</div>
+
+<script>
+    const bar = document.getElementById('mobile-cta');
+    const link = bar?.querySelector('a');
+    const form = document.getElementById('quote-widget');
+    const cookie = document.getElementById('cookie-banner');
+    if (bar && link && !(form && /^\/cotacao(\.html)?\/?$/.test(location.pathname))) {
+        if (form) link.setAttribute('href', '#quote-widget');
+        else {
+            const own = document.querySelector<HTMLAnchorElement>('main a[data-cta="hero"], main a[data-cta="picks"], main a[data-cta="aside"]');
+            const href = own?.getAttribute('href');
+            if (href && /^\/cotacao(\?|$)/.test(href)) link.setAttribute('href', href);
+        }
+        const label = document.querySelector<HTMLAnchorElement>('main a[data-cta="hero"], main a[data-cta="picks"]')?.textContent?.trim();
+        if (label && label.length <= 36) link.textContent = label;
+        let formVisible = false;
+        let usedWidget = false;
+        let scrolled = false;
+        const update = () => {
+            const cookieOpen = cookie && !cookie.classList.contains('hidden');
+            const on = scrolled && !formVisible && !usedWidget && !cookieOpen;
+            bar.classList.toggle('translate-y-full', !on);
+            document.body.classList.toggle('has-mobile-cta', on);
+        };
+        if (form) {
+            new IntersectionObserver(([e]) => ((formVisible = e.isIntersecting), update())).observe(form);
+            addEventListener('message', (e) => {
+                if (e.origin === 'https://hellosafe.com' && e.data?.type === 'hellosafe:embed:event') ((usedWidget = true), update());
+            });
+        }
+        addEventListener('scroll', () => ((scrolled = scrollY > 320), update()), { passive: true });
+        addEventListener('vg:consent', update);
+        update();
+    }
+</script>

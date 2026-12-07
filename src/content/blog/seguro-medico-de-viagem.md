@@ -4,9 +4,45 @@ seoTitle: "Seguro médico de viagem: como funciona"
 description: 'O que é um seguro médico de viagem, a diferença para o seguro de saúde, que capital escolher por destino e o que acontece quando é preciso ir ao hospital.'
 category: coberturas
 pubDate: 2026-11-25
+updatedDate: 2026-12-07
 readingTime: 7
 kicker: 'Emergências médicas'
 featured: false
+picks:
+  title: "Os seguros mais escolhidos no nosso comparador"
+  intro: "Para uma viagem internacional saindo do Brasil, estes três planos cobrem a maior parte dos perfis. O preço depende do destino, das datas e da idade."
+  button: "Comparar preços em reais"
+  groups:
+    - market: br
+      items:
+        - name: "WorldSecure Basic"
+          insurer: "MGEN"
+          badge: "O mais em conta"
+          points:
+            - "Despesas médicas até 300.000 €, sem adiantar dinheiro no hospital"
+            - "Estadias longas até 12 meses"
+            - "Para viajantes até 39 anos"
+            - "Sem cobertura de cancelamento"
+        - name: "WorldSecure Platinum"
+          insurer: "MGEN"
+          badge: "Cancelamento incluído"
+          points:
+            - "Cancelamento até o valor da viagem, no máximo 9.000 €"
+            - "Qualquer motivo justificado, com comprovação"
+            - "Despesas médicas até 300.000 €"
+            - "Para viajantes até 65 anos"
+        - name: "Go Explore +"
+          insurer: "MGEN"
+          badge: "Mais despesas médicas"
+          points:
+            - "Despesas médicas até 500.000 €"
+            - "Repatriação pelo custo real e teleconsulta"
+            - "Para viajantes até 79 anos"
+            - "Sem cobertura de cancelamento"
+      note: "A partir de 40 anos o WorldSecure Basic deixa de aparecer; acima de 65, o Platinum também. O comparador só mostra os planos disponíveis para a idade de cada viajante."
+    - market: intl
+      items: []
+      note: "Mora fora do Brasil? O comparador mostra as ofertas do seu país de residência, que podem ser diferentes destas."
 faqs:
   - q: 'Qual a diferença entre seguro de saúde e seguro médico de viagem?'
     a: 'O seguro de saúde cobre cuidados de saúde no país de residência, incluindo consultas de rotina e tratamentos programados. O seguro médico de viagem cobre urgências por doença súbita ou acidente durante uma viagem ao exterior, com assistência 24 horas e repatriação. A maioria dos planos de saúde brasileiros tem cobertura muito limitada ou nula fora do Brasil.'

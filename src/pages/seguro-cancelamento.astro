@@ -2,6 +2,8 @@
 import Layout from '../layouts/Layout.astro';
 import PageHeader from '../components/PageHeader.astro';
 import CtaBanner from '../components/CtaBanner.astro';
+import ProductPicks from '../components/ProductPicks.astro';
+import { CANCEL_PICKS } from '../data/picks';
 
 const covered = [
     'Doença grave, acidente ou falecimento do segurado ou de familiares próximos',
@@ -22,8 +24,10 @@ const notCovered = [
 
 <Layout title="Seguro de cancelamento de viagem" description="O seguro de cancelamento reembolsa as despesas já pagas quando um motivo coberto o impede de viajar. Saiba o que cobre e quando contratar.">
     <PageHeader eyebrow="Seguro de cancelamento" title="Se não puder ir," accent="não perde o que pagou" intro="Voos, hotéis, pacotes, cruzeiros, bilhetes para eventos. O seguro de cancelamento reembolsa as despesas não recuperáveis quando um motivo previsto na apólice o impede de viajar.">
-        <a href="/cotacao?cancelamento=1" class="btn-sunset mt-9 px-8 py-4">Comparar seguros com cancelamento</a>
+        <a href="/cotacao" data-cta="hero" class="btn-sunset mt-9 px-8 py-4">Comparar seguros com cancelamento</a>
     </PageHeader>
+
+    <ProductPicks picks={CANCEL_PICKS} href="/cotacao" />
 
     <section class="container-vg grid gap-5 md:grid-cols-2">
         <div class="card">

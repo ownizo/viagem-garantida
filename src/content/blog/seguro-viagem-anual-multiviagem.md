@@ -4,9 +4,21 @@ seoTitle: "Seguro de viagem anual multiviagem: compensa?"
 description: 'Viaja várias vezes por ano? O seguro anual multiviagem pode sair mais barato e mais simples. Quando compensa, os limites por viagem e as armadilhas.'
 category: tipos
 pubDate: 2026-11-21
+updatedDate: 2026-12-07
 readingTime: 6
 kicker: 'Multiviagem'
 featured: false
+picks:
+  title: "Seguro anual no nosso comparador"
+  intro: "Antes de procurar um plano anual, confira o que está disponível para o seu país de residência."
+  button: "Comparar seguros por viagem"
+  groups:
+    - market: br
+      items: []
+      note: "Para residentes no Brasil, o comparador não mostra hoje seguros anuais (multiviagem). Para duas ou três viagens por ano, cote cada viagem: os planos por viagem aceitam estadias de até 12 meses."
+    - market: intl
+      items: []
+      note: "Mora fora do Brasil? O comparador mostra as ofertas do seu país de residência, que podem incluir seguros anuais."
 ---
 
 Quem faz várias viagens por ano — trabalho, fins de semana fora, visitas à família — acaba por contratar vários seguros temporários. O seguro de viagem **anual**, também chamado **multiviagem**, protege todas as viagens feitas durante 12 meses com uma única apólice.

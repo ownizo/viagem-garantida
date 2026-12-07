@@ -2,6 +2,8 @@
 import Layout from '../layouts/Layout.astro';
 import PageHeader from '../components/PageHeader.astro';
 import CtaBanner from '../components/CtaBanner.astro';
+import ProductPicks from '../components/ProductPicks.astro';
+import { GENERAL_PICKS } from '../data/picks';
 import { SITE, PARTNER } from '../site';
 import { breadcrumbLd, faqLd } from '../lib/seo';
 import {
@@ -88,13 +90,15 @@ if (index) {
             : 'Preços em reais obtidos em cotações reais para os destinos mais procurados por brasileiros. Os dados estão sendo atualizados.'}
     />
 
+    <ProductPicks picks={GENERAL_PICKS} href="/cotacao" />
+
     <section class="container-vg space-y-12">
         {
             !index ? (
                 <div class="card max-w-2xl">
                     <p class="font-semibold">O índice está sendo atualizado.</p>
                     <p class="mt-2 text-ink-soft">Enquanto isso, compare os preços para a sua viagem em tempo real.</p>
-                    <a href="/cotacao" class="btn-sunset mt-5">Comparar seguros</a>
+                    <a href="/cotacao" data-cta="aside" class="btn-sunset mt-5">Comparar seguros</a>
                 </div>
             ) : (
                 <>

@@ -170,3 +170,10 @@
         @apply border-t border-ink/10 bg-white/70 px-4 py-3 align-top;
     }
 }
+
+/* Espaço para a barra fixa do telemóvel (MobileCta.astro), para não tapar o rodapé. */
+@media (max-width: 767px) {
+    body.has-mobile-cta {
+        padding-bottom: calc(4.75rem + env(safe-area-inset-bottom));
+    }
+}

@@ -1,11 +1,48 @@
 ---
 title: 'Quanto custa um seguro de viagem? O que faz variar o preço'
+seoTitle: "Quanto custa seguro viagem? Preços em reais"
 description: "Destino, duração, idade, valor do cancelamento e coberturas: o que faz variar o preço de um seguro de viagem e como pagar menos sem perder proteção."
 category: tipos
 pubDate: 2026-11-21
+updatedDate: 2026-12-07
 readingTime: 6
 kicker: 'Preço'
 featured: false
+picks:
+  title: "Os seguros mais escolhidos no nosso comparador"
+  intro: "Para uma viagem internacional saindo do Brasil, estes três planos cobrem a maior parte dos perfis. O preço depende do destino, das datas e da idade."
+  button: "Comparar preços em reais"
+  groups:
+    - market: br
+      items:
+        - name: "WorldSecure Basic"
+          insurer: "MGEN"
+          badge: "O mais em conta"
+          points:
+            - "Despesas médicas até 300.000 €, sem adiantar dinheiro no hospital"
+            - "Estadias longas até 12 meses"
+            - "Para viajantes até 39 anos"
+            - "Sem cobertura de cancelamento"
+        - name: "WorldSecure Platinum"
+          insurer: "MGEN"
+          badge: "Cancelamento incluído"
+          points:
+            - "Cancelamento até o valor da viagem, no máximo 9.000 €"
+            - "Qualquer motivo justificado, com comprovação"
+            - "Despesas médicas até 300.000 €"
+            - "Para viajantes até 65 anos"
+        - name: "Go Explore +"
+          insurer: "MGEN"
+          badge: "Mais despesas médicas"
+          points:
+            - "Despesas médicas até 500.000 €"
+            - "Repatriação pelo custo real e teleconsulta"
+            - "Para viajantes até 79 anos"
+            - "Sem cobertura de cancelamento"
+      note: "A partir de 40 anos o WorldSecure Basic deixa de aparecer; acima de 65, o Platinum também. O comparador só mostra os planos disponíveis para a idade de cada viajante."
+    - market: intl
+      items: []
+      note: "Mora fora do Brasil? O comparador mostra as ofertas do seu país de residência, que podem ser diferentes destas."
 ---
 
 O custo de um seguro de viagem varia muito: pode ser uma fração mínima do preço de uma escapadinha na Europa ou um valor relevante em uma viagem longa aos Estados Unidos. Perceber o que faz variar o prêmio ajuda a pagar o justo — e a não poupar onde não deve.
