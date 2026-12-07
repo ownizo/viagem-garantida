@@ -64,3 +64,7 @@ Aos 70 anos ou mais, peça que a seguradora identifique possíveis limites por f
 ## Seguro viagem para Idosos acima de 80 anos
 
 Para maiores de 80 anos, verifique primeiro se a oferta aceita a idade na data de início. Em uma viagem longa, confira qual data o contrato usa caso o aniversário ocorra durante a estadia.
+
+## Familiares que moram fora do Brasil
+
+Se os seus pais ou avós moram na Europa, no Reino Unido ou em outro país e preferem ler em outro idioma, o comparador Voyelis, do mesmo grupo, tem um guia de [seguro viagem para seniores em inglês](https://voyelis.com/travel-insurance/seniors) e em [francês](https://voyelis.com/fr/assurance-voyage/senior), com as idades máximas de cada seguro conforme o país de residência.
