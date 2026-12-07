@@ -4,9 +4,37 @@ seoTitle: "Cancelamento: lista de motivos ou motivo justificado?"
 description: 'As três formas de cobertura de cancelamento comparadas: o que reembolsa cada uma, franquia, comprovantes pedidos e como escolher.'
 category: cancelamento
 pubDate: 2026-11-27
+updatedDate: 2026-12-07
 readingTime: 6
 kicker: 'Cancelamento'
 featured: false
+picks:
+  title: "Seguros com cancelamento no nosso comparador"
+  intro: "Para residentes no Brasil, o cancelamento vem incluído em alguns seguros de viagem. Estes são os que o comparador mostra hoje."
+  button: "Comparar seguros com cancelamento"
+  groups:
+    - market: br
+      items:
+        - name: "WorldSecure Platinum"
+          insurer: "MGEN"
+          badge: "Cancelamento incluído"
+          points:
+            - "Cancelamento até o valor da viagem, no máximo 9.000 €"
+            - "Qualquer motivo justificado, com comprovação"
+            - "Despesas médicas até 300.000 €"
+            - "Para viajantes até 65 anos"
+        - name: "World Travel"
+          insurer: "Mutuaide"
+          badge: "Até 84 anos"
+          points:
+            - "Reembolsa a passagem até 1.500 € se não puder viajar"
+            - "Motivos listados: hospitalização, falecimento, primeira recusa de visto, entre outros"
+            - "Despesas médicas até 300.000 €"
+            - "Para viajantes até 84 anos"
+      note: "Para residentes no Brasil, o comparador não mostra hoje seguro só de cancelamento nem cobertura “por qualquer motivo” (CFAR). Compare como viagem de lazer e escolha um destes planos: o cancelamento já vem incluído."
+    - market: intl
+      items: []
+      note: "Mora fora do Brasil? O comparador mostra as ofertas do seu país de residência, que podem incluir seguros só de cancelamento."
 faqs:
   - q: 'O que é a "lista de motivos"?'
     a: 'São os motivos enumerados um a um na apólice: doença grave, acidente, falecimento de um familiar próximo, danos na habitação, despedimento… Se o seu motivo não estiver na lista, o pedido é recusado.'
@@ -64,7 +92,7 @@ Não é preciso motivo nem comprovante, mas o reembolso é **parcial** — norma
 
 Na Viagem Garantida, cada oferta mostra **"Lista de motivos"** ou **"Qualquer motivo justificado"** na cobertura de cancelamento, com ligação para o IPID e as condições gerais.
 
-[Comparar seguros com cancelamento](/cotacao?cancelamento=1) · [Só cancelamento](/cotacao?purpose=cancelamento)
+[Comparar seguros com cancelamento](/cotacao)
 
 <span id="guia-242"></span>
 

@@ -4,9 +4,37 @@ seoTitle: "Seguro de cancelamento por qualquer motivo (CFAR)"
 description: 'O que reembolsa o cancelamento por qualquer motivo (CFAR), os prazos para contratar e para cancelar, quanto custa e quando compensa.'
 category: cancelamento
 pubDate: 2026-11-27
+updatedDate: 2026-12-07
 readingTime: 7
 kicker: 'Cancelamento'
 featured: false
+picks:
+  title: "Seguros com cancelamento no nosso comparador"
+  intro: "Para residentes no Brasil, o cancelamento vem incluído em alguns seguros de viagem. Estes são os que o comparador mostra hoje."
+  button: "Comparar seguros com cancelamento"
+  groups:
+    - market: br
+      items:
+        - name: "WorldSecure Platinum"
+          insurer: "MGEN"
+          badge: "Cancelamento incluído"
+          points:
+            - "Cancelamento até o valor da viagem, no máximo 9.000 €"
+            - "Qualquer motivo justificado, com comprovação"
+            - "Despesas médicas até 300.000 €"
+            - "Para viajantes até 65 anos"
+        - name: "World Travel"
+          insurer: "Mutuaide"
+          badge: "Até 84 anos"
+          points:
+            - "Reembolsa a passagem até 1.500 € se não puder viajar"
+            - "Motivos listados: hospitalização, falecimento, primeira recusa de visto, entre outros"
+            - "Despesas médicas até 300.000 €"
+            - "Para viajantes até 84 anos"
+      note: "Para residentes no Brasil, o comparador não mostra hoje seguro só de cancelamento nem cobertura “por qualquer motivo” (CFAR). Compare como viagem de lazer e escolha um destes planos: o cancelamento já vem incluído."
+    - market: intl
+      items: []
+      note: "Mora fora do Brasil? O comparador mostra as ofertas do seu país de residência, que podem incluir seguros só de cancelamento."
 faqs:
   - q: 'O cancelamento por qualquer motivo reembolsa 100% da viagem?'
     a: 'Não. O "cancel for any reason" reembolsa normalmente entre 50% e 75% das despesas pagas antecipadamente e não recuperáveis que foram seguradas. Só a cobertura de cancelamento clássica, por um motivo coberto, pode chegar aos 100%.'
@@ -67,4 +95,4 @@ O CFAR está muito difundido no mercado norte-americano e é menos comum na Euro
 
 Na Viagem Garantida, cada oferta mostra como funciona o cancelamento: **"Lista de motivos"** ou **"Qualquer motivo justificado"**. Confirme sempre no IPID e nas condições gerais a franquia, o prazo para contratar e as exclusões.
 
-[Comparar seguros com cancelamento](/cotacao?cancelamento=1) · [Só cancelamento](/cotacao?purpose=cancelamento)
+[Comparar seguros com cancelamento](/cotacao)

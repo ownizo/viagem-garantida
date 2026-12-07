@@ -1,0 +1,93 @@
+---
+// Seguros destacados no topo de um guia (frontmatter `picks`) ou de uma página.
+// O widget da HelloSafe mostra seguros diferentes conforme o país de residência: cada grupo pertence a um mercado,
+// 'br' (residentes no Brasil), 'intl' (outros países) ou 'all'. Mostra-se o grupo 'br'; quando o país do visitante
+// é conhecido (/api/geo, mesmo cache que o QuoteForm), passa a mostrar-se o grupo certo.
+interface Pick {
+    name: string;
+    insurer: string;
+    badge?: string;
+    points: string[];
+}
+interface Props {
+    picks: {
+        title: string;
+        intro?: string;
+        button: string;
+        groups: { market: 'br' | 'intl' | 'all'; items: Pick[]; note?: string }[];
+    };
+    href: string;
+}
+const { picks, href } = Astro.props;
+const shown = picks.groups.some((g) => g.market === 'br') ? 'br' : picks.groups[0]?.market;
+---
+
+<section id="picks" class="container-vg max-w-4xl pb-12" aria-labelledby="picks-title">
+    <div class="rounded-[2rem] border border-ink/10 bg-white/80 p-6 sm:p-9">
+        <h2 id="picks-title" class="!mt-0 text-2xl sm:text-3xl">{picks.title}</h2>
+        {picks.intro && <p class="mt-3 max-w-2xl text-ink-soft">{picks.intro}</p>}
+        {
+            picks.groups.map((group) => (
+                <div data-market={group.market} hidden={group.market !== 'all' && group.market !== shown}>
+                    {group.items.length > 0 && (
+                        <div class="mt-7 grid gap-4 md:grid-cols-2">
+                            {group.items.map((item) => (
+                                <article class="flex flex-col rounded-3xl border border-ink/10 bg-sand/40 p-6">
+                                    {item.badge && <p class="text-xs font-semibold uppercase tracking-[0.16em] text-sunset-deep">{item.badge}</p>}
+                                    <h3 class="mt-2 text-xl">{item.name}</h3>
+                                    <p class="text-sm text-ink-soft">{item.insurer}</p>
+                                    <ul class="mt-4 space-y-2 text-[15px] leading-snug">
+                                        {item.points.map((pt) => (
+                                            <li class="flex gap-2">
+                                                <span class="mt-[0.45em] h-1.5 w-1.5 shrink-0 rounded-full bg-sunset" aria-hidden="true" />
+                                                <span>{pt}</span>
+                                            </li>
+                                        ))}
+                                    </ul>
+                                </article>
+                            ))}
+                        </div>
+                    )}
+                    {group.note && <p class="mt-5 rounded-2xl bg-sea/10 px-5 py-4 text-[15px] leading-relaxed text-ink">{group.note}</p>}
+                </div>
+            ))
+        }
+        <a href={href} data-cta="picks" class="btn-sunset mt-7 w-full px-8 py-4 text-base sm:w-auto">{picks.button}</a>
+        <p class="mt-4 text-xs leading-relaxed text-ink/60">
+            Resumo feito com os dados do comparador em dezembro de 2026. Limites de idade e coberturas podem mudar: valem as ofertas mostradas no comparador e o IPID de cada seguro. Valores das coberturas em euros. A Viagem Garantida não vende seguros; a contratação é feita com a HelloSafe.
+        </p>
+    </div>
+</section>
+
+<script>
+    const box = document.getElementById('picks');
+    const apply = (country: unknown) => {
+        if (!box || typeof country !== 'string' || !/^[A-Z]{2}$/.test(country)) return;
+        const market = country === 'BR' ? 'br' : 'intl';
+        const groups = box.querySelectorAll<HTMLElement>('[data-market]:not([data-market="all"])');
+        if (![...groups].some((g) => g.dataset.market === market)) return;
+        groups.forEach((g) => (g.hidden = g.dataset.market !== market));
+    };
+    if (box?.querySelector('[data-market="br"], [data-market="intl"]')) {
+        let cached: string | null = null;
+        try {
+            cached = sessionStorage.getItem('vg-geo');
+        } catch {
+            /* armazenamento indisponível */
+        }
+        if (cached !== null) apply(cached);
+        else
+            fetch('/api/geo', { cache: 'no-store' })
+                .then((r) => (r.ok ? r.json() : null))
+                .then((d) => {
+                    const c = typeof d?.country === 'string' && /^[A-Z]{2}$/.test(d.country) ? d.country : '';
+                    try {
+                        sessionStorage.setItem('vg-geo', c);
+                    } catch {
+                        /* armazenamento indisponível */
+                    }
+                    apply(c);
+                })
+                .catch(() => {});
+    }
+</script>

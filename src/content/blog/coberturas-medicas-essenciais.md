@@ -1,12 +1,48 @@
 ---
 title: 'Coberturas médicas essenciais num seguro de viagem — e porque importam'
-seoTitle: "Coberturas médicas essenciais num seguro de viagem"
+seoTitle: "Coberturas médicas essenciais no seguro viagem"
 description: "Despesas médicas, repatriação, pagamento direto ao hospital e assistência 24h: as coberturas médicas que mais contam e os capitais a escolher."
 category: coberturas
 pubDate: 2026-11-15
+updatedDate: 2026-12-07
 readingTime: 8
 kicker: 'Coberturas'
 featured: true
+picks:
+  title: "Os seguros mais escolhidos no nosso comparador"
+  intro: "Para uma viagem internacional saindo do Brasil, estes três planos cobrem a maior parte dos perfis. O preço depende do destino, das datas e da idade."
+  button: "Comparar preços em reais"
+  groups:
+    - market: br
+      items:
+        - name: "WorldSecure Basic"
+          insurer: "MGEN"
+          badge: "O mais em conta"
+          points:
+            - "Despesas médicas até 300.000 €, sem adiantar dinheiro no hospital"
+            - "Estadias longas até 12 meses"
+            - "Para viajantes até 39 anos"
+            - "Sem cobertura de cancelamento"
+        - name: "WorldSecure Platinum"
+          insurer: "MGEN"
+          badge: "Cancelamento incluído"
+          points:
+            - "Cancelamento até o valor da viagem, no máximo 9.000 €"
+            - "Qualquer motivo justificado, com comprovação"
+            - "Despesas médicas até 300.000 €"
+            - "Para viajantes até 65 anos"
+        - name: "Go Explore +"
+          insurer: "MGEN"
+          badge: "Mais despesas médicas"
+          points:
+            - "Despesas médicas até 500.000 €"
+            - "Repatriação pelo custo real e teleconsulta"
+            - "Para viajantes até 79 anos"
+            - "Sem cobertura de cancelamento"
+      note: "A partir de 40 anos o WorldSecure Basic deixa de aparecer; acima de 65, o Platinum também. O comparador só mostra os planos disponíveis para a idade de cada viajante."
+    - market: intl
+      items: []
+      note: "Mora fora do Brasil? O comparador mostra as ofertas do seu país de residência, que podem ser diferentes destas."
 ---
 
 Quando se compara seguros de viagem, a tentação é olhar primeiro para o preço e depois para uma lista de coberturas com dezenas de linhas. Na prática, há meia dúzia de coberturas que decidem quase tudo. São as coberturas médicas e de assistência — as que entram em ação quando alguém adoece ou se magoa longe de casa.

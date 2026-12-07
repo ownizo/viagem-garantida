@@ -2,6 +2,25 @@ import { defineCollection } from 'astro:content';
 import { glob } from 'astro/loaders';
 import { z } from 'astro/zod';
 
+/**
+ * Seguros destacados no topo de um guia (src/components/ProductPicks.astro). O widget da HelloSafe não mostra os
+ * mesmos seguros em todos os países: 'br' = residentes no Brasil, 'intl' = outros países, 'all' = qualquer residência.
+ */
+const picks = z
+    .object({
+        title: z.string(),
+        intro: z.string().optional(),
+        button: z.string(),
+        groups: z.array(
+            z.object({
+                market: z.enum(['br', 'intl', 'all']),
+                items: z.array(z.object({ name: z.string(), insurer: z.string(), badge: z.string().optional(), points: z.array(z.string()).max(5) })).max(3),
+                note: z.string().optional()
+            })
+        )
+    })
+    .optional();
+
 const blog = defineCollection({
     loader: glob({ pattern: '**/*.md', base: './src/content/blog' }),
     schema: z.object({
@@ -15,6 +34,9 @@ const blog = defineCollection({
         readingTime: z.number().int(),
         kicker: z.string().optional(),
         featured: z.boolean().default(false),
+        /** Tipo de viagem com que o comparador abre a partir deste guia (?purpose=), ex.: estudos, nomada. */
+        purpose: z.string().optional(),
+        picks,
         faqs: z.array(z.object({ q: z.string(), a: z.string() })).default([])
     })
 });

@@ -154,7 +154,12 @@ const { purpose = '' } = Astro.props;
             s.dataset.ref = REF;
             s.dataset.lang = 'pt';
             s.dataset.residence = residence;
-            if (INTENT[purpose]) s.dataset.intent = INTENT[purpose];
+            // Para residentes no Brasil, o widget não tem ofertas de "só cancelamento", anual nem nômade digital
+            // (dez. 2026): esses tipos abriam uma lista vazia. Abrem como viagem de lazer, que tem planos até 12 meses
+            // e alguns com cancelamento incluído.
+            const EMPTY_FOR_BR = new Set(['cancelamento', 'anual', 'nomada']);
+            const intent = residence === 'BR' && EMPTY_FOR_BR.has(purpose) ? '' : INTENT[purpose];
+            if (intent) s.dataset.intent = intent;
             s.dataset.bg = 'transparent';
             s.dataset.contact = 'off';
             s.dataset.height = window.matchMedia('(max-width: 639px)').matches ? '900' : '1100';

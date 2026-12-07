@@ -5,6 +5,7 @@ import '@fontsource/playfair-display/400-italic.css';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import CookieBanner from '../components/CookieBanner.astro';
+import MobileCta from '../components/MobileCta.astro';
 import VisitTracker from '../components/VisitTracker.astro';
 import { SITE, SOCIAL } from '../site';
 
@@ -98,6 +99,7 @@ const ldBlocks = [orgLd, ...(isHome ? [siteLd] : []), ...(jsonLd ? (Array.isArra
         <Header />
         <main id="conteudo" class="grow"><slot /></main>
         <Footer />
+        <MobileCta />
         <CookieBanner />
         <VisitTracker />
     </body>

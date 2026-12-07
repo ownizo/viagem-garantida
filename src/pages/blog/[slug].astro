@@ -3,6 +3,7 @@ import { getCollection, render } from 'astro:content';
 import Layout from '../../layouts/Layout.astro';
 import ArticleCard from '../../components/ArticleCard.astro';
 import CtaBanner from '../../components/CtaBanner.astro';
+import ProductPicks from '../../components/ProductPicks.astro';
 import { CATEGORIES, SITE } from '../../site';
 import { breadcrumbLd, faqLd } from '../../lib/seo';
 
@@ -20,6 +21,7 @@ const related = all
     .sort((a, b) => Number(b.data.category === post.data.category) - Number(a.data.category === post.data.category))
     .slice(0, 3);
 
+const quoteHref = post.data.purpose ? `/cotacao?purpose=${post.data.purpose}` : '/cotacao';
 const dateFmt = new Intl.DateTimeFormat('pt-BR', { day: 'numeric', month: 'long', year: 'numeric' });
 const articleLd = {
     '@context': 'https://schema.org',
@@ -58,6 +60,8 @@ const crumbs = breadcrumbLd([
                 </p>
             </div>
         </header>
+
+        {post.data.picks && <ProductPicks picks={post.data.picks} href={quoteHref} />}
 
         <div class="container-vg grid gap-14 lg:grid-cols-[1fr_260px]">
             <div class="max-w-[720px]">
@@ -101,8 +105,8 @@ const crumbs = breadcrumbLd([
                     }
                     <div class="rounded-3xl bg-ink p-6 text-paper">
                         <p class="font-semibold">Vai viajar em breve?</p>
-                        <p class="mt-2 text-sm text-paper/70">Receba uma proposta com as coberturas certas para a sua viagem.</p>
-                        <a href="/cotacao" class="btn-sunset mt-5 w-full">Comparar seguros</a>
+                        <p class="mt-2 text-sm text-paper/70">Compare preços e coberturas em reais e contrate online, nesta mesma página.</p>
+                        <a href={quoteHref} data-cta="aside" class="btn-sunset mt-5 w-full">Comparar seguros</a>
                     </div>
                 </div>
             </aside>
