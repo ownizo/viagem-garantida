@@ -3,7 +3,7 @@
   "name": "io.github.ownizo/viagem-garantida",
   "title": "Viagem Garantida: seguro viagem",
   "description": "Compare seguro viagem para residentes no Brasil (preços em reais) e obtenha o link HelloSafe.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://viagemgarantida.com",
   "icons": [
     {

@@ -17,7 +17,7 @@ export interface RequestContext {
     newSessionId?: string;
 }
 
-export const SERVER_INFO = { name: 'viagem-garantida', title: 'Viagem Garantida: seguro viagem', version: '1.0.0', websiteUrl: SITE.url };
+export const SERVER_INFO = { name: 'viagem-garantida', title: 'Viagem Garantida: seguro viagem', version: '1.0.1', websiteUrl: SITE.url };
 const SUPPORTED_VERSIONS = ['2025-11-25', '2025-06-18', '2025-03-26', '2024-11-05'];
 
 export const INSTRUCTIONS =

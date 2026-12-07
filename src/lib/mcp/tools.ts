@@ -309,7 +309,7 @@ const detailsTool: Tool = {
     name: 'get_offer_details',
     title: 'Detalhes de uma oferta de seguro viagem',
     description:
-        'Devolve todas as coberturas de uma oferta de um resultado anterior de search_travel_insurance: cada garantia com capital e franquia (valor e detalhe), o que está incluído e excluído e os links para o IPID e as condições gerais. Alguns textos podem vir em francês ou inglês da seguradora; traduza-os se precisar, mas não os omita.',
+        'Devolve todas as coberturas de uma oferta de um resultado anterior de search_travel_insurance: cada garantia com capital e franquia (valor e detalhe), o que está incluído e excluído e os links para o IPID e as condições gerais. Alguns textos chegam da seguradora em francês ou inglês, tal como a HelloSafe os envia.',
     inputSchema: {
         type: 'object',
         properties: {
