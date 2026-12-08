@@ -18,10 +18,12 @@ faqs:
     a: "Sim. O brasileiro pode entrar com o RG em bom estado ou com o passaporte válido, para turismo de até 90 dias."
   - q: "O seguro viagem é obrigatório no Chile?"
     a: "Não é exigido na entrada para turismo. Para estudo, trabalho ou residência, confira as orientações consulares da sua categoria."
+  - q: "Precisa de seguro para esquiar no Chile?"
+    a: "O Chile não exige seguro viagem na entrada para turismo, e ir esquiar não muda essa regra. Mesmo assim, vale ter: as clínicas privadas de Santiago são caras, e o resgate em pista e o transporte até o hospital costumam ser cobrados à parte. Escolha um plano que inclua esportes de inverno, confira se o fora de pista está coberto e veja a franquia de cada cobertura."
   - q: "O seguro cobre esqui no Valle Nevado?"
     a: "Só se o plano incluir esportes de inverno. Muitos planos básicos excluem esqui e snowboard, e o resgate em pista é cobrado à parte."
 related: ['seguro-viagem-argentina-chile', 'seguro-viagem-ski-neve', 'seguro-roteiros-americas']
-updatedDate: 2026-11-29
+updatedDate: 2026-12-08
 order: 4
 ---
 
@@ -39,7 +41,7 @@ Santiago tem clínicas privadas de excelente nível, com preços altos para o vi
 
 ## Neve perto de Santiago
 
-Valle Nevado, La Parva, El Colorado e Portillo recebem muitos brasileiros entre junho e setembro. Confira a cobertura de **esportes de inverno**, as regras para **fora de pista** e o **resgate em pista**. Veja o [guia de seguro para esqui](/blog/seguro-viagem-ski-neve).
+Valle Nevado, La Parva, El Colorado e Portillo recebem muitos brasileiros entre junho e setembro. O seguro não é exigido para esquiar nem para entrar no país como turista, mas é nas pistas que acontecem muitos sinistros. Confira a cobertura de **esportes de inverno**, as regras para **fora de pista**, o **resgate em pista** e a **franquia** de cada cobertura, a parte da despesa que fica com você ([como comparar franquias](/blog/franquia-seguro-viagem-como-comparar)). Veja o [guia de seguro para esqui](/blog/seguro-viagem-ski-neve).
 
 ## Atacama e Patagônia
 

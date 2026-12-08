@@ -4,7 +4,7 @@ seoTitle: "Seguro viagem América do Sul: destinos em alta"
 description: 'Altitude, Patagônia, trilhas e longas distâncias. O que cada destino sul-americano mais procurado por brasileiros exige de um seguro viagem.'
 category: destinos
 pubDate: 2026-11-16
-updatedDate: 2026-11-29
+updatedDate: 2026-12-08
 readingTime: 8
 kicker: 'América do Sul'
 ---
@@ -37,7 +37,7 @@ Buenos Aires, Mendoza, Bariloche e a Patagônia — El Calafate, El Chaltén, Us
 
 - **Trekking, glaciares e esqui** devem estar cobertos.
 - O **cancelamento ou a interrupção** por motivo coberto pesa: voos internos e hospedagens nos parques são caros e pouco flexíveis.
-- A legislação migratória argentina prevê que o estrangeiro declare ter **seguro de saúde** ao pedir admissão; confira o procedimento no [planejador](/planejar).
+- A legislação migratória argentina prevê que o estrangeiro declare ter **seguro de saúde** ao pedir admissão; confira o procedimento no [planejador](/planejar). Em dezembro de 2026, a declaração ainda não estava sendo pedida, porque falta regulamentação, mas os hospitais nacionais já cobram de turistas sem seguro o atendimento que não é emergência ([veja o guia](/blog/argentina-hospital-publico-turistas-seguro)).
 - Para quem segue até a Antártida a partir de Ushuaia, as expedições exigem em geral um seguro específico com **limites de evacuação muito altos** — confirme os requisitos do operador.
 
 ## Chile e Atacama

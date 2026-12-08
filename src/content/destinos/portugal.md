@@ -23,7 +23,7 @@ faqs:
   - q: "Quem precisa de visto Schengen precisa de seguro?"
     a: "Sim. Para quem precisa de visto, o seguro com cobertura mínima de 30 mil euros, válido em todo o espaço Schengen e durante toda a estadia, é documento obrigatório do pedido."
 related: ['seguro-viagem-europa-brasileiros', 'seguro-visto-residencia-portugal', 'cartao-europeu-seguro-doenca-vs-seguro-viagem']
-updatedDate: 2026-11-29
+updatedDate: 2026-12-08
 order: 3
 ---
 
@@ -39,7 +39,7 @@ Os brasileiros entram em Portugal **sem visto** para turismo, por até **90 dias
 - **meios de subsistência** — as orientações consulares indicam 75 euros por entrada e 40 euros por dia;
 - **seguro viagem** ou o **CDAM (PB4)**.
 
-Desde outubro de 2025, o controle de fronteira registra a entrada e a saída de viajantes de fora da UE no sistema EES, com foto e impressões digitais. O **ETIAS**, autorização eletrônica prévia que será exigida dos brasileiros, ainda não está em funcionamento: a data de início será anunciada pela União Europeia no [portal oficial](https://travel-europe.europa.eu). Desconfie de sites que já cobram por ele.
+Desde outubro de 2025, o controle de fronteira registra a entrada e a saída de viajantes de fora da UE no sistema EES, com foto e impressões digitais; o sistema está em pleno funcionamento desde 10 de abril de 2026. O **ETIAS**, autorização eletrônica prévia que será exigida dos brasileiros, ainda não está em funcionamento: está previsto para 2027 (a Comissão Europeia indica o segundo trimestre), e a data exata será anunciada pela União Europeia no [portal oficial](https://travel-europe.europa.eu). Desconfie de sites que já cobram por ele. Veja [ETIAS e EES para brasileiros](/blog/etias-ees-brasileiros).
 
 A referência para o seguro é a do espaço Schengen: **30 mil euros** de despesas médicas, com repatriação, válido em todos os países Schengen. Explicamos tudo no [guia de seguro viagem Europa para brasileiros](/blog/seguro-viagem-europa-brasileiros).
 

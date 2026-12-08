@@ -3,6 +3,7 @@ title: "Seguro viagem nas Américas por tipo de roteiro"
 description: "Veja o que perguntar ao viajar do Brasil para a América do Norte, os Andes ou a América Central. Inclua fronteiras terrestres e trechos domésticos na comparação."
 category: destinos
 pubDate: 2026-11-29
+updatedDate: 2026-12-08
 readingTime: 3
 ---
 
@@ -28,7 +29,7 @@ No México, diferencie passeio de snorkel e mergulho com cilindro ao descrever a
 
 ## Argentina
 
-Na Argentina, leve o certificado que identifica o viajante e as datas. O art. 34 da lei migratória prevê declaração sobre seguro de saúde para estrangeiros que solicitam admissão. Consulte as instruções de ingresso aplicáveis ao seu caso antes de sair do Brasil. [Lei de Migrações da Argentina](https://www.argentina.gob.ar/normativa/nacional/92016/actualizacion)
+Na Argentina, leve o certificado que identifica o viajante e as datas. O art. 34 da lei migratória prevê declaração sobre seguro de saúde para estrangeiros que solicitam admissão. Em dezembro de 2026, a declaração ainda não estava sendo pedida, porque falta regulamentação, mas os hospitais nacionais já cobram de turistas sem seguro o atendimento que não é emergência ([veja o guia](/blog/argentina-hospital-publico-turistas-seguro)). Consulte as instruções de ingresso aplicáveis ao seu caso antes de sair do Brasil. [Lei de Migrações da Argentina](https://www.argentina.gob.ar/normativa/nacional/92016/actualizacion)
 
 [Cotar este roteiro](/cotacao?residencia=BR&destinos=AR)
 
@@ -110,7 +111,7 @@ No Panamá, diferencie uma conexão na área internacional de uma parada com sa�
 
 ## Requisitos de seguro para Argentina
 
-Na Argentina, o art. 34 prevê declaração de que o estrangeiro conta com seguro de saúde. Confira o procedimento para a sua forma de entrada com a autoridade migratória. Leve o certificado correspondente ao período da visita. [Texto oficial](https://www.argentina.gob.ar/normativa/nacional/92016/actualizacion)
+Na Argentina, o art. 34 prevê declaração de que o estrangeiro conta com seguro de saúde. Em dezembro de 2026, a declaração ainda não estava sendo pedida, porque falta regulamentação, mas os hospitais nacionais já cobram de turistas sem seguro o atendimento que não é emergência ([veja o guia](/blog/argentina-hospital-publico-turistas-seguro)). Confira o procedimento para a sua forma de entrada com a autoridade migratória. Leve o certificado correspondente ao período da visita. [Texto oficial](https://www.argentina.gob.ar/normativa/nacional/92016/actualizacion)
 
 <span id="guia-214"></span>
 

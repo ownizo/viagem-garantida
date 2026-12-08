@@ -22,7 +22,7 @@ faqs:
   - q: "O resgate na neve está coberto?"
     a: "Só se o plano incluir esportes de inverno e resgate. Nas estações francesas, o resgate em pista e o helicóptero são cobrados do acidentado."
 related: ['seguro-viagem-europa-brasileiros', 'seguro-viagem-ski-neve', 'seguro-viagem-cidades-europa']
-updatedDate: 2026-11-29
+updatedDate: 2026-12-08
 order: 5
 ---
 
@@ -32,7 +32,7 @@ Paris, a Provença, a Côte d'Azur, os castelos do Loire e as estações de esqu
 
 - **Sem visto** para turismo, por até **90 dias em cada 180** no espaço Schengen.
 - Na fronteira, podem ser pedidos **passagem de volta**, **hospedagem**, **meios de subsistência** e **seguro**. As orientações oficiais estão no portal [France-Visas](https://france-visas.gouv.fr).
-- Desde outubro de 2025, a entrada e a saída são registradas no sistema **EES**. O **ETIAS** ainda não está em funcionamento.
+- O sistema **EES** registra a entrada e a saída com foto e impressões digitais: começou em outubro de 2025 e está em pleno funcionamento desde 10 de abril de 2026. O **ETIAS** ainda não está em funcionamento; está previsto para 2027 (a Comissão Europeia indica o segundo trimestre), e a data exata será anunciada no [portal oficial da UE](https://travel-europe.europa.eu). Veja [ETIAS e EES para brasileiros](/blog/etias-ees-brasileiros).
 
 ## Saúde para o visitante
 
