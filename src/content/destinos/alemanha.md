@@ -21,7 +21,7 @@ faqs:
   - q: "O seguro viagem serve para estudar na Alemanha?"
     a: "Para estadias longas de estudo, as universidades e o visto costumam exigir um seguro de saúde específico. Confira os requisitos da instituição antes de contratar."
 related: ['seguro-viagem-europa-brasileiros', 'seguro-roteiros-europa-norte-central', 'seguro-exigido-universidades-estrangeiro']
-updatedDate: 2026-11-29
+updatedDate: 2026-12-08
 order: 17
 ---
 
@@ -31,7 +31,7 @@ Berlim, Munique, Frankfurt, a Floresta Negra, o Reno e os mercados de Natal faze
 
 - **Sem visto** para turismo, por até **90 dias em cada 180** no espaço Schengen.
 - Na fronteira, podem ser pedidos **passagem de volta**, **hospedagem**, **meios de subsistência** e **seguro**.
-- Desde outubro de 2025, a entrada e a saída são registradas no sistema **EES**. O **ETIAS** ainda não está em funcionamento.
+- O sistema **EES** registra a entrada e a saída com foto e impressões digitais: começou em outubro de 2025 e está em pleno funcionamento desde 10 de abril de 2026. O **ETIAS** ainda não está em funcionamento; está previsto para 2027 (a Comissão Europeia indica o segundo trimestre), e a data exata será anunciada no [portal oficial da UE](https://travel-europe.europa.eu). Veja [ETIAS e EES para brasileiros](/blog/etias-ees-brasileiros).
 
 ## Saúde para o visitante
 

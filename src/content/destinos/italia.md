@@ -22,7 +22,7 @@ faqs:
   - q: "Tenho cidadania italiana. Preciso de seguro?"
     a: "Ter passaporte italiano não dá acesso ao sistema de saúde se você mora e não está segurado na Itália. Para quem mora no Brasil, o seguro viagem continua sendo a proteção da viagem."
 related: ['seguro-viagem-europa-brasileiros', 'cartao-europeu-seguro-doenca-vs-seguro-viagem', 'seguro-viagem-cidades-europa']
-updatedDate: 2026-11-29
+updatedDate: 2026-12-08
 order: 6
 ---
 
@@ -32,7 +32,7 @@ Roma, Florença, Veneza, a Costa Amalfitana, a Toscana e as Dolomitas: a Itália
 
 - **Sem visto** para turismo, por até **90 dias em cada 180** no espaço Schengen.
 - Na fronteira, podem ser pedidos **passagem de volta**, **hospedagem**, **meios de subsistência** e **seguro**.
-- Desde outubro de 2025, a entrada e a saída são registradas no sistema **EES**. O **ETIAS** ainda não está em funcionamento; a data será anunciada no [portal oficial da UE](https://travel-europe.europa.eu).
+- O sistema **EES** registra a entrada e a saída com foto e impressões digitais: começou em outubro de 2025 e está em pleno funcionamento desde 10 de abril de 2026. O **ETIAS** ainda não está em funcionamento; está previsto para 2027 (a Comissão Europeia indica o segundo trimestre), e a data exata será anunciada no [portal oficial da UE](https://travel-europe.europa.eu). Veja [ETIAS e EES para brasileiros](/blog/etias-ees-brasileiros).
 
 ## CDAM (IB2): rede pública sim, o resto não
 

@@ -22,7 +22,7 @@ faqs:
   - q: "O CDAM vale na Espanha?"
     a: "Não. O CDAM só vale em Portugal, na Itália e em Cabo Verde. Na Espanha, o visitante brasileiro depende do seguro viagem ou paga o atendimento."
 related: ['seguro-viagem-europa-brasileiros', 'seguro-visto-schengen', 'seguro-viagem-cidades-europa']
-updatedDate: 2026-11-29
+updatedDate: 2026-12-08
 order: 7
 ---
 
@@ -32,7 +32,7 @@ Madri, Barcelona, Sevilha, as praias da Andaluzia e as ilhas Baleares e Canária
 
 - **Sem visto** para turismo, por até **90 dias em cada 180** no espaço Schengen.
 - Na fronteira, podem ser pedidos **passagem de volta**, **comprovante de hospedagem** ou carta-convite, **meios de subsistência** e **seguro viagem**.
-- Desde outubro de 2025, a entrada e a saída são registradas no sistema **EES**, com foto e impressões digitais. O **ETIAS** ainda não está em funcionamento; a data será anunciada no [portal oficial da UE](https://travel-europe.europa.eu).
+- O sistema **EES** registra a entrada e a saída com foto e impressões digitais: começou em outubro de 2025 e está em pleno funcionamento desde 10 de abril de 2026. O **ETIAS** ainda não está em funcionamento; está previsto para 2027 (a Comissão Europeia indica o segundo trimestre), e a data exata será anunciada no [portal oficial da UE](https://travel-europe.europa.eu). Veja [ETIAS e EES para brasileiros](/blog/etias-ees-brasileiros).
 
 ## Saúde: o CDAM não vale aqui
 

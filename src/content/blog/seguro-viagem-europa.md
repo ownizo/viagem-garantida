@@ -4,7 +4,7 @@ seoTitle: "Seguro viagem Europa: o que exigir e quanto custa"
 description: "Seguro viagem para a Europa saindo do Brasil: regras Schengen, CDAM, Reino Unido e países fora da UE, e como cobrir um roteiro por vários países."
 category: destinos
 pubDate: 2026-11-25
-updatedDate: 2026-12-07
+updatedDate: 2026-12-08
 readingTime: 6
 kicker: 'Europa'
 featured: false
@@ -59,7 +59,7 @@ faqs:
 - O brasileiro é **isento de visto** para turismo por até **90 dias em cada 180** no conjunto dos países Schengen.
 - Na fronteira, podem ser pedidos **seguro viagem**, **meios de subsistência**, **hospedagem** e **passagem de volta**. A referência para o seguro é de **30 mil euros** de despesas médicas, com repatriação, válido em todos os países Schengen — veja o [guia para brasileiros](/blog/seguro-viagem-europa-brasileiros).
 - Quem precisa de **visto Schengen** tem que apresentar esse seguro no pedido — veja o [guia do seguro para visto Schengen](/blog/seguro-visto-schengen).
-- Desde outubro de 2025, a entrada e a saída são registradas no sistema **EES**. O **ETIAS**, autorização eletrônica prévia que será exigida dos brasileiros, ainda não está em funcionamento: a data será anunciada no [portal oficial da UE](https://travel-europe.europa.eu).
+- O sistema **EES** registra a entrada e a saída com foto e impressões digitais: começou em outubro de 2025 e está em pleno funcionamento desde 10 de abril de 2026. O **ETIAS**, autorização eletrônica prévia que será exigida dos brasileiros, ainda não está em funcionamento; está previsto para 2027 (a Comissão Europeia indica o segundo trimestre), e a data exata será anunciada no [portal oficial da UE](https://travel-europe.europa.eu). Veja [ETIAS e EES para brasileiros](/blog/etias-ees-brasileiros).
 
 ## O CDAM só vale em três países
 

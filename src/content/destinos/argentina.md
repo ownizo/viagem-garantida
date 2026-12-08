@@ -3,41 +3,45 @@ country: 'Argentina'
 code: 'AR'
 region: americas
 title: "Seguro viagem para a Argentina: guia para quem sai do Brasil"
-seoTitle: "Seguro viagem para a Argentina (obrigatório)"
-description: "Seguro de saúde exigido pelo Decreto 366/2025, entrada com RG e neve em Bariloche: o que conferir no seguro viagem para a Argentina."
-mandatory: true
-summary: "Leve o certificado com nome, datas e cobertura médica. Em Bariloche ou na Patagônia, confira neve, trilhas e resgate."
+seoTitle: "Seguro viagem para a Argentina: é obrigatório em 2027?"
+description: "Hospitais nacionais cobram de turistas sem seguro, a declaração do Decreto 366/2025 ainda não é pedida e há neve em Bariloche: o que conferir no seguro para a Argentina."
+mandatory: false
+summary: "Os hospitais nacionais cobram de turistas sem seguro o atendimento que não é emergência. Leve o certificado e, em Bariloche ou na Patagônia, confira neve, trilhas e resgate."
 checklist:
   - 'Despesas médicas válidas na Argentina durante toda a estadia, com certificado em nome de cada viajante.'
-  - 'Pagamento direto pela central de assistência — o atendimento público deixou de ser gratuito para turistas.'
+  - 'Pagamento direto pela central de assistência: nos hospitais nacionais, o turista sem seguro paga antes o atendimento que não é emergência.'
   - 'Esportes de inverno e resgate, se você vai esquiar em Bariloche, Las Leñas ou Ushuaia.'
   - 'Trekking e remoção médica na Patagônia (El Chaltén, El Calafate).'
   - 'Cancelamento e interrupção, com voos internos e hospedagens pouco flexíveis.'
   - 'Bagagem, com boletim de ocorrência em caso de furto.'
 faqs:
   - q: "O seguro viagem é obrigatório para a Argentina?"
-    a: "Sim. O Decreto 366/2025, que alterou a Lei de Migrações, passou a exigir que o estrangeiro declare, na entrada, que tem seguro de saúde para a estadia. A fiscalização pode variar, mas leve o certificado em nome de cada viajante."
+    a: "Ainda não é cobrado na entrada. O Decreto 366/2025 prevê que o estrangeiro declare, ao entrar, que tem seguro de saúde, mas, segundo a chancelaria argentina, a regra ainda não foi regulamentada e a declaração não está sendo pedida. A chancelaria recomenda viajar com seguro médico ou de viagem, porque os hospitais nacionais já cobram de turistas sem seguro."
+  - q: "O hospital público da Argentina atende turista de graça?"
+    a: "Nos hospitais administrados pelo Estado nacional, não. Pela Resolução 1066/2026, quem não tem residência permanente precisa apresentar um seguro de saúde válido ou pagar antes o atendimento que não é emergência. A emergência continua garantida, mas os gastos depois dela são cobrados. Hospitais de províncias e municípios seguem regras próprias."
   - q: "Brasileiro pode entrar na Argentina com RG?"
     a: "Sim. O brasileiro pode entrar com o RG em bom estado ou com o passaporte válido, para turismo de até 90 dias."
   - q: "Existe um valor mínimo de cobertura médica?"
     a: "As orientações oficiais não fixam um valor mínimo universal para turistas. Escolha um limite confortável e com pagamento direto, porque o atendimento privado é caro."
-related: ['seguro-viagem-argentina-chile', 'seguro-roteiros-americas', 'seguro-viagem-ski-neve']
-updatedDate: 2026-11-29
+related: ['argentina-hospital-publico-turistas-seguro', 'seguro-viagem-argentina-chile', 'seguro-roteiros-americas', 'seguro-viagem-ski-neve']
+updatedDate: 2026-12-08
 order: 2
 ---
 
-Buenos Aires, Mendoza, Bariloche, as Cataratas do Iguaçu e a Patagônia fazem da Argentina o destino internacional mais próximo — e um dos mais visitados — por quem sai do Brasil. Desde 2025, é também um destino em que o seguro de saúde passou a fazer parte das regras de entrada.
+Buenos Aires, Mendoza, Bariloche, as Cataratas do Iguaçu e a Patagônia fazem da Argentina o destino internacional mais próximo — e um dos mais visitados — por quem sai do Brasil. Desde 2025, a Argentina mudou as regras de saúde para estrangeiros: os hospitais nacionais passaram a cobrar de turistas sem seguro, e a lei já prevê uma declaração de seguro na entrada, que ainda não está sendo pedida.
 
 ## Entrada com documento brasileiro
 
 - **Sem visto** para turismo, por até **90 dias**.
 - **RG** em bom estado ou **passaporte** válido. Companhias aéreas recusam documentos danificados.
-- **Seguro de saúde**: o **Decreto 366/2025** alterou a Lei de Migrações e passou a exigir que o estrangeiro declare, na entrada, que tem seguro de saúde para a estadia. A cobrança na fronteira pode variar, mas leve o **certificado** com o nome de cada viajante, as datas e a cobertura médica.
+- **Seguro de saúde**: o **Decreto 366/2025**, em vigor desde 29 de maio de 2025, prevê que o estrangeiro apresente na entrada uma declaração juramentada de que tem seguro de saúde. Segundo a [chancelaria argentina](https://esuec.cancilleria.gob.ar/es/requisitos-de-ingreso-y-permanencia-en-argentina), a regra **ainda não foi regulamentada** e a declaração **não está sendo pedida**; a chancelaria **recomenda** viajar com seguro médico ou de viagem. Leve o **certificado** com o nome de cada viajante, as datas e a cobertura médica, porque a exigência pode começar quando a regulamentação sair.
 - Confira o procedimento no [planejador](/planejar), com a fonte oficial argentina.
 
-## Saúde: o público deixou de ser opção
+## Saúde: hospitais nacionais cobram de turistas
 
-A mesma reforma permitiu que hospitais públicos cobrem atendimentos de estrangeiros não residentes. Na prática, o turista recorre à rede privada, de bom nível em Buenos Aires e nas grandes cidades, e paga a conta. Um seguro com **pagamento direto** evita adiantar o valor.
+Em agosto de 2026, a **Resolução 1066/2026** do Ministério da Saúde argentino regulamentou a cobrança nos **hospitais administrados pelo Estado nacional**. Quem não tem residência permanente, como o turista, precisa **apresentar um seguro de saúde válido** ou **pagar antes** o atendimento que não é de emergência. Com seguro, o hospital fatura a seguradora. A **emergência** não pode ser negada nem atrasada, mas os gastos depois dela são cobrados do paciente. Hospitais de províncias e municípios seguem regras próprias. [Comunicado do Ministério da Saúde argentino](https://www.argentina.gob.ar/noticias/los-hospitales-nacionales-comenzaran-cobrarles-los-extranjeros-no-residentes-en-el-pais)
+
+Fora da rede pública, a rede privada tem bom nível em Buenos Aires e nas grandes cidades, e o turista paga a conta. Um seguro com **pagamento direto** evita adiantar o valor. Confira também a **franquia** de cada cobertura, a parte da despesa que fica com você: ela aparece nas condições de cada oferta ([como comparar franquias](/blog/franquia-seguro-viagem-como-comparar)). Veja o resumo em [Argentina: hospital público passou a cobrar dos turistas](/blog/argentina-hospital-publico-turistas-seguro).
 
 ## Neve: Bariloche, Las Leñas e Ushuaia
 
@@ -53,4 +57,4 @@ Muita gente cruza a cordilheira entre Mendoza e Santiago. Selecione os dois paí
 
 [Comparar seguros para a Argentina](/cotacao?residencia=BR&destinos=AR) · [Conferir documentos e preparar a viagem](/planejar)
 
-*Regras de entrada conferidas em novembro de 2026. Confirme na fonte oficial antes de embarcar.*
+*Regras de entrada conferidas em 8 de dezembro de 2026. Confirme na fonte oficial antes de embarcar.*
