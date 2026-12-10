@@ -65,7 +65,7 @@ const crumbs = breadcrumbLd([
         </header>
 
         {post.data.answer && <DirectAnswer text={post.data.answer} />}
-        {post.data.quoteWidget && <QuoteSection purpose={post.data.purpose ?? ''} />}
+        {post.data.quoteWidget && <QuoteSection purpose={post.data.purpose ?? ''} heading={post.data.quoteHeading} />}
 
         {post.data.picks && <ProductPicks picks={post.data.picks} href={quoteHref} />}
 

@@ -9,7 +9,7 @@ export const PAGES = [
     { path: '/coberturas', title: 'Coberturas', desc: 'Despesas médicas, repatriação, assistência 24h, cancelamento, bagagem, responsabilidade civil e acidentes pessoais.' },
     { path: '/seguro-cancelamento', title: 'Seguro de cancelamento', desc: 'O que cobre, exclusões habituais e porque deve ser contratado no dia da reserva.' },
     { path: '/assistentes-ia', title: 'Viagem Garantida nos assistentes de IA (servidor MCP)', desc: 'Servidor MCP público em https://viagemgarantida.com/mcp (Streamable HTTP, sem autenticação): cotações HelloSafe em tempo real em reais, coberturas e franquias, link de contratação e guias. Passo a passo para Claude, ChatGPT, Grok e Cursor.' },
-    { path: '/precos-seguro-viagem', title: 'Preços de seguro viagem', desc: 'Índice semanal de preços em reais (mínimo e mediana) por destino, duração e idade, a partir de cotações reais da HelloSafe.' },
+    { path: '/precos-seguro-viagem', title: 'Preço e valor do seguro viagem', desc: 'Índice semanal de preço e valor em reais (mínimo e mediana) por destino, duração e idade, com a data da coleta. O passo a passo da cotação está no guia de seguro viagem internacional em reais.' },
     { path: '/sobre', title: 'Quem somos', desc: 'Plataforma de informação e marketing; os seguros são comercializados pela HelloSafe.' },
     { path: '/termos', title: 'Termos e condições', desc: 'Natureza do serviço, quem vende os seguros, critérios de ordenação, remuneração e reclamações.' },
     { path: '/privacidade', title: 'Política de privacidade', desc: 'Dados tratados na comparação e papel da HelloSafe como responsável independente.' }
