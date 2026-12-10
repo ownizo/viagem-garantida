@@ -2,10 +2,12 @@
 country: 'Argentina'
 code: 'AR'
 region: americas
-title: "Seguro viagem para a Argentina: guia para quem sai do Brasil"
-seoTitle: "Seguro viagem para a Argentina: é obrigatório em 2027?"
-description: "Hospitais nacionais cobram de turistas sem seguro, a declaração do Decreto 366/2025 ainda não é pedida e há neve em Bariloche: o que conferir no seguro para a Argentina."
+title: "Seguro viagem para a Argentina: é obrigatório? Preço e regras"
+seoTitle: "Seguro viagem Argentina: é obrigatório? Preço e regras"
+description: "Seguro viagem para a Argentina é obrigatório? Ainda não na entrada, mas hospitais nacionais cobram de turistas sem seguro. Veja o preço de referência em reais, documentos e coberturas."
 mandatory: false
+answer: "O seguro viagem ainda não é cobrado na entrada da Argentina, mas os hospitais nacionais exigem seguro de saúde válido, ou pagamento antes do atendimento que não é emergência, de turistas sem residência. O brasileiro entra sem visto, com RG em bom estado ou passaporte, por até 90 dias. Compare o preço em reais antes de embarcar."
+priceRef: true
 summary: "Os hospitais nacionais cobram de turistas sem seguro o atendimento que não é emergência. Leve o certificado e, em Bariloche ou na Patagônia, confira neve, trilhas e resgate."
 checklist:
   - 'Despesas médicas válidas na Argentina durante toda a estadia, com certificado em nome de cada viajante.'
@@ -21,16 +23,18 @@ faqs:
     a: "Nos hospitais administrados pelo Estado nacional, não. Pela Resolução 1066/2026, quem não tem residência permanente precisa apresentar um seguro de saúde válido ou pagar antes o atendimento que não é emergência. A emergência continua garantida, mas os gastos depois dela são cobrados. Hospitais de províncias e municípios seguem regras próprias."
   - q: "Brasileiro pode entrar na Argentina com RG?"
     a: "Sim. O brasileiro pode entrar com o RG em bom estado ou com o passaporte válido, para turismo de até 90 dias."
+  - q: "Quanto custa um seguro viagem para a Argentina?"
+    a: "Em cotações de referência de 6 de dezembro de 2026, para um viajante de 35 anos, 15 dias e sem cobertura de cancelamento, as ofertas para Argentina, Chile, México e Uruguai partiam de R$ 196, com mediana de R$ 355. O preço muda com datas, idade e coberturas: faça a cotação com os seus dados."
   - q: "Existe um valor mínimo de cobertura médica?"
     a: "As orientações oficiais não fixam um valor mínimo universal para turistas. Escolha um limite confortável e com pagamento direto, porque o atendimento privado é caro."
 related: ['argentina-hospital-publico-turistas-seguro', 'seguro-viagem-argentina-chile', 'seguro-roteiros-americas', 'seguro-viagem-ski-neve']
-updatedDate: 2026-12-08
+updatedDate: 2026-12-10
 order: 2
 ---
 
 Buenos Aires, Mendoza, Bariloche, as Cataratas do Iguaçu e a Patagônia fazem da Argentina o destino internacional mais próximo — e um dos mais visitados — por quem sai do Brasil. Desde 2025, a Argentina mudou as regras de saúde para estrangeiros: os hospitais nacionais passaram a cobrar de turistas sem seguro, e a lei já prevê uma declaração de seguro na entrada, que ainda não está sendo pedida.
 
-## Entrada com documento brasileiro
+## Documentos: brasileiro entra na Argentina com RG?
 
 - **Sem visto** para turismo, por até **90 dias**.
 - **RG** em bom estado ou **passaporte** válido. Companhias aéreas recusam documentos danificados.
@@ -43,6 +47,10 @@ Em agosto de 2026, a **Resolução 1066/2026** do Ministério da Saúde argentin
 
 Fora da rede pública, a rede privada tem bom nível em Buenos Aires e nas grandes cidades, e o turista paga a conta. Um seguro com **pagamento direto** evita adiantar o valor. Confira também a **franquia** de cada cobertura, a parte da despesa que fica com você: ela aparece nas condições de cada oferta ([como comparar franquias](/blog/franquia-seguro-viagem-como-comparar)). Veja o resumo em [Argentina: hospital público passou a cobrar dos turistas](/blog/argentina-hospital-publico-turistas-seguro).
 
+## Quanto custa e como comparar
+
+O preço de referência em reais está na tabela mais abaixo nesta página, na linha de Argentina, Chile, México e Uruguai. Para o seu caso, informe o Brasil como residência, a Argentina como destino e as datas reais de ida e volta, e compare o limite médico, o pagamento direto e a franquia de cada oferta. Veja também o [índice de preços por duração e idade](/precos-seguro-viagem).
+
 ## Neve: Bariloche, Las Leñas e Ushuaia
 
 O inverno argentino atrai muitos brasileiros para as pistas. Esqui e snowboard são excluídos de muitos planos básicos, e o resgate em pista costuma ser cobrado à parte. Confira a cobertura de **esportes de inverno** e leia o [guia de seguro para esqui](/blog/seguro-viagem-ski-neve).
@@ -53,8 +61,8 @@ Em El Calafate, El Chaltén e Ushuaia, as distâncias entre as localidades são 
 
 ## Roteiro com o Chile
 
-Muita gente cruza a cordilheira entre Mendoza e Santiago. Selecione os dois países na cotação e confira as datas da travessia no guia de [Argentina e Chile no mesmo roteiro](/blog/seguro-viagem-argentina-chile). Veja também [como comparar para este destino](/blog/seguro-roteiros-americas#guia-026).
+Muita gente cruza a cordilheira entre Mendoza e Santiago. Selecione os dois países na cotação e confira as datas da travessia no guia de [Argentina e Chile no mesmo roteiro](/blog/seguro-viagem-argentina-chile). Os guias do [Chile](/seguro-viagem/chile) e do [Uruguai](/seguro-viagem/uruguai) trazem as regras de cada país. Veja também [como comparar para este destino](/blog/seguro-roteiros-americas#guia-026).
 
 [Comparar seguros para a Argentina](/cotacao?residencia=BR&destinos=AR) · [Conferir documentos e preparar a viagem](/planejar)
 
-*Regras de entrada conferidas em 8 de dezembro de 2026. Confirme na fonte oficial antes de embarcar.*
+*Regras de entrada conferidas em 8 de dezembro de 2026; preços de referência de 6 de dezembro de 2026. Confirme na fonte oficial antes de embarcar.*

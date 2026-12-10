@@ -2,6 +2,8 @@
 import { getCollection, render } from 'astro:content';
 import Layout from '../../layouts/Layout.astro';
 import CtaBanner from '../../components/CtaBanner.astro';
+import DirectAnswer from '../../components/DirectAnswer.astro';
+import PrecoReferencia from '../../components/PrecoReferencia.astro';
 import { REGIONS, SITE } from '../../site';
 import { breadcrumbLd, faqLd } from '../../lib/seo';
 
@@ -65,6 +67,8 @@ const ld = [
             </div>
         </header>
 
+        {d.data.answer && <DirectAnswer text={d.data.answer} />}
+
         <div class="container-vg grid gap-14 lg:grid-cols-[1fr_260px]">
             <div class="max-w-[720px]">
                 <section class="rounded-3xl bg-sand/60 p-7 sm:p-9" aria-labelledby="checklist">
@@ -81,6 +85,7 @@ const ld = [
                     </ul>
                 </section>
                 <div class="prose-vg mt-10"><Content /></div>
+                {d.data.priceRef && <PrecoReferencia />}
 
                 {
                     d.data.faqs.length > 0 && (

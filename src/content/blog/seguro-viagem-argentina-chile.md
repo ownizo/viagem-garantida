@@ -20,6 +20,8 @@ Uma visita a uma estação de esqui pode ser um passeio de teleférico, uma aula
 
 Antes de sair do hotel, salve o certificado e os canais de assistência para os dois países. Se o telefone for gratuito apenas para chamadas locais, peça uma alternativa que funcione com seu chip brasileiro ou por internet. Deixe uma cópia acessível sem conexão.
 
+Regras de entrada, preço de referência em reais e coberturas por país: [Argentina](/seguro-viagem/argentina), [Chile](/seguro-viagem/chile) e [Uruguai](/seguro-viagem/uruguai).
+
 [Simular a viagem para Argentina e Chile](/cotacao?residencia=BR&destinos=AR,CL)
 
 <span id="guia-097"></span>
