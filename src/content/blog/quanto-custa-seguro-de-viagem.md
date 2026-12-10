@@ -1,13 +1,16 @@
 ---
 title: 'Quanto custa um seguro de viagem? O que faz variar o preço'
-seoTitle: "Quanto custa seguro viagem? Preços em reais"
-description: "Destino, duração, idade, valor do cancelamento e coberturas: o que faz variar o preço de um seguro de viagem e como pagar menos sem perder proteção."
+seoTitle: "Quanto custa seguro viagem? Preços por destino"
+description: "Quanto custa um seguro viagem saindo do Brasil: preços em reais por destino, com a data da cotação, o que faz o valor variar e a franquia a conferir."
 category: tipos
 pubDate: 2026-11-21
-updatedDate: 2026-12-07
+updatedDate: 2026-12-10
 readingTime: 6
 kicker: 'Preço'
 featured: false
+answer: "Em cotações de 6 de dezembro de 2026, um seguro viagem de 15 dias para um viajante de 35 anos, saindo do Brasil, teve preço mediano de R$ 355 (Argentina, Chile, México e Uruguai) a R$ 734 (Estados Unidos e Canadá), sem cancelamento. Idade, datas, coberturas e franquia mudam o valor."
+quoteWidget: true
+priceRef: true
 picks:
   title: "Os seguros mais escolhidos no nosso comparador"
   intro: "Para uma viagem internacional saindo do Brasil, estes três planos cobrem a maior parte dos perfis. O preço depende do destino, das datas e da idade."
@@ -43,6 +46,15 @@ picks:
     - market: intl
       items: []
       note: "Mora fora do Brasil? O comparador mostra as ofertas do seu país de residência, que podem ser diferentes destas."
+faqs:
+  - q: "Quanto custa um seguro viagem para a Europa?"
+    a: "Em cotações da HelloSafe de 6 de dezembro de 2026, um seguro de 15 dias para um viajante de 35 anos, sem cancelamento, teve preço mínimo de R$ 276 e mediana de R$ 426 para Portugal, França, Itália e Espanha. É um preço de referência: datas, idade e coberturas mudam o valor."
+  - q: "Quanto custa um seguro viagem para os Estados Unidos?"
+    a: "Na mesma coleta de 6 de dezembro de 2026, o seguro de 15 dias para os Estados Unidos teve preço mínimo de R$ 415 e mediana de R$ 734 para 35 anos, sem cancelamento. Os custos hospitalares americanos fazem esse destino custar mais."
+  - q: "A idade muda o preço do seguro viagem?"
+    a: "Sim. Na coleta de 6 de dezembro de 2026, o preço mediano de 15 dias subiu de R$ 734 para R$ 1.360 nos Estados Unidos ao comparar 35 e 65 anos, e de R$ 426 para cerca de R$ 526 na Europa. Algumas ofertas deixam de aparecer acima de certas idades."
+  - q: "O preço do seguro inclui a franquia?"
+    a: "A franquia não faz parte do preço: é a parte da despesa que fica por sua conta em cada sinistro, e varia por plano. Ela aparece em cada oferta do comparador e no IPID. Confira o valor antes de contratar."
 ---
 
 O custo de um seguro de viagem varia muito: pode ser uma fração mínima do preço de uma escapadinha na Europa ou um valor relevante em uma viagem longa aos Estados Unidos. Perceber o que faz variar o prêmio ajuda a pagar o justo — e a não poupar onde não deve.

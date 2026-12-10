@@ -1,0 +1,18 @@
+---
+import QuoteForm from './QuoteForm.astro';
+
+interface Props {
+    /** Tipo de viagem por omissão do comparador (ver QuoteForm). */
+    purpose?: string;
+    heading?: string;
+}
+const { purpose = '', heading = 'Compare em reais, aqui mesmo' } = Astro.props;
+---
+
+<section class="container-vg mt-8 pb-10" aria-labelledby="comparar-aqui">
+    <h2 id="comparar-aqui" class="text-2xl">{heading}</h2>
+    <p class="mt-2 max-w-2xl text-sm text-ink-soft">
+        Informe destino, datas e idades e veja as ofertas com preço e coberturas lado a lado. Confira sempre a <strong>franquia</strong> de cada plano antes de contratar. A Viagem Garantida não vende seguros: a venda é da HelloSafe.
+    </p>
+    <div class="mt-5 max-w-4xl"><QuoteForm purpose={purpose} /></div>
+</section>

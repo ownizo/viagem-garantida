@@ -1,10 +1,13 @@
 ---
 title: "Seguro do cartão de crédito: como verificar o seu benefício"
-description: "Use a variante e o emissor que aparecem no seu cartão. O documento decisivo para a viagem é o certificado emitido com os nomes, as datas e as condições aplicáveis."
+seoTitle: "Como saber se o seu cartão tem seguro viagem"
+description: "Como saber se o seu cartão de crédito tem seguro viagem: onde pedir o regulamento e o certificado, o que conferir (limites e franquia) e quando comparar outro seguro."
 category: tipos
 pubDate: 2026-11-29
-updatedDate: 2026-12-07
+updatedDate: 2026-12-10
 readingTime: 3
+answer: "Para saber se o seu cartão tem seguro viagem, pergunte ao banco emissor, pelo aplicativo ou pelo telefone no verso do cartão, e peça o regulamento e o certificado em seu nome. O benefício depende da variante e do emissor. Confira limites, franquia e exclusões antes de viajar."
+quoteWidget: true
 picks:
   title: "Os seguros mais escolhidos no nosso comparador"
   intro: "Para uma viagem internacional saindo do Brasil, estes três planos cobrem a maior parte dos perfis. O preço depende do destino, das datas e da idade."
@@ -40,6 +43,15 @@ picks:
     - market: intl
       items: []
       note: "Mora fora do Brasil? O comparador mostra as ofertas do seu país de residência, que podem ser diferentes destas."
+faqs:
+  - q: "Como saber se meu cartão de crédito tem seguro viagem?"
+    a: "Pergunte ao banco emissor, pelo aplicativo ou pelo telefone no verso do cartão, e peça o regulamento vigente do seu cartão. O benefício depende da variante e do emissor, e o documento decisivo é o certificado emitido com seus dados."
+  - q: "Preciso emitir o certificado do seguro do cartão?"
+    a: "Siga o canal indicado pelo emissor para emitir o certificado e confira nome, documento, datas e destinos no arquivo final. Se houver divergência, peça a correção antes do embarque."
+  - q: "O seguro do cartão cobre a família?"
+    a: "Depende do regulamento. Verifique quem consta como segurado, se cada pessoa precisa de documento próprio e se o dependente continua coberto quando volta em outra data."
+  - q: "Vale comparar com um seguro viagem separado?"
+    a: "Vale comparar limites de despesas médicas, franquia, exclusões e prazo de cobertura do cartão com as ofertas de um seguro separado. Confira a franquia de cada opção antes de decidir."
 ---
 
 Use a variante e o emissor que aparecem no seu cartão. O documento decisivo para a viagem é o certificado emitido com os nomes, as datas e as condições aplicáveis.
