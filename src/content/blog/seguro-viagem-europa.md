@@ -1,10 +1,12 @@
 ---
 title: 'Seguro viagem para a Europa: Schengen, Reino Unido e roteiros por vários países'
-seoTitle: "Seguro viagem Europa: o que exigir e quanto custa"
-description: "Seguro viagem para a Europa saindo do Brasil: regras Schengen, CDAM, Reino Unido e países fora da UE, e como cobrir um roteiro por vários países."
+seoTitle: "Seguro viagem Europa: preço em reais e cobertura"
+description: "Seguro viagem para a Europa saindo do Brasil: preço de referência em reais, cobertura de 30 mil euros no Schengen, CDAM, Reino Unido e como cobrir um roteiro por vários países."
+answer: "Para viajar à Europa, escolha um seguro com território Europa que inclua todos os países do roteiro e despesas médicas de pelo menos 30 mil euros, o mínimo do visto Schengen. Em cotações de referência, Portugal, França, Itália, Espanha e Reino Unido partiram de R$ 276 para 15 dias. Compare em reais com as suas datas."
+priceRef: true
 category: destinos
 pubDate: 2026-11-25
-updatedDate: 2026-12-08
+updatedDate: 2026-12-10
 readingTime: 6
 kicker: 'Europa'
 featured: false
@@ -46,6 +48,10 @@ picks:
 faqs:
   - q: 'Preciso de seguro viagem para ir à Europa?'
     a: 'Para quem precisa de visto Schengen, o seguro com cobertura mínima de 30 mil euros é obrigatório. O brasileiro é isento de visto para turismo, mas a fronteira pode pedir comprovante de seguro, além de hospedagem, meios de subsistência e passagem de volta.'
+  - q: 'Quanto custa um seguro viagem para a Europa?'
+    a: 'Em cotações de referência de 6 de dezembro de 2026, para um viajante de 35 anos, 15 dias e sem cobertura de cancelamento, as ofertas para Portugal, França, Itália, Espanha e Reino Unido partiam de R$ 276, com mediana de R$ 426. O preço muda com datas, idade e coberturas.'
+  - q: 'Qual a cobertura mínima do seguro viagem para a Europa?'
+    a: 'Para o pedido de visto Schengen, o mínimo é de 30 mil euros em despesas médicas, com validade em todo o território. Brasileiros em turismo de até 90 dias não precisam de visto, mas um limite alto é recomendado, porque o atendimento médico para visitantes é pago.'
   - q: 'Um só seguro cobre vários países europeus na mesma viagem?'
     a: 'Sim, desde que o território do plano seja a Europa e inclua todos os países do roteiro. No comparador você pode informar vários destinos.'
   - q: 'Os países europeus fora da UE estão incluídos no plano Europa?'
@@ -71,6 +77,10 @@ Em **Portugal e na Itália** (e em Cabo Verde, fora da Europa), o brasileiro pod
 - [Espanha](/seguro-viagem/espanha) — muitas clínicas privadas na costa e nas ilhas.
 - [França](/seguro-viagem/franca) — custos de saúde e resgate na neve cobrado à parte.
 - [Reino Unido](/seguro-viagem/reino-unido) — fora de Schengen e com ETA obrigatória.
+
+## Quanto custa
+
+A tabela de preços de referência em reais está mais abaixo nesta página. Para saber se o seguro é obrigatório no seu caso, leia [seguro viagem na Europa é obrigatório?](/blog/seguro-viagem-europa-brasileiros).
 
 ## Roteiros por vários países
 

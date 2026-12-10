@@ -1,15 +1,25 @@
 ---
-title: 'Seguro viagem para brasileiros na Europa: visto Schengen, CDAM e cotação'
-seoTitle: 'Seguro viagem Europa para brasileiros'
-description: 'Entenda quando o mínimo de 30 mil euros se aplica, como consultar o CDAM para Portugal e como comparar uma cotação em reais para a Europa.'
+title: 'Seguro viagem na Europa é obrigatório? Regras para brasileiros'
+seoTitle: 'Seguro viagem Europa é obrigatório? Regras 2026'
+description: 'Seguro viagem na Europa é obrigatório para brasileiros? Só no pedido de visto Schengen, com mínimo de 30 mil euros. Veja quando se aplica, o CDAM em Portugal e o preço em reais.'
+answer: 'O seguro viagem na Europa não é obrigatório para brasileiros em turismo de até 90 dias, porque não precisam de visto Schengen. O mínimo de 30 mil euros vale para quem pede o visto, conforme o artigo 15 do Código de Vistos. Mesmo sem obrigação, o atendimento médico para visitantes é pago, então o seguro é recomendado.'
+quoteWidget: true
+quoteHeading: 'Compare seguros para a Europa em reais'
+priceRef: true
 category: destinos
 pubDate: 2026-11-25
-updatedDate: 2026-12-08
+updatedDate: 2026-12-10
 readingTime: 4
 featured: true
 faqs:
   - q: "Seguro viagem é obrigatório para a Europa?"
     a: "Para brasileiros em viagem de turismo sem visto, não é exigido na entrada do espaço Schengen. O mínimo de 30 mil euros vale para quem pede visto Schengen, conforme o artigo 15 do Código de Vistos. Mesmo sem obrigação, o atendimento médico para visitantes é pago, por isso o seguro é recomendado."
+  - q: "Qual a cobertura mínima do seguro viagem para a Europa?"
+    a: "Para o pedido de visto Schengen, o mínimo é de 30 mil euros em despesas médicas, com validade em todo o território e no período da viagem. Para turismo sem visto não há mínimo exigido na entrada, mas um limite alto evita surpresas: os planos do nosso comparador citam, por exemplo, despesas médicas até 300.000 €."
+  - q: "Quanto custa um seguro viagem para a Europa?"
+    a: "Em cotações de referência de 6 de dezembro de 2026, para um viajante de 35 anos, 15 dias e sem cobertura de cancelamento, as ofertas para Portugal, França, Itália, Espanha e Reino Unido partiam de R$ 276, com mediana de R$ 426. O preço muda com datas, idade e coberturas: faça a cotação com os seus dados."
+  - q: "Quais documentos preciso para viajar à Europa como turista?"
+    a: "Passaporte válido e, na fronteira, podem ser pedidos comprovantes de hospedagem, recursos e passagem de volta. O ETIAS ainda não funciona. Quem vai a Portugal pode consultar o CDAM no Ministério da Saúde. Quem pede visto Schengen segue a lista do consulado, que inclui o seguro."
   - q: "O ETIAS já é obrigatório para brasileiros?"
     a: "Não. Em dezembro de 2026, o ETIAS ainda não funciona e não aceita pedidos. Está previsto para 2027 (a Comissão Europeia indica o segundo trimestre), e a data exata será anunciada com meses de antecedência no portal oficial da UE."
   - q: "O que é o EES?"
@@ -71,6 +81,10 @@ O artigo 15 do Código de Vistos determina, para os pedidos de visto uniforme ab
 ## O que levar para Portugal
 
 Se você quer usar a assistência pública prevista em acordo internacional, consulte no Ministério da Saúde os critérios do CDAM e peça o certificado aplicável antes de viajar. Observe o país indicado no documento. Para uma viagem que inclui Portugal e Espanha, avalie a proteção necessária em cada parada. [CDAM no Ministério da Saúde](https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/s/saude-do-viajante/cdam)
+
+## Quanto custa o seguro viagem para a Europa
+
+A tabela de preços de referência em reais está mais abaixo nesta página, na linha de Portugal, França, Itália, Espanha e Reino Unido. Para um roteiro por vários países, veja o [guia de seguro viagem para a Europa](/blog/seguro-viagem-europa) e o [índice de preços por duração e idade](/precos-seguro-viagem).
 
 ## Como comparar o mesmo roteiro
 
