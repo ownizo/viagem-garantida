@@ -36,6 +36,12 @@ const blog = defineCollection({
         featured: z.boolean().default(false),
         /** Tipo de viagem com que o comparador abre a partir deste guia (?purpose=), ex.: estudos, nomada. */
         purpose: z.string().optional(),
+        /** Resposta direta (40 a 60 palavras) mostrada logo abaixo do título. */
+        answer: z.string().optional(),
+        /** Mostra o comparador da HelloSafe na própria página, logo abaixo da resposta direta. */
+        quoteWidget: z.boolean().default(false),
+        /** Mostra a tabela de preços de referência em reais (src/data/preco-referencia.ts). */
+        priceRef: z.boolean().default(false),
         picks,
         faqs: z.array(z.object({ q: z.string(), a: z.string() })).default([])
     })

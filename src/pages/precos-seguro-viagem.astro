@@ -3,6 +3,8 @@ import Layout from '../layouts/Layout.astro';
 import PageHeader from '../components/PageHeader.astro';
 import CtaBanner from '../components/CtaBanner.astro';
 import ProductPicks from '../components/ProductPicks.astro';
+import DirectAnswer from '../components/DirectAnswer.astro';
+import QuoteSection from '../components/QuoteSection.astro';
 import { GENERAL_PICKS } from '../data/picks';
 import { SITE, PARTNER } from '../site';
 import { breadcrumbLd, faqLd } from '../lib/seo';
@@ -38,6 +40,14 @@ const ranked = rows
     .sort((a, b) => (a.v as number) - (b.v as number));
 const cheapest = ranked[0];
 const priciest = ranked[ranked.length - 1];
+
+const minOfMins = ranked.length
+    ? Math.min(...(rows.map((r) => r.byDays[1]?.min).filter((v): v is number => typeof v === 'number')))
+    : null;
+const answer =
+    index && cheapest && priciest
+        ? `Na coleta de ${collected}, um seguro viagem de 15 dias para um viajante de ${BASE_AGE} anos que mora no Brasil teve preço mediano de ${money(cheapest.v)} (${cheapest.name}) a ${money(priciest.v)} (${priciest.name}), sem cancelamento, e preço mínimo a partir de ${money(minOfMins)}. O valor final depende de datas, idade, coberturas e franquia.`
+        : 'O preço de um seguro viagem saindo do Brasil depende do destino, das datas, da idade e das coberturas. Use o comparador abaixo para ver os preços em reais, lado a lado, e confira a franquia de cada plano antes de contratar.';
 
 const faqs = index
     ? [
@@ -77,8 +87,8 @@ if (index) {
 ---
 
 <Layout
-    title="Quanto custa seguro viagem: preços reais por destino"
-    description="Preços de seguro viagem em reais para residentes no Brasil, por destino, duração e idade, a partir de cotações reais. Atualizado toda semana."
+    title="Seguro viagem preço: tabela em reais por destino"
+    description="Preço de seguro viagem em reais por destino, duração e idade, a partir de cotações reais da HelloSafe, atualizado toda semana. Cote na própria página."
     jsonLd={ld}
 >
     <PageHeader
@@ -89,6 +99,9 @@ if (index) {
             ? `Preços em reais obtidos em cotações reais, coletadas em ${collected}, para ${INDEX_DESTINATIONS.length} dos destinos mais procurados por brasileiros. Atualizado toda semana.`
             : 'Preços em reais obtidos em cotações reais para os destinos mais procurados por brasileiros. Os dados estão sendo atualizados.'}
     />
+
+    <DirectAnswer text={answer} />
+    <QuoteSection />
 
     <ProductPicks picks={GENERAL_PICKS} href="/cotacao" />
 

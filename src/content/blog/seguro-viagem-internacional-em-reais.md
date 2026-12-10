@@ -1,13 +1,16 @@
 ---
 title: 'Como cotar seguro viagem internacional em reais'
-seoTitle: 'Seguro viagem internacional em reais: como cotar'
-description: 'Veja como fazer uma cotação de seguro viagem internacional em reais e comparar cobertura médica, franquia e cancelamento antes de contratar.'
+seoTitle: "Seguro viagem: preços em reais e cotação online"
+description: "Preços de seguro viagem em reais por destino, com a data da cotação, e comparador na própria página. Veja franquia e cancelamento antes de contratar."
 category: tipos
 pubDate: 2026-11-29
-updatedDate: 2026-12-07
+updatedDate: 2026-12-10
 readingTime: 4
 kicker: 'Cotação em reais'
 featured: true
+answer: "Em cotações de 6 de dezembro de 2026, o seguro viagem de 15 dias para um viajante de 35 anos que mora no Brasil custou de R$ 196 a R$ 415 no preço mínimo e de R$ 355 a R$ 734 na mediana, conforme o destino, sem cancelamento. O valor final muda com datas, idade, coberturas e franquia."
+quoteWidget: true
+priceRef: true
 picks:
   title: "Os seguros mais escolhidos no nosso comparador"
   intro: "Para uma viagem internacional saindo do Brasil, estes três planos cobrem a maior parte dos perfis. O preço depende do destino, das datas e da idade."
@@ -43,6 +46,15 @@ picks:
     - market: intl
       items: []
       note: "Mora fora do Brasil? O comparador mostra as ofertas do seu país de residência, que podem ser diferentes destas."
+faqs:
+  - q: "Qual o preço de um seguro viagem internacional saindo do Brasil?"
+    a: "Em cotações da HelloSafe de 6 de dezembro de 2026, um seguro de 15 dias para um viajante de 35 anos, sem cancelamento, teve preço mínimo de R$ 196 a R$ 415 e mediana de R$ 355 a R$ 734, conforme o destino. O preço da sua viagem depende de datas, idade e coberturas."
+  - q: "O seguro viagem pode ser cotado e pago em reais?"
+    a: "Para quem mora no Brasil, o comparador mostra o preço em reais. Cada oferta informa a moeda do preço e das coberturas; os limites médicos costumam vir em euros ou dólares. Confira a moeda ao lado de cada valor antes de pagar."
+  - q: "Preciso conferir a franquia antes de contratar?"
+    a: "Sim. A franquia é a parte da despesa que fica por sua conta em cada sinistro. Ela varia por plano e aparece em cada oferta do comparador e no IPID. Confira o valor e a moeda antes de concluir a compra."
+  - q: "Quem vende o seguro: a Viagem Garantida ou a HelloSafe?"
+    a: "A venda é da HelloSafe, corretora de seguros registrada. A Viagem Garantida compara e orienta, não vende seguros, e recebe uma comissão pelos seguros contratados a partir do site."
 ---
 
 Se você mora no Brasil, selecione **Brasil** como país de residência na cotação. Informe o destino, as datas de ida e volta e a idade de cada viajante. A Viagem Garantida solicita os preços em reais à HelloSafe. Cada oferta informa a moeda do preço e se o valor é inicial ou total.

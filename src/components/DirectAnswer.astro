@@ -1,0 +1,13 @@
+---
+interface Props {
+    text: string;
+}
+const { text } = Astro.props;
+---
+
+<section class="container-vg pt-8" aria-label="Resposta rápida">
+    <div class="max-w-3xl rounded-3xl border border-sunset/30 bg-sunset/5 p-6">
+        <p class="text-xs font-semibold uppercase tracking-[0.18em] text-sunset-deep">Resposta rápida</p>
+        <p class="mt-2 text-lg leading-relaxed text-ink" data-direct-answer>{text}</p>
+    </div>
+</section>

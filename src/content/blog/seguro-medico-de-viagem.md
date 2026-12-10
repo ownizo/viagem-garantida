@@ -1,13 +1,15 @@
 ---
 title: 'Seguro médico de viagem: como funciona em uma emergência no exterior'
-seoTitle: "Seguro médico de viagem: como funciona"
-description: 'O que é um seguro médico de viagem, a diferença para o seguro de saúde, que capital escolher por destino e o que acontece quando é preciso ir ao hospital.'
+seoTitle: "Seguro médico de viagem: o que cobre e a franquia"
+description: "O que cobre o seguro médico de viagem, que limite escolher por destino, quando existe franquia e como agir em uma emergência no exterior. Compare em reais."
 category: coberturas
 pubDate: 2026-11-25
-updatedDate: 2026-12-07
+updatedDate: 2026-12-10
 readingTime: 7
 kicker: 'Emergências médicas'
 featured: false
+answer: "Seguro médico de viagem é a parte do seguro que paga urgências por doença súbita ou acidente no exterior, como consulta, internação, medicamentos, transporte sanitário e repatriação, até o limite contratado. Não é plano de saúde. Confira o limite, a franquia por sinistro e se o hospital é pago direto."
+quoteWidget: true
 picks:
   title: "Os seguros mais escolhidos no nosso comparador"
   intro: "Para uma viagem internacional saindo do Brasil, estes três planos cobrem a maior parte dos perfis. O preço depende do destino, das datas e da idade."

@@ -4,6 +4,9 @@ import Layout from '../../layouts/Layout.astro';
 import ArticleCard from '../../components/ArticleCard.astro';
 import CtaBanner from '../../components/CtaBanner.astro';
 import ProductPicks from '../../components/ProductPicks.astro';
+import DirectAnswer from '../../components/DirectAnswer.astro';
+import QuoteSection from '../../components/QuoteSection.astro';
+import PrecoReferencia from '../../components/PrecoReferencia.astro';
 import { CATEGORIES, SITE } from '../../site';
 import { breadcrumbLd, faqLd } from '../../lib/seo';
 
@@ -61,11 +64,15 @@ const crumbs = breadcrumbLd([
             </div>
         </header>
 
+        {post.data.answer && <DirectAnswer text={post.data.answer} />}
+        {post.data.quoteWidget && <QuoteSection purpose={post.data.purpose ?? ''} />}
+
         {post.data.picks && <ProductPicks picks={post.data.picks} href={quoteHref} />}
 
         <div class="container-vg grid gap-14 lg:grid-cols-[1fr_260px]">
             <div class="max-w-[720px]">
                 <div class="prose-vg"><Content /></div>
+                {post.data.priceRef && <PrecoReferencia />}
                 {
                     post.data.faqs.length > 0 && (
                         <section class="mt-16" aria-labelledby="faq">
