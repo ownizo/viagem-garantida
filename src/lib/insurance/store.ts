@@ -52,6 +52,11 @@ export function newReference(): string {
     return `VG-${date}-${rand}`;
 }
 
+/** Eventos em modo de teste da HelloSafe: a marca chega como `liveMode` ou `livemode`, conforme o evento. */
+export function isTestSale(e: any): boolean {
+    return e?.liveMode === false || e?.livemode === false;
+}
+
 /** Todos os eventos de venda HelloSafe guardados (usado pelo relatório de utilização do MCP em /api/mcp-usage). */
 export async function listSales<T>(): Promise<T[]> {
     const st = store(SALES);

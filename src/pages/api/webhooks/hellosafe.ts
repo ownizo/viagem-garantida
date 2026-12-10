@@ -1,8 +1,9 @@
 import type { APIRoute } from 'astro';
 import { verifyAtlasWebhook } from '../../../lib/insurance/atlas/client';
 import { env } from '../../../lib/insurance/env';
+import { sendGa4SaleConfirmed } from '../../../lib/insurance/ga4';
 import { sendInternalEmail } from '../../../lib/insurance/notify';
-import { saveSaleEvent } from '../../../lib/insurance/store';
+import { isTestSale, saveSaleEvent } from '../../../lib/insurance/store';
 
 export const prerender = false;
 
@@ -33,9 +34,12 @@ export const POST: APIRoute = async ({ request }) => {
     const firstDelivery = await saveSaleEvent(id, { receivedAt: new Date().toISOString(), ...event });
     if (!firstDelivery) return new Response('ok', { status: 200 });
 
+    // GA4 "sale_confirmed" (no servidor, só vendas reais; não faz nada até GA4_API_SECRET existir).
+    await sendGa4SaleConfirmed(event);
+
     const d = event.data ?? {};
     const fmt = (m?: { amount?: number; currency?: string }) => (typeof m?.amount === 'number' && /^[A-Z]{3}$/.test(m.currency ?? '') ? new Intl.NumberFormat('pt-BR', { style: 'currency', currency: m.currency }).format(m.amount) : '—');
-    await sendInternalEmail(`HelloSafe: ${event.type}${event.liveMode === false ? ' (teste)' : ''}`, [
+    await sendInternalEmail(`HelloSafe: ${event.type}${isTestSale(event) ? ' (teste)' : ''}`, [
         ['Evento', `${event.type} · ${id}`],
         ['Pedido', String(d.orderId ?? '—')],
         ['Referência da cotação', String(d.clickRef ?? '—')],

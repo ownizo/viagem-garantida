@@ -8,7 +8,7 @@ import { PARTNER } from '../site';
  * País de residência: país do visitante (/api/geo, geolocalização do Netlify) → ?residencia= → Brasil.
  * Tipo de viagem: ?purpose= (ou ?cancelamento=1) → intent do widget.
  * Eventos do widget (hellosafe:embed:event) → dataLayer do GTM e diretamente para o GA4 (gtag), como hellosafe_<nome>;
- * uma venda confirmada vai também como o evento "purchase" do GA4. Só com consentimento de estatística.
+ * uma venda confirmada vai também como "sale_confirmed" e como o evento "purchase" do GA4. Só com consentimento de estatística.
  */
 interface Props {
     /** Tipo de viagem por omissão (valores de TRIP_PURPOSES). */
@@ -181,6 +181,14 @@ const { purpose = '' } = Astro.props;
                 const currency = pick(data, ['currency', 'currencyCode', 'currency_code']);
                 const transactionId = pick(data, ['orderNumber', 'order_number', 'orderId', 'order_id', 'reference', 'saleId', 'sale_id', 'id']);
                 const insurer = pick(data, ['insurer', 'insurerName', 'insurer_name', 'provider']);
+                // A mesma venda com o nome usado no evento-chave do GA4.
+                track('sale_confirmed', {
+                    ...(transactionId ? { transaction_id: String(transactionId) } : {}),
+                    ...(Number.isFinite(value) ? { value } : {}),
+                    ...(currency ? { currency: String(currency).toUpperCase() } : {}),
+                    source_of_sale: 'widget',
+                    purpose
+                });
                 track('purchase', {
                     ...(transactionId ? { transaction_id: String(transactionId) } : {}),
                     ...(Number.isFinite(value) ? { value } : {}),
