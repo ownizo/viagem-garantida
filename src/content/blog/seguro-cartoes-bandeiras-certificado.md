@@ -1,12 +1,12 @@
 ---
-title: "Seguro do cartão de crédito: como verificar o seu benefício"
-seoTitle: "Como saber se o seu cartão tem seguro viagem"
-description: "Como saber se o seu cartão de crédito tem seguro viagem: onde pedir o regulamento e o certificado, o que conferir (limites e franquia) e quando comparar outro seguro."
+title: "Como saber se meu cartão tem seguro viagem"
+seoTitle: "Como saber se meu cartão tem seguro viagem"
+description: "Como saber se meu cartão tem seguro viagem: pergunte ao banco emissor e peça o certificado em seu nome. No cartão de crédito, confira limites, franquia e exclusões."
 category: tipos
 pubDate: 2026-11-29
 updatedDate: 2026-12-10
 readingTime: 3
-answer: "Para saber se o seu cartão tem seguro viagem, pergunte ao banco emissor, pelo aplicativo ou pelo telefone no verso do cartão, e peça o regulamento e o certificado em seu nome. O benefício depende da variante e do emissor. Confira limites, franquia e exclusões antes de viajar."
+answer: "Como saber se meu cartão tem seguro viagem: pergunte ao banco emissor, pelo aplicativo ou pelo telefone no verso do cartão, e peça o regulamento e o certificado em seu nome. O benefício depende da variante e do emissor. Confira limites, franquia e exclusões antes de viajar."
 quoteWidget: true
 picks:
   title: "Os seguros mais escolhidos no nosso comparador"
@@ -44,8 +44,10 @@ picks:
       items: []
       note: "Mora fora do Brasil? O comparador mostra as ofertas do seu país de residência, que podem ser diferentes destas."
 faqs:
+  - q: "Como saber se meu cartão tem seguro viagem?"
+    a: "Pergunte ao banco emissor, pelo aplicativo ou pelo telefone no verso do cartão, e peça o regulamento vigente e o certificado em seu nome. A cobertura depende da variante e do emissor, não só da bandeira. Confira limites, franquia e exclusões nesse documento antes de viajar."
   - q: "Como saber se meu cartão de crédito tem seguro viagem?"
-    a: "Pergunte ao banco emissor, pelo aplicativo ou pelo telefone no verso do cartão, e peça o regulamento vigente do seu cartão. O benefício depende da variante e do emissor, e o documento decisivo é o certificado emitido com seus dados."
+    a: "No cartão de crédito, o caminho é o banco emissor, pelo aplicativo ou pelo telefone no verso. Peça o regulamento da sua variante e o certificado com seus dados. Visa, Mastercard ou American Express no nome do cartão não substitui esse documento. Confira limites, franquia e exclusões."
   - q: "Preciso emitir o certificado do seguro do cartão?"
     a: "Siga o canal indicado pelo emissor para emitir o certificado e confira nome, documento, datas e destinos no arquivo final. Se houver divergência, peça a correção antes do embarque."
   - q: "O seguro do cartão cobre a família?"

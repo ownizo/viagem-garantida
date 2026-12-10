@@ -40,6 +40,8 @@ const blog = defineCollection({
         answer: z.string().optional(),
         /** Mostra o comparador da HelloSafe na própria página, logo abaixo da resposta direta. */
         quoteWidget: z.boolean().default(false),
+        /** Título do comparador na página. Sem isto, o componente usa o título padrão. */
+        quoteHeading: z.string().optional(),
         /** Mostra a tabela de preços de referência em reais (src/data/preco-referencia.ts). */
         priceRef: z.boolean().default(false),
         picks,
