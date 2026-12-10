@@ -60,6 +60,10 @@ const destinos = defineCollection({
         seoTitle: z.string().max(60).optional(),
         description: z.string().max(200),
         mandatory: z.boolean().default(false),
+        /** Resposta direta (40 a 60 palavras) mostrada logo abaixo do título. */
+        answer: z.string().optional(),
+        /** Mostra a tabela de preços de referência em reais (src/data/preco-referencia.ts) depois do conteúdo. */
+        priceRef: z.boolean().default(false),
         summary: z.string(),
         checklist: z.array(z.string()),
         faqs: z.array(z.object({ q: z.string(), a: z.string() })).default([]),
