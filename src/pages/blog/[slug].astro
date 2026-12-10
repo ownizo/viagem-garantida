@@ -70,7 +70,7 @@ const crumbs = breadcrumbLd([
         {post.data.picks && <ProductPicks picks={post.data.picks} href={quoteHref} />}
 
         <div class="container-vg grid gap-14 lg:grid-cols-[1fr_260px]">
-            <div class="max-w-[720px]">
+            <div class="min-w-0 max-w-[720px]">
                 <div class="prose-vg"><Content /></div>
                 {post.data.priceRef && <PrecoReferencia />}
                 {
