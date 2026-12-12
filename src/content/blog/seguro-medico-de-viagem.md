@@ -13,7 +13,7 @@ quoteWidget: true
 picks:
   title: "Os seguros mais escolhidos no nosso comparador"
   intro: "Para uma viagem internacional saindo do Brasil, estes três planos cobrem a maior parte dos perfis. O preço depende do destino, das datas e da idade."
-  button: "Comparar preços em reais"
+  button: "Ver preço e contratar"
   groups:
     - market: br
       items:

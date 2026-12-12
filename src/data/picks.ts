@@ -3,7 +3,7 @@
 export const CANCEL_PICKS = {
     "title": "Seguros com cancelamento no nosso comparador",
     "intro": "Para residentes no Brasil, o cancelamento vem incluído em alguns seguros de viagem. Estes são os que o comparador mostra hoje.",
-    "button": "Comparar seguros com cancelamento",
+    "button": "Ver preço e contratar",
     "groups": [
         {
             "market": "br",

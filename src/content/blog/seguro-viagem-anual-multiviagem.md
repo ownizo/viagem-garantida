@@ -11,7 +11,7 @@ featured: false
 picks:
   title: "Seguro anual no nosso comparador"
   intro: "Antes de procurar um plano anual, confira o que está disponível para o seu país de residência."
-  button: "Comparar seguros por viagem"
+  button: "Ver preço e contratar"
   groups:
     - market: br
       items: []

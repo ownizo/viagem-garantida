@@ -3,12 +3,16 @@ import { DEFAULT_RESIDENCE } from '../lib/insurance/currency';
 import { PARTNER } from '../site';
 
 /**
- * Comparador da HelloSafe (iframe embutido, carregado por https://atlas.hellosafe.com/widget.js).
- * Cotação e contratação acontecem no próprio widget, nesta página.
- * País de residência: país do visitante (/api/geo, geolocalização do Netlify) → ?residencia= → Brasil.
- * Tipo de viagem: ?purpose= (ou ?cancelamento=1) → intent do widget.
- * Eventos do widget (hellosafe:embed:event) → dataLayer do GTM e diretamente para o GA4 (gtag), como hellosafe_<nome>;
- * uma venda confirmada vai também como "sale_confirmed" e como o evento "purchase" do GA4. Só com consentimento de estatística.
+ * Comparador da HelloSafe (iframe oficial do painel Atlas).
+ * Cotação, contratação e pagamento acontecem neste iframe.
+ * Residência: ?residencia= quando a pessoa escolhe; caso contrário, Brasil.
+ * A geolocalização não substitui o Brasil: o site vende para residentes no Brasil, em reais.
+ * Tipo de viagem: ?purpose= (ou ?cancelamento=1) → intent aceite pelo widget.
+ * Para o Brasil, "só cancelamento", anual e nômade digital não têm ofertas (dez. 2026):
+ * abrem como viagem de lazer, com um aviso antes do formulário.
+ * page_format=pt-br pede a apresentação em reais usada por hellosafe.com.br.
+ * O contacto da HelloSafe (telefone, WhatsApp, chat) fica visível: não enviamos contact=0.
+ * Eventos do widget (hellosafe:embed:event) → dataLayer e GA4, só com consentimento de estatística.
  */
 interface Props {
     /** Tipo de viagem por omissão (valores de TRIP_PURPOSES). */
@@ -22,35 +26,95 @@ const { purpose = '' } = Astro.props;
         <rect x="4" y="10" width="16" height="11" rx="2.5" stroke="currentColor" stroke-width="2.2"></rect>
         <path d="M8 10V7a4 4 0 0 1 8 0v3" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"></path>
     </svg>
-    <span>Compare grátis aqui. Contratação online segura com a {PARTNER.name}, corretora de seguros registrada (ORIAS n.º {PARTNER.orias}).</span>
+    <span>Veja o preço e contrate aqui. Pagamento seguro com a {PARTNER.name}, corretora de seguros registrada (ORIAS n.º {PARTNER.orias}).</span>
 </p>
+<p id="quote-gap" class="mb-3 hidden rounded-2xl bg-sand px-4 py-3 text-sm leading-relaxed text-ink"></p>
 <div
     id="quote-widget"
-    class="card relative min-h-[420px] overflow-hidden bg-white !p-1.5 shadow-[0_30px_70px_-40px_rgba(20,33,61,0.45)] sm:!p-4"
-    data-residence={DEFAULT_RESIDENCE}
+    class="card relative overflow-hidden bg-white !p-1.5 shadow-[0_30px_70px_-40px_rgba(20,33,61,0.45)] sm:!p-4"
+    data-purpose-default={purpose}
     data-purpose={purpose}
+    data-residence={DEFAULT_RESIDENCE}
 >
-    <div data-loader class="pointer-events-none absolute inset-x-0 top-24 flex justify-center" aria-hidden="true">
-        <span class="h-8 w-8 animate-spin rounded-full border-[3px] border-sunset/20 border-t-sunset"></span>
-    </div>
+    <iframe
+        id="hs-frame"
+        title="HelloSafe"
+        width="100%"
+        height="1100"
+        class="block w-full border-0"
+        style="height:1100px;border-radius:16px"
+        loading="eager"
+        allow="payment; clipboard-write"
+        referrerpolicy="no-referrer-when-downgrade"
+    ></iframe>
+    <script is:inline>
+        (function () {
+            var REF = '5n8zk5e2-sbkjnhgg';
+            var INTENT = {
+                lazer: 'forTourism',
+                trabalho: 'forTourism',
+                cruzeiro: 'forTourism',
+                anual: 'annual',
+                schengen: 'schengenArea',
+                cancelamento: 'cancellation',
+                estudos: 'studyInternship',
+                'working-holiday': 'whv',
+                'au-pair': 'humanitarianAuPair',
+                humanitaria: 'humanitarianAuPair'
+            };
+            var EMPTY_FOR_BR = { cancelamento: 1, anual: 1, nomada: 1 };
+            var GAP = {
+                cancelamento: 'Para quem mora no Brasil, não existe um seguro só de cancelamento. A cotação mostra os planos de lazer: o cancelamento vem incluído em alguns, como o WorldSecure Platinum. Confira essa cobertura em cada oferta antes de contratar.',
+                anual: 'Para quem mora no Brasil, o seguro anual multiviagem não está disponível. A cotação mostra os planos de lazer, que aceitam estadias de até 12 meses. Informe as datas reais da viagem.',
+                nomada: 'Para quem mora no Brasil, o seguro de nômade digital não está disponível à parte. A cotação mostra os planos de lazer. Informe as datas reais da estadia.'
+            };
+            var root = document.getElementById('quote-widget');
+            var frame = document.getElementById('hs-frame');
+            if (!root || !frame) return;
+            var q = new URLSearchParams(location.search);
+            var residenceParam = (q.get('residencia') || '').trim().toUpperCase();
+            var residence = /^[A-Z]{2}$/.test(residenceParam) ? residenceParam : 'BR';
+            var trip = q.get('purpose') || (q.get('cancelamento') === '1' ? 'cancelamento' : '') || root.getAttribute('data-purpose-default') || '';
+            var intent = 'forTourism';
+            if (!(residence === 'BR' && EMPTY_FOR_BR[trip])) {
+                var mapped = INTENT[trip] || '';
+                if (mapped) intent = mapped;
+            }
+            var params = new URLSearchParams();
+            params.set('countryResidence', residence);
+            params.set('intent', intent);
+            params.set('ref', REF);
+            params.set('utm_source', 'hellosafe-widget');
+            params.set('utm_medium', 'affiliate');
+            params.set('utm_campaign', 'widget-' + intent);
+            params.set('embed', '1');
+            params.set('bg', 'transparent');
+            if (residence === 'BR') params.set('page_format', 'pt-br');
+            var destinos = (q.get('destinos') || '').trim().toUpperCase();
+            if (/^[A-Z]{2}(,[A-Z]{2})*$/.test(destinos)) params.set('arrivalCountries', destinos);
+            frame.src = 'https://hellosafe.com/pt/travel-insurance/app?' + params.toString();
+            root.setAttribute('data-residence', residence);
+            root.setAttribute('data-purpose', trip);
+            var gap = document.getElementById('quote-gap');
+            var note = residence === 'BR' ? GAP[trip] : '';
+            if (gap && note) {
+                gap.textContent = note;
+                gap.classList.remove('hidden');
+            }
+        })();
+    </script>
 </div>
+<p class="mt-2 text-center text-[13px] leading-snug text-ink/70">
+    Comparador de seguros de viagem fornecido pela <a href="https://hellosafe.com/pt/travel-insurance" class="underline">HelloSafe</a>
+</p>
 
 <script>
-    const REF = '5n8zk5e2-sbkjnhgg';
-    const INTENT: Record<string, string> = {
-        lazer: 'forTourism',
-        trabalho: 'forTourism',
-        cruzeiro: 'forTourism',
-        anual: 'annual',
-        schengen: 'schengenArea',
-        cancelamento: 'cancellation',
-        estudos: 'studyInternship',
-        'working-holiday': 'whv',
-        nomada: 'digitalNomad',
-        expatriacao: 'expat',
-        'au-pair': 'auPair',
-        humanitaria: 'humanitarian'
-    };
+    const FUNNEL = 'https://hellosafe.com';
+    const MAX_HEIGHT = 20000;
+    const MAX_INSET = 240;
+    const root = document.getElementById('quote-widget');
+    const frame = document.getElementById('hs-frame');
+    const purpose = root?.dataset.purpose || '';
 
     type Payload = Record<string, unknown>;
     type AnalyticsWindow = Window & { vgConsent?: { analytics: boolean }; dataLayer?: unknown[]; gtag?: (...args: unknown[]) => void };
@@ -67,7 +131,6 @@ const { purpose = '' } = Astro.props;
         const w = window as AnalyticsWindow;
         w.dataLayer = w.dataLayer || [];
         w.dataLayer.push({ event, ...fields });
-        // Direto para o GA4, sem precisar de etiquetas extra no GTM.
         if (typeof w.gtag === 'function') {
             const { items, ...rest } = fields;
             const flat: Payload = {};
@@ -79,7 +142,6 @@ const { purpose = '' } = Astro.props;
             w.gtag('event', event, flat);
         }
     }
-    // Eventos anteriores à resposta ao banner só seguem se o visitante aceitar a estatística.
     const queue: [string, Payload][] = [];
     function track(event: string, fields: Payload = {}) {
         if (consented()) send(event, fields);
@@ -91,112 +153,72 @@ const { purpose = '' } = Astro.props;
     });
     const pick = (d: Payload, keys: string[]) => keys.map((k) => d[k]).find((v) => v !== undefined && v !== null && v !== '');
 
-    const root = document.getElementById('quote-widget');
-    if (root && !root.dataset.mounted) {
-        root.dataset.mounted = '1';
-        const params = new URLSearchParams(location.search);
-        const isCode = (c: unknown): c is string => typeof c === 'string' && /^[A-Z]{2}$/.test(c);
-        const residenceParam = (params.get('residencia') ?? '').trim().toUpperCase();
-        const purpose = params.get('purpose') || (params.get('cancelamento') === '1' ? 'cancelamento' : '') || root.dataset.purpose || '';
-
-        // País de residência: país detectado (guardado por sessão) → ?residencia= → Brasil.
-        let source = 'default';
-        async function geoCountry(): Promise<string | null> {
-            try {
-                const cached = sessionStorage.getItem('vg-geo');
-                if (cached !== null) return isCode(cached) ? cached : null;
-            } catch {
-                /* armazenamento indisponível */
-            }
-            try {
-                const ctrl = new AbortController();
-                const timer = setTimeout(() => ctrl.abort(), 1500);
-                const res = await fetch('/api/geo', { signal: ctrl.signal, cache: 'no-store' });
-                clearTimeout(timer);
-                const country = res.ok ? (await res.json())?.country : null;
-                try {
-                    sessionStorage.setItem('vg-geo', isCode(country) ? country : '');
-                } catch {
-                    /* armazenamento indisponível */
-                }
-                return isCode(country) ? country : null;
-            } catch {
-                return null;
-            }
-        }
-        async function detectResidence(): Promise<string> {
-            const geo = await geoCountry();
-            if (geo) {
-                source = 'geo';
-                return geo;
-            }
-            if (isCode(residenceParam)) {
-                source = 'param';
-                return residenceParam;
-            }
-            return root!.dataset.residence!;
-        }
-
-        const loader = root.querySelector('[data-loader]');
-        const hideLoader = () => loader?.remove();
-        setTimeout(hideLoader, 10000);
-        new MutationObserver((_, obs) => {
-            const frame = root.querySelector('iframe');
-            if (!frame) return;
-            obs.disconnect();
-            frame.addEventListener('load', hideLoader, { once: true });
-        }).observe(root, { childList: true, subtree: true });
-
-        detectResidence().then((residence) => {
-            const s = document.createElement('script');
-            s.src = 'https://atlas.hellosafe.com/widget.js';
-            s.async = true;
-            s.dataset.ref = REF;
-            s.dataset.lang = 'pt';
-            s.dataset.residence = residence;
-            // Para residentes no Brasil, o widget não tem ofertas de "só cancelamento", anual nem nômade digital
-            // (dez. 2026): esses tipos abriam uma lista vazia. Abrem como viagem de lazer, que tem planos até 12 meses
-            // e alguns com cancelamento incluído.
-            const EMPTY_FOR_BR = new Set(['cancelamento', 'anual', 'nomada']);
-            const intent = residence === 'BR' && EMPTY_FOR_BR.has(purpose) ? '' : INTENT[purpose];
-            if (intent) s.dataset.intent = intent;
-            s.dataset.bg = 'transparent';
-            s.dataset.contact = 'off';
-            s.dataset.height = window.matchMedia('(max-width: 639px)').matches ? '900' : '1100';
-            root.appendChild(s);
-            track('widget_residence', { residence, source });
-        });
-
-        // Eventos do widget HelloSafe → dataLayer do GTM (hellosafe_<nome>).
-        window.addEventListener('message', (event) => {
-            if (event.origin !== 'https://hellosafe.com') return;
-            hideLoader();
-            const msg = event.data;
-            if (!msg || msg.type !== 'hellosafe:embed:event' || !msg.name) return;
-            const data: Payload = msg.data ?? {};
-            track(`hellosafe_${msg.name}`, { ...data, purpose });
-            // Venda confirmada também como "purchase" do GA4 (conversão e receita).
-            if (msg.name === 'sale_confirmed') {
-                const value = Number(pick(data, ['amount', 'value', 'price', 'total', 'premium']));
-                const currency = pick(data, ['currency', 'currencyCode', 'currency_code']);
-                const transactionId = pick(data, ['orderNumber', 'order_number', 'orderId', 'order_id', 'reference', 'saleId', 'sale_id', 'id']);
-                const insurer = pick(data, ['insurer', 'insurerName', 'insurer_name', 'provider']);
-                // A mesma venda com o nome usado no evento-chave do GA4.
-                track('sale_confirmed', {
-                    ...(transactionId ? { transaction_id: String(transactionId) } : {}),
-                    ...(Number.isFinite(value) ? { value } : {}),
-                    ...(currency ? { currency: String(currency).toUpperCase() } : {}),
-                    source_of_sale: 'widget',
-                    purpose
-                });
-                track('purchase', {
-                    ...(transactionId ? { transaction_id: String(transactionId) } : {}),
-                    ...(Number.isFinite(value) ? { value } : {}),
-                    ...(currency ? { currency: String(currency).toUpperCase() } : {}),
-                    items: [{ item_name: 'Seguro viagem', ...(insurer ? { item_brand: String(insurer) } : {}), item_category: purpose || 'viagem' }],
-                    purpose
-                });
-            }
-        });
+    function coveredTop(): number {
+        if (!(frame instanceof HTMLIFrameElement)) return 0;
+        const header = document.querySelector('header');
+        if (!header) return 0;
+        const r = frame.getBoundingClientRect();
+        const h = header.getBoundingClientRect();
+        if (h.bottom <= r.top || r.bottom <= 0) return 0;
+        const covered = Math.min(h.bottom, r.bottom) - Math.max(r.top, 0);
+        return Math.max(0, Math.min(MAX_INSET, Math.round(covered)));
     }
+    let lastInset = -1;
+    function sendInset(force: boolean) {
+        if (!(frame instanceof HTMLIFrameElement) || !frame.contentWindow) return;
+        const next = coveredTop();
+        if (!force && next === lastInset) return;
+        lastInset = next;
+        frame.contentWindow.postMessage({ type: 'hellosafe:embed:inset', top: next }, FUNNEL);
+    }
+    let queued = false;
+    const queueInset = () => {
+        if (queued) return;
+        queued = true;
+        requestAnimationFrame(() => {
+            queued = false;
+            sendInset(false);
+        });
+    };
+    addEventListener('scroll', queueInset, { capture: true, passive: true });
+    addEventListener('resize', queueInset);
+    addEventListener('blur', () => sendInset(false));
+
+    window.addEventListener('message', (event) => {
+        if (event.origin !== FUNNEL) return;
+        if (frame instanceof HTMLIFrameElement && event.source !== frame.contentWindow) return;
+        const msg = event.data;
+        if (!msg || typeof msg !== 'object') return;
+        if (msg.type === 'hellosafe:embed:height') {
+            const next = parseInt(msg.height, 10);
+            if (frame instanceof HTMLIFrameElement && next >= 200 && next <= MAX_HEIGHT) {
+                frame.style.height = `${next}px`;
+                sendInset(true);
+            }
+            return;
+        }
+        if (msg.type !== 'hellosafe:embed:event' || !msg.name) return;
+        const data: Payload = msg.data ?? {};
+        track(`hellosafe_${msg.name}`, { ...data, purpose });
+        if (msg.name === 'sale_confirmed') {
+            const value = Number(pick(data, ['amount', 'value', 'price', 'total', 'premium']));
+            const currency = pick(data, ['currency', 'currencyCode', 'currency_code']);
+            const transactionId = pick(data, ['orderNumber', 'order_number', 'orderId', 'order_id', 'reference', 'saleId', 'sale_id', 'id']);
+            const insurer = pick(data, ['insurer', 'insurerName', 'insurer_name', 'provider']);
+            track('sale_confirmed', {
+                ...(transactionId ? { transaction_id: String(transactionId) } : {}),
+                ...(Number.isFinite(value) ? { value } : {}),
+                ...(currency ? { currency: String(currency).toUpperCase() } : {}),
+                source_of_sale: 'widget',
+                purpose
+            });
+            track('purchase', {
+                ...(transactionId ? { transaction_id: String(transactionId) } : {}),
+                ...(Number.isFinite(value) ? { value } : {}),
+                ...(currency ? { currency: String(currency).toUpperCase() } : {}),
+                items: [{ item_name: 'Seguro viagem', ...(insurer ? { item_brand: String(insurer) } : {}), item_category: purpose || 'viagem' }],
+                purpose
+            });
+        }
+    });
 </script>

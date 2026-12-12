@@ -10,7 +10,7 @@ kicker: 'Universidades'
 picks:
   title: "Seguros para estudantes no nosso comparador"
   intro: "Para estudos, estágio ou intercâmbio, o comparador mostra hoje estes planos a residentes no Brasil."
-  button: "Comparar seguros para estudantes"
+  button: "Ver preço e contratar"
   groups:
     - market: br
       items:
