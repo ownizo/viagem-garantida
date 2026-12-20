@@ -77,5 +77,12 @@
             const tripType = p.get('purpose') || (p.get('cancelamento') === '1' ? 'cancelamento' : '') || widget?.dataset.purpose || '';
             send({ action: 'widget-event', event: msg.name, visitId, sessionId: sessionId(), path: location.pathname, url: location.href, tripType, data: msg.data ?? {} }, msg.name === 'sale_confirmed');
         });
+        // Comparador pela API (QuoteForm.astro): preços vistos e oferta escolhida chegam como evento da própria página.
+        window.addEventListener('vg:quote-event', (e) => {
+            const { name, data } = (e as CustomEvent).detail ?? {};
+            if (!['quote_viewed', 'offer_clicked'].includes(name)) return;
+            const widget = document.getElementById('quote-widget');
+            send({ action: 'widget-event', event: name, visitId, sessionId: sessionId(), path: location.pathname, url: location.href, tripType: widget?.dataset.purpose || '', data: data ?? {} }, false);
+        });
     }
 </script>

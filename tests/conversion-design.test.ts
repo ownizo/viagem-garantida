@@ -32,9 +32,11 @@ test('homepage routes to the two sales funnels and preserves Brazil defaults', (
     assert.match(home, /id="experiencias"/);
     assert.match(home, /action="\/passeios"/);
     const quote = read('src/components/QuoteForm.astro');
-    assert.match(quote, /page_format.*pt-br/);
-    assert.match(quote, /countryResidence/);
-    assert.match(quote, /residenceParam : 'BR'/);
+    assert.match(quote, /selected=\{c\.code === DEFAULT_RESIDENCE\}/);
+    assert.match(quote, /fetch\('\/api\/cotacao'/);
+    const web = read('src/lib/insurance/web-quotes.ts');
+    assert.match(web, /page_format', 'pt-br'/);
+    assert.match(read('src/lib/insurance/currency.ts'), /DEFAULT_RESIDENCE = 'BR'/);
     const catalogue = read('src/pages/passeios.astro');
     assert.match(catalogue, /defaultCurrency: 'BRL'/);
     assert.match(catalogue, /id="reservar-passeio"/);
