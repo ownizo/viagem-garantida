@@ -463,9 +463,18 @@ const GAP: Record<string, string> = {
         const frame = $<HTMLIFrameElement>('vq-frame');
         const newTab = $<HTMLAnchorElement>('vq-newtab');
         let lastFocus: HTMLElement | null = null;
+        // Phone back button closes the checkout window instead of leaving the page.
+        let histLen = 0;
+        const loadFrame = (src: string) => {
+            try { frame.contentWindow!.location.replace(src); } catch { frame.src = src; }
+        };
         function openCheckout(embedUrl: string, url: string) {
             lastFocus = document.activeElement as HTMLElement | null;
-            frame.src = embedUrl;
+            loadFrame(embedUrl);
+            try {
+                history.pushState({ ...(history.state || {}), vqCheckout: true }, '');
+                histLen = history.length;
+            } catch { histLen = 0; }
             newTab.href = url;
             newTab.classList.remove('hidden');
             modal.classList.remove('hidden');
@@ -473,14 +482,19 @@ const GAP: Record<string, string> = {
             document.documentElement.style.overflow = 'hidden';
             $('vq-close').focus();
         }
-        function closeCheckout() {
+        function closeCheckout(fromHistory = false) {
+            if (modal.classList.contains('hidden')) return;
             modal.classList.add('hidden');
             modal.classList.remove('flex');
-            frame.src = 'about:blank';
+            loadFrame('about:blank');
             document.documentElement.style.overflow = '';
             lastFocus?.focus();
+            const len = histLen;
+            histLen = 0;
+            if (!fromHistory && len && history.state?.vqCheckout && history.length === len) history.back();
         }
-        $('vq-close').addEventListener('click', closeCheckout);
+        $('vq-close').addEventListener('click', () => closeCheckout());
+        window.addEventListener('popstate', () => closeCheckout(true));
         document.addEventListener('keydown', (e) => {
             if (e.key === 'Escape' && !modal.classList.contains('hidden')) closeCheckout();
         });
