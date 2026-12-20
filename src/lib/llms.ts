@@ -5,6 +5,7 @@ export const PAGES = [
     { path:'/viagens-internacionais', title:'Planejamento de viagens internacionais para brasileiros', desc:'Guias por tema: documentos, custos, roteiros, cruzeiros, parques, feriados e viagens em família.' },
     { path:'/calculadora-viagem', title:'Calculadora de orçamento em reais', desc:'Calculadora de passagens, hospedagem, despesas diárias, seguro e câmbio PTAX. Usa os valores informados pelo viajante.' },
     { path:'/calculadora-schengen', title:'Calculadora de estadias Schengen', desc:'Estimativa informativa de dias em janela móvel de 180 dias com base nas estadias fornecidas; confirmar na fonte oficial.' },
+    { path: '/passeios', title: 'Passeios, ingressos e traslados', desc: 'Mais de 300 mil passeios, ingressos de atrações, bate-voltas e traslados do aeroporto em mais de 2.500 destinos, da Viator (grupo Tripadvisor), com preços em reais. A Viator vende e cuida de pagamento, ingressos e reembolsos; a Viagem Garantida não é agência de viagens e pode receber comissão.' },
     { path: '/planejar', title: 'Planejador de viagem', desc: 'Calculadora de cancelamento, verificação de documentos, comparação de benefícios e checklist.' },
     { path: '/', title: 'Página inicial', desc: 'Formulário de cotação de seguro de viagem: destinos, datas, idades dos viajantes, cancelamento. Compara ofertas de várias seguradoras disponibilizadas pela HelloSafe.' },
     { path: '/cotacao', title: 'Comparar seguros', desc: 'Comparador da HelloSafe embutido; as ofertas aparecem por preço, podem ser ordenadas por cobertura e são contratadas na própria página.' },
@@ -33,7 +34,8 @@ export function header(): string {
 - Contato: ${SITE.email}
 - Idioma: português do Brasil.
 - Comparação online em ${SITE.url}/cotacao.
-- Servidor MCP para assistentes de IA: ${SITE.url}/mcp (Streamable HTTP, sem autenticação; instruções em ${SITE.url}/assistentes-ia).
+- Servidor MCP para assistentes de IA: ${SITE.url}/mcp (Streamable HTTP, sem autenticação; instruções em ${SITE.url}/assistentes-ia). Ferramentas de seguro (HelloSafe) e de passeios: search_experiences e get_experience (catálogo Viator, com links de reserva).
+- Passeios, ingressos, bate-voltas e traslados do aeroporto da Viator (grupo Tripadvisor), com preços em reais: ${SITE.url}/passeios. A Viator vende e cuida de pagamento, ingressos e reembolsos; a ${SITE.name} pode receber comissão, sem custo extra.
 - As coberturas, capitais e exclusões de cada seguro constam das condições gerais e particulares e do IPID de cada apólice.
 `;
 }

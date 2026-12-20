@@ -21,6 +21,7 @@ Para testar o Netlify Blobs localmente use `netlify dev`.
 - Guias/blog: ficheiros Markdown em `src/content/blog/` — para publicar um novo artigo basta criar um `.md` com o mesmo frontmatter dos existentes (`category`: familias, estudantes, destinos, coberturas, cancelamento ou tipos)
 - Páginas por destino: ficheiros Markdown em `src/content/destinos/` → `/seguro-viagem/[slug]` (frontmatter com país, código ISO, checklist e FAQ)
 - Dados da marca e do mediador: `src/site.ts`
+- Passeios, ingressos, bate-voltas e traslados (Viator, afiliado): página `src/pages/passeios.astro`, textos em `src/data/passeios.ts`, cliente `src/lib/viator.ts` e rotas `src/pages/api/passeios/` (a chave `VIATOR_API_KEY` fica só no servidor; conteúdo pedido em `pt-BR`, preços em BRL por padrão). As avaliações são carregadas só no navegador e `/api/` está bloqueado no `robots.txt`, como a Viator exige
 
 ## Integração com seguradoras
 
@@ -37,6 +38,8 @@ Integração com a API HelloSafe Atlas: ver [`docs/integracao-api.md`](docs/inte
 | `get_purchase_link` | Link HelloSafe (`/api/v1/travel/links`, `clickRef` = `mcp:<assistente>:<aleatório>`, `utm_source=mcp`) |
 | `search_travel_insurance_guides` | Pesquisa nos guias (`src/content/blog`) e páginas de destino (`src/content/destinos`) |
 | `get_travel_insurance_guide` | Texto completo de um guia ou página de destino |
+| `search_experiences` | Passeios, ingressos, bate-voltas e traslados num destino (Viator), com avaliações, preços "a partir de" em BRL e links de reserva |
+| `get_experience` | Detalhes de um passeio (descrição, incluído, ponto de encontro, cancelamento, preço, link de reserva) |
 
 - **Franquias:** nunca são omitidas nem resumidas; os textos da HelloSafe passam tal como chegam (às vezes em francês) com uma nota a dizer que o assistente pode traduzi-los.
 - **Credenciais:** as mesmas do índice de preços (`ATLAS_KEY_ID`, `ATLAS_SIGNING_SECRET`). Uma chave sandbox só é aceite em Deploy Previews com `ATLAS_ALLOW_SANDBOX=true`.

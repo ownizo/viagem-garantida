@@ -41,6 +41,7 @@ export const NAV = [
     { href: '/seguro-cancelamento', label: 'Cancelamento' },
     { href: '/blog', label: 'Guias' },
     { href: '/planejar', label: 'Planejar' },
+    { href: '/passeios', label: 'Passeios' },
     { href: '/sobre', label: 'Quem somos' }
 ] as const;
 

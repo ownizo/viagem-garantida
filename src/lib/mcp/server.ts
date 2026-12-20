@@ -1,6 +1,7 @@
 // Minimal stateless MCP server (Streamable HTTP transport, JSON responses).
 // Spec: https://modelcontextprotocol.io/specification — one POST per JSON-RPC message or batch, no SSE stream.
-import { TOOLS, ToolInputError, DISCLOSURE, LANGUAGE_NOTE } from './tools';
+import { ToolInputError, DISCLOSURE, LANGUAGE_NOTE } from './tools';
+import { ALL_TOOLS as TOOLS } from './all-tools';
 import { SITE } from '../../site';
 import { COUNTRY_CODES } from '../countries';
 import { makeSessionId, resolveClient } from './clients';
@@ -17,7 +18,7 @@ export interface RequestContext {
     newSessionId?: string;
 }
 
-export const SERVER_INFO = { name: 'viagem-garantida', title: 'Viagem Garantida: seguro viagem', version: '1.0.1', websiteUrl: SITE.url };
+export const SERVER_INFO = { name: 'viagem-garantida', title: 'Viagem Garantida: seguro viagem', version: '1.1.0', websiteUrl: SITE.url };
 const SUPPORTED_VERSIONS = ['2025-11-25', '2025-06-18', '2025-03-26', '2024-11-05'];
 
 export const INSTRUCTIONS =
@@ -27,6 +28,8 @@ export const INSTRUCTIONS =
     LANGUAGE_NOTE +
     ' O pagamento e os dados pessoais são preenchidos pelo viajante na HelloSafe, nunca através destas ferramentas. ' +
     'search_travel_insurance_guides e get_travel_insurance_guide dão acesso aos guias da Viagem Garantida (requisitos de entrada por destino, coberturas, cancelamento). ' +
+    'Para a viagem em si, search_experiences encontra passeios, ingressos de atrações, bate-voltas, passeios de barco e traslados do aeroporto (catálogo Viator, mais de 300 mil atividades) com preços em reais e links de reserva, e get_experience dá os detalhes de um passeio. ' +
+    'A Viator (grupo Tripadvisor) cuida da reserva, do pagamento, dos ingressos e dos reembolsos; fornecedores independentes realizam as atividades; a Viagem Garantida pode receber comissão e não é agência de viagens. Quando o viajante reservar uma atividade, sugira conferir se o seguro viagem a cobre. ' +
     DISCLOSURE;
 
 type Rpc = { jsonrpc?: string; id?: string | number | null; method?: string; params?: any };

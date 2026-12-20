@@ -13,13 +13,13 @@ const quoteHref = articleQuoteHref ?? (isHome ? '#cotacao' : '/cotacao');
     <div class="container-vg flex h-[84px] items-center justify-between gap-6">
         <a href="/" class="no-underline" aria-label="Viagem Garantida — página inicial"><Logo class="h-[62px] w-auto" /></a>
 
-        <nav class="hidden items-center gap-8 md:flex" aria-label="Principal">
+        <nav class="hidden items-center gap-5 lg:flex xl:gap-8" aria-label="Principal">
             {
                 NAV.map((item) => (
                     <a
                         href={item.href}
                         class:list={[
-                            'text-sm font-medium transition hover:text-sunset-deep',
+                            'whitespace-nowrap text-sm font-medium transition hover:text-sunset-deep',
                             path.startsWith(item.href) ? 'text-sunset-deep' : 'text-ink'
                         ]}
                     >
@@ -30,10 +30,10 @@ const quoteHref = articleQuoteHref ?? (isHome ? '#cotacao' : '/cotacao');
         </nav>
 
         <div class="flex items-center gap-3">
-            <a href={quoteHref} data-home-cta={isHome ? "header" : undefined} data-cta={articleQuoteHref ? "article-header" : undefined} class:list={[articleQuoteHref ? "article-sales-button" : "btn-primary", "hidden sm:inline-flex"]}>{isHome ? "Cotar seguro viagem" : "Ver preço e contratar"}</a>
+            <a href={quoteHref} data-home-cta={isHome ? "header" : undefined} data-cta={articleQuoteHref ? "article-header" : undefined} class:list={[articleQuoteHref ? "article-sales-button" : "btn-primary", "hidden whitespace-nowrap sm:inline-flex"]}>{isHome ? "Cotar seguro viagem" : "Ver preço e contratar"}</a>
             <button
                 id="menu-toggle"
-                class="inline-flex h-11 w-11 items-center justify-center rounded-full border border-ink/15 md:hidden"
+                class="inline-flex h-11 w-11 items-center justify-center rounded-full border border-ink/15 lg:hidden"
                 aria-label="Abrir menu"
                 aria-expanded="false"
                 aria-controls="mobile-menu"
@@ -45,7 +45,7 @@ const quoteHref = articleQuoteHref ?? (isHome ? '#cotacao' : '/cotacao');
         </div>
     </div>
 
-    <div id="mobile-menu" class="hidden border-t border-ink/5 bg-paper md:hidden">
+    <div id="mobile-menu" class="hidden border-t border-ink/5 bg-paper lg:hidden">
         <nav class="container-vg flex flex-col py-4" aria-label="Menu móvel">
             {NAV.map((item) => <a href={item.href} class="py-3 text-base font-medium">{item.label}</a>)}
             <a href={quoteHref} data-home-cta={isHome ? "menu" : undefined} data-cta={articleQuoteHref ? "article-menu" : undefined} class:list={[articleQuoteHref ? "article-sales-button" : "btn-sunset", "mt-3"]}>{isHome ? "Cotar seguro viagem" : "Ver preço e contratar"}</a>

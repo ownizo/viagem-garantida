@@ -1,0 +1,588 @@
+---
+// Passeios, ingressos, bate-voltas e traslados do aeroporto do catálogo Viator (API de afiliado), em português do Brasil.
+// A página é estática (topo, busca, ideias, aviso: indexáveis); os resultados e o detalhe de cada passeio são
+// carregados no navegador a partir de /api/passeios/*, para que a chave Viator nunca saia do servidor.
+// Estado na URL: ?d=<destinationId>&dn=<nome> | ?q=<texto>, mais sort, flags, max, rating, page; ?p=<productCode> abre um passeio.
+import Layout from '../layouts/Layout.astro';
+import { PASSEIOS, POPULAR_PLACES } from '../data/passeios';
+import { breadcrumbLd } from '../lib/seo';
+import { SITE } from '../site';
+
+const x = PASSEIOS;
+const base = '/passeios';
+const config = { intl: 'pt-BR', defaultCurrency: 'BRL', compare: '/cotacao', base, s: x };
+const jsonLd = [
+    {
+        '@context': 'https://schema.org',
+        '@type': 'CollectionPage',
+        name: x.meta.title,
+        description: x.meta.description,
+        inLanguage: 'pt-BR',
+        url: `${SITE.url}${base}`
+    },
+    breadcrumbLd([['Início', '/'], ['Passeios', base]])
+];
+---
+
+
+<Layout title={x.meta.title} description={x.meta.description} jsonLd={jsonLd}>
+    <section class="paper-grain">
+        <div class="container-vg pb-10 pt-10 sm:pb-14 sm:pt-16">
+            <span class="eyebrow">{x.hero.eyebrow}</span>
+            <h1 class="mt-6 max-w-4xl !text-[2.15rem] sm:!text-5xl">{x.hero.title} <span class="accent">{x.hero.accent}</span></h1>
+            <p class="mt-6 max-w-2xl text-lg leading-relaxed text-ink-soft">{x.hero.intro}</p>
+
+            <div class="relative mt-8 max-w-2xl" data-exp-searchbox>
+                <form role="search" class="flex items-center gap-2 rounded-full border border-ink/10 bg-white p-1.5 pl-5 shadow-[0_20px_50px_-25px_rgba(20,33,61,0.45)]" data-exp-form>
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true" class="shrink-0 text-ink-soft"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2"></circle><path d="m20 20-3.5-3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path></svg>
+                    <input data-exp-input type="search" autocomplete="off" aria-label={x.search.placeholder} placeholder={x.search.placeholder} class="min-w-0 flex-1 bg-transparent py-2.5 text-base outline-none placeholder:text-ink-soft/70" />
+                    <button type="submit" class="btn-sunset !px-5 !py-2.5">{x.search.button}</button>
+                </form>
+                <ul data-exp-suggest role="listbox" class="absolute inset-x-0 top-full z-30 mt-2 hidden overflow-hidden rounded-2xl border border-ink/10 bg-white shadow-xl"></ul>
+            </div>
+            <div class="mt-5 flex flex-wrap items-center gap-2 text-sm">
+                <span class="text-ink-soft">{x.search.popular}</span>
+                {POPULAR_PLACES.map((p) => <button type="button" data-exp-place={p} class="rounded-full border border-ink/15 bg-white/70 px-3.5 py-1.5 font-semibold hover:border-sunset hover:text-sunset-deep">{p}</button>)}
+            </div>
+        </div>
+    </section>
+
+    <section class="container-vg" data-exp-detail hidden></section>
+
+    <section class="container-vg scroll-mt-24" id="results" data-exp-results hidden></section>
+
+    <section class="container-vg" data-exp-intro>
+        <h2 class="text-3xl">{x.ideasTitle}</h2>
+        <div class="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {
+                x.ideas.map((i) => (
+                    <a href={`${base}?q=${encodeURIComponent(i.q)}`} data-exp-q={i.q} class="group rounded-3xl border border-ink/10 bg-white/70 p-6 transition hover:border-sunset/40 hover:bg-white">
+                        <span class="block text-lg font-bold group-hover:text-sunset-deep">{i.t}</span>
+                        <span class="mt-2 block text-sm leading-relaxed text-ink-soft">{i.b}</span>
+                    </a>
+                ))
+            }
+        </div>
+        <div class="mt-10 rounded-3xl bg-sky p-6 md:flex md:items-center md:justify-between md:gap-8">
+            <p class="max-w-2xl text-sm leading-relaxed text-ink">{x.how}</p>
+            <a href="/cotacao" class="btn-sunset mt-4 shrink-0 md:mt-0">{x.nudge.cta}</a>
+        </div>
+    </section>
+
+    <section class="container-vg mt-12">
+        <p class="max-w-4xl text-xs leading-relaxed text-ink-soft">{x.disclaimer}</p>
+    </section>
+
+    <script type="application/json" id="exp-config" set:html={JSON.stringify(config)} />
+</Layout>
+
+<script>
+    import type { PasseiosStrings } from '../data/passeios';
+
+    type Card = {
+        code: string; title: string; image: string | null; rating: number | null; reviews: number;
+        minutes: [number, number] | null; durationText: string | null; price: number | null; priceBefore: number | null;
+        currency: string; url: string | null; flags: string[];
+    };
+    type Detail = Card & { description: string; images: string[]; inclusions: string[]; exclusions: string[]; info: string[]; cancellation: string | null; meetingPoint: string | null; perPerson: boolean; languages: string[]; ageBands: { band: string; startAge: number | null; endAge: number | null; min: number; max: number }[]; options: { code: string; title: string }[] };
+    type OptionPrice = { optionCode: string; startTime: string | null; available: boolean; total: number | null; totalBefore: number | null; remaining: number | null };
+    type Review = { rating: number; title: string; text: string; author: string; date: string; provider: string; photos: string[]; translated: boolean };
+    type Dest = { id: string; name: string; path: string };
+    type Config = { intl: string; defaultCurrency: string; compare: string; base: string; s: PasseiosStrings };
+
+    const cfg = JSON.parse(document.getElementById('exp-config')!.textContent!) as Config;
+    const s = cfg.s;
+    const API = '/api/passeios';
+    const CURRENCIES = ['BRL', 'USD', 'EUR', 'GBP', 'CHF', 'CAD', 'AUD', 'NZD', 'DKK', 'NOK', 'SEK', 'PLN', 'ISK', 'JPY', 'SGD', 'HKD', 'AED', 'ZAR', 'MXN', 'INR', 'THB', 'TRY', 'ARS', 'CLP', 'COP', 'PEN'];
+    const COUNTRY_CURRENCY: Record<string, string> = {
+        GB: 'GBP', IE: 'EUR', US: 'USD', CA: 'CAD', AU: 'AUD', NZ: 'NZD', CH: 'CHF', LI: 'CHF', DK: 'DKK', NO: 'NOK', SE: 'SEK', PL: 'PLN', IS: 'ISK',
+        JP: 'JPY', SG: 'SGD', HK: 'HKD', AE: 'AED', ZA: 'ZAR', BR: 'BRL', MX: 'MXN', IN: 'INR', TH: 'THB', TR: 'TRY',
+        PT: 'EUR', AO: 'USD', MZ: 'USD', CV: 'EUR', AR: 'ARS', CL: 'CLP', CO: 'COP', PE: 'PEN', UY: 'USD', PY: 'USD'
+    };
+    const CUR_KEY = 'vg-passeios-moeda';
+    const SORTS = ['recommended', 'rating', 'price-asc', 'price-desc', 'duration-asc', 'newest'] as const;
+    const FILTER_FLAGS = ['FREE_CANCELLATION', 'SKIP_THE_LINE', 'PRIVATE_TOUR', 'SPECIAL_OFFER'] as const;
+    const BUDGETS = [25, 50, 100, 200, 500];
+
+    const $ = <T extends Element>(sel: string) => document.querySelector(sel) as T;
+    const resultsEl = $<HTMLElement>('[data-exp-results]');
+    const detailEl = $<HTMLElement>('[data-exp-detail]');
+    const introEl = $<HTMLElement>('[data-exp-intro]');
+    const input = $<HTMLInputElement>('[data-exp-input]');
+    const suggest = $<HTMLUListElement>('[data-exp-suggest]');
+
+    const esc = (v: unknown) => String(v ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]!);
+    const fill = (t: string, v: Record<string, string | number>) => t.replace(/\{(\w+)\}/g, (_, k) => String(v[k] ?? ''));
+    const nf = new Intl.NumberFormat(cfg.intl);
+    const money = (n: number | null, cur: string) => {
+        if (n == null) return null;
+        try { return new Intl.NumberFormat(cfg.intl, { style: 'currency', currency: cur, maximumFractionDigits: n < 100 ? 2 : 0 }).format(n); } catch { return `${cur} ${Math.round(n)}`; }
+    };
+    const unit = (n: number, u: 'minute' | 'hour' | 'day') => new Intl.NumberFormat(cfg.intl, { style: 'unit', unit: u, unitDisplay: 'short' }).format(n);
+    const dur1 = (m: number) => (m >= 1440 ? unit(Math.round(m / 1440), 'day') : m >= 60 ? `${unit(Math.floor(m / 60), 'hour')}${m % 60 ? ' ' + unit(m % 60, 'minute') : ''}` : unit(m, 'minute'));
+    const duration = (c: Card) => (c.minutes ? (c.minutes[0] === c.minutes[1] ? dur1(c.minutes[0]) : `${dur1(c.minutes[0])} – ${dur1(c.minutes[1])}`) : c.durationText);
+
+    /* ---------- currency: saved choice, else visitor country, else page language ---------- */
+    let currency = cfg.defaultCurrency;
+    async function initCurrency() {
+        try {
+            const saved = localStorage.getItem(CUR_KEY);
+            if (saved && CURRENCIES.includes(saved)) { currency = saved; return; }
+        } catch { /* storage unavailable */ }
+        try {
+            const ctrl = new AbortController();
+            const t = setTimeout(() => ctrl.abort(), 1500);
+            const r = await fetch('/api/geo', { signal: ctrl.signal, cache: 'no-store' });
+            clearTimeout(t);
+            const d = (await r.json()) as { country?: string | null };
+            if (d.country && COUNTRY_CURRENCY[d.country]) currency = COUNTRY_CURRENCY[d.country];
+        } catch { /* keep the language default */ }
+    }
+    const setCurrency = (c: string) => {
+        currency = c;
+        try { localStorage.setItem(CUR_KEY, c); } catch { /* storage unavailable */ }
+        render();
+    };
+
+    /* ---------- URL state ---------- */
+    const params = () => new URLSearchParams(location.search);
+    function go(patch: Record<string, string | null>, keepPage = false) {
+        const p = params();
+        for (const [k, v] of Object.entries(patch)) (v == null || v === '' ? p.delete(k) : p.set(k, v));
+        if (!keepPage) p.delete('page');
+        history.pushState(null, '', `${cfg.base}${p.toString() ? '?' + p : ''}`);
+        render();
+    }
+    window.addEventListener('popstate', () => render());
+
+    /* ---------- card handoff: the detail page shows the price the visitor clicked on ---------- */
+    const CARD_KEY = 'vg-passeios-cards';
+    const remember = (c: Card) => {
+        try {
+            const all = JSON.parse(sessionStorage.getItem(CARD_KEY) ?? '{}') as Record<string, Card>;
+            all[c.code] = c;
+            sessionStorage.setItem(CARD_KEY, JSON.stringify(all));
+        } catch { /* storage unavailable */ }
+    };
+    const remembered = (code: string): Card | null => {
+        try { return (JSON.parse(sessionStorage.getItem(CARD_KEY) ?? '{}') as Record<string, Card>)[code] ?? null; } catch { return null; }
+    };
+
+    /* ---------- search box with destination autocomplete ---------- */
+    let hits: Dest[] = [];
+    let cursor = -1;
+    let timer: ReturnType<typeof setTimeout> | undefined;
+    const pick = (d: Dest) => { suggest.classList.add('hidden'); input.value = d.path; go({ d: d.id, dn: d.path, q: null, p: null, sort: null, flags: null, max: null, rating: null }); };
+    const free = (q: string) => { suggest.classList.add('hidden'); go({ q, d: null, dn: null, p: null, sort: null, flags: null, max: null, rating: null }); };
+    function drawSuggest() {
+        if (!hits.length) return suggest.classList.add('hidden');
+        suggest.innerHTML =
+            hits.map((h, i) => `<li role="option" aria-selected="${i === cursor}"><button type="button" data-i="${i}" class="flex w-full items-center gap-3 px-4 py-3 text-left ${i === cursor ? 'bg-sky' : ''}"><span class="font-semibold">${esc(h.name)}</span><span class="truncate text-sm text-ink-soft">${esc(h.path !== h.name ? h.path.replace(h.name + ', ', '') : '')}</span></button></li>`).join('') +
+            `<li><button type="button" data-free class="w-full border-t border-ink/10 px-4 py-3 text-left text-sm text-ink-soft hover:bg-sky">${esc(fill(s.search.all, { q: input.value.trim() }))}</button></li>`;
+        suggest.classList.remove('hidden');
+    }
+    input.addEventListener('input', () => {
+        clearTimeout(timer);
+        const q = input.value.trim();
+        if (q.length < 2) { hits = []; return drawSuggest(); }
+        timer = setTimeout(async () => {
+            try {
+                const r = await fetch(`${API}/destinations?q=${encodeURIComponent(q)}`);
+                hits = r.ok ? ((await r.json()) as { results: Dest[] }).results : [];
+            } catch { hits = []; }
+            cursor = -1;
+            drawSuggest();
+        }, 200);
+    });
+    input.addEventListener('keydown', (e) => {
+        if (suggest.classList.contains('hidden') || !hits.length) return;
+        if (e.key === 'ArrowDown') { e.preventDefault(); cursor = Math.min(hits.length - 1, cursor + 1); drawSuggest(); }
+        else if (e.key === 'ArrowUp') { e.preventDefault(); cursor = Math.max(-1, cursor - 1); drawSuggest(); }
+        else if (e.key === 'Escape') suggest.classList.add('hidden');
+    });
+    suggest.addEventListener('click', (e) => {
+        const b = (e.target as HTMLElement).closest('button');
+        if (!b) return;
+        if (b.hasAttribute('data-free')) free(input.value.trim());
+        else pick(hits[Number(b.dataset.i)]);
+    });
+    document.addEventListener('mousedown', (e) => { if (!(e.target as HTMLElement).closest('[data-exp-searchbox]')) suggest.classList.add('hidden'); });
+    $<HTMLFormElement>('[data-exp-form]').addEventListener('submit', (e) => {
+        e.preventDefault();
+        if (cursor >= 0 && hits[cursor]) pick(hits[cursor]);
+        else if (input.value.trim().length >= 2) free(input.value.trim());
+    });
+    // Destinos populares: o nome em português é procurado no catálogo de destinos (pt-BR).
+    document.querySelectorAll<HTMLButtonElement>('[data-exp-place]').forEach((b) =>
+        b.addEventListener('click', async () => {
+            const name = b.dataset.expPlace!;
+            b.disabled = true;
+            try {
+                const r = await fetch(`${API}/destinations?q=${encodeURIComponent(name)}`);
+                const d = r.ok ? ((await r.json()) as { results: Dest[] }).results[0] : undefined;
+                d ? pick(d) : free(name);
+            } catch { free(name); }
+            b.disabled = false;
+        })
+    );
+    document.querySelectorAll<HTMLAnchorElement>('[data-exp-q]').forEach((a) =>
+        a.addEventListener('click', (e) => { e.preventDefault(); free(a.dataset.expQ!); })
+    );
+
+    /* ---------- rendering ---------- */
+    const notice = (title: string, body: string, extra = '') =>
+        `<div class="rounded-3xl border border-ink/10 bg-white/70 p-8 text-center"><p class="font-serif text-2xl">${esc(title)}</p><p class="mx-auto mt-2 max-w-md text-ink-soft">${esc(body)}</p>${extra}</div>`;
+    const skeleton = (n: number) => `<div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">${'<div class="h-80 animate-pulse rounded-3xl bg-sand"></div>'.repeat(n)}</div>`;
+    const star = '<svg width="14" height="14" viewBox="0 0 24 24" fill="#e2600f" aria-hidden="true"><path d="m12 2 3 6.9 7.5.7-5.7 5 1.7 7.4L12 18l-6.5 4 1.7-7.4-5.7-5 7.5-.7z"/></svg>';
+    const clock = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="2"/><path d="M12 7v5l3 2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>';
+
+    function cardHtml(c: Card) {
+        const price = money(c.price, c.currency);
+        const before = c.priceBefore && c.price && c.priceBefore > c.price ? money(c.priceBefore, c.currency) : null;
+        const badge = c.flags.includes('LIKELY_TO_SELL_OUT') ? s.flags.LIKELY_TO_SELL_OUT : c.flags.includes('SPECIAL_OFFER') ? s.flags.SPECIAL_OFFER : null;
+        const d = duration(c);
+        return `<a href="${cfg.base}?p=${encodeURIComponent(c.code)}" data-card="${esc(c.code)}" class="group flex flex-col overflow-hidden rounded-3xl border border-ink/10 bg-white transition hover:-translate-y-0.5 hover:shadow-lg">
+            <div class="relative aspect-[4/3] bg-sand">${c.image ? `<img src="${esc(c.image)}" alt="" loading="lazy" class="h-full w-full object-cover">` : ''}${badge ? `<span class="absolute left-3 top-3 rounded-full bg-sunset px-2.5 py-1 text-xs font-bold text-white">${esc(badge)}</span>` : ''}</div>
+            <div class="flex flex-1 flex-col p-4">
+                <h3 class="line-clamp-2 !font-sans text-base font-bold leading-snug group-hover:text-sunset-deep">${esc(c.title)}</h3>
+                <div class="mt-2 flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-ink-soft">
+                    ${c.rating ? `<span class="flex items-center gap-1 text-ink">${star}${c.rating.toFixed(1)} <span class="text-ink-soft">(${nf.format(c.reviews)})</span></span>` : ''}
+                    ${d ? `<span class="flex items-center gap-1">${clock}${esc(d)}</span>` : ''}
+                </div>
+                ${c.flags.includes('FREE_CANCELLATION') ? `<p class="mt-2 text-xs font-semibold text-emerald-700">${esc(s.flags.FREE_CANCELLATION)}</p>` : ''}
+                <div class="mt-auto pt-3">${price ? `<p class="text-sm text-ink-soft">${esc(s.card.from)} ${before ? `<s class="mr-1">${esc(before)}</s>` : ''}<span class="text-lg font-bold text-ink">${esc(price)}</span></p>` : `<p class="text-sm text-ink-soft">${esc(s.card.seePrices)}</p>`}</div>
+            </div></a>`;
+    }
+
+    function nudgeHtml(wide: boolean) {
+        return `<div class="flex flex-col justify-between rounded-3xl bg-ink p-6 text-paper ${wide ? 'sm:col-span-2' : ''}">
+            <div><p class="text-xs font-bold uppercase tracking-[0.2em] text-sunset">${esc(s.nudge.kicker)}</p>
+            <p class="mt-2 font-serif text-2xl text-paper">${esc(s.nudge.title)}</p>
+            <p class="mt-2 text-sm text-paper/75">${esc(s.nudge.body)}</p></div>
+            <a href="${cfg.compare}" class="btn-sunset mt-5 self-start">${esc(s.nudge.cta)}</a></div>`;
+    }
+
+    const currencySelect = (label: string) =>
+        `<label class="flex items-center gap-2 text-sm text-ink-soft">${esc(label)} <select data-currency class="rounded-full border border-ink/15 bg-white px-3 py-2 text-ink">${CURRENCIES.map((c) => `<option${c === currency ? ' selected' : ''}>${c}</option>`).join('')}</select></label>`;
+
+    let seq = 0;
+    async function renderResults(p: URLSearchParams) {
+        const my = ++seq;
+        const d = p.get('d');
+        const q = p.get('q');
+        const page = Math.max(1, Number(p.get('page')) || 1);
+        const flags = (p.get('flags') ?? '').split(',').filter(Boolean);
+        const sort = p.get('sort') ?? 'recommended';
+        const max = p.get('max') ?? '';
+        const rating = p.get('rating') ?? '';
+        const place = d ? p.get('dn') ?? '' : `“${q}”`;
+        input.value = d ? p.get('dn') ?? '' : q ?? '';
+
+        const filters = d
+            ? `<div class="mt-6 flex flex-col gap-3 rounded-3xl border border-ink/10 bg-white/80 p-4 md:flex-row md:flex-wrap md:items-center">
+                <select data-sort aria-label="${esc(s.results.sort)}" class="rounded-full border border-ink/15 bg-white px-3 py-2 text-sm">${SORTS.map((k) => `<option value="${k}"${k === sort ? ' selected' : ''}>${esc(s.sorts[k])}</option>`).join('')}</select>
+                <div class="flex flex-wrap gap-2">${FILTER_FLAGS.map((f) => `<button type="button" data-flag="${f}" aria-pressed="${flags.includes(f)}" class="rounded-full border px-3 py-1.5 text-sm ${flags.includes(f) ? 'border-ink bg-ink text-paper' : 'border-ink/15 bg-white'}">${esc(s.flags[f])}</button>`).join('')}
+                <button type="button" data-rating aria-pressed="${rating === '4'}" class="rounded-full border px-3 py-1.5 text-sm ${rating === '4' ? 'border-ink bg-ink text-paper' : 'border-ink/15 bg-white'}">${esc(s.flags.RATING4)}</button></div>
+                <select data-max aria-label="${esc(s.results.budget)}" class="rounded-full border border-ink/15 bg-white px-3 py-2 text-sm md:ml-auto"><option value="">${esc(s.results.budget)}</option>${BUDGETS.map((b) => `<option value="${b}"${String(b) === max ? ' selected' : ''}>${esc(fill(s.results.upTo, { x: money(b, currency)! }))}</option>`).join('')}</select>
+               </div>`
+            : '';
+        const head = (count: string) => `<div class="flex flex-wrap items-end justify-between gap-4"><div><h2 class="text-3xl sm:text-4xl">${esc(fill(s.results.heading, { place }))}</h2><p class="mt-1 text-sm text-ink-soft">${count || '&nbsp;'}</p></div>${currencySelect(s.results.currency)}</div>`;
+
+        resultsEl.innerHTML = head('') + filters + `<div class="mt-8">${skeleton(8)}</div>`;
+
+        const qs = new URLSearchParams({ cur: currency, page: String(page), v: '1' });
+        if (d) { qs.set('d', d); if (sort !== 'recommended') qs.set('sort', sort); if (flags.length) qs.set('flags', flags.join(',')); if (max) qs.set('max', max); if (rating) qs.set('rating', rating); }
+        else qs.set('q', q ?? '');
+
+        let body = '';
+        let count = '';
+        let pages = 0;
+        try {
+            const r = await fetch(`${API}/search?${qs}`);
+            if (my !== seq) return;
+            if (r.status === 503) body = notice(s.states.offTitle, s.states.offBody, `<a href="${cfg.compare}" class="btn-sunset mt-5">${esc(s.nudge.cta)}</a>`);
+            else if (!r.ok) body = notice(s.states.errTitle, s.states.errBody);
+            else {
+                const data = (await r.json()) as { total: number; items: Card[]; destinations?: Dest[]; perPage: number };
+                // A place typed as text ("Lisbon") opens that destination's catalogue, which has the filters.
+                const exact = !d && q ? data.destinations?.find((x) => x.name.toLowerCase() === q.trim().toLowerCase()) : undefined;
+                if (exact) {
+                    history.replaceState(null, '', `${cfg.base}?d=${exact.id}&dn=${encodeURIComponent(exact.path)}`);
+                    return render();
+                }
+                count = fill(s.results.count, { n: nf.format(data.total) });
+                pages = Math.min(200, Math.ceil(data.total / data.perPage));
+                const didYouMean = !d && data.destinations?.length
+                    ? `<div class="mb-6 flex flex-wrap items-center gap-2 text-sm"><span class="text-ink-soft">${esc(s.results.didYouMean)}</span>${data.destinations.map((x) => `<button type="button" data-dest="${esc(x.id)}" data-path="${esc(x.path)}" class="rounded-full border border-ink/15 bg-white px-3 py-1.5 font-semibold hover:border-sunset">${esc(x.path)}</button>`).join('')}</div>`
+                    : '';
+                if (!data.items.length) body = didYouMean + notice(s.states.emptyTitle, s.states.emptyBody);
+                else {
+                    const cards = data.items.map((c, i) => cardHtml(c) + (i === 7 ? nudgeHtml(true) : '')).join('');
+                    body = didYouMean + `<div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">${cards}</div>`;
+                    (window as any).__vgCards = Object.fromEntries(data.items.map((c) => [c.code, c]));
+                }
+            }
+        } catch {
+            if (my !== seq) return;
+            body = notice(s.states.errTitle, s.states.errBody);
+        }
+        const nav = pages > 1
+            ? `<nav class="mt-10 flex items-center justify-center gap-3" aria-label="Páginas"><button type="button" data-page="${page - 1}" ${page <= 1 ? 'disabled' : ''} class="btn-ghost disabled:opacity-40">${esc(s.results.prev)}</button><span class="text-sm text-ink-soft">${esc(fill(s.results.page, { p: page, n: pages }))}</span><button type="button" data-page="${page + 1}" ${page >= pages ? 'disabled' : ''} class="btn-ghost disabled:opacity-40">${esc(s.results.next)}</button></nav>`
+            : '';
+        resultsEl.innerHTML = head(count) + filters + `<div class="mt-8">${body}</div>` + nav;
+    }
+
+    async function renderDetail(code: string) {
+        const my = ++seq;
+        detailEl.innerHTML = `<div class="mt-10 grid gap-8 lg:grid-cols-[1fr_22rem]"><div class="aspect-[16/10] animate-pulse rounded-3xl bg-sand"></div><div class="h-64 animate-pulse rounded-3xl bg-sand"></div></div>`;
+        const back = `<a href="${cfg.base}" data-back class="mt-8 inline-flex items-center gap-1.5 text-sm font-semibold text-ink-soft hover:text-ink">← ${esc(s.detail.back)}</a>`;
+        try {
+            const r = await fetch(`${API}/product?code=${encodeURIComponent(code)}&cur=${currency}&v=1`);
+            if (my !== seq) return;
+            if (!r.ok) {
+                detailEl.innerHTML = back + `<div class="mt-6">${r.status === 404 ? notice(s.states.goneTitle, s.states.goneBody, `<a href="${cfg.base}" class="btn-sunset mt-5">${esc(s.states.other)}</a>`) : r.status === 503 ? notice(s.states.offTitle, s.states.offBody) : notice(s.states.errTitle, s.states.errBody)}</div>`;
+                return;
+            }
+            const p = ((await r.json()) as { product: Detail }).product;
+            const card = remembered(code);
+            if (card && card.currency === currency && card.price != null) { p.price = card.price; p.priceBefore = card.priceBefore; p.currency = card.currency; }
+            document.title = `${p.title} | Viagem Garantida`;
+            const price = money(p.price, p.currency);
+            const before = p.priceBefore && p.price && p.priceBefore > p.price ? money(p.priceBefore, p.currency) : null;
+            const d = duration(p);
+            const list = (items: string[], ok: boolean) => `<ul class="mt-2 space-y-2 text-sm">${items.map((i) => `<li class="flex gap-2"><span class="${ok ? 'text-emerald-700' : 'text-red-700'}">${ok ? '✓' : '✕'}</span><span>${esc(i)}</span></li>`).join('')}</ul>`;
+            detailEl.innerHTML = back + `
+              <article class="mt-5">
+                <h1 class="max-w-4xl !text-3xl sm:!text-4xl">${esc(p.title)}</h1>
+                <div class="mt-3 flex flex-wrap items-center gap-x-5 gap-y-2 text-sm text-ink-soft">
+                  ${p.rating ? `<span class="flex items-center gap-1 text-ink">${star} ${p.rating.toFixed(1)} <span class="text-ink-soft">(${esc(fill(s.detail.reviews, { n: nf.format(p.reviews) }))})</span></span>` : ''}
+                  ${d ? `<span class="flex items-center gap-1">${clock} ${esc(d)}</span>` : ''}
+                  ${p.languages.length ? `<span>${esc(p.languages.slice(0, 5).map((l) => l.toUpperCase()).join(' · '))}</span>` : ''}
+                </div>
+                <div class="mt-6 grid gap-8 lg:grid-cols-[1fr_22rem]">
+                  <div class="min-w-0">
+                    ${p.images.length ? `<div class="aspect-[16/10] overflow-hidden rounded-3xl bg-sand"><img data-main src="${esc(p.images[0])}" alt="${esc(p.title)}" class="h-full w-full object-cover"></div>
+                      ${p.images.length > 1 ? `<div class="mt-3 flex gap-2 overflow-x-auto pb-1">${p.images.map((src, i) => `<button type="button" data-shot="${esc(src)}" aria-label="${i + 1}" class="h-16 w-24 shrink-0 overflow-hidden rounded-xl border-2 ${i === 0 ? 'border-sunset' : 'border-transparent'}"><img src="${esc(src)}" alt="" loading="lazy" class="h-full w-full object-cover"></button>`).join('')}</div>` : ''}` : ''}
+                    <h2 class="mt-8 text-2xl">${esc(s.detail.about)}</h2>
+                    <p class="mt-3 whitespace-pre-line leading-relaxed text-ink">${esc(p.description)}</p>
+                    ${p.inclusions.length || p.exclusions.length ? `<div class="mt-8 grid gap-6 sm:grid-cols-2">${p.inclusions.length ? `<div><h3 class="!font-sans text-base font-bold">${esc(s.detail.included)}</h3>${list(p.inclusions, true)}</div>` : ''}${p.exclusions.length ? `<div><h3 class="!font-sans text-base font-bold">${esc(s.detail.excluded)}</h3>${list(p.exclusions, false)}</div>` : ''}</div>` : ''}
+                    ${p.meetingPoint ? `<h3 class="mt-8 !font-sans text-base font-bold">${esc(s.detail.start)}</h3><p class="mt-2 text-sm text-ink">${esc(p.meetingPoint)}</p>` : ''}
+                    ${p.info.length ? `<h3 class="mt-8 !font-sans text-base font-bold">${esc(s.detail.info)}</h3><ul class="mt-2 list-disc space-y-1 pl-5 text-sm text-ink">${p.info.map((i) => `<li>${esc(i)}</li>`).join('')}</ul>` : ''}
+                    <div data-reviews data-nosnippet></div>
+                  </div>
+                  <aside class="lg:sticky lg:top-28 lg:self-start">
+                    <div class="rounded-3xl border border-ink/10 bg-white p-5">
+                      ${price ? `<p class="text-sm text-ink-soft">${esc(s.card.from)} ${before ? `<s class="mr-1">${esc(before)}</s>` : ''}<span class="font-serif text-3xl text-ink">${esc(price)}</span> ${esc(p.perPerson ? s.detail.perPerson : s.detail.perGroup)}</p>` : `<p class="text-sm text-ink-soft">${esc(s.detail.pickDate)}</p>`}
+                      <div class="mt-2">${currencySelect(s.detail.showIn)}</div>
+                      ${p.cancellation ? `<p class="mt-3 text-sm text-emerald-800">${esc(p.cancellation)}</p>` : ''}
+                    </div>
+                    <div class="mt-4 rounded-3xl border border-ink/10 bg-white p-5" data-booking></div>
+                    <p class="mt-3 px-1 text-xs leading-relaxed text-ink-soft">${esc(s.detail.bookNote)}</p>
+                    <div class="mt-4">${nudgeHtml(false)}</div>
+                  </aside>
+                </div>
+              </article>`;
+            initBooking(p);
+            loadReviews(p.code, 1, p.rating);
+        } catch {
+            if (my !== seq) return;
+            detailEl.innerHTML = back + `<div class="mt-6">${notice(s.states.errTitle, s.states.errBody)}</div>`;
+        }
+    }
+
+
+    /* ---------- availability calendar and exact prices (Viator Full Access) ---------- */
+    type Booking = { p: Detail; dates: Set<string> | null; y: number; m: number; date: string | null; pax: Record<string, number>; result: { currency: string; items: OptionPrice[] } | null; state: 'idle' | 'loading' | 'error'; picked: string | null };
+    let bk: Booking | null = null;
+    const isoDay = (y: number, m: number, d: number) => `${y}-${String(m + 1).padStart(2, '0')}-${String(d).padStart(2, '0')}`;
+    const fmtDate = (d: string) => new Date(`${d}T12:00:00`).toLocaleDateString(cfg.intl, { day: 'numeric', month: 'long' });
+    function bands(p: Detail) {
+        const order = ['ADULT', 'TRAVELER', 'SENIOR', 'YOUTH', 'CHILD', 'INFANT'];
+        return (p.ageBands.length ? [...p.ageBands] : [{ band: 'ADULT', startAge: null, endAge: null, min: 1, max: 15 }]).sort((x, y) => order.indexOf(x.band) - order.indexOf(y.band));
+    }
+    function initBooking(p: Detail) {
+        const now = new Date();
+        const bs = bands(p);
+        bk = { p, dates: null, y: now.getFullYear(), m: now.getMonth(), date: null, pax: Object.fromEntries(bs.map((b, i) => [b.band, i === 0 ? Math.max(b.min || 1, Math.min(2, b.max || 2)) : 0])), result: null, state: 'idle', picked: null };
+        drawBooking();
+        const mine = bk;
+        fetch(`${API}/availability?code=${encodeURIComponent(p.code)}`)
+            .then((r) => (r.ok ? r.json() : { dates: [] }))
+            .then((d: { dates?: string[] }) => {
+                if (bk !== mine) return;
+                mine.dates = new Set(d.dates ?? []);
+                const first = [...mine.dates][0];
+                if (first) { mine.y = Number(first.slice(0, 4)); mine.m = Number(first.slice(5, 7)) - 1; }
+                drawBooking();
+            })
+            .catch(() => { if (bk === mine) { mine.dates = new Set(); drawBooking(); } });
+    }
+    let checkSeq = 0;
+    function checkPrice() {
+        if (!bk || !bk.date) return;
+        const paxKey = Object.entries(bk.pax).filter(([, n]) => n > 0).map(([b, n]) => `${b}:${n}`).join(',');
+        if (!paxKey) return;
+        const my = ++checkSeq;
+        bk.state = 'loading';
+        bk.picked = null;
+        drawBooking();
+        fetch(`${API}/availability?code=${encodeURIComponent(bk.p.code)}&date=${bk.date}&pax=${paxKey}&cur=${currency}`)
+            .then((r) => (r.ok ? r.json() : Promise.reject(new Error(String(r.status)))))
+            .then((d: { currency: string; items: OptionPrice[] }) => { if (my === checkSeq && bk) { bk.result = d; bk.state = 'idle'; drawBooking(); } })
+            .catch(() => { if (my === checkSeq && bk) { bk.state = 'error'; drawBooking(); } });
+    }
+    function drawBooking() {
+        const el = document.querySelector<HTMLElement>('[data-booking]');
+        if (!el || !bk) return;
+        const b = s.booking;
+        const start = new Date(bk.y, bk.m, 1);
+        const offset = (start.getDay() + 6) % 7;
+        const days = new Date(bk.y, bk.m + 1, 0).getDate();
+        const weekdays = Array.from({ length: 7 }, (_, i) => new Date(2024, 0, 1 + i).toLocaleDateString(cfg.intl, { weekday: 'narrow' }));
+        const rawMonth = start.toLocaleDateString(cfg.intl, { month: 'long', year: 'numeric' });
+        const monthName = rawMonth.charAt(0).toUpperCase() + rawMonth.slice(1);
+        const cells = [...Array.from({ length: offset }, () => '<span></span>'), ...Array.from({ length: days }, (_, i) => {
+            const day = isoDay(bk!.y, bk!.m, i + 1);
+            const open = bk!.dates?.has(day);
+            const cls = day === bk!.date ? 'bg-ink font-bold text-paper' : open ? 'bg-sky font-semibold hover:bg-sunset hover:text-white' : 'text-ink/25';
+            return `<button type="button" data-day="${day}" ${open ? '' : 'disabled'} class="aspect-square rounded-lg text-sm ${cls}">${i + 1}</button>`;
+        })].join('');
+        const total = Object.values(bk.pax).reduce((a, n) => a + n, 0);
+        const paxRows = bands(bk.p).map((band) => {
+            const n = bk!.pax[band.band] ?? 0;
+            const ages = band.startAge != null && band.endAge != null && band.band !== 'TRAVELER' ? ` <span class="text-ink-soft">(${band.startAge}–${band.endAge})</span>` : '';
+            return `<div class="flex items-center justify-between gap-3 text-sm"><span>${esc(b.bands[band.band as keyof typeof b.bands] ?? band.band)}${ages}</span><span class="flex items-center gap-2">
+                <button type="button" data-pax="${band.band}" data-delta="-1" ${n <= 0 || total <= 1 ? 'disabled' : ''} aria-label="−" class="flex h-9 w-9 items-center justify-center rounded-full border border-ink/15 disabled:opacity-30">−</button>
+                <span class="w-5 text-center font-bold">${n}</span>
+                <button type="button" data-pax="${band.band}" data-delta="1" ${n >= (band.max || 15) ? 'disabled' : ''} aria-label="+" class="flex h-9 w-9 items-center justify-center rounded-full border border-ink/15 disabled:opacity-30">+</button></span></div>`;
+        }).join('');
+        const titles = Object.fromEntries(bk.p.options.map((o) => [o.code, o.title]));
+        let prices = '';
+        if (!bk.date) prices = `<p class="text-sm text-ink-soft">${esc(b.pickDate)}</p>`;
+        else if (bk.state === 'loading') prices = `<p class="text-sm text-ink-soft">${esc(b.asking)}</p>`;
+        else if (bk.state === 'error') prices = `<p class="text-sm text-ink-soft">${esc(b.error)}</p>`;
+        else if (bk.result?.items.length) {
+            const cur = bk.result.currency;
+            prices = `<ul class="space-y-2">${bk.result.items.map((it) => {
+                const key = `${it.optionCode}|${it.startTime}`;
+                const meta = [it.startTime ? fill(b.starts, { t: it.startTime }) : b.flexible, it.available && it.remaining != null && it.remaining <= 10 ? fill(b.spotsLeft, { n: it.remaining }) : '', it.available ? '' : b.unavailable].filter(Boolean).join(' · ');
+                return `<li><button type="button" data-opt="${esc(key)}" ${it.available ? '' : 'disabled'} class="w-full rounded-2xl border p-3 text-left text-sm disabled:opacity-50 ${bk!.picked === key ? 'border-ink bg-sky' : 'border-ink/10'}">
+                    <span class="flex items-start justify-between gap-3"><span><span class="block font-bold">${esc(titles[it.optionCode] || bk!.p.title)}</span><span class="text-xs text-ink-soft">${esc(meta)}</span></span>
+                    ${it.total != null ? `<span class="shrink-0 text-right">${it.totalBefore && it.totalBefore > it.total ? `<s class="block text-xs text-ink-soft">${esc(money(it.totalBefore, cur))}</s>` : ''}<span class="font-bold">${esc(money(it.total, cur))}</span></span>` : ''}</span></button></li>`;
+            }).join('')}</ul>`;
+        } else prices = `<p class="text-sm text-ink-soft">${esc(b.none)}</p>`;
+        const chosen = bk.result?.items.find((i) => `${i.optionCode}|${i.startTime}` === bk!.picked);
+        const cta = bk.p.url
+            ? `<a href="${esc(bk.p.url)}" target="_blank" rel="sponsored noopener" class="btn-sunset mt-5 w-full justify-center">${esc(chosen && chosen.total != null ? fill(b.bookFor, { x: money(chosen.total, bk.result!.currency)! }) : s.detail.book)} ↗</a>`
+            : '';
+        const hint = chosen && bk.date ? `<p class="mt-2 text-xs leading-relaxed text-ink-soft">${esc(fill(b.onViator, { date: fmtDate(bk.date), time: chosen.startTime ? fill(b.at, { t: chosen.startTime }) : '' }))}</p>` : '';
+        el.innerHTML = `<p class="text-xs font-bold uppercase tracking-[0.2em] text-sunset-deep">${esc(b.title)}</p>
+            <div class="mt-3 flex items-center justify-between"><button type="button" data-month="-1" aria-label="${esc(b.prev)}" class="flex h-9 w-9 items-center justify-center rounded-full hover:bg-sky">‹</button><span class="text-sm font-bold">${esc(monthName)}</span><button type="button" data-month="1" aria-label="${esc(b.next)}" class="flex h-9 w-9 items-center justify-center rounded-full hover:bg-sky">›</button></div>
+            <div class="mt-2 grid grid-cols-7 gap-1 text-center text-xs">${weekdays.map((w) => `<span class="py-1 uppercase text-ink-soft">${esc(w)}</span>`).join('')}${cells}</div>
+            ${!bk.dates ? `<p class="mt-2 text-xs text-ink-soft">${esc(b.loadingDates)}</p>` : bk.dates.size === 0 ? `<p class="mt-2 text-xs text-ink-soft">${esc(b.noDates)}</p>` : ''}
+            <div class="mt-4 space-y-2 border-t border-ink/10 pt-4">${paxRows}</div>
+            <div class="mt-4 border-t border-ink/10 pt-4">${prices}</div>${cta}${hint}`;
+    }
+
+    /* ---------- traveller reviews and photos: loaded in the browser only, never in the page source ---------- */
+    let reviewList: Review[] = [];
+    let reviewRating: number | null = null;
+    async function loadReviews(code: string, start: number, rating?: number | null) {
+        if (rating !== undefined) reviewRating = rating;
+        const el = document.querySelector<HTMLElement>('[data-reviews]');
+        if (!el) return;
+        if (start === 1) { reviewList = []; el.innerHTML = '<div class="mt-10 h-40 animate-pulse rounded-3xl bg-sand"></div>'; }
+        else el.querySelector('[data-more-reviews]')?.replaceWith(Object.assign(document.createElement('p'), { className: 'mt-4 text-sm text-ink-soft', textContent: s.reviews.loading }));
+        try {
+            const r = await fetch(`${API}/reviews?code=${encodeURIComponent(code)}&start=${start}`);
+            if (!r.ok) throw new Error(String(r.status));
+            const d = (await r.json()) as { total: number; counts: Record<string, number>; reviews: Review[] };
+            reviewList = [...reviewList, ...d.reviews];
+            if (!reviewList.length) { el.innerHTML = ''; return; }
+            const totalCount = Object.values(d.counts).reduce((a, n) => a + n, 0) || d.total;
+            const avg = totalCount ? Object.entries(d.counts).reduce((a, [k, n]) => a + Number(k) * n, 0) / totalCount : 0;
+            const photos = reviewList.flatMap((x) => x.photos).slice(0, 10);
+            const stars = (n: number) => Array.from({ length: 5 }, (_, k) => `<span class="${k < n ? 'text-sunset' : 'text-ink/20'}">★</span>`).join('');
+            el.innerHTML = `<section class="mt-10"><h2 class="text-2xl">${esc(s.reviews.title)}</h2>
+                <div class="mt-4 grid gap-6 sm:grid-cols-[12rem_1fr]"><div><p class="font-serif text-5xl">${reviewRating ? reviewRating.toFixed(1) : avg ? avg.toFixed(1) : '–'}</p><p class="text-sm text-ink-soft">${esc(fill(s.reviews.total, { n: nf.format(d.total) }))}</p>
+                <div class="mt-3 space-y-1">${[5, 4, 3, 2, 1].map((n) => `<div class="flex items-center gap-2 text-xs"><span class="w-3">${n}</span><span class="h-2 flex-1 overflow-hidden rounded-full bg-sand"><span class="block h-full bg-sunset" style="width:${totalCount ? ((d.counts[String(n)] ?? 0) / totalCount) * 100 : 0}%"></span></span></div>`).join('')}</div></div>
+                ${photos.length ? `<div class="flex gap-2 overflow-x-auto pb-1">${photos.map((src) => `<img src="${esc(src)}" alt="" loading="lazy" class="h-28 w-36 shrink-0 rounded-xl object-cover">`).join('')}</div>` : '<div></div>'}</div>
+                <ul class="mt-6 space-y-4">${reviewList.map((x) => `<li class="rounded-3xl border border-ink/10 bg-white p-4"><div class="flex flex-wrap items-center gap-2 text-sm"><span>${stars(x.rating)}</span><span class="font-bold">${esc(x.author || s.reviews.traveller)}</span><span class="text-xs text-ink-soft">${esc(x.date ? new Date(`${x.date}T12:00:00`).toLocaleDateString(cfg.intl, { day: 'numeric', month: 'short', year: 'numeric' }) : '')} · ${x.provider === 'TRIPADVISOR' ? 'Tripadvisor' : 'Viator'}${x.translated ? ' · ' + esc(s.reviews.translated) : ''}</span></div>
+                    ${x.title ? `<p class="mt-2 font-bold">${esc(x.title)}</p>` : ''}<p class="mt-1 text-sm leading-relaxed text-ink">${esc(x.text)}</p>
+                    ${x.photos.length ? `<div class="mt-3 flex gap-2">${x.photos.slice(0, 4).map((src) => `<img src="${esc(src)}" alt="" loading="lazy" class="h-16 w-16 rounded-lg object-cover">`).join('')}</div>` : ''}</li>`).join('')}</ul>
+                ${reviewList.length < d.total ? `<button type="button" data-more-reviews="${esc(code)}" class="btn-ghost mt-4">${esc(s.reviews.more)}</button>` : ''}</section>`;
+        } catch {
+            if (start === 1) el.innerHTML = '';
+        }
+    }
+
+    function render() {
+        const p = params();
+        const code = p.get('p');
+        const active = Boolean(p.get('d') || (p.get('q') && p.get('q')!.trim().length >= 2));
+        detailEl.hidden = !code;
+        resultsEl.hidden = Boolean(code) || !active;
+        introEl.hidden = Boolean(code) || active;
+        if (code && /^[A-Za-z0-9_-]{2,40}$/.test(code)) {
+            // Product pages are Viator's content: keep them out of search results.
+            let robots = document.querySelector('meta[name="robots"]');
+            if (!robots) { robots = document.createElement('meta'); robots.setAttribute('name', 'robots'); document.head.appendChild(robots); }
+            robots.setAttribute('content', 'noindex, follow');
+            renderDetail(code);
+            detailEl.scrollIntoView({ block: 'start' });
+        } else {
+            bk = null;
+            if (active) renderResults(p);
+        }
+    }
+
+    /* ---------- delegated events ---------- */
+    document.addEventListener('change', (e) => {
+        const el = e.target as HTMLSelectElement;
+        if (el.matches('[data-currency]')) setCurrency(el.value);
+        else if (el.matches('[data-sort]')) go({ sort: el.value === 'recommended' ? null : el.value });
+        else if (el.matches('[data-max]')) go({ max: el.value || null });
+    });
+    document.addEventListener('click', (e) => {
+        const t = e.target as HTMLElement;
+        if (bk) {
+            const mo = t.closest<HTMLButtonElement>('[data-month]');
+            if (mo) { const n = bk.m + Number(mo.dataset.month); bk.y += n < 0 ? -1 : n > 11 ? 1 : 0; bk.m = (n + 12) % 12; return drawBooking(); }
+            const day = t.closest<HTMLButtonElement>('[data-day]');
+            if (day && !day.disabled) { bk.date = day.dataset.day!; return checkPrice(); }
+            const px = t.closest<HTMLButtonElement>('[data-pax]');
+            if (px && !px.disabled) { const k = px.dataset.pax!; bk.pax[k] = Math.max(0, (bk.pax[k] ?? 0) + Number(px.dataset.delta)); if (bk.date) return checkPrice(); return drawBooking(); }
+            const opt = t.closest<HTMLButtonElement>('[data-opt]');
+            if (opt && !opt.disabled) { bk.picked = opt.dataset.opt!; return drawBooking(); }
+        }
+        const more = t.closest<HTMLButtonElement>('[data-more-reviews]');
+        if (more) return void loadReviews(more.dataset.moreReviews!, reviewList.length + 1);
+        const flag = t.closest<HTMLButtonElement>('[data-flag]');
+        if (flag) {
+            const cur = (params().get('flags') ?? '').split(',').filter(Boolean);
+            const f = flag.dataset.flag!;
+            return go({ flags: (cur.includes(f) ? cur.filter((x) => x !== f) : [...cur, f]).join(',') || null });
+        }
+        if (t.closest('[data-rating]')) return go({ rating: params().get('rating') === '4' ? null : '4' });
+        const pg = t.closest<HTMLButtonElement>('[data-page]');
+        if (pg && !pg.disabled) { go({ page: Number(pg.dataset.page) > 1 ? pg.dataset.page! : null }, true); return resultsEl.scrollIntoView({ behavior: 'smooth' }); }
+        const dest = t.closest<HTMLButtonElement>('[data-dest]');
+        if (dest) return pick({ id: dest.dataset.dest!, name: dest.dataset.path!, path: dest.dataset.path! });
+        const card = t.closest<HTMLAnchorElement>('[data-card]');
+        if (card && !(e as MouseEvent).metaKey && !(e as MouseEvent).ctrlKey) {
+            e.preventDefault();
+            const c = (window as any).__vgCards?.[card.dataset.card!];
+            if (c) remember(c);
+            return go({ p: card.dataset.card! }, true);
+        }
+        if (t.closest('[data-back]') && history.length > 1 && params().get('p')) { e.preventDefault(); return history.back(); }
+        const shot = t.closest<HTMLButtonElement>('[data-shot]');
+        if (shot) {
+            (document.querySelector('[data-main]') as HTMLImageElement).src = shot.dataset.shot!;
+            document.querySelectorAll('[data-shot]').forEach((b) => b.classList.toggle('border-sunset', b === shot));
+            document.querySelectorAll('[data-shot]').forEach((b) => b.classList.toggle('border-transparent', b !== shot));
+        }
+    });
+
+    initCurrency().then(render);
+</script>

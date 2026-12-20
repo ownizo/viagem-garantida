@@ -1,6 +1,6 @@
 import type { APIRoute } from 'astro';
 import { handleBody, SERVER_INFO, INSTRUCTIONS, type RequestContext } from '../lib/mcp/server';
-import { TOOLS } from '../lib/mcp/tools';
+import { ALL_TOOLS as TOOLS } from '../lib/mcp/all-tools';
 
 export const prerender = false;
 

@@ -6,6 +6,7 @@ import { SITE, CATEGORIES, SOCIAL } from '../site';
 const destinos = (await getCollection('destinos')).sort((a, b) => a.data.order - b.data.order).slice(0, 6);
 
 const year = new Date().getFullYear();
+import { PASSEIOS } from '../data/passeios';
 ---
 
 <footer class="mt-24 bg-ink text-paper/80">
@@ -91,6 +92,7 @@ const year = new Date().getFullYear();
             <p class="text-xs font-semibold uppercase tracking-[0.2em] text-sunset">Informação</p>
             <ul class="mt-4 space-y-2 text-sm">
                 <li><a class="hover:text-sunset" href="/planejar">Planejador e checklist</a></li>
+                <li><a class="hover:text-sunset" href="/passeios">Passeios, ingressos e traslados</a></li>
                 <li><a class="hover:text-sunset" href="/viagens-internacionais">Viagens internacionais para brasileiros</a></li>
                 <li><a class="hover:text-sunset" href="/calculadora-viagem">Calculadora de viagem em reais</a></li>
                 <li><a class="hover:text-sunset" href="/calculadora-schengen">Calculadora Schengen</a></li>
@@ -111,6 +113,7 @@ const year = new Date().getFullYear();
     <div class="border-t border-paper/10">
         <div class="container-vg py-8 text-xs leading-relaxed text-paper/55">
             <p>© {year} {SITE.name}. Todos os direitos reservados.</p>
+            <p class="mt-2">{PASSEIOS.footer}</p>
         </div>
     </div>
 </footer>
