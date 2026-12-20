@@ -3,6 +3,8 @@ import Logo from './Logo.astro';
 import { NAV } from '../site';
 
 const path = Astro.url.pathname.replace(/\.html$/, '');
+const isHome = path === '/' || path === '/index' || path === '';
+const quoteHref = isHome ? '#cotacao' : '/cotacao';
 ---
 
 <header class="sticky top-0 z-40 border-b border-ink/5 bg-paper/85 backdrop-blur-md">
@@ -26,7 +28,7 @@ const path = Astro.url.pathname.replace(/\.html$/, '');
         </nav>
 
         <div class="flex items-center gap-3">
-            <a href="/cotacao" class="btn-primary hidden sm:inline-flex">Ver preço e contratar</a>
+            <a href={quoteHref} data-home-cta={isHome ? "header" : undefined} class="btn-primary hidden sm:inline-flex">{isHome ? "Cotar seguro viagem" : "Ver preço e contratar"}</a>
             <button
                 id="menu-toggle"
                 class="inline-flex h-11 w-11 items-center justify-center rounded-full border border-ink/15 md:hidden"
@@ -44,7 +46,7 @@ const path = Astro.url.pathname.replace(/\.html$/, '');
     <div id="mobile-menu" class="hidden border-t border-ink/5 bg-paper md:hidden">
         <nav class="container-vg flex flex-col py-4" aria-label="Menu móvel">
             {NAV.map((item) => <a href={item.href} class="py-3 text-base font-medium">{item.label}</a>)}
-            <a href="/cotacao" class="btn-sunset mt-3">Ver preço e contratar</a>
+            <a href={quoteHref} data-home-cta={isHome ? "menu" : undefined} class="btn-sunset mt-3">{isHome ? "Cotar seguro viagem" : "Ver preço e contratar"}</a>
         </nav>
     </div>
 </header>

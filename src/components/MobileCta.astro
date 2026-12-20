@@ -14,7 +14,7 @@
     const form = document.getElementById('quote-widget');
     const cookie = document.getElementById('cookie-banner');
     if (bar && link && !(form && /^\/cotacao(\.html)?\/?$/.test(location.pathname))) {
-        if (form) link.setAttribute('href', '#quote-widget');
+        if (form) link.setAttribute('href', document.getElementById('cotacao') ? '#cotacao' : '#quote-widget');
         else {
             const own = document.querySelector<HTMLAnchorElement>('main a[data-cta="hero"], main a[data-cta="picks"], main a[data-cta="aside"]');
             const href = own?.getAttribute('href');

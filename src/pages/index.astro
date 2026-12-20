@@ -2,8 +2,7 @@
 import { getCollection } from 'astro:content';
 import Layout from '../layouts/Layout.astro';
 import ArticleCard from '../components/ArticleCard.astro';
-import CtaBanner from '../components/CtaBanner.astro';
-import { SITE } from '../site';
+import { PARTNER } from '../site';
 import QuoteForm from '../components/QuoteForm.astro';
 
 const destinos = (await getCollection('destinos')).filter((d) => d.data.code !== 'BR').sort((a, b) => a.data.order - b.data.order);
@@ -11,30 +10,41 @@ const destinos = (await getCollection('destinos')).filter((d) => d.data.code !==
 const posts = (await getCollection('blog')).sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
 const featured = posts.filter((p) => p.data.featured).slice(0, 3);
 
+const homeDescription = 'Seguro viagem internacional para brasileiros: faça sua cotação grátis em reais, compare coberturas e contrate online. Para quem mora no Brasil.';
+const quickDestinations = [
+    { name: 'Portugal', code: 'PT' },
+    { name: 'Estados Unidos', code: 'US' },
+    { name: 'Argentina', code: 'AR' },
+    { name: 'França', code: 'FR' },
+    { name: 'Itália', code: 'IT' },
+    { name: 'Japão', code: 'JP' }
+];
+
 const audiences = [
     { title: 'Famílias', text: 'Vai viajar com crianças? Confira quem pode acompanhar uma internação e o que acontece se a família precisar voltar antes.', href: '/blog/seguro-viagem-familias', icon: 'M7 20a3 3 0 1 1 0-6 3 3 0 0 1 0 6Zm10 0a3 3 0 1 1 0-6 3 3 0 0 1 0 6ZM12 9a3 3 0 1 1 0-6 3 3 0 0 1 0 6Z' },
     { title: 'Estudantes', text: 'Vai fazer intercâmbio ou estágio? Compare as exigências da escola com as datas e as coberturas do plano.', href: '/blog/seguro-viagem-estudantes-intercambio', icon: 'M3 9l9-5 9 5-9 5-9-5Zm4 3v4c0 1.5 2.5 3 5 3s5-1.5 5-3v-4' },
-    { title: 'Viagens internacionais', text: 'Vai visitar mais de um país? Confira se o seguro cobre cada parada, inclusive os passeios fora das grandes cidades.', href: '/seguro-viagem', icon: 'M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18Zm-9-9h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3Z' },
+    { title: 'Idosos e aposentados', text: 'Vai viajar depois dos 60? Informe a idade de cada viajante e confira os limites, as condições médicas e a duração do plano.', href: '/blog/seguro-viagem-seniores', icon: 'M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8Zm-7 9v-2a7 7 0 0 1 14 0v2' },
     { title: 'Estadias longas', text: 'Vai passar alguns meses fora? Confira por quantos dias seguidos o plano vale e como funciona uma prorrogação.', href: '/cotacao', icon: 'M8 3v3m8-3v3M4 9h16M5 5h14a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1Z' }
 ];
 
 const coverages = [
-    ['Despesas médicas', 'Consultas, exames, cirurgia e internação por doença súbita ou acidente.'],
+    ['Despesas médicas', 'Compare os limites para consultas, exames, internação e tratamento de urgência por doença ou acidente coberto.'],
     ['Repatriação', 'Retorno ao país de residência por indicação médica, conforme as condições do plano.'],
-    ['Assistência 24h', 'Central para orientar você sobre onde buscar atendimento e como acionar o seguro.'],
+    ['Assistência 24h', 'Confira os canais de atendimento, como acionar a assistência e se há pagamento direto ou reembolso.'],
     ['Cancelamento', 'Reembolso das despesas já pagas quando você precisa cancelar por um motivo previsto no plano.'],
-    ['Bagagem', 'Perda, roubo ou atraso da bagagem e compras de primeira necessidade.'],
-    ['Responsabilidade civil', 'Danos causados involuntariamente a terceiros durante a viagem.']
+    ['Bagagem', 'Veja quais perdas, roubos ou atrasos podem ser cobertos, os limites e os comprovantes exigidos.'],
+    ['Responsabilidade civil', 'Confira a proteção para danos involuntários a terceiros, quando prevista no plano.']
 ];
 
 const faqs = [
-    ['Posso fazer a cotação em reais?', 'Sim. Ao selecionar Brasil como país de residência, você solicita os preços em reais. Cada oferta mostra a moeda do preço e a dos limites de cobertura.'],
-    ['Quanto custa comparar os seguros?', 'Você pode consultar e comparar os planos gratuitamente.'],
-    ['Como as ofertas são organizadas?', 'Por padrão, as ofertas aparecem por preço. Você pode reordená-las por cobertura e conferir, em cada uma, o limite de despesas médicas e os documentos do plano.'],
+    ['A Viagem Garantida é para brasileiros?', 'Sim. Nosso comparador foi pensado para quem mora no Brasil e quer contratar um seguro viagem internacional. Informe seu país de residência, mesmo que seja diferente da sua nacionalidade, para consultar ofertas elegíveis.'],
+    ['Posso fazer a cotação de seguro viagem em reais?', 'Sim. Ao selecionar Brasil como país de residência, você solicita os preços em reais. Cada oferta mostra a moeda do preço e a dos limites de cobertura.'],
+    ['Quanto custa fazer a cotação de seguro viagem?', 'A comparação é gratuita. O preço do seguro depende das datas, do destino, da idade dos viajantes, das coberturas e das ofertas disponíveis. Você decide se quer contratar.'],
+    ['Como escolher o melhor seguro viagem para mim?', 'Compare as ofertas disponíveis por preço e cobertura. Confira o limite para despesas médicas, as condições de assistência e repatriação, as franquias, as exclusões e a documentação do plano antes de contratar.'],
     ['O que devo conferir antes de escolher?', 'Confira se o plano cobre todos os destinos, as datas e as atividades do seu roteiro. Depois compare os limites, as franquias e como acionar a assistência.'],
     ['Quando devo verificar a cobertura de cancelamento?', 'Ao reservar a viagem, consulte o prazo para contratar essa cobertura. Veja quais motivos o plano aceita e quanto você perderia se precisasse cancelar as reservas.'],
     ['E se eu já tiver uma doença antes de viajar?', 'Procure a cláusula sobre doenças preexistentes. Confira se o plano prevê atendimento de urgência em caso de piora, qual é o limite e quais situações ficam de fora.'],
-    ['Onde concluo a contratação?', 'Aqui mesmo, sem sair da página. Ao escolher uma oferta, você confere as condições e o preço final e paga com segurança pela HelloSafe, corretora de seguros registrada. A seguradora responsável aparece na proposta.']
+    ['Como contratar seguro viagem saindo do Brasil?', 'Faça a cotação nesta página, escolha uma oferta e confira o preço final e as condições. A contratação e o pagamento são realizados pela HelloSafe, corretora de seguros registrada na França (ORIAS n.º 21008038). A Viagem Garantida é a plataforma de comparação; a seguradora responsável pelas coberturas consta na proposta.']
 ];
 
 const faqLd = {
@@ -44,50 +54,69 @@ const faqLd = {
 };
 ---
 
-<Layout title={SITE.name} jsonLd={faqLd}>
+<Layout title="Seguro viagem para brasileiros" description={homeDescription} jsonLd={faqLd}>
     <!-- HERO -->
     <section class="paper-grain relative overflow-hidden">
         <div class="container-vg grid items-start gap-6 pb-16 pt-7 lg:gap-12 lg:grid-cols-[0.9fr_1.25fr] lg:pt-16">
             <div class="lg:sticky lg:top-28">
-                <span class="eyebrow">Seguro viagem internacional</span>
-                <h1 class="mt-6">
-                    Compare seguros viagem <span class="accent">em segundos</span>
+                <span class="eyebrow">Para quem mora no Brasil</span>
+                <h1 class="mt-4 sm:mt-6">
+                    Seguro viagem para <span class="accent">brasileiros</span>
                 </h1>
-                <p class="mt-5 max-w-xl text-base leading-relaxed text-ink-soft sm:mt-7 sm:text-lg">
-                    Informe seu destino, as datas e quem vai viajar. Compare o preço para o grupo, o limite para despesas médicas e as opções de bagagem e cancelamento.
+                <p class="mt-4 max-w-xl text-base leading-relaxed text-ink-soft sm:mt-5 sm:text-lg">
+                    Vai viajar para o exterior? Compare preços em reais, escolha as coberturas para o seu destino e contrate seu seguro viagem online.
                 </p>
+                <a href="#cotacao" data-cta="hero" data-home-cta="hero" class="btn-sunset mt-5 w-full px-8 py-4 text-base sm:w-auto">Cotar meu seguro viagem</a>
+                <ul class="mt-4 flex flex-wrap gap-x-4 gap-y-1.5 text-xs font-medium text-ink-soft sm:text-sm" aria-label="Vantagens da cotação">
+                    <li class="flex items-center gap-1.5"><span class="font-bold text-[#00665c]" aria-hidden="true">✓</span> Cotação gratuita</li>
+                    <li class="flex items-center gap-1.5"><span class="font-bold text-[#00665c]" aria-hidden="true">✓</span> Em reais para residentes no Brasil</li>
+                    <li class="flex items-center gap-1.5"><span class="font-bold text-[#00665c]" aria-hidden="true">✓</span> Contratação pela HelloSafe</li>
+                </ul>
             </div>
 
-            <div id="cotacao" class="scroll-mt-28">
-                <p class="text-sm font-semibold text-ink">
-                    15 dias nos EUA, 35 anos, a partir de R$ 415.
-                    <a href="/precos-seguro-viagem" class="text-sunset-deep underline">Ver a tabela</a>
-                </p>
-                <p class="mb-4 mt-1 text-xs leading-relaxed text-ink-soft">Referência de dezembro de 2026, sem cancelamento. O preço da sua viagem, em reais, aparece na cotação.</p>
+            <div id="cotacao" class="scroll-mt-28" aria-labelledby="cotacao-title">
+                <h2 id="cotacao-title" class="mb-1 text-2xl sm:text-3xl">Faça sua cotação agora</h2>
+                <p class="mb-4 text-sm leading-relaxed text-ink-soft">Informe destino, datas e a idade de cada viajante. Se você mora no Brasil, mantenha Brasil como residência.</p>
                 <QuoteForm />
+                <p class="mt-4 text-sm font-medium text-ink">Quanto custa? Em 6 de dezembro de 2026, 15 dias nos EUA para um viajante de 35 anos residente no Brasil, sem cancelamento, tinham ofertas a partir de R$ 415. <a href="/precos-seguro-viagem" class="text-sunset-deep underline">Ver preços de referência</a>.</p>
+                <p class="mt-1 text-xs leading-relaxed text-ink-soft">Exemplo histórico; consulte o preço atual para o seu perfil.</p>
             </div>
+        </div>
+    </section>
+
+    <section class="container-vg pb-12">
+        <h2 class="text-2xl sm:text-3xl">Já sabe para onde vai?</h2>
+        <p class="mt-2 text-sm text-ink-soft">Comece uma cotação de seguro viagem para o seu destino:</p>
+        <div class="mt-5 flex flex-wrap gap-3">
+            {quickDestinations.map((d) => (
+                <a href={`/cotacao?destinos=${d.code}`} data-home-cta="destination" data-home-destination={d.code} class="btn-ghost hover:border-sunset hover:text-sunset-deep">Cotar para {d.name} →</a>
+            ))}
         </div>
     </section>
 
     <!-- POSICIONAMENTO -->
     <section class="border-y border-ink/10 bg-white/50">
         <div class="container-vg pt-16">
-            <span class="eyebrow">Por que usar a Viagem Garantida</span>
-            <h2 class="mt-4 max-w-3xl">Compare o que cada seguro <span class="accent">cobre</span></h2>
+            <span class="eyebrow">Da cotação à contratação</span>
+            <h2 class="mt-4 max-w-3xl">Como contratar seu <span class="accent">seguro viagem</span></h2>
         </div>
         <div class="container-vg grid gap-10 pb-16 pt-10 md:grid-cols-3">
             <div>
-                <h3 class="mt-3">Compra segura, na mesma página</h3>
-                <p class="mt-2 text-sm leading-relaxed text-ink-soft">Você compara e contrata aqui, sem redirecionamentos, com pagamento seguro pela HelloSafe, corretora de seguros registrada.</p>
+                <h3 class="mt-3">1. Informe sua viagem</h3>
+                <p class="mt-2 text-sm leading-relaxed text-ink-soft">Selecione o Brasil como residência, indique os destinos, as datas e a idade de cada pessoa. A cotação é gratuita.</p>
             </div>
             <div>
-                <h3 class="mt-3">Coberturas lado a lado</h3>
-                <p class="mt-2 text-sm leading-relaxed text-ink-soft">Confira o limite de cada cobertura, a franquia e os documentos do plano antes de escolher.</p>
+                <h3 class="mt-3">2. Compare as ofertas em reais</h3>
+                <p class="mt-2 text-sm leading-relaxed text-ink-soft">Veja os preços disponíveis para residentes no Brasil. Compare limites, franquias, exclusões e documentos das ofertas, não apenas o preço.</p>
             </div>
             <div>
-                <h3 class="mt-3">Guias por destino e por viagem</h3>
-                <p class="mt-2 text-sm leading-relaxed text-ink-soft">Veja o que conferir em uma viagem em família, um intercâmbio ou um cruzeiro. Consulte também os documentos para o seu destino.</p>
+                <h3 class="mt-3">3. Escolha e contrate online</h3>
+                <p class="mt-2 text-sm leading-relaxed text-ink-soft">Se encontrar o plano que atende ao seu roteiro, confira o preço final e contrate pelo comparador da HelloSafe, responsável pela intermediação e pagamento.</p>
             </div>
+        </div>
+        <div class="container-vg pb-12">
+            <a href="#cotacao" data-home-cta="steps" class="btn-primary">Ver preços e coberturas →</a>
+            <p class="mt-3 text-xs leading-relaxed text-ink-soft">Viagem Garantida é uma plataforma de comparação e informação. A contratação é intermediada pela {PARTNER.name}, corretora registrada na França (ORIAS n.º {PARTNER.orias}). As coberturas são responsabilidade da seguradora indicada na oferta.</p>
         </div>
     </section>
 
@@ -96,7 +125,7 @@ const faqLd = {
         <div class="flex flex-wrap items-end justify-between gap-6">
             <div>
                 <span class="eyebrow">Para quem</span>
-                <h2 class="mt-4 max-w-xl">Cada viagem pede um <span class="accent">seguro diferente</span></h2>
+                <h2 class="mt-4 max-w-xl">Seguro viagem para brasileiros <span class="accent">por perfil e idade</span></h2>
             </div>
         </div>
         <div class="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
@@ -122,7 +151,8 @@ const faqLd = {
                 <span class="eyebrow !text-sunset">Coberturas</span>
                 <h2 class="mt-4 text-paper">Quais coberturas <span class="accent !text-sunset">comparar?</span></h2>
                 <p class="mt-6 text-paper/70">Use seu roteiro para escolher o que conferir nas condições de cada plano.</p>
-                <a href="/coberturas" class="btn mt-8 border border-paper/30 text-paper hover:bg-paper hover:text-ink">Ver todas as coberturas</a>
+                <a href="#cotacao" data-home-cta="coverages" class="btn-sunset mt-8">Comparar planos agora →</a>
+                <a href="/coberturas" class="mt-4 block text-sm text-paper/80 underline underline-offset-4">Entenda todas as coberturas</a>
             </div>
             <div class="grid gap-px overflow-hidden rounded-3xl bg-paper/10 sm:grid-cols-2">
                 {
@@ -141,7 +171,7 @@ const faqLd = {
     <!-- DESTINOS -->
     <section class="container-vg mt-24">
         <span class="eyebrow">Guias por destino</span>
-        <h2 class="mt-4 max-w-2xl">Planeje sua viagem <span class="accent">ao exterior</span></h2>
+        <h2 class="mt-4 max-w-2xl">Vai viajar do Brasil <span class="accent">para o exterior?</span></h2>
         <div class="mt-12 grid gap-5 md:grid-cols-2">
             <a href="/blog/seguro-viagem-europa-brasileiros" class="group relative overflow-hidden rounded-[2rem] bg-[#d6e8e4] p-10">
                 <p class="font-serif text-6xl italic text-sea/30 sm:text-7xl" aria-hidden="true">Europa</p>
@@ -184,7 +214,8 @@ const faqLd = {
                 <p class="mt-5 leading-relaxed text-ink-soft">
                     Passagens, hospedagem e passeios podem ter multas diferentes. Some os valores que os fornecedores deixariam de devolver e confira quais motivos de cancelamento o plano cobre.
                 </p>
-                <a href="/seguro-cancelamento" class="btn-primary mt-8">Como funciona</a>
+                <a href="#cotacao" data-home-cta="cancellation" class="btn-primary mt-8">Cotar e conferir cancelamento →</a>
+                <a href="/seguro-cancelamento" class="mt-3 block text-sm font-semibold text-sunset-deep underline">Entenda como funciona</a>
             </div>
             <ol class="space-y-4">
                 {
@@ -204,7 +235,7 @@ const faqLd = {
         <div class="flex flex-wrap items-end justify-between gap-6">
             <div>
                 <span class="eyebrow">Guias</span>
-                <h2 class="mt-4">Guias para <span class="accent">planejar sua viagem</span></h2>
+                <h2 class="mt-4">Guias de viagem <span class="accent">para brasileiros</span></h2>
             </div>
             <a href="/blog" class="btn-ghost">Todos os guias</a>
         </div>
@@ -217,7 +248,7 @@ const faqLd = {
     <section class="container-vg mt-24 grid gap-12 lg:grid-cols-[1fr_1.6fr]">
         <div>
             <span class="eyebrow">Perguntas frequentes</span>
-            <h2 class="mt-4">Respostas <span class="accent">diretas</span></h2>
+            <h2 class="mt-4">Dúvidas antes de <span class="accent">contratar o seguro</span></h2>
         </div>
         <div class="divide-y divide-ink/10 border-y border-ink/10">
             {
@@ -234,5 +265,36 @@ const faqLd = {
         </div>
     </section>
 
-    <CtaBanner />
+    <section class="container-vg mt-24">
+        <div class="grid items-center gap-8 rounded-[2rem] bg-ink px-8 py-12 text-paper sm:px-14 md:grid-cols-[1.5fr_auto]">
+            <div>
+                <h2 class="text-paper">Sua próxima viagem começa no Brasil. <span class="accent !text-sunset">Viaje com proteção.</span></h2>
+                <p class="mt-4 max-w-xl text-paper/75">Faça uma cotação gratuita, compare os preços em reais e escolha a cobertura que faz sentido para sua viagem. Contrate online pela HelloSafe quando estiver pronto.</p>
+            </div>
+            <a href="#cotacao" data-home-cta="final" class="btn-sunset px-8 py-4 text-base">Cotar meu seguro viagem</a>
+        </div>
+    </section>
 </Layout>
+
+<script>
+    // Só mede cliques explícitos de CTA, sem transmitir informações da cotação
+    // ou dados pessoais. O funil da HelloSafe continua a emitir os eventos existentes.
+    type AnalyticsWindow = Window & { vgConsent?: { analytics: boolean }; gtag?: (...args: unknown[]) => void; dataLayer?: unknown[] };
+    document.addEventListener('click', (event) => {
+        if (!(event.target instanceof Element)) return;
+        const link = event.target.closest<HTMLAnchorElement>('a[data-home-cta], a[data-cta="mobile-bar"]');
+        if (!link) return;
+        const w = window as AnalyticsWindow;
+        let consent = w.vgConsent?.analytics === true;
+        if (!w.vgConsent) {
+            try { consent = JSON.parse(localStorage.getItem('vg-consent') ?? 'null')?.analytics === true; } catch {}
+        }
+        if (!consent) return;
+        const fields = { cta_position: link.dataset.homeCta || 'mobile', ...(link.dataset.homeDestination ? { destination_code: link.dataset.homeDestination } : {}) };
+        if (typeof w.gtag === 'function') w.gtag('event', 'homepage_quote_cta_click', fields);
+        else {
+            w.dataLayer = w.dataLayer || [];
+            w.dataLayer.push({ event: 'homepage_quote_cta_click', ...fields });
+        }
+    });
+</script>
