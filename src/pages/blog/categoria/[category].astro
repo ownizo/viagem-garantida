@@ -4,6 +4,7 @@ import Layout from '../../../layouts/Layout.astro';
 import PageHeader from '../../../components/PageHeader.astro';
 import ArticleCard from '../../../components/ArticleCard.astro';
 import CategoryNav from '../../../components/CategoryNav.astro';
+import ArticleSalesCta from '../../../components/ArticleSalesCta.astro';
 import CtaBanner from '../../../components/CtaBanner.astro';
 import { CATEGORIES, type CategoryKey } from '../../../site';
 
@@ -16,10 +17,11 @@ const label = CATEGORIES[category];
 const posts = (await getCollection('blog', (p) => p.data.category === category)).sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
 ---
 
-<Layout title={`Seguro de viagem — guias: ${label}`} description={`Guias práticos de seguro de viagem: ${label.toLowerCase()}. O que verificar nas coberturas antes de comparar e contratar.`}>
+<Layout articleQuoteHref={'/cotacao'} title={`Seguro de viagem — guias: ${label}`} description={`Guias práticos de seguro de viagem: ${label.toLowerCase()}. O que verificar nas coberturas antes de comparar e contratar.`}>
     <PageHeader eyebrow="Guias" title={label}>
         <CategoryNav active={category} />
     </PageHeader>
+    <div class="container-vg mb-10"><ArticleSalesCta position="listing" /></div>
     <section class="container-vg">
         {
             posts.length ? (

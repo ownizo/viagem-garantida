@@ -11,13 +11,14 @@ import { SITE, SOCIAL } from '../site';
 
 interface Props {
     title: string;
+    articleQuoteHref?: string;
     description?: string;
     type?: 'website' | 'article';
     jsonLd?: Record<string, unknown> | Record<string, unknown>[];
     noindex?: boolean;
 }
 
-const { title, description = SITE.description, type = 'website', jsonLd, noindex = false } = Astro.props;
+const { title, description = SITE.description, type = 'website', jsonLd, noindex = false, articleQuoteHref } = Astro.props;
 // Com build.format 'file' o pathname de build pode vir como /pagina.html ou /.html: normalizar para URLs limpos.
 const cleanPath = Astro.url.pathname.replace(/(index)?\.html$/, '').replace(/\/+$/, '') || '/';
 const canonical = new URL(cleanPath, SITE.url).toString().replace(/\/$/, cleanPath === '/' ? '/' : '');
@@ -96,7 +97,7 @@ const ldBlocks = [orgLd, ...(isHome ? [siteLd] : []), ...(jsonLd ? (Array.isArra
     </head>
     <body class="flex min-h-screen flex-col">
         <a href="#conteudo" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded-full focus:bg-ink focus:px-4 focus:py-2 focus:text-paper">Pular para o conteúdo</a>
-        <Header />
+        <Header articleQuoteHref={articleQuoteHref} />
         <main id="conteudo" class="grow"><slot /></main>
         <Footer />
         <MobileCta />

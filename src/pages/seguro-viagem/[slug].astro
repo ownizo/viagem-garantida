@@ -1,7 +1,7 @@
 ---
 import { getCollection, render } from 'astro:content';
 import Layout from '../../layouts/Layout.astro';
-import CtaBanner from '../../components/CtaBanner.astro';
+import ArticleSalesCta from '../../components/ArticleSalesCta.astro';
 import DirectAnswer from '../../components/DirectAnswer.astro';
 import PrecoReferencia from '../../components/PrecoReferencia.astro';
 import { REGIONS, SITE } from '../../site';
@@ -44,7 +44,7 @@ const ld = [
 ];
 ---
 
-<Layout title={d.data.seoTitle ?? d.data.title} description={d.data.description} type="article" jsonLd={ld}>
+<Layout articleQuoteHref={quoteHref} title={d.data.seoTitle ?? d.data.title} description={d.data.description} type="article" jsonLd={ld}>
     <article>
         <header class="paper-grain">
             <div class="container-vg grid gap-10 pb-12 pt-14 sm:pt-20 lg:grid-cols-[1.5fr_1fr] lg:items-end">
@@ -62,7 +62,7 @@ const ld = [
                     <p class="text-xs font-semibold uppercase tracking-[0.18em] text-ink/50">Documentos e cobertura</p>
                     <p class="mt-2 font-semibold">Confira os requisitos para o seu passaporte e visto.</p>
                     <p class="mt-3 text-sm leading-relaxed text-ink-soft">{d.data.summary}</p>
-                    <a href={quoteHref} data-cta="hero" class="btn-sunset mt-6 w-full">Ver preço para {d.data.country}</a>
+                    <div class="mt-6"><ArticleSalesCta href={quoteHref} position="top" /></div>
                 </div>
             </div>
         </header>
@@ -85,6 +85,7 @@ const ld = [
                     </ul>
                 </section>
                 <div class="prose-vg mt-10"><Content /></div>
+                <div class="mt-10"><ArticleSalesCta href={quoteHref} position="body" /></div>
                 {d.data.priceRef && <PrecoReferencia />}
 
                 {
@@ -110,7 +111,7 @@ const ld = [
                 </p>
             </div>
             <aside class="hidden lg:block">
-                <div class="sticky top-28 space-y-6">
+                <div class="sticky top-28 max-h-[calc(100vh-8rem)] overflow-y-auto space-y-6 p-1"><ArticleSalesCta href={quoteHref} position="aside" />
                     {
                         toc.length > 0 && (
                             <nav aria-label="Nesta página">
@@ -127,15 +128,12 @@ const ld = [
                             </nav>
                         )
                     }
-                    <div class="rounded-3xl bg-ink p-6 text-paper">
-                        <p class="font-semibold">Vai para {d.data.country}?</p>
-                        <p class="mt-2 text-sm text-paper/70">Compare preços e coberturas dos seguros disponíveis para a sua viagem e contrate aqui mesmo.</p>
-                        <a href={quoteHref} class="btn-sunset mt-5 w-full">Ver preço e contratar</a>
-                    </div>
+
                 </div>
             </aside>
         </div>
     </article>
+    <div class="container-vg mt-16"><ArticleSalesCta href={quoteHref} position="final" /></div>
 
     {
         related.length > 0 && (
@@ -171,5 +169,4 @@ const ld = [
         </ul>
     </section>
 
-    <CtaBanner title={`Compare seguros para ${d.data.country}`} />
 </Layout>

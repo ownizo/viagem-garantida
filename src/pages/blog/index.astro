@@ -5,16 +5,18 @@ import Layout from '../../layouts/Layout.astro';
 import PageHeader from '../../components/PageHeader.astro';
 import ArticleCard from '../../components/ArticleCard.astro';
 import CategoryNav from '../../components/CategoryNav.astro';
+import ArticleSalesCta from '../../components/ArticleSalesCta.astro';
 import CtaBanner from '../../components/CtaBanner.astro';
 
 const posts = (await getCollection('blog')).sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
 const [lead, ...rest] = posts;
 ---
 
-<Layout title="Guias de seguro de viagem" description="Guias práticos sobre seguros de viagem para famílias, estudantes, destinos asiáticos e sul-americanos, coberturas médicas e cancelamento.">
+<Layout articleQuoteHref={'/cotacao'} title="Guias de seguro de viagem" description="Guias práticos sobre seguros de viagem para famílias, estudantes, destinos asiáticos e sul-americanos, coberturas médicas e cancelamento.">
     <PageHeader eyebrow="Guias" title="O que conferir" accent="antes de partir">
         <CategoryNav />
     </PageHeader>
+    <div class="container-vg mb-10"><ArticleSalesCta position="listing" /></div>
 
     <GuideFinder />
     <section class="container-vg">
