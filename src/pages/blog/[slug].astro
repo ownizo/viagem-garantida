@@ -2,7 +2,7 @@
 import { getCollection, render } from 'astro:content';
 import Layout from '../../layouts/Layout.astro';
 import ArticleCard from '../../components/ArticleCard.astro';
-import CtaBanner from '../../components/CtaBanner.astro';
+import ArticleSalesCta from '../../components/ArticleSalesCta.astro';
 import ProductPicks from '../../components/ProductPicks.astro';
 import DirectAnswer from '../../components/DirectAnswer.astro';
 import QuoteSection from '../../components/QuoteSection.astro';
@@ -24,7 +24,7 @@ const related = all
     .sort((a, b) => Number(b.data.category === post.data.category) - Number(a.data.category === post.data.category))
     .slice(0, 3);
 
-const quoteHref = post.data.purpose ? `/cotacao?purpose=${post.data.purpose}` : '/cotacao';
+const quoteHref = post.data.quoteWidget ? '#comparar-aqui' : post.data.purpose ? `/cotacao?purpose=${encodeURIComponent(post.data.purpose)}` : '/cotacao';
 const dateFmt = new Intl.DateTimeFormat('pt-BR', { day: 'numeric', month: 'long', year: 'numeric' });
 const articleLd = {
     '@context': 'https://schema.org',
@@ -47,7 +47,7 @@ const crumbs = breadcrumbLd([
 ]);
 ---
 
-<Layout title={post.data.seoTitle ?? post.data.title} description={post.data.description} type="article" jsonLd={[articleLd, crumbs, ...(post.data.faqs.length ? [faqLd(post.data.faqs)] : [])]}>
+<Layout articleQuoteHref={quoteHref} title={post.data.seoTitle ?? post.data.title} description={post.data.description} type="article" jsonLd={[articleLd, crumbs, ...(post.data.faqs.length ? [faqLd(post.data.faqs)] : [])]}>
     <article>
         <header class="paper-grain">
             <div class="container-vg pb-12 pt-14 sm:pt-20">
@@ -63,6 +63,7 @@ const crumbs = breadcrumbLd([
                 </p>
             </div>
         </header>
+        <div class="container-vg mb-8"><ArticleSalesCta href={quoteHref} position="top" /></div>
 
         {post.data.answer && <DirectAnswer text={post.data.answer} />}
         {post.data.quoteWidget && <QuoteSection purpose={post.data.purpose ?? ''} heading={post.data.quoteHeading} />}
@@ -72,6 +73,7 @@ const crumbs = breadcrumbLd([
         <div class="container-vg grid gap-14 lg:grid-cols-[1fr_260px]">
             <div class="min-w-0 max-w-[720px]">
                 <div class="prose-vg"><Content /></div>
+                <div class="mt-10"><ArticleSalesCta href={quoteHref} position="body" /></div>
                 {post.data.priceRef && <PrecoReferencia />}
                 {
                     post.data.faqs.length > 0 && (
@@ -93,7 +95,7 @@ const crumbs = breadcrumbLd([
                 }
             </div>
             <aside class="hidden lg:block">
-                <div class="sticky top-28 space-y-6">
+                <div class="sticky top-28 max-h-[calc(100vh-8rem)] overflow-y-auto space-y-6 p-1"><ArticleSalesCta href={quoteHref} position="aside" />
                     {
                         toc.length > 0 && (
                             <nav aria-label="Neste artigo">
@@ -110,20 +112,16 @@ const crumbs = breadcrumbLd([
                             </nav>
                         )
                     }
-                    <div class="rounded-3xl bg-ink p-6 text-paper">
-                        <p class="font-semibold">Vai viajar em breve?</p>
-                        <p class="mt-2 text-sm text-paper/70">Compare preços e coberturas em reais e contrate online, nesta mesma página.</p>
-                        <a href={quoteHref} data-cta="aside" class="btn-sunset mt-5 w-full">Ver preço e contratar</a>
-                    </div>
+
                 </div>
             </aside>
         </div>
     </article>
 
-    <section class="container-vg mt-24">
+    <div class="container-vg mt-16"><ArticleSalesCta href={quoteHref} position="final" /></div>
+    <section class="container-vg mt-12">
         <h2 class="text-2xl">Continue a ler</h2>
         <div class="mt-8 grid gap-5 md:grid-cols-3">{related.map((p) => <ArticleCard post={p} />)}</div>
     </section>
 
-    <CtaBanner />
 </Layout>
