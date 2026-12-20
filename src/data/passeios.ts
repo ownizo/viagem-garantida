@@ -71,6 +71,8 @@ export const PASSEIOS = {
         spotsLeft: 'Restam {n} vagas',
         unavailable: 'Indisponível',
         bookFor: 'Reservar por {x} na Viator',
+        pickDateBasic: 'As datas destacadas têm disponibilidade. Escolha a data e os viajantes na Viator para ver o preço final.',
+        onViatorBasic: 'Na Viator, escolha {date} e o número de viajantes para ver o preço final, com impostos e taxas.',
         onViator: 'Na Viator, escolha {date}{time} e os mesmos viajantes. O total inclui os impostos e taxas mostrados pela Viator.',
         at: ' às {t}',
         prev: 'Mês anterior',

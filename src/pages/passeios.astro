@@ -7,10 +7,14 @@ import Layout from '../layouts/Layout.astro';
 import { PASSEIOS, POPULAR_PLACES } from '../data/passeios';
 import { breadcrumbLd } from '../lib/seo';
 import { SITE } from '../site';
+import { env } from '../lib/insurance/env';
 
 const x = PASSEIOS;
 const base = '/passeios';
-const config = { intl: 'pt-BR', defaultCurrency: 'BRL', compare: '/cotacao', base, s: x };
+// Conta Viator de acesso básico (afiliado): sem preço exato por data (/availability/check) nem avaliações (/reviews/product).
+// Quando a Viator der acesso completo, definir VIATOR_FULL_ACCESS=true na Netlify e publicar de novo.
+const fullAccess = env('VIATOR_FULL_ACCESS') === 'true';
+const config = { intl: 'pt-BR', defaultCurrency: 'BRL', compare: '/cotacao', base, s: x, fullAccess };
 const jsonLd = [
     {
         '@context': 'https://schema.org',
@@ -88,7 +92,7 @@ const jsonLd = [
     type OptionPrice = { optionCode: string; startTime: string | null; available: boolean; total: number | null; totalBefore: number | null; remaining: number | null };
     type Review = { rating: number; title: string; text: string; author: string; date: string; provider: string; photos: string[]; translated: boolean };
     type Dest = { id: string; name: string; path: string };
-    type Config = { intl: string; defaultCurrency: string; compare: string; base: string; s: PasseiosStrings };
+    type Config = { intl: string; defaultCurrency: string; compare: string; base: string; s: PasseiosStrings; fullAccess: boolean };
 
     const cfg = JSON.parse(document.getElementById('exp-config')!.textContent!) as Config;
     const s = cfg.s;
@@ -371,7 +375,7 @@ const jsonLd = [
                 </div>
               </article>`;
             initBooking(p);
-            loadReviews(p.code, 1, p.rating);
+            if (cfg.fullAccess) loadReviews(p.code, 1, p.rating);
         } catch {
             if (my !== seq) return;
             detailEl.innerHTML = back + `<div class="mt-6">${notice(s.states.errTitle, s.states.errBody)}</div>`;
@@ -464,12 +468,14 @@ const jsonLd = [
             ? `<a href="${esc(bk.p.url)}" target="_blank" rel="sponsored noopener" class="btn-sunset mt-5 w-full justify-center">${esc(chosen && chosen.total != null ? fill(b.bookFor, { x: money(chosen.total, bk.result!.currency)! }) : s.detail.book)} ↗</a>`
             : '';
         const hint = chosen && bk.date ? `<p class="mt-2 text-xs leading-relaxed text-ink-soft">${esc(fill(b.onViator, { date: fmtDate(bk.date), time: chosen.startTime ? fill(b.at, { t: chosen.startTime }) : '' }))}</p>` : '';
+        const basicHint = bk.date ? fill(b.onViatorBasic, { date: fmtDate(bk.date) }) : b.pickDateBasic;
         el.innerHTML = `<p class="text-xs font-bold uppercase tracking-[0.2em] text-sunset-deep">${esc(b.title)}</p>
             <div class="mt-3 flex items-center justify-between"><button type="button" data-month="-1" aria-label="${esc(b.prev)}" class="flex h-9 w-9 items-center justify-center rounded-full hover:bg-sky">‹</button><span class="text-sm font-bold">${esc(monthName)}</span><button type="button" data-month="1" aria-label="${esc(b.next)}" class="flex h-9 w-9 items-center justify-center rounded-full hover:bg-sky">›</button></div>
             <div class="mt-2 grid grid-cols-7 gap-1 text-center text-xs">${weekdays.map((w) => `<span class="py-1 uppercase text-ink-soft">${esc(w)}</span>`).join('')}${cells}</div>
             ${!bk.dates ? `<p class="mt-2 text-xs text-ink-soft">${esc(b.loadingDates)}</p>` : bk.dates.size === 0 ? `<p class="mt-2 text-xs text-ink-soft">${esc(b.noDates)}</p>` : ''}
-            <div class="mt-4 space-y-2 border-t border-ink/10 pt-4">${paxRows}</div>
-            <div class="mt-4 border-t border-ink/10 pt-4">${prices}</div>${cta}${hint}`;
+            ${cfg.fullAccess
+                ? `<div class="mt-4 space-y-2 border-t border-ink/10 pt-4">${paxRows}</div><div class="mt-4 border-t border-ink/10 pt-4">${prices}</div>${cta}${hint}`
+                : `<p class="mt-4 border-t border-ink/10 pt-4 text-sm text-ink-soft">${esc(basicHint)}</p>${cta}`}`;
     }
 
     /* ---------- traveller reviews and photos: loaded in the browser only, never in the page source ---------- */
@@ -537,7 +543,7 @@ const jsonLd = [
             const mo = t.closest<HTMLButtonElement>('[data-month]');
             if (mo) { const n = bk.m + Number(mo.dataset.month); bk.y += n < 0 ? -1 : n > 11 ? 1 : 0; bk.m = (n + 12) % 12; return drawBooking(); }
             const day = t.closest<HTMLButtonElement>('[data-day]');
-            if (day && !day.disabled) { bk.date = day.dataset.day!; return checkPrice(); }
+            if (day && !day.disabled) { bk.date = day.dataset.day!; return cfg.fullAccess ? checkPrice() : drawBooking(); }
             const px = t.closest<HTMLButtonElement>('[data-pax]');
             if (px && !px.disabled) { const k = px.dataset.pax!; bk.pax[k] = Math.max(0, (bk.pax[k] ?? 0) + Number(px.dataset.delta)); if (bk.date) return checkPrice(); return drawBooking(); }
             const opt = t.closest<HTMLButtonElement>('[data-opt]');
