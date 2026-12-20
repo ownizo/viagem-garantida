@@ -1,0 +1,123 @@
+---
+import Layout from '../layouts/Layout.astro';
+import ArticleSalesCta from '../components/ArticleSalesCta.astro';
+import { COUNTRIES } from '../lib/countries';
+import { breadcrumbLd } from '../lib/seo';
+import { supportedCurrencies } from '../lib/travel-planner';
+---
+<Layout title="Calculadora de viagem internacional em reais" description="Calcule passagens, hospedagem, alimentação, passeios, seguro e câmbio para viagens saindo do Brasil. Use seus preços e a PTAX do Banco Central." articleQuoteHref="/cotacao" jsonLd={breadcrumbLd([['Início','/'],['Planejar','/planejar'],['Calculadora de viagem','/calculadora-viagem']])}>
+    <section class="container-vg pt-12 pb-8">
+        <p class="eyebrow">Planejamento financeiro</p>
+        <h1 class="mt-4 max-w-4xl">Quanto vai custar <span class="accent">sua viagem internacional?</span></h1>
+        <p class="mt-4 max-w-3xl text-ink-soft">Monte o orçamento em reais com os preços que você encontrou. A ferramenta não pesquisa tarifas de voos ou hotéis e não inventa médias. Utilize os valores completos, incluindo taxas cobradas pelos fornecedores.</p>
+    </section>
+    <div class="container-vg grid gap-6 lg:grid-cols-[1.4fr_1fr]" id="budget">
+        <div class="card space-y-6">
+            <section>
+                <h2 class="text-xl">Sua viagem</h2>
+                <div class="mt-4 grid gap-4 sm:grid-cols-3">
+                    <label class="block">Destino<select class="field" id="budget-destination">{COUNTRIES.filter(c=>c.code !== 'BR').map(c=><option value={c.code} selected={c.code==='PT'}>{c.name}</option>)}</select></label>
+                    <label>Viajantes<input id="travelers" class="field" type="number" min="1" max="100" step="1" value="2" /></label>
+                    <label>Dias<input id="days" class="field" type="number" min="1" max="366" step="1" value="10" /></label>
+                    <label>Noites de hospedagem<input id="nights" class="field" type="number" min="0" max="366" step="1" value="9" /></label>
+                    <label>Moeda local<select id="budget-currency" class="field">{supportedCurrencies.map(c=><option value={c} selected={c==='EUR'}>{c}</option>)}<option value="OTHER">Outra (câmbio manual)</option><option value="BRL">BRL</option></select></label>
+                </div>
+            </section>
+            <section class="border-t border-ink/10 pt-5">
+                <h2 class="text-xl">Despesas já orçadas em reais (grupo inteiro)</h2>
+                <div class="mt-4 grid gap-4 sm:grid-cols-2">
+                    <label>Passagens ida e volta (R$)<input id="flights" class="field" type="number" min="0" step="0.01" value="0" /></label>
+                    <label>Seguro viagem (R$)<input id="insurance" class="field" type="number" min="0" step="0.01" value="0" /></label>
+                    <label>Outras reservas em reais (R$)<input id="otherBRL" class="field" type="number" min="0" step="0.01" value="0" /></label>
+                </div>
+                <p class="mt-3 text-sm text-ink-soft">Ainda não tem o preço do seguro? <a id="budget-quote-inline" href="/cotacao?residencia=BR&destinos=PT" class="underline font-semibold text-sunset-deep">Faça uma cotação real</a>. Depois inclua o valor da oferta escolhida.</p>
+            </section>
+            <section class="border-t border-ink/10 pt-5">
+                <h2 class="text-xl">Despesas na moeda selecionada</h2>
+                <div class="mt-4 grid gap-4 sm:grid-cols-2">
+                    <label>Hospedagem por noite (grupo)<input id="hotelPerNight" class="field" type="number" min="0" step="0.01" value="0" /></label>
+                    <label>Alimentação e transporte por dia, por pessoa<input id="dailyPerPerson" class="field" type="number" min="0" step="0.01" value="0" /></label>
+                    <label>Passeios e demais gastos (grupo)<input id="activities" class="field" type="number" min="0" step="0.01" value="0" /></label>
+                </div>
+                <div class="mt-5 grid gap-4 sm:grid-cols-2">
+                    <label>Reais por unidade de moeda<input id="exchangeRate" class="field" type="number" min="0.000001" step="any" placeholder="Cotação do seu banco" /></label>
+                    <label>Spread, impostos e tarifas estimados (%)<input id="exchangeMarkup" class="field" type="number" min="0" max="100" step="0.01" value="0" /></label>
+                </div>
+                <button id="budget-ptax" type="button" class="btn-ghost mt-3">Buscar referência PTAX</button>
+                <p id="budget-rate-status" class="mt-2 text-sm text-ink-soft" aria-live="polite">Use a cotação efetiva do seu banco. A PTAX do Banco Central é uma referência, não um preço de compra; acrescente ou já inclua os custos, sem duplicá-los.</p>
+                <p class="mt-2 text-xs"><a class="underline" href="https://dadosabertos.bcb.gov.br/dataset/taxas-de-cambio-todos-os-boletins-diarios">Fonte pública: Banco Central do Brasil</a>.</p>
+            </section>
+            <label class="block border-t border-ink/10 pt-5">Reserva para imprevistos (% do subtotal)<input id="reservePercent" type="number" class="field" min="0" max="100" step="1" value="10" /></label>
+        </div>
+        <aside class="space-y-5 lg:self-start lg:sticky lg:top-28">
+            <div class="card bg-ink text-paper" aria-live="polite">
+                <h2 class="text-xl text-paper">Orçamento estimado</h2>
+                <p id="budget-error" class="mt-3 text-sm text-paper/80">Informe os valores e a cotação.</p>
+                <dl class="mt-5 space-y-3">
+                    {[['domestic','Reservas em reais'],['converted','Despesas convertidas'],['reserve','Reserva para imprevistos'],['total','Total do grupo'],['perPerson','Por pessoa']].map(([key,label])=><div class:list={['flex justify-between gap-3',key==='total'?'border-t border-paper/30 pt-4 text-xl font-bold':'text-sm']}><dt>{label}</dt><dd id={'budget-'+key}>—</dd></div>)}
+                </dl>
+                <a id="budget-quote" data-cta="budget-quote" href="/cotacao?residencia=BR&destinos=PT" class="btn-sunset mt-6 w-full text-center">Comparar seguro viagem em reais</a>
+                <p class="mt-3 text-xs text-paper/70">A cotação é gratuita. A contratação é realizada pela HelloSafe. O total corresponde apenas aos dados que você informou.</p>
+            </div>
+            <p class="text-sm text-ink-soft">Para um roteiro com várias moedas, converta previamente os valores adicionais em reais e some em outras reservas. Não inclua uma despesa duas vezes. Os dados permanecem nesta página.</p>
+        </aside>
+    </div>
+    <section class="container-vg mt-10"><ArticleSalesCta position="final"/><p class="mt-4"><a class="underline" href="/planejar">Voltar às ferramentas de viagem</a> · <a class="underline" href="/blog/orcamento-viagem-internacional-iof-dolar">Entenda câmbio e IOF</a></p></section>
+</Layout>
+<script>
+    import { calculateBudget, type BudgetInput } from '../lib/travel-planner';
+    const input = (id:string) => document.getElementById(id) as HTMLInputElement;
+    const dest = document.getElementById('budget-destination') as HTMLSelectElement;
+    const currency = document.getElementById('budget-currency') as HTMLSelectElement;
+    const status = document.getElementById('budget-rate-status')!;
+    const button = document.getElementById('budget-ptax') as HTMLButtonElement;
+    const brl = new Intl.NumberFormat('pt-BR',{style:'currency',currency:'BRL'});
+    const keys = ['travelers','days','nights','flights','hotelPerNight','dailyPerPerson','activities','insurance','otherBRL','exchangeRate','exchangeMarkup','reservePercent'] as const;
+    const results = ['domestic','converted','reserve','total','perPerson'] as const;
+    const quote = () => {
+        for(const id of ['budget-quote','budget-quote-inline']) (document.getElementById(id) as HTMLAnchorElement).href='/cotacao?'+new URLSearchParams({residencia:'BR',destinos:dest.value});
+    };
+    function update() {
+        try {
+            if(keys.some(k=>!input(k).validity.valid||input(k).value==='')) throw new Error('Preencha todos os campos; use zero para despesas inexistentes.');
+            const data = Object.fromEntries(keys.map(k=>[k,input(k).valueAsNumber])) as unknown as BudgetInput;
+            const totals=calculateBudget(data);
+            for(const k of results) document.getElementById('budget-'+k)!.textContent=brl.format(totals[k]);
+            document.getElementById('budget-error')!.textContent='Estimativa com seus próprios valores.';
+        } catch(e) {
+            for(const k of results) document.getElementById('budget-'+k)!.textContent='—';
+            document.getElementById('budget-error')!.textContent=e instanceof Error?e.message:'Confira os valores.';
+        }
+    }
+    let requestId=0;
+    function changeCurrency(){
+        requestId++;
+        const isBRL=currency.value==='BRL';
+        input('exchangeRate').value=isBRL?'1':'';
+        input('exchangeRate').readOnly=isBRL;
+        if(isBRL) input('exchangeMarkup').value='0';
+        input('exchangeMarkup').readOnly=isBRL;
+        button.disabled=isBRL||currency.value==='OTHER';
+        status.textContent=isBRL?'Valores informados diretamente em reais.':'Informe a cotação efetiva ou consulte a PTAX de fechamento, se disponível.';
+        update();
+    }
+    button.addEventListener('click',async()=>{
+        const id=++requestId, code=currency.value;
+        button.disabled=true; status.textContent='Consultando o Banco Central…';
+        try{
+            const response=await fetch('/api/ptax?'+new URLSearchParams({currency:code}));
+            const data=await response.json();
+            if(id!==requestId)return;
+            if(!response.ok||data.currency!==code||!Number.isFinite(data.rate)||data.rate<=0)throw new Error();
+            input('exchangeRate').value=String(data.rate);
+            status.textContent='PTAX venda de fechamento em '+data.date.split('-').reverse().join('/')+'. Referência BCB; confirme spread e impostos do seu banco.';
+            update();
+        }catch{if(id===requestId)status.textContent='Não foi possível consultar a PTAX. Digite a taxa de câmbio do seu banco.';}
+        finally{if(id===requestId)button.disabled=false;}
+    });
+    input('exchangeRate').addEventListener('input',()=>{requestId++;button.disabled=currency.value==='BRL'||currency.value==='OTHER';status.textContent='Câmbio informado manualmente; confira os custos do banco.';});
+    keys.forEach(k=>input(k).addEventListener('input',update));
+    currency.addEventListener('change',changeCurrency);
+    dest.addEventListener('change',quote);
+    changeCurrency();quote();
+</script>

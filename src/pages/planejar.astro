@@ -23,9 +23,16 @@ const sources = [
 ];
 const checks = ['Certificados e passaportes conferidos', 'Vigência e países do roteiro conferidos', 'Telefone de assistência salvo offline', 'Documentos de reserva e cancelamento guardados', 'Contato de emergência compartilhado'];
 ---
-<Layout title="Planejador de seguro viagem" description="Compare coberturas por perfil, consulte fontes de entrada, estime o custo exposto ao cancelamento e monte seu checklist de viagem." jsonLd={breadcrumbLd([['Início','/'],['Planejador','/planejar']])}>
+<Layout title="Planejador de viagem internacional para brasileiros" description="Calcule orçamento em reais, dias Schengen e cancelamento. Consulte documentos, roteiros e confira o checklist de viagem." jsonLd={breadcrumbLd([['Início','/'],['Planejador','/planejar']])}>
 <article class="container-vg max-w-4xl space-y-10 pt-12">
-<h1>Planeje seu seguro viagem</h1>
+<h1>Planeje sua viagem internacional</h1>
+<p>Organize o orçamento, as datas e a documentação antes de comparar seguros de viagem para brasileiros.</p>
+<div class="grid gap-4 sm:grid-cols-2">
+    <a href="/calculadora-viagem" class="card hover:border-sunset"><h2 class="text-xl">Calculadora de viagem em reais</h2><p class="mt-2 text-sm">Passagens, hotel, gastos diários, seguro e câmbio de referência.</p></a>
+    <a href="/calculadora-schengen" class="card hover:border-sunset"><h2 class="text-xl">Calculadora Schengen</h2><p class="mt-2 text-sm">Confira os dias da sua estadia pela regra móvel de 90 em 180.</p></a>
+    <a href="/blog/calendario-feriados-viagens-2027-brasil" class="card hover:border-sunset"><h2 class="text-xl">Feriados de 2027</h2><p class="mt-2 text-sm">Planeje as viagens e possíveis feriadões do calendário brasileiro.</p></a>
+    <a href="/viagens-internacionais" class="card hover:border-sunset"><h2 class="text-xl">Guias de viagens internacionais</h2><p class="mt-2 text-sm">Roteiros, documentação, cruzeiros e muito mais.</p></a>
+</div>
 <section class="card space-y-4">
 <h2>Que cobertura comparar?</h2>
 <label class="block">País de residência<select class="field" id="plan-res">{COUNTRIES.map(c=><option value={c.code} selected={c.code===DEFAULT_RESIDENCE}>{c.name}</option>)}</select></label>

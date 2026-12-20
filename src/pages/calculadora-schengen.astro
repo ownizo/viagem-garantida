@@ -1,0 +1,52 @@
+---
+import Layout from '../layouts/Layout.astro';
+import ArticleSalesCta from '../components/ArticleSalesCta.astro';
+import { breadcrumbLd } from '../lib/seo';
+---
+<Layout title="Calculadora Schengen: 90 dias em 180" description="Confira a duração planejada e as estadias anteriores no espaço Schengen por dia, com base na regra móvel de 90 dias em 180." articleQuoteHref="/cotacao" jsonLd={breadcrumbLd([['Início','/'],['Planejar','/planejar'],['Calculadora Schengen','/calculadora-schengen']])}>
+    <article class="container-vg max-w-4xl pt-12 space-y-6">
+        <p class="eyebrow">Documentação</p>
+        <h1>Calculadora dos 90 dias no espaço Schengen</h1>
+        <p>Para estadias curtas sujeitas à regra de 90 dias em qualquer período de 180 dias, conte cada dia de presença, incluindo entrada e saída. Informe todas as estadias anteriores relevantes. Não use esta ferramenta para períodos cobertos por autorização de residência ou visto de longa duração, nem para vistos com prazo autorizado inferior.</p>
+        <form id="schengen-form" class="card space-y-5">
+            <h2 class="text-xl">Estadias anteriores</h2>
+            <p class="text-sm text-ink-soft">Inclua todas as entradas e saídas nos 179 dias anteriores à nova entrada. Se não houve viagens anteriores, deixe a lista vazia.</p>
+            <div id="prior-list" class="space-y-3"></div>
+            <button type="button" class="btn-ghost" id="add-stay">+ Adicionar estadia anterior</button>
+            <template id="prior-template"><fieldset class="grid gap-3 sm:grid-cols-[1fr_1fr_auto] items-end"><legend class="sr-only">Estadia anterior</legend><label>Entrada<input name="prior-entry" type="date" class="field" required /></label><label>Saída<input name="prior-exit" type="date" class="field" required /></label><button class="btn-ghost remove-stay" type="button">Remover</button></fieldset></template>
+            <h2 class="text-xl border-t border-ink/10 pt-5">Nova viagem</h2>
+            <div class="grid gap-3 sm:grid-cols-2"><label>Entrada planejada<input id="new-entry" type="date" class="field" required /></label><label>Saída planejada<input id="new-exit" type="date" class="field" required /></label></div>
+            <button type="submit" class="btn-primary">Calcular dias</button>
+            <div class="rounded-xl bg-sand/60 p-4" aria-live="polite" id="schengen-result">Preencha as datas e clique para calcular.</div>
+            <p class="text-sm text-ink-soft">Estimativa informativa; não constitui autorização de entrada ou permanência. Valide o resultado na <a class="underline" href="https://ec.europa.eu/assets/home/visa-calculator-2/calculator.htm">calculadora oficial da Comissão Europeia</a> e confira as regras do seu documento de viagem.</p>
+        </form>
+        <ArticleSalesCta position="final"/>
+        <p class="text-sm"><a class="underline" href="/blog/etias-ees-brasileiros">ETIAS e EES para brasileiros</a> · <a class="underline" href="/blog/seguro-viagem-europa-brasileiros">Seguro viagem na Europa</a> · <a class="underline" href="/planejar">Outras ferramentas</a></p>
+    </article>
+</Layout>
+<script>
+    import { checkSchengen } from '../lib/travel-planner';
+    const form=document.getElementById('schengen-form') as HTMLFormElement;
+    const list=document.getElementById('prior-list')!;
+    const template=document.getElementById('prior-template') as HTMLTemplateElement;
+    const result=document.getElementById('schengen-result')!;
+    const add=document.getElementById('add-stay') as HTMLButtonElement;
+    const stale=()=>{result.textContent='Datas alteradas. Calcule novamente.';};
+    add.addEventListener('click',()=>{
+        if(list.children.length>=30)return;
+        const row=template.content.cloneNode(true) as DocumentFragment;
+        row.querySelector('button')!.addEventListener('click',e=>{(e.currentTarget as HTMLElement).closest('fieldset')!.remove();add.disabled=false;stale();});
+        list.append(row);add.disabled=list.children.length>=30;stale();
+    });
+    form.addEventListener('input',stale);
+    form.addEventListener('submit',e=>{
+        e.preventDefault();
+        try{
+            const prior=[...list.querySelectorAll('fieldset')].map(r=>({entry:r.querySelector<HTMLInputElement>('[name=prior-entry]')!.value,exit:r.querySelector<HTMLInputElement>('[name=prior-exit]')!.value}));
+            const planned={entry:(document.getElementById('new-entry') as HTMLInputElement).value,exit:(document.getElementById('new-exit') as HTMLInputElement).value};
+            const data=checkSchengen(prior,planned);
+            const summary='Nova estadia: '+data.plannedDays+' dias. Dias anteriores na janela de entrada: '+data.usedOnEntry+'. Maior total em uma janela de 180 dias: '+data.peak+'. ';
+            result.textContent=summary+(data.firstExcess?'O primeiro dia que supera 90 dias é '+data.firstExcess.split('-').reverse().join('/')+'. Revise o roteiro.':'O roteiro informado está dentro do limite numérico de 90/180. Confira as demais condições.');
+        }catch(err){result.textContent=err instanceof Error?err.message:'Confira as datas.';}
+    });
+</script>
