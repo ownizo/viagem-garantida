@@ -2,6 +2,8 @@
 import { getCollection, render } from 'astro:content';
 import Layout from '../../layouts/Layout.astro';
 import ArticleSalesCta from '../../components/ArticleSalesCta.astro';
+import ExperienceCta from '../../components/ExperienceCta.astro';
+import { experienceSearchHref } from '../../data/experiencias';
 import DirectAnswer from '../../components/DirectAnswer.astro';
 import PrecoReferencia from '../../components/PrecoReferencia.astro';
 import { REGIONS, SITE } from '../../site';
@@ -85,7 +87,7 @@ const ld = [
                     </ul>
                 </section>
                 <div class="prose-vg mt-10"><Content /></div>
-                <div class="mt-10"><ArticleSalesCta href={quoteHref} position="body" /></div>
+                <div class="mt-10"><ArticleSalesCta href={quoteHref} position="body" /></div><div class="mt-5"><ExperienceCta href={experienceSearchHref(d.data.country)} position="insurance-destination" title={`O que fazer em ${d.data.country}?`} label="Encontrar experiências" /></div>
                 {d.data.priceRef && <PrecoReferencia />}
 
                 {

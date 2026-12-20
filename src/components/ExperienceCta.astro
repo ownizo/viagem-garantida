@@ -1,0 +1,8 @@
+---
+interface Props { href?: string; title?: string; body?: string; label?: string; position?: string; }
+const { href='/passeios', title='O melhor da viagem está no que você vive', body='Encontre passeios, ingressos, bate-voltas e traslados. Compare avaliações, datas e valores em reais e reserve pela Viator.', label='Encontrar meus passeios', position='cross-sell' } = Astro.props;
+---
+<aside class="experience-cta" aria-label="Passeios e experiências">
+    <div><h2 class="!text-xl sm:!text-2xl">{title}</h2><p class="mt-2 text-sm leading-relaxed text-ink-soft">{body}</p><p class="mt-2 text-xs text-ink-soft">Reserva e pagamento na Viator · Confira as condições de cada atividade.</p></div>
+    <a class="btn-experience shrink-0" href={href} data-experience-cta={position}>{label} →</a>
+</aside>

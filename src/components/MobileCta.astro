@@ -2,10 +2,11 @@
 // Barra fixa no celular com a chamada à ação principal da página. Repete o link e o texto do botão principal
 // da página (data-cta="hero" | "picks" | "aside"), para abrir o comparador com o tipo de viagem certo.
 // Fica escondida enquanto o comparador está na tela, depois de o visitante o usar e com o aviso de cookies aberto.
+const experiencePage = /^\/passeios(?:\/|\.html|$)/.test(Astro.url.pathname);
 ---
 
-<div id="mobile-cta" inert class="fixed inset-x-0 bottom-0 z-30 translate-y-full border-t border-ink/10 bg-paper/95 px-4 pb-[calc(0.75rem+env(safe-area-inset-bottom))] pt-3 backdrop-blur-md transition-transform duration-300 motion-reduce:transition-none md:hidden">
-    <a href="/cotacao" data-cta="mobile-bar" class="btn-sunset w-full whitespace-nowrap px-4 py-3.5 text-[clamp(0.8rem,4.1vw,1rem)]">Ver preço e contratar</a>
+<div id="mobile-cta" data-experience-page={experiencePage ? 'true' : 'false'} inert class="fixed inset-x-0 bottom-0 z-30 translate-y-full border-t border-ink/10 bg-paper/95 px-4 pb-[calc(0.75rem+env(safe-area-inset-bottom))] pt-3 backdrop-blur-md transition-transform duration-300 motion-reduce:transition-none md:hidden">
+    {experiencePage ? <a href="/passeios" data-experience-cta="mobile-experience" class="btn-experience w-full px-4 py-3.5">Encontrar passeios</a> : <a href="/cotacao" data-cta="mobile-bar" class="btn-sunset w-full whitespace-nowrap px-4 py-3.5 text-[clamp(0.8rem,4.1vw,1rem)]">Ver preço e contratar</a>}
 </div>
 
 <script>
@@ -13,7 +14,26 @@
     const link = bar?.querySelector('a');
     const form = document.getElementById('quote-widget');
     const cookie = document.getElementById('cookie-banner');
-    if (bar && link && !(form && /^\/cotacao(\.html)?\/?$/.test(location.pathname))) {
+    if (bar && link && bar.dataset.experiencePage === 'true') {
+        const refresh = () => {
+            const catalogue = /^\/passeios(?:\.html)?\/?$/.test(location.pathname);
+            const product = catalogue && new URLSearchParams(location.search).has('p');
+            const booking = document.getElementById('reservar-passeio');
+            const bookingVisible = booking && booking.getBoundingClientRect().top < innerHeight - 80 && booking.getBoundingClientRect().bottom > 90;
+            const on = scrollY > 320 && (!product || Boolean(booking)) && !bookingVisible && !(cookie && !cookie.classList.contains('hidden'));
+            const hero = document.querySelector<HTMLAnchorElement>('[data-experience-cta="destination-hero"]');
+            link.href = product ? '#reservar-passeio' : catalogue ? '#buscar-passeios' : hero?.getAttribute('href') || '/passeios';
+            link.textContent = product ? 'Ver datas e reservar' : catalogue ? 'Buscar outros passeios' : 'Consultar datas e reservar';
+            bar.classList.toggle('translate-y-full', !on); bar.inert = !on;
+            document.body.classList.toggle('has-mobile-cta', Boolean(on));
+        };
+        link.addEventListener('click', event => { if (link.hash && !document.querySelector(link.hash)) event.preventDefault(); });
+        addEventListener('scroll', refresh, {passive:true});
+        addEventListener('vg:experience-navigation', refresh);
+        addEventListener('vg:consent', refresh);
+        new MutationObserver(refresh).observe(document.querySelector('main')!, {childList:true,subtree:true});
+        refresh();
+    } else if (bar && link && !(form && /^\/cotacao(\.html)?\/?$/.test(location.pathname))) {
         const article = document.querySelector<HTMLAnchorElement>('main a[data-cta="article-top"], main a[data-cta="article-listing"]');
         if (article) { link.setAttribute('href', article.getAttribute('href')!); link.textContent = article.textContent?.trim() ?? link.textContent; link.classList.add('article-sales-button'); }
         else if (form) link.setAttribute('href', document.getElementById('cotacao') ? '#cotacao' : '#quote-widget');

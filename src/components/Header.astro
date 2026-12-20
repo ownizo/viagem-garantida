@@ -20,7 +20,7 @@ const quoteHref = articleQuoteHref ?? (isHome ? '#cotacao' : '/cotacao');
                         href={item.href}
                         class:list={[
                             'whitespace-nowrap text-sm font-medium transition hover:text-sunset-deep',
-                            path.startsWith(item.href) ? 'text-sunset-deep' : 'text-ink'
+                            path.startsWith(item.href) ? 'text-sunset-deep' : item.href === '/passeios' ? 'text-sunset-deep font-bold' : 'text-ink'
                         ]}
                     >
                         {item.label}
