@@ -435,6 +435,7 @@ const jsonLd = [
     function drawBooking() {
         const el = document.querySelector<HTMLElement>('[data-booking]');
         if (!el || !bk) return;
+        const previousScroll = el.querySelector('[data-price-options]')?.scrollTop ?? 0;
         const b = s.booking;
         const start = new Date(bk.y, bk.m, 1);
         const offset = (start.getDay() + 6) % 7;
@@ -464,10 +465,10 @@ const jsonLd = [
         else if (bk.state === 'error') prices = `<p class="text-sm text-ink-soft">${esc(b.error)}</p>`;
         else if (bk.result?.items.length) {
             const cur = bk.result.currency;
-            prices = `<ul class="space-y-2">${bk.result.items.map((it) => {
+            prices = `<p class="mb-2 text-sm font-semibold text-ink">Escolha um horário e uma opção</p><ul data-price-options tabindex="0" aria-label="Horários e preços disponíveis" class="max-h-64 space-y-2 overflow-y-auto overscroll-contain pr-1">${bk.result.items.map((it) => {
                 const key = `${it.optionCode}|${it.startTime}`;
                 const meta = [it.startTime ? fill(b.starts, { t: it.startTime }) : b.flexible, it.available && it.remaining != null && it.remaining <= 10 ? fill(b.spotsLeft, { n: it.remaining }) : '', it.available ? '' : b.unavailable].filter(Boolean).join(' · ');
-                return `<li><button type="button" data-opt="${esc(key)}" ${it.available ? '' : 'disabled'} class="w-full rounded-2xl border p-3 text-left text-sm disabled:opacity-50 ${bk!.picked === key ? 'border-ink bg-sky' : 'border-ink/10'}">
+                return `<li><button type="button" data-opt="${esc(key)}" aria-pressed="${bk!.picked === key}" ${it.available ? '' : 'disabled'} class="w-full rounded-2xl border p-3 text-left text-sm disabled:opacity-50 ${bk!.picked === key ? 'border-ink bg-sky' : 'border-ink/10'}">
                     <span class="flex items-start justify-between gap-3"><span><span class="block font-bold">${esc(titles[it.optionCode] || bk!.p.title)}</span><span class="text-xs text-ink-soft">${esc(meta)}</span></span>
                     ${it.total != null ? `<span class="shrink-0 text-right">${it.totalBefore && it.totalBefore > it.total ? `<s class="block text-xs text-ink-soft">${esc(money(it.totalBefore, cur))}</s>` : ''}<span class="font-bold">${esc(money(it.total, cur))}</span></span>` : ''}</span></button></li>`;
             }).join('')}</ul>`;
@@ -485,6 +486,8 @@ const jsonLd = [
             ${cfg.fullAccess
                 ? `<div class="mt-4 space-y-2 border-t border-ink/10 pt-4">${paxRows}</div><div class="mt-4 border-t border-ink/10 pt-4">${prices}</div>${cta}${hint}`
                 : `<p class="mt-4 border-t border-ink/10 pt-4 text-sm text-ink-soft">${esc(basicHint)}</p>${cta}`}`;
+        const priceOptions = el.querySelector<HTMLElement>("[data-price-options]");
+        if (priceOptions) priceOptions.scrollTop = previousScroll;
     }
 
     /* ---------- traveller reviews and photos: loaded in the browser only, never in the page source ---------- */
