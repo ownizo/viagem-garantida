@@ -7,20 +7,24 @@ const { articleQuoteHref } = Astro.props;
 const path = Astro.url.pathname.replace(/\.html$/, '');
 const isHome = path === '/' || path === '/index' || path === '';
 const quoteHref = articleQuoteHref ?? (isHome ? '#cotacao' : '/cotacao');
+const experiencePage = /^\/passeios(?:\/|$)/.test(path);
+const catalogue = /^\/passeios\/?$/.test(path);
+const actionHref = experiencePage ? (catalogue ? '#buscar-passeios' : '/passeios') : quoteHref;
+const actionLabel = experiencePage ? 'Buscar passeios' : 'Ver preços em reais';
 ---
 
-<header class="sticky top-0 z-40 border-b border-ink/5 bg-paper/85 backdrop-blur-md">
-    <div class="container-vg flex h-[84px] items-center justify-between gap-6">
-        <a href="/" class="no-underline" aria-label="Viagem Garantida — página inicial"><Logo class="h-[62px] w-auto" /></a>
+<header class="sticky top-0 z-40 border-b border-ink/5 bg-white/95 backdrop-blur-md">
+    <div class="container-vg flex h-[74px] items-center justify-between gap-3">
+        <a href="/" class="no-underline" aria-label="Viagem Garantida — página inicial"><Logo class="h-[54px] w-auto max-w-[174px] object-contain" /></a>
 
-        <nav class="hidden items-center gap-5 lg:flex xl:gap-8" aria-label="Principal">
+        <nav class="hidden items-center gap-3 lg:flex xl:gap-5" aria-label="Principal">
             {
                 NAV.map((item) => (
                     <a
                         href={item.href}
                         class:list={[
                             'whitespace-nowrap text-sm font-medium transition hover:text-sunset-deep',
-                            path.startsWith(item.href) ? 'text-sunset-deep' : item.href === '/passeios' ? 'text-sunset-deep font-bold' : 'text-ink'
+                            path.startsWith(item.href) ? 'text-sunset-deep' : item.href === '/passeios' ? 'text-experience font-bold' : 'text-ink'
                         ]}
                     >
                         {item.label}
@@ -30,7 +34,7 @@ const quoteHref = articleQuoteHref ?? (isHome ? '#cotacao' : '/cotacao');
         </nav>
 
         <div class="flex items-center gap-3">
-            <a href={quoteHref} data-home-cta={isHome ? "header" : undefined} data-cta={articleQuoteHref ? "article-header" : undefined} class:list={[articleQuoteHref ? "article-sales-button" : "btn-primary", "hidden whitespace-nowrap sm:inline-flex"]}>{isHome ? "Cotar seguro viagem" : "Ver preço e contratar"}</a>
+            <a data-header-action href={actionHref} data-vg-experience-header={experiencePage ? "true" : undefined} data-experience-cta={experiencePage ? "experience-header" : undefined} data-home-cta={isHome ? "header" : undefined} data-cta={articleQuoteHref ? "article-header" : undefined} class:list={[experiencePage ? "btn-experience" : articleQuoteHref ? "article-sales-button" : "btn-primary", "hidden whitespace-nowrap sm:inline-flex"]}>{actionLabel}</a>
             <button
                 id="menu-toggle"
                 class="inline-flex h-11 w-11 items-center justify-center rounded-full border border-ink/15 lg:hidden"
@@ -48,7 +52,7 @@ const quoteHref = articleQuoteHref ?? (isHome ? '#cotacao' : '/cotacao');
     <div id="mobile-menu" class="hidden border-t border-ink/5 bg-paper lg:hidden">
         <nav class="container-vg flex flex-col py-4" aria-label="Menu móvel">
             {NAV.map((item) => <a href={item.href} class="py-3 text-base font-medium">{item.label}</a>)}
-            <a href={quoteHref} data-home-cta={isHome ? "menu" : undefined} data-cta={articleQuoteHref ? "article-menu" : undefined} class:list={[articleQuoteHref ? "article-sales-button" : "btn-sunset", "mt-3"]}>{isHome ? "Cotar seguro viagem" : "Ver preço e contratar"}</a>
+            <a href={actionHref} data-vg-experience-header={experiencePage ? "true" : undefined} data-experience-cta={experiencePage ? "experience-header" : undefined} data-home-cta={isHome ? "menu" : undefined} data-cta={articleQuoteHref ? "article-menu" : undefined} class:list={[experiencePage ? "btn-experience" : articleQuoteHref ? "article-sales-button" : "btn-sunset", "mt-3"]}>{actionLabel}</a>
         </nav>
     </div>
 </header>
@@ -60,4 +64,22 @@ const quoteHref = articleQuoteHref ?? (isHome ? '#cotacao' : '/cotacao');
         const open = menu?.classList.toggle('hidden') === false;
         toggle.setAttribute('aria-expanded', String(open));
     });
+    const experienceLinks = document.querySelectorAll<HTMLAnchorElement>('[data-vg-experience-header]');
+    if (experienceLinks.length) {
+        const sync = () => {
+            const catalogue = /^\/passeios(?:\.html)?\/?$/.test(location.pathname);
+            const booking = catalogue && new URLSearchParams(location.search).has('p') && document.getElementById('reservar-passeio');
+            const destination = document.querySelector<HTMLAnchorElement>('[data-experience-cta="destination-hero"]');
+            const href = booking ? '#reservar-passeio' : catalogue ? '#buscar-passeios' : destination?.getAttribute('href') || '/passeios';
+            const label = booking || destination ? 'Consultar datas e reservar' : 'Buscar passeios';
+            for (const link of experienceLinks) {
+                if (link.getAttribute('href') !== href) link.setAttribute('href', href);
+                if (link.textContent !== label) link.textContent = label;
+            }
+        };
+        addEventListener('vg:experience-navigation', sync);
+        const main = document.querySelector('main');
+        if (main) new MutationObserver(sync).observe(main, {childList:true,subtree:true});
+        sync();
+    }
 </script>

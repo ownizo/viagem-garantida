@@ -3,29 +3,27 @@ interface Props { href?: string; position?: 'top' | 'aside' | 'body' | 'final' |
 const { href = '/cotacao', position = 'top' } = Astro.props;
 ---
 <aside class="article-sales-card" data-article-sales={position}>
-    <div><p class="article-sales-title">Vai viajar? Compare seu seguro antes de embarcar</p><p class="article-sales-copy">Cotação gratuita para quem mora no Brasil, com preços em reais. Compare as coberturas disponíveis e contrate online pela HelloSafe se encontrar um plano adequado.</p></div>
+    <div><p class="article-sales-title">Quanto custa o seguro da sua viagem?</p><p class="article-sales-copy">Compare preços em reais e as coberturas para seu roteiro. Se encontrar o plano certo, contrate online pela HelloSafe.</p></div>
     <a class="article-sales-button" href={href} data-cta={`article-${position}`}>Ver preços e contratar</a>
     {position !== 'aside' && <p class="article-sales-reassurance">Compare grátis · Sem compromisso</p>}
 </aside>
 <style is:global>
-    .article-sales-card { display:flex; flex-direction:column; gap:0.85rem; padding:1.2rem; background:#edf8ef; border:1px solid #14623c33; border-radius:1.25rem; color:#17251f; }
-    .article-sales-card .article-sales-title { margin:0; font-size:clamp(1.05rem,2.4vw,1.35rem); font-weight:750; line-height:1.25; color:#17251f; }
-    .article-sales-card .article-sales-copy { margin:0.35rem 0 0; font-size:0.94rem; line-height:1.55; color:#34443d; }
-    .article-sales-card .article-sales-reassurance { margin:0; font-size:0.78rem; font-weight:650; color:#34443d; }
-    a.article-sales-button, .article-sales-card a.article-sales-button { display:inline-flex; align-items:center; justify-content:center; gap:0.75rem; min-height:48px; max-width:100%; padding:0.8rem 1.15rem; border-radius:999px; background:#14623c; color:#fff; font-size:0.95rem; line-height:1.25; font-weight:750; text-align:center; text-decoration:none; box-shadow:0 5px 16px #14623c38; border:none; white-space:normal; }
+    .article-sales-card { display:flex; flex-direction:column; gap:0.85rem; padding:1.2rem; background:#e5f0fc; border:1px solid #1555a033; border-radius:1.25rem; color:#102e58; }
+    .article-sales-card .article-sales-title { margin:0; font-size:clamp(1.05rem,2.4vw,1.35rem); font-weight:750; line-height:1.25; color:#102e58; }
+    .article-sales-card .article-sales-copy { margin:0.35rem 0 0; font-size:0.94rem; line-height:1.55; color:#43566d; }
+    .article-sales-card .article-sales-reassurance { margin:0; font-size:0.78rem; font-weight:650; color:#43566d; }
+    a.article-sales-button, .article-sales-card a.article-sales-button { display:inline-flex; align-items:center; justify-content:center; gap:0.75rem; min-height:48px; max-width:100%; padding:0.8rem 1.15rem; border-radius:12px; background:var(--color-action); color:var(--color-ink); font-size:0.95rem; line-height:1.25; font-weight:750; text-align:center; text-decoration:none; box-shadow:0 5px 16px #102e5820; border:none; white-space:normal; }
     @media(max-width:639px) { a.article-sales-button[data-cta="article-header"] { display:none; } }
     a.article-sales-button::after { content:"→"; flex:none; }
-    a.article-sales-button:hover { background:#0b4e2c; color:#fff; box-shadow:0 7px 18px #14623c50; }
-    a.article-sales-button:focus-visible { outline:3px solid #14623c; outline-offset:4px; }
+    a.article-sales-button:hover { background:var(--color-action-hover); color:var(--color-ink); box-shadow:0 7px 18px #102e5830; }
+    a.article-sales-button:focus-visible { outline:3px solid var(--color-sea); outline-offset:4px; }
     .article-sales-card[data-article-sales="aside"] { padding:1rem; }
     @media(min-width:640px) { .article-sales-card:not([data-article-sales="aside"]) { flex-direction:row; flex-wrap:wrap; align-items:center; } .article-sales-card:not([data-article-sales="aside"]) > div { flex:1 1 240px; min-width:0; } .article-sales-card .article-sales-reassurance { flex-basis:100%; } }
     @media(prefers-reduced-motion:no-preference) {
         a.article-sales-button { transition:transform 150ms ease,box-shadow 150ms ease,background 150ms ease; }
         a.article-sales-button:hover { transform:translateY(-2px); }
         a.article-sales-button:active { transform:scale(.98); }
-        [data-article-sales="top"] a.article-sales-button { animation:article-sales-attention 1.3s ease-in-out 2; animation-delay:0.35s; }
     }
-    @keyframes article-sales-attention { 0%,100% { box-shadow:0 5px 16px #14623c38; } 50% { box-shadow:0 5px 16px #14623c38,0 0 0 5px #14623c24; } }
 </style>
 <script>
     // Existing Google Tag Manager only; never send quote input or identifying information.

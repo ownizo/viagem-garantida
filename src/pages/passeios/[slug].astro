@@ -12,8 +12,8 @@ const title = `Passeios em ${d.city}: ingressos e experiências`;
 const description = `O que fazer em ${d.city}? Planeje seus passeios saindo do Brasil, compare atividades, datas e preços em reais e reserve pela Viator.`;
 ---
 <Layout title={title} description={description} jsonLd={breadcrumbLd([['Início','/'],['Passeios','/passeios'],[d.city,'/passeios/'+d.slug]])}>
-    <header class="paper-grain">
-        <div class="container-vg py-10 sm:py-16">
+    <header class="vg-experience-hero">
+        <div class="container-vg py-8 sm:py-12">
             <nav aria-label="Navegação estrutural" class="text-sm text-ink-soft"><a href="/passeios" class="underline">Passeios</a> / {d.city}</nav>
             <h1 class="mt-5 max-w-4xl">Passeios em <span class="accent">{d.city}</span></h1>
             <h2 class="mt-5 !text-2xl">{d.headline}</h2>
