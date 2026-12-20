@@ -21,10 +21,17 @@ const toc = headings.filter((h) => h.depth === 2);
 const all = await getCollection('blog');
 const related = all
     .filter((p) => p.id !== post.id)
-    .sort((a, b) => Number(b.data.category === post.data.category) - Number(a.data.category === post.data.category))
+    .sort((a, b) => {
+        const score = (p: typeof a) => Number(p.data.category === post.data.category) + 3 * Number(!!post.data.travelTopic && p.data.travelTopic === post.data.travelTopic);
+        return score(b) - score(a);
+    })
     .slice(0, 3);
 
-const quoteHref = post.data.quoteWidget ? '#comparar-aqui' : post.data.purpose ? `/cotacao?purpose=${encodeURIComponent(post.data.purpose)}` : '/cotacao';
+const quoteParams = new URLSearchParams();
+if (post.data.travelTopic) quoteParams.set('residencia', 'BR');
+if (post.data.quoteDestinations) quoteParams.set('destinos', post.data.quoteDestinations);
+if (post.data.purpose) quoteParams.set('purpose', post.data.purpose);
+const quoteHref = post.data.quoteWidget ? '#comparar-aqui' : '/cotacao' + (quoteParams.size ? '?' + quoteParams.toString() : '');
 const dateFmt = new Intl.DateTimeFormat('pt-BR', { day: 'numeric', month: 'long', year: 'numeric' });
 const articleLd = {
     '@context': 'https://schema.org',
@@ -52,7 +59,7 @@ const crumbs = breadcrumbLd([
         <header class="paper-grain">
             <div class="container-vg pb-12 pt-14 sm:pt-20">
                 <nav class="text-sm text-ink-soft" aria-label="Navegação estrutural">
-                    <a href="/blog" class="hover:text-sunset-deep">Guias</a>
+                    <a href={post.data.travelTopic ? '/viagens-internacionais' : '/blog'} class="hover:text-sunset-deep">{post.data.travelTopic ? 'Planejamento de viagens' : 'Guias'}</a>
                     <span class="mx-2">/</span>
                     <a href={`/blog/categoria/${post.data.category}`} class="hover:text-sunset-deep">{CATEGORIES[post.data.category]}</a>
                 </nav>

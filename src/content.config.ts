@@ -33,6 +33,8 @@ const blog = defineCollection({
         updatedDate: z.coerce.date().optional(),
         readingTime: z.number().int(),
         kicker: z.string().optional(),
+        travelTopic: z.enum(["documentos", "orcamento", "roteiros", "aereo", "cruzeiros", "parques", "calendario", "religioso", "luxo", "eventos", "familia"]).optional(),
+        quoteDestinations: z.string().regex(/^[A-Z]{2}(,[A-Z]{2})*$/).optional(),
         featured: z.boolean().default(false),
         /** Tipo de viagem com que o comparador abre a partir deste guia (?purpose=), ex.: estudos, nomada. */
         purpose: z.string().optional(),
