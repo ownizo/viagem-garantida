@@ -16,7 +16,7 @@ import { EXPERIENCE_DESTINATIONS } from '../data/experiencias';
             <Logo inverted class="h-24 w-auto" />
             <p class="mt-5 max-w-sm text-sm leading-relaxed text-paper/70">{SITE.tagline}</p>
             <div class="mt-6 space-y-1 text-sm">
-                <p><a class="text-paper hover:text-sunset" href={`mailto:${SITE.email}`}>{SITE.email}</a></p>
+                <p><a class="text-paper hover:text-action" href={`mailto:${SITE.email}`}>{SITE.email}</a></p>
             </div>
             <div class="mt-6 flex gap-3" aria-label="Viagem Garantida nas redes sociais">
                 {
@@ -27,7 +27,7 @@ import { EXPERIENCE_DESTINATIONS } from '../data/experiencias';
                             rel="noopener noreferrer"
                             aria-label={`Viagem Garantida no ${s.label}`}
                             title={s.label}
-                            class="flex h-10 w-10 items-center justify-center rounded-full border border-paper/25 text-paper transition hover:border-sunset hover:bg-sunset"
+                            class="flex h-10 w-10 items-center justify-center rounded-full border border-paper/25 text-paper transition hover:border-action hover:bg-action hover:text-ink"
                         >
                             {s.network === 'instagram' && (
                                 <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
@@ -59,12 +59,12 @@ import { EXPERIENCE_DESTINATIONS } from '../data/experiencias';
         </div>
 
         <div>
-            <p class="text-xs font-semibold uppercase tracking-[0.2em] text-sunset">Guias</p>
+            <p class="text-xs font-semibold uppercase tracking-[0.2em] text-action">Guias</p>
             <ul class="mt-4 space-y-2 text-sm">
                 {
                     Object.entries(CATEGORIES).map(([key, label]) => (
                         <li>
-                            <a class="hover:text-sunset" href={`/blog/categoria/${key}`}>
+                            <a class="hover:text-action" href={`/blog/categoria/${key}`}>
                                 {label}
                             </a>
                         </li>
@@ -74,48 +74,50 @@ import { EXPERIENCE_DESTINATIONS } from '../data/experiencias';
         </div>
 
         <div>
-            <p class="text-xs font-semibold uppercase tracking-[0.2em] text-sunset">Destinos</p>
+            <p class="text-xs font-semibold uppercase tracking-[0.2em] text-action">Destinos</p>
             <ul class="mt-4 space-y-2 text-sm">
                 {
                     destinos.map((d) => (
                         <li>
-                            <a class="hover:text-sunset" href={`/seguro-viagem/${d.id}`}>
+                            <a class="hover:text-action" href={`/seguro-viagem/${d.id}`}>
                                 Seguro viagem {d.data.country}
                             </a>
                         </li>
                     ))
                 }
-                <li><a class="hover:text-sunset" href="/seguro-viagem">Todos os destinos</a></li>
+                <li><a class="hover:text-action" href="/seguro-viagem">Todos os destinos</a></li>
                 <li class="pt-3 font-semibold text-paper">Experiências</li>
-                {EXPERIENCE_DESTINATIONS.slice(0,4).map(d => <li><a class="hover:text-sunset" href={`/passeios/${d.slug}`}>Passeios em {d.city}</a></li>)}
-                <li><a class="hover:text-sunset" href="/passeios">Todos os passeios</a></li>
+                {EXPERIENCE_DESTINATIONS.slice(0,4).map(d => <li><a class="hover:text-action" href={`/passeios/${d.slug}`}>Passeios em {d.city}</a></li>)}
+                <li><a class="hover:text-action" href="/passeios">Todos os passeios</a></li>
             </ul>
         </div>
 
         <div>
-            <p class="text-xs font-semibold uppercase tracking-[0.2em] text-sunset">Informação</p>
+            <p class="text-xs font-semibold uppercase tracking-[0.2em] text-action">Informação</p>
             <ul class="mt-4 space-y-2 text-sm">
-                <li><a class="hover:text-sunset" href="/planejar">Planejador e checklist</a></li>
-                <li><a class="font-bold text-paper hover:text-sunset" href="/passeios">Passeios, ingressos e traslados</a></li>
-                <li><a class="hover:text-sunset" href="/viagens-internacionais">Viagens internacionais para brasileiros</a></li>
-                <li><a class="hover:text-sunset" href="/calculadora-viagem">Calculadora de viagem em reais</a></li>
-                <li><a class="hover:text-sunset" href="/calculadora-schengen">Calculadora Schengen</a></li>
-                <li><a class="hover:text-sunset" href="/sobre#metodologia">Metodologia e política editorial</a></li>
-                <li><a class="hover:text-sunset" href="/cotacao">Ver preço e contratar</a></li>
-                <li><a class="hover:text-sunset" href="/precos-seguro-viagem">Preços de seguro viagem</a></li>
-                <li><a class="hover:text-sunset" href="/assistentes-ia">Viagem Garantida no seu assistente de IA</a></li>
-                <li><a class="hover:text-sunset" href="https://voyelis.com" rel="noopener">Voyelis: comparador em inglês, alemão, francês e espanhol</a></li>
-                <li><a class="hover:text-sunset" href="/sobre">Quem somos</a></li>
-                <li><a class="hover:text-sunset" href="/termos">Termos e condições</a></li>
-                <li><a class="hover:text-sunset" href="/privacidade">Política de privacidade</a></li>
-                <li><a class="hover:text-sunset" href="/cookies">Política de cookies</a></li>
-                <li><button type="button" data-cookie-settings class="hover:text-sunset">Preferências de cookies</button></li>
+                <li><a class="hover:text-action" href="/coberturas">Coberturas</a></li>
+                <li><a class="hover:text-action" href="/seguro-cancelamento">Cancelamento de viagem</a></li>
+                <li><a class="hover:text-action" href="/planejar">Planejador e checklist</a></li>
+                <li><a class="font-bold text-paper hover:text-action" href="/passeios">Passeios, ingressos e traslados</a></li>
+                <li><a class="hover:text-action" href="/viagens-internacionais">Viagens internacionais para brasileiros</a></li>
+                <li><a class="hover:text-action" href="/calculadora-viagem">Calculadora de viagem em reais</a></li>
+                <li><a class="hover:text-action" href="/calculadora-schengen">Calculadora Schengen</a></li>
+                <li><a class="hover:text-action" href="/sobre#metodologia">Metodologia e política editorial</a></li>
+                <li><a class="hover:text-action" href="/cotacao">Ver preço e contratar</a></li>
+                <li><a class="hover:text-action" href="/precos-seguro-viagem">Preços de seguro viagem</a></li>
+                <li><a class="hover:text-action" href="/assistentes-ia">Viagem Garantida no seu assistente de IA</a></li>
+                <li><a class="hover:text-action" href="https://voyelis.com" rel="noopener">Voyelis: comparador em inglês, alemão, francês e espanhol</a></li>
+                <li><a class="hover:text-action" href="/sobre">Quem somos</a></li>
+                <li><a class="hover:text-action" href="/termos">Termos e condições</a></li>
+                <li><a class="hover:text-action" href="/privacidade">Política de privacidade</a></li>
+                <li><a class="hover:text-action" href="/cookies">Política de cookies</a></li>
+                <li><button type="button" data-cookie-settings class="hover:text-action">Preferências de cookies</button></li>
             </ul>
         </div>
     </div>
 
     <div class="border-t border-paper/10">
-        <div class="container-vg py-8 text-xs leading-relaxed text-paper/55">
+        <div class="container-vg py-8 text-xs leading-relaxed text-paper/75">
             <p>© {year} {SITE.name}. Todos os direitos reservados.</p>
             <p class="mt-2">{PASSEIOS.footer}</p>
         </div>

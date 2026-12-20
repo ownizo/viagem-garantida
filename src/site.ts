@@ -36,13 +36,11 @@ export const PARTNER = {
 export const LEGAL_UPDATED = '4 de dezembro de 2026';
 
 export const NAV = [
-    { href: '/passeios', label: 'Passeios' },
-    { href: '/seguro-viagem', label: 'Destinos' },
+    { href: '/seguro-viagem', label: 'Seguro viagem' },
+    { href: '/passeios', label: 'Passeios e ingressos' },
     { href: '/coberturas', label: 'Coberturas' },
-    { href: '/seguro-cancelamento', label: 'Cancelamento' },
     { href: '/blog', label: 'Guias' },
-    { href: '/planejar', label: 'Planejar' },
-    { href: '/sobre', label: 'Quem somos' }
+    { href: '/planejar', label: 'Planejar' }
 ] as const;
 
 export const CATEGORIES = {

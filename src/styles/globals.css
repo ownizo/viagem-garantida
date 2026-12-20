@@ -1,17 +1,23 @@
 @import 'tailwindcss';
 
 @theme {
-    --font-sans: 'Montserrat Variable', ui-sans-serif, system-ui, sans-serif;
-    --font-serif: 'Playfair Display', Georgia, serif;
+    --font-sans: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    --font-serif: 'Montserrat Variable', ui-sans-serif, system-ui, sans-serif;
+    --font-display: 'Montserrat Variable', ui-sans-serif, system-ui, sans-serif;
 
-    --color-paper: #f6f1e7;
-    --color-sand: #ece3d2;
-    --color-ink: #14213d;
-    --color-ink-soft: #3b4660;
-    --color-sunset: #e2600f;
-    --color-sunset-deep: #b84a0c;
-    --color-sea: #0f3360;
-    --color-sky: #dfeaf0;
+    --color-paper: #f5f8fc;
+    --color-sand: #e7eef6;
+    --color-ink: #102e58;
+    --color-ink-soft: #43566d;
+    --color-sunset: #ae4015;
+    --color-sunset-deep: #174c91;
+    --color-sea: #1555a0;
+    --color-sky: #e5f0fc;
+    --color-action: #ffc64b;
+    --color-action-hover: #ffb82c;
+    --color-experience: #12633d;
+    --color-experience-hover: #084b2c;
+    --color-experience-light: #e8f6ef;
 }
 
 @layer base {
@@ -21,6 +27,8 @@
 
     body {
         @apply bg-paper text-ink font-sans antialiased;
+        font-size: 16px;
+        line-height: 1.6;
     }
 
     ::selection {
@@ -30,12 +38,12 @@
     h1,
     h2,
     h3 {
-        @apply font-bold tracking-tight text-ink;
+        @apply font-display font-bold tracking-tight text-ink;
         text-wrap: balance;
     }
 
     h1 {
-        @apply text-4xl leading-[1.05] sm:text-6xl;
+        @apply text-4xl leading-[1.12] sm:text-5xl;
     }
 
     h2 {
@@ -58,7 +66,8 @@
 }
 
 @utility btn {
-    @apply inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 text-sm font-semibold transition duration-200;
+    @apply inline-flex min-h-12 items-center justify-center gap-2 rounded-xl px-6 py-3 text-base font-bold transition duration-200;
+    line-height: 1.25; text-align: center;
 }
 
 @layer components {
@@ -76,15 +85,17 @@
     }
 
     .accent {
-        @apply font-serif italic font-normal text-sunset-deep;
+        @apply font-display font-bold not-italic text-sea;
     }
 
     .btn-primary {
-        @apply btn bg-ink text-paper hover:bg-sunset-deep;
+        @apply btn bg-action text-ink hover:bg-action-hover;
+        box-shadow: 0 3px 0 #b88119, 0 5px 16px #102e581a;
     }
 
     .btn-sunset {
-        @apply btn bg-sunset text-white hover:bg-sunset-deep;
+        @apply btn bg-action text-ink hover:bg-action-hover;
+        box-shadow: 0 3px 0 #b88119, 0 5px 16px #102e581a;
     }
 
     .btn-ghost {
@@ -92,15 +103,15 @@
     }
 
     .card {
-        @apply rounded-3xl border border-ink/10 bg-white/70 p-7 shadow-[0_1px_0_rgba(20,33,61,0.04)];
+        @apply rounded-2xl border border-ink/10 bg-white p-6 shadow-[0_4px_18px_rgba(16,46,88,0.06)];
     }
 
     .field-label {
-        @apply mb-1.5 block text-xs font-semibold uppercase tracking-[0.12em] text-ink-soft;
+        @apply mb-1.5 block text-sm font-semibold text-ink;
     }
 
     .field {
-        @apply w-full rounded-xl border border-ink/15 bg-white px-4 py-3 text-[15px] text-ink placeholder:text-ink/35 transition focus:border-sunset focus:outline-none focus:ring-4 focus:ring-sunset/15;
+        @apply w-full rounded-xl border border-ink/15 bg-white px-4 py-3 text-base text-ink placeholder:text-ink-soft/80 transition focus:border-sunset focus:outline-none focus:ring-4 focus:ring-sunset/15;
     }
 
     .route-line {
@@ -112,8 +123,8 @@
 
     .paper-grain {
         background-image:
-            radial-gradient(circle at 20% 10%, rgba(226, 96, 15, 0.08), transparent 45%),
-            radial-gradient(circle at 85% 30%, rgba(15, 51, 96, 0.08), transparent 40%);
+            radial-gradient(circle at 20% 10%, rgba(21, 85, 160, 0.08), transparent 45%),
+            radial-gradient(circle at 85% 30%, rgba(18, 99, 61, 0.06), transparent 40%);
     }
 
     /* Artigos */
@@ -181,13 +192,40 @@
 /* Experiências: ação distinta da cotação (verde nos artigos), com contraste AA. */
 .btn-experience {
     display:inline-flex; align-items:center; justify-content:center; gap:.45rem; min-height:48px;
-    padding:.75rem 1.3rem; border-radius:999px; background:#b6460b; color:white;
+    padding:.75rem 1.3rem; border-radius:12px; background:var(--color-experience); color:white;
     font-weight:750; font-size:.9rem; line-height:1.3; text-align:center; text-decoration:none;
-    box-shadow:0 6px 16px #b6460b35; transition:background .15s, box-shadow .15s, transform .15s;
+    box-shadow:0 6px 16px #12633d30; transition:background .15s, box-shadow .15s, transform .15s;
 }
-.btn-experience:hover { background:#923707; color:white; box-shadow:0 8px 20px #b6460b45; }
-.btn-experience:focus-visible { outline:3px solid #923707; outline-offset:3px; }
-.experience-cta { display:flex; flex-direction:column; gap:1.1rem; padding:1.35rem; border:1px solid #b6460b30; border-radius:1.5rem; background:#fff4e6; }
+.btn-experience:hover { background:var(--color-experience-hover); color:white; box-shadow:0 8px 20px #12633d40; }
+.btn-experience:focus-visible { outline:3px solid var(--color-experience-hover); outline-offset:3px; }
+.experience-cta { display:flex; flex-direction:column; gap:1.1rem; padding:1.35rem; border:1px solid #12633d30; border-radius:1.5rem; background:var(--color-experience-light); }
 @media(min-width:768px) { .experience-cta { flex-direction:row; align-items:center; justify-content:space-between; padding:1.75rem; } .experience-cta > div {max-width:65%;} }
 @media(prefers-reduced-motion:no-preference) { .btn-experience:hover { transform:translateY(-2px); } .btn-experience:active { transform:scale(.98); } }
 @media(prefers-reduced-motion:reduce) { .btn-experience { transition:none; } html {scroll-behavior:auto;} }
+
+/* Consistent purchase hierarchy: yellow insurance, green activities, blue navigation. */
+.vg-sales-hero {background:linear-gradient(125deg,#102e58,#1555a0); color:#fff;}
+.vg-sales-hero .vg-hero-title {color:#fff;}
+.vg-sales-hero .vg-hero-title .accent {color:var(--color-action);}
+.vg-sales-hero .vg-hero-copy {color:#edf5ff;}
+.vg-sales-hero .vg-hero-eyebrow {color:#fff;}
+.vg-sales-hero .vg-hero-eyebrow::before {background:var(--color-action);}
+.vg-sales-hero .vg-hero-proof {color:#f5f8fc;}
+.vg-sales-hero .vg-hero-proof span {color:var(--color-action);}
+.vg-sales-hero .vg-quote-shell {background:#fff; color:var(--color-ink); padding:clamp(12px,2.4vw,25px); border-radius:20px; box-shadow:0 12px 32px #071d4333; min-width:0;}
+.vg-sales-hero .btn-experience {background:var(--color-experience); border:1px solid #c1e6d3;}
+.vg-sales-hero .btn-experience:hover {background:var(--color-experience-hover);}
+.vg-experience-hero {background:linear-gradient(145deg,#e5f0fc,#e8f6ef);}
+.vg-quote-panel {border:1px solid #d5e0ed; box-shadow:0 4px 20px #102e5810;}
+/* Readable warm accents on dark-blue panels without changing light backgrounds. */
+.bg-ink .text-sunset, .bg-ink .\!text-sunset {color:var(--color-action)!important;}
+.bg-ink .eyebrow::before {background:var(--color-action);}
+.bg-ink a:hover, .bg-ink button:hover {text-decoration-thickness:2px;}
+.btn-primary:active,.btn-sunset:active {box-shadow:0 1px 0 #b88119;}
+@media(prefers-reduced-motion:no-preference){.btn-primary:hover,.btn-sunset:hover{transform:translateY(-1px);}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important;}}
+
+@media (max-width:639px){[data-header-action]{display:none!important;}}
+
+.vg-sales-hero :focus-visible {outline-color:var(--color-action);}
+.vg-sales-hero .vg-quote-shell :focus-visible {outline-color:var(--color-sea);}
