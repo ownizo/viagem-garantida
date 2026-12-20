@@ -11,9 +11,9 @@ import { env } from '../lib/insurance/env';
 
 const x = PASSEIOS;
 const base = '/passeios';
-// Conta Viator de acesso básico (afiliado): sem preço exato por data (/availability/check) nem avaliações (/reviews/product).
-// Quando a Viator der acesso completo, definir VIATOR_FULL_ACCESS=true na Netlify e publicar de novo.
-const fullAccess = env('VIATOR_FULL_ACCESS') === 'true';
+// A conta Viator da VG (P00339287) tem acesso completo: preço exato por data (/availability/check) e avaliações (/reviews/product).
+// Para voltar ao modo de acesso básico (só calendário informativo), definir VIATOR_FULL_ACCESS=false na Netlify e publicar de novo.
+const fullAccess = env('VIATOR_FULL_ACCESS') !== 'false';
 const config = { intl: 'pt-BR', defaultCurrency: 'BRL', compare: '/cotacao', base, s: x, fullAccess };
 const jsonLd = [
     {

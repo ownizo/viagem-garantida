@@ -21,7 +21,7 @@ Para testar o Netlify Blobs localmente use `netlify dev`.
 - Guias/blog: ficheiros Markdown em `src/content/blog/` — para publicar um novo artigo basta criar um `.md` com o mesmo frontmatter dos existentes (`category`: familias, estudantes, destinos, coberturas, cancelamento ou tipos)
 - Páginas por destino: ficheiros Markdown em `src/content/destinos/` → `/seguro-viagem/[slug]` (frontmatter com país, código ISO, checklist e FAQ)
 - Dados da marca e do mediador: `src/site.ts`
-- Passeios, ingressos, bate-voltas e traslados (Viator, afiliado): página `src/pages/passeios.astro`, textos em `src/data/passeios.ts`, cliente `src/lib/viator.ts` e rotas `src/pages/api/passeios/` (a chave `VIATOR_API_KEY` fica só no servidor; conteúdo pedido em `pt-BR`, preços em BRL por padrão). A conta atual é de acesso básico de afiliado: o calendário mostra as datas disponíveis e o preço final é visto na Viator. Com acesso completo, definir `VIATOR_FULL_ACCESS=true` para ativar o preço exato por data e as avaliações (carregadas só no navegador; `/api/` está bloqueado no `robots.txt`, como a Viator exige)
+- Passeios, ingressos, bate-voltas e traslados (Viator, afiliado): página `src/pages/passeios.astro`, textos em `src/data/passeios.ts`, cliente `src/lib/viator.ts` e rotas `src/pages/api/passeios/` (a chave `VIATOR_API_KEY` fica só no servidor; conteúdo pedido em `pt-BR`, preços em BRL por padrão). A conta Viator da VG (P00339287) tem acesso completo: calendário com preço exato por data, grupo e horário, e avaliações com fotos (carregadas só no navegador; `/api/` está bloqueado no `robots.txt`, como a Viator exige). `VIATOR_FULL_ACCESS=false` volta ao modo básico
 
 ## Integração com seguradoras
 
