@@ -94,15 +94,11 @@ const jsonLd = [
     const s = cfg.s;
     const API = '/api/passeios';
     const CURRENCIES = ['BRL', 'USD', 'EUR', 'GBP', 'CHF', 'CAD', 'AUD', 'NZD', 'DKK', 'NOK', 'SEK', 'PLN', 'ISK', 'JPY', 'SGD', 'HKD', 'AED', 'ZAR', 'MXN', 'INR', 'THB', 'TRY', 'ARS', 'CLP', 'COP', 'PEN'];
-    const COUNTRY_CURRENCY: Record<string, string> = {
-        GB: 'GBP', IE: 'EUR', US: 'USD', CA: 'CAD', AU: 'AUD', NZ: 'NZD', CH: 'CHF', LI: 'CHF', DK: 'DKK', NO: 'NOK', SE: 'SEK', PL: 'PLN', IS: 'ISK',
-        JP: 'JPY', SG: 'SGD', HK: 'HKD', AE: 'AED', ZA: 'ZAR', BR: 'BRL', MX: 'MXN', IN: 'INR', TH: 'THB', TR: 'TRY',
-        PT: 'EUR', AO: 'USD', MZ: 'USD', CV: 'EUR', AR: 'ARS', CL: 'CLP', CO: 'COP', PE: 'PEN', UY: 'USD', PY: 'USD'
-    };
     const CUR_KEY = 'vg-passeios-moeda';
     const SORTS = ['recommended', 'rating', 'price-asc', 'price-desc', 'duration-asc', 'newest'] as const;
     const FILTER_FLAGS = ['FREE_CANCELLATION', 'SKIP_THE_LINE', 'PRIVATE_TOUR', 'SPECIAL_OFFER'] as const;
-    const BUDGETS = [25, 50, 100, 200, 500];
+    const BUDGETS_BRL = [100, 250, 500, 1000, 2500];
+    const BUDGETS_OTHER = [25, 50, 100, 200, 500];
 
     const $ = <T extends Element>(sel: string) => document.querySelector(sel) as T;
     const resultsEl = $<HTMLElement>('[data-exp-results]');
@@ -122,21 +118,13 @@ const jsonLd = [
     const dur1 = (m: number) => (m >= 1440 ? unit(Math.round(m / 1440), 'day') : m >= 60 ? `${unit(Math.floor(m / 60), 'hour')}${m % 60 ? ' ' + unit(m % 60, 'minute') : ''}` : unit(m, 'minute'));
     const duration = (c: Card) => (c.minutes ? (c.minutes[0] === c.minutes[1] ? dur1(c.minutes[0]) : `${dur1(c.minutes[0])} – ${dur1(c.minutes[1])}`) : c.durationText);
 
-    /* ---------- currency: saved choice, else visitor country, else page language ---------- */
+    /* ---------- moeda: a escolha guardada pelo visitante, senão reais (o público mora no Brasil, mesmo quando consulta já em viagem) ---------- */
     let currency = cfg.defaultCurrency;
     async function initCurrency() {
         try {
             const saved = localStorage.getItem(CUR_KEY);
-            if (saved && CURRENCIES.includes(saved)) { currency = saved; return; }
-        } catch { /* storage unavailable */ }
-        try {
-            const ctrl = new AbortController();
-            const t = setTimeout(() => ctrl.abort(), 1500);
-            const r = await fetch('/api/geo', { signal: ctrl.signal, cache: 'no-store' });
-            clearTimeout(t);
-            const d = (await r.json()) as { country?: string | null };
-            if (d.country && COUNTRY_CURRENCY[d.country]) currency = COUNTRY_CURRENCY[d.country];
-        } catch { /* keep the language default */ }
+            if (saved && CURRENCIES.includes(saved)) currency = saved;
+        } catch { /* armazenamento indisponível */ }
     }
     const setCurrency = (c: string) => {
         currency = c;
@@ -283,7 +271,7 @@ const jsonLd = [
                 <select data-sort aria-label="${esc(s.results.sort)}" class="rounded-full border border-ink/15 bg-white px-3 py-2 text-sm">${SORTS.map((k) => `<option value="${k}"${k === sort ? ' selected' : ''}>${esc(s.sorts[k])}</option>`).join('')}</select>
                 <div class="flex flex-wrap gap-2">${FILTER_FLAGS.map((f) => `<button type="button" data-flag="${f}" aria-pressed="${flags.includes(f)}" class="rounded-full border px-3 py-1.5 text-sm ${flags.includes(f) ? 'border-ink bg-ink text-paper' : 'border-ink/15 bg-white'}">${esc(s.flags[f])}</button>`).join('')}
                 <button type="button" data-rating aria-pressed="${rating === '4'}" class="rounded-full border px-3 py-1.5 text-sm ${rating === '4' ? 'border-ink bg-ink text-paper' : 'border-ink/15 bg-white'}">${esc(s.flags.RATING4)}</button></div>
-                <select data-max aria-label="${esc(s.results.budget)}" class="rounded-full border border-ink/15 bg-white px-3 py-2 text-sm md:ml-auto"><option value="">${esc(s.results.budget)}</option>${BUDGETS.map((b) => `<option value="${b}"${String(b) === max ? ' selected' : ''}>${esc(fill(s.results.upTo, { x: money(b, currency)! }))}</option>`).join('')}</select>
+                <select data-max aria-label="${esc(s.results.budget)}" class="rounded-full border border-ink/15 bg-white px-3 py-2 text-sm md:ml-auto"><option value="">${esc(s.results.budget)}</option>${(currency === 'BRL' ? BUDGETS_BRL : BUDGETS_OTHER).map((b) => `<option value="${b}"${String(b) === max ? ' selected' : ''}>${esc(fill(s.results.upTo, { x: money(b, currency)! }))}</option>`).join('')}</select>
                </div>`
             : '';
         const head = (count: string) => `<div class="flex flex-wrap items-end justify-between gap-4"><div><h2 class="text-3xl sm:text-4xl">${esc(fill(s.results.heading, { place }))}</h2><p class="mt-1 text-sm text-ink-soft">${count || '&nbsp;'}</p></div>${currencySelect(s.results.currency)}</div>`;
