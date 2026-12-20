@@ -8,16 +8,16 @@ export const PASSEIOS = {
     nav: 'Passeios',
     meta: {
         title: 'Passeios, ingressos e traslados no exterior',
-        description: 'Reserve passeios, ingressos de atrações, bate-voltas e traslados do aeroporto em mais de 2.500 destinos, com a Viator. Preços em reais e cancelamento grátis na maioria das atividades.'
+        description: 'Compare passeios, ingressos, bate-voltas e traslados para sua viagem internacional. Consulte datas, avaliações e preços em reais e reserve pela Viator.'
     },
     hero: {
         eyebrow: 'Passeios e atividades',
-        title: 'Seguro garantido?',
-        accent: 'Agora planeje os passeios',
-        intro: 'Mais de 300 mil passeios, ingressos, bate-voltas e traslados do aeroporto no mundo todo, da Viator (empresa do grupo Tripadvisor). Preços em reais, cancelamento grátis na maioria deles, e reserva, ingressos e reembolsos feitos pela própria Viator.'
+        title: 'O que você quer viver na sua viagem?',
+        accent: 'Encontre e reserve experiências',
+        intro: 'Descubra passeios, ingressos, bate-voltas e traslados no mundo todo. Compare avaliações de viajantes, confira datas e preços em reais e reserve pela Viator, empresa do grupo Tripadvisor.'
     },
-    search: { placeholder: 'Para onde você vai? Ou tente “passeio de barco”', button: 'Buscar', all: 'Ver todos os passeios para “{q}”', clear: 'Limpar', popular: 'Populares:' },
-    ideasTitle: 'Ideias para uma viagem mais tranquila',
+    search: { placeholder: 'Para onde você vai? Ou tente “passeio de barco”', button: 'Ver passeios', all: 'Ver todos os passeios para “{q}”', clear: 'Limpar', popular: 'Populares:' },
+    ideasTitle: 'Escolha o tipo de experiência',
     ideas: [
         { t: 'Traslados do aeroporto', b: 'Motorista esperando no desembarque, com plaquinha com o seu nome e ajuda com as malas.', q: Q.transfer },
         { t: 'Bate-voltas', b: 'Conheça os pontos famosos da região sem se preocupar com trens e horários.', q: Q.day },
@@ -41,7 +41,7 @@ export const PASSEIOS = {
         goneBody: 'Há muitos outros no mesmo destino.',
         other: 'Ver outros passeios'
     },
-    card: { from: 'a partir de', seePrices: 'Ver preços' },
+    card: { from: 'a partir de', seePrices: 'Consultar datas e preços' },
     detail: {
         back: 'Todos os passeios',
         reviews: '{n} avaliações na Viator',

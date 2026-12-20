@@ -7,6 +7,7 @@ const destinos = (await getCollection('destinos')).sort((a, b) => a.data.order -
 
 const year = new Date().getFullYear();
 import { PASSEIOS } from '../data/passeios';
+import { EXPERIENCE_DESTINATIONS } from '../data/experiencias';
 ---
 
 <footer class="mt-24 bg-ink text-paper/80">
@@ -85,6 +86,9 @@ import { PASSEIOS } from '../data/passeios';
                     ))
                 }
                 <li><a class="hover:text-sunset" href="/seguro-viagem">Todos os destinos</a></li>
+                <li class="pt-3 font-semibold text-paper">Experiências</li>
+                {EXPERIENCE_DESTINATIONS.slice(0,4).map(d => <li><a class="hover:text-sunset" href={`/passeios/${d.slug}`}>Passeios em {d.city}</a></li>)}
+                <li><a class="hover:text-sunset" href="/passeios">Todos os passeios</a></li>
             </ul>
         </div>
 
@@ -92,7 +96,7 @@ import { PASSEIOS } from '../data/passeios';
             <p class="text-xs font-semibold uppercase tracking-[0.2em] text-sunset">Informação</p>
             <ul class="mt-4 space-y-2 text-sm">
                 <li><a class="hover:text-sunset" href="/planejar">Planejador e checklist</a></li>
-                <li><a class="hover:text-sunset" href="/passeios">Passeios, ingressos e traslados</a></li>
+                <li><a class="font-bold text-paper hover:text-sunset" href="/passeios">Passeios, ingressos e traslados</a></li>
                 <li><a class="hover:text-sunset" href="/viagens-internacionais">Viagens internacionais para brasileiros</a></li>
                 <li><a class="hover:text-sunset" href="/calculadora-viagem">Calculadora de viagem em reais</a></li>
                 <li><a class="hover:text-sunset" href="/calculadora-schengen">Calculadora Schengen</a></li>

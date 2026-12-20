@@ -5,6 +5,7 @@
 // Estado na URL: ?d=<destinationId>&dn=<nome> | ?q=<texto>, mais sort, flags, max, rating, page; ?p=<productCode> abre um passeio.
 import Layout from '../layouts/Layout.astro';
 import { PASSEIOS, POPULAR_PLACES } from '../data/passeios';
+import { EXPERIENCE_DESTINATIONS } from '../data/experiencias';
 import { breadcrumbLd } from '../lib/seo';
 import { SITE } from '../site';
 import { env } from '../lib/insurance/env';
@@ -30,17 +31,17 @@ const jsonLd = [
 
 
 <Layout title={x.meta.title} description={x.meta.description} jsonLd={jsonLd}>
-    <section class="paper-grain">
+    <section id="buscar-passeios" class="paper-grain scroll-mt-24">
         <div class="container-vg pb-10 pt-10 sm:pb-14 sm:pt-16">
             <span class="eyebrow">{x.hero.eyebrow}</span>
             <h1 class="mt-6 max-w-4xl !text-[2.15rem] sm:!text-5xl">{x.hero.title} <span class="accent">{x.hero.accent}</span></h1>
             <p class="mt-6 max-w-2xl text-lg leading-relaxed text-ink-soft">{x.hero.intro}</p>
 
             <div class="relative mt-8 max-w-2xl" data-exp-searchbox>
-                <form role="search" class="flex items-center gap-2 rounded-full border border-ink/10 bg-white p-1.5 pl-5 shadow-[0_20px_50px_-25px_rgba(20,33,61,0.45)]" data-exp-form>
+                <form role="search" class="flex items-center gap-2 rounded-full border border-ink/10 bg-white p-1.5 pl-5 shadow-[0_20px_50px_-25px_rgba(20,33,61,0.45)]" data-exp-form data-experience-search="catalogue">
                     <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true" class="shrink-0 text-ink-soft"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2"></circle><path d="m20 20-3.5-3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path></svg>
                     <input data-exp-input type="search" autocomplete="off" aria-label={x.search.placeholder} placeholder={x.search.placeholder} class="min-w-0 flex-1 bg-transparent py-2.5 text-base outline-none placeholder:text-ink-soft/70" />
-                    <button type="submit" class="btn-sunset !px-5 !py-2.5">{x.search.button}</button>
+                    <button type="submit" class="btn-experience !px-4 !py-2.5">{x.search.button}</button>
                 </form>
                 <ul data-exp-suggest role="listbox" class="absolute inset-x-0 top-full z-30 mt-2 hidden overflow-hidden rounded-2xl border border-ink/10 bg-white shadow-xl"></ul>
             </div>
@@ -51,12 +52,16 @@ const jsonLd = [
         </div>
     </section>
 
-    <section class="container-vg" data-exp-detail hidden></section>
+    <section class="container-vg scroll-mt-24" data-exp-detail hidden></section>
 
     <section class="container-vg scroll-mt-24" id="results" data-exp-results hidden></section>
 
     <section class="container-vg" data-exp-intro>
-        <h2 class="text-3xl">{x.ideasTitle}</h2>
+        <h2 class="text-3xl">Encontre passeios nos destinos mais procurados</h2>
+        <div class="mt-5 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+            {EXPERIENCE_DESTINATIONS.map(d => <a href={`/passeios/${d.slug}`} data-experience-cta="catalogue-destination" class="flex items-center justify-between gap-2 rounded-2xl border border-ink/10 bg-white p-4 font-bold hover:border-sunset">{d.city}<span class="text-sunset-deep">→</span></a>)}
+        </div>
+        <h2 class="mt-10 text-3xl">{x.ideasTitle}</h2>
         <div class="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {
                 x.ideas.map((i) => (
@@ -116,7 +121,7 @@ const jsonLd = [
     const nf = new Intl.NumberFormat(cfg.intl);
     const money = (n: number | null, cur: string) => {
         if (n == null) return null;
-        try { return new Intl.NumberFormat(cfg.intl, { style: 'currency', currency: cur, maximumFractionDigits: n < 100 ? 2 : 0 }).format(n); } catch { return `${cur} ${Math.round(n)}`; }
+        try { return new Intl.NumberFormat(cfg.intl, { style: 'currency', currency: cur, minimumFractionDigits: 2, maximumFractionDigits: 2 }).format(n); } catch { return `${cur} ${Math.round(n)}`; }
     };
     const unit = (n: number, u: 'minute' | 'hour' | 'day') => new Intl.NumberFormat(cfg.intl, { style: 'unit', unit: u, unitDisplay: 'short' }).format(n);
     const dur1 = (m: number) => (m >= 1440 ? unit(Math.round(m / 1440), 'day') : m >= 60 ? `${unit(Math.floor(m / 60), 'hour')}${m % 60 ? ' ' + unit(m % 60, 'minute') : ''}` : unit(m, 'minute'));
@@ -233,7 +238,7 @@ const jsonLd = [
         const before = c.priceBefore && c.price && c.priceBefore > c.price ? money(c.priceBefore, c.currency) : null;
         const badge = c.flags.includes('LIKELY_TO_SELL_OUT') ? s.flags.LIKELY_TO_SELL_OUT : c.flags.includes('SPECIAL_OFFER') ? s.flags.SPECIAL_OFFER : null;
         const d = duration(c);
-        return `<a href="${cfg.base}?p=${encodeURIComponent(c.code)}" data-card="${esc(c.code)}" class="group flex flex-col overflow-hidden rounded-3xl border border-ink/10 bg-white transition hover:-translate-y-0.5 hover:shadow-lg">
+        return `<a href="${cfg.base}?p=${encodeURIComponent(c.code)}" data-card="${esc(c.code)}" data-experience-cta="catalogue-product" class="group flex flex-col overflow-hidden rounded-3xl border border-ink/10 bg-white transition hover:-translate-y-0.5 hover:shadow-lg">
             <div class="relative aspect-[4/3] bg-sand">${c.image ? `<img src="${esc(c.image)}" alt="" loading="lazy" class="h-full w-full object-cover">` : ''}${badge ? `<span class="absolute left-3 top-3 rounded-full bg-sunset px-2.5 py-1 text-xs font-bold text-white">${esc(badge)}</span>` : ''}</div>
             <div class="flex flex-1 flex-col p-4">
                 <h3 class="line-clamp-2 !font-sans text-base font-bold leading-snug group-hover:text-sunset-deep">${esc(c.title)}</h3>
@@ -242,7 +247,7 @@ const jsonLd = [
                     ${d ? `<span class="flex items-center gap-1">${clock}${esc(d)}</span>` : ''}
                 </div>
                 ${c.flags.includes('FREE_CANCELLATION') ? `<p class="mt-2 text-xs font-semibold text-emerald-700">${esc(s.flags.FREE_CANCELLATION)}</p>` : ''}
-                <div class="mt-auto pt-3">${price ? `<p class="text-sm text-ink-soft">${esc(s.card.from)} ${before ? `<s class="mr-1">${esc(before)}</s>` : ''}<span class="text-lg font-bold text-ink">${esc(price)}</span></p>` : `<p class="text-sm text-ink-soft">${esc(s.card.seePrices)}</p>`}</div>
+                <div class="mt-auto pt-3">${price ? `<p class="text-sm text-ink-soft">${esc(s.card.from)} ${before ? `<s class="mr-1">${esc(before)}</s>` : ''}<span class="text-lg font-bold text-ink">${esc(price)}</span></p>` : ''}<span class="btn-experience mt-3 w-full">Ver datas e reservar →</span></div>
             </div></a>`;
     }
 
@@ -297,8 +302,9 @@ const jsonLd = [
             else {
                 const data = (await r.json()) as { total: number; items: Card[]; destinations?: Dest[]; perPage: number };
                 // A place typed as text ("Lisbon") opens that destination's catalogue, which has the filters.
-                const exact = !d && q ? data.destinations?.find((x) => x.name.toLowerCase() === q.trim().toLowerCase()) : undefined;
-                if (exact) {
+                const normalize = (value:string) => value.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().trim();
+                const exact = !d && q ? data.destinations?.find((x) => normalize(x.name) === normalize(q)) : undefined;
+                if (exact && /^\d{1,8}$/.test(exact.id)) {
                     history.replaceState(null, '', `${cfg.base}?d=${exact.id}&dn=${encodeURIComponent(exact.path)}`);
                     return render();
                 }
@@ -351,6 +357,7 @@ const jsonLd = [
                   ${d ? `<span class="flex items-center gap-1">${clock} ${esc(d)}</span>` : ''}
                   ${p.languages.length ? `<span>${esc(p.languages.slice(0, 5).map((l) => l.toUpperCase()).join(' · '))}</span>` : ''}
                 </div>
+                <a class="btn-experience mt-4 w-full lg:hidden" href="#reservar-passeio" data-experience-cta="product-jump">Ver datas e reservar →</a>
                 <div class="mt-6 grid gap-8 lg:grid-cols-[1fr_22rem]">
                   <div class="min-w-0">
                     ${p.images.length ? `<div class="aspect-[16/10] overflow-hidden rounded-3xl bg-sand"><img data-main src="${esc(p.images[0])}" alt="${esc(p.title)}" class="h-full w-full object-cover"></div>
@@ -368,7 +375,7 @@ const jsonLd = [
                       <div class="mt-2">${currencySelect(s.detail.showIn)}</div>
                       ${p.cancellation ? `<p class="mt-3 text-sm text-emerald-800">${esc(p.cancellation)}</p>` : ''}
                     </div>
-                    <div class="mt-4 rounded-3xl border border-ink/10 bg-white p-5" data-booking></div>
+                    <div id="reservar-passeio" class="mt-4 scroll-mt-28 rounded-3xl border border-ink/10 bg-white p-5" data-booking></div>
                     <p class="mt-3 px-1 text-xs leading-relaxed text-ink-soft">${esc(s.detail.bookNote)}</p>
                     <div class="mt-4">${nudgeHtml(false)}</div>
                   </aside>
@@ -415,17 +422,20 @@ const jsonLd = [
         const paxKey = Object.entries(bk.pax).filter(([, n]) => n > 0).map(([b, n]) => `${b}:${n}`).join(',');
         if (!paxKey) return;
         const my = ++checkSeq;
+        const requestedBooking = bk;
         bk.state = 'loading';
+        bk.result = null;
         bk.picked = null;
         drawBooking();
         fetch(`${API}/availability?code=${encodeURIComponent(bk.p.code)}&date=${bk.date}&pax=${paxKey}&cur=${currency}`)
             .then((r) => (r.ok ? r.json() : Promise.reject(new Error(String(r.status)))))
-            .then((d: { currency: string; items: OptionPrice[] }) => { if (my === checkSeq && bk) { bk.result = d; bk.state = 'idle'; drawBooking(); } })
-            .catch(() => { if (my === checkSeq && bk) { bk.state = 'error'; drawBooking(); } });
+            .then((d: { currency: string; items: OptionPrice[] }) => { if (my === checkSeq && bk === requestedBooking) { bk.result = d; bk.state = 'idle'; drawBooking(); } })
+            .catch(() => { if (my === checkSeq && bk === requestedBooking) { bk.state = 'error'; drawBooking(); } });
     }
     function drawBooking() {
         const el = document.querySelector<HTMLElement>('[data-booking]');
         if (!el || !bk) return;
+        const previousScroll = el.querySelector('[data-price-options]')?.scrollTop ?? 0;
         const b = s.booking;
         const start = new Date(bk.y, bk.m, 1);
         const offset = (start.getDay() + 6) % 7;
@@ -455,17 +465,17 @@ const jsonLd = [
         else if (bk.state === 'error') prices = `<p class="text-sm text-ink-soft">${esc(b.error)}</p>`;
         else if (bk.result?.items.length) {
             const cur = bk.result.currency;
-            prices = `<ul class="space-y-2">${bk.result.items.map((it) => {
+            prices = `<p class="mb-2 text-sm font-semibold text-ink">Escolha um horário e uma opção</p><ul data-price-options tabindex="0" aria-label="Horários e preços disponíveis" class="max-h-64 space-y-2 overflow-y-auto overscroll-contain pr-1">${bk.result.items.map((it) => {
                 const key = `${it.optionCode}|${it.startTime}`;
                 const meta = [it.startTime ? fill(b.starts, { t: it.startTime }) : b.flexible, it.available && it.remaining != null && it.remaining <= 10 ? fill(b.spotsLeft, { n: it.remaining }) : '', it.available ? '' : b.unavailable].filter(Boolean).join(' · ');
-                return `<li><button type="button" data-opt="${esc(key)}" ${it.available ? '' : 'disabled'} class="w-full rounded-2xl border p-3 text-left text-sm disabled:opacity-50 ${bk!.picked === key ? 'border-ink bg-sky' : 'border-ink/10'}">
+                return `<li><button type="button" data-opt="${esc(key)}" aria-pressed="${bk!.picked === key}" ${it.available ? '' : 'disabled'} class="w-full rounded-2xl border p-3 text-left text-sm disabled:opacity-50 ${bk!.picked === key ? 'border-ink bg-sky' : 'border-ink/10'}">
                     <span class="flex items-start justify-between gap-3"><span><span class="block font-bold">${esc(titles[it.optionCode] || bk!.p.title)}</span><span class="text-xs text-ink-soft">${esc(meta)}</span></span>
                     ${it.total != null ? `<span class="shrink-0 text-right">${it.totalBefore && it.totalBefore > it.total ? `<s class="block text-xs text-ink-soft">${esc(money(it.totalBefore, cur))}</s>` : ''}<span class="font-bold">${esc(money(it.total, cur))}</span></span>` : ''}</span></button></li>`;
             }).join('')}</ul>`;
         } else prices = `<p class="text-sm text-ink-soft">${esc(b.none)}</p>`;
-        const chosen = bk.result?.items.find((i) => `${i.optionCode}|${i.startTime}` === bk!.picked);
+        const chosen = bk.state === 'idle' ? bk.result?.items.find((i) => `${i.optionCode}|${i.startTime}` === bk!.picked) : undefined;
         const cta = bk.p.url
-            ? `<a href="${esc(bk.p.url)}" target="_blank" rel="sponsored noopener" class="btn-sunset mt-5 w-full justify-center">${esc(chosen && chosen.total != null ? fill(b.bookFor, { x: money(chosen.total, bk.result!.currency)! }) : s.detail.book)} ↗</a>`
+            ? `<a href="${esc(bk.p.url)}" target="_blank" rel="sponsored noopener" data-experience-cta="viator-booking" class="btn-experience mt-5 w-full justify-center">${esc(chosen && chosen.total != null ? fill(b.bookFor, { x: money(chosen.total, bk.result!.currency)! }) : s.detail.book)} ↗</a>`
             : '';
         const hint = chosen && bk.date ? `<p class="mt-2 text-xs leading-relaxed text-ink-soft">${esc(fill(b.onViator, { date: fmtDate(bk.date), time: chosen.startTime ? fill(b.at, { t: chosen.startTime }) : '' }))}</p>` : '';
         const basicHint = bk.date ? fill(b.onViatorBasic, { date: fmtDate(bk.date) }) : b.pickDateBasic;
@@ -476,6 +486,8 @@ const jsonLd = [
             ${cfg.fullAccess
                 ? `<div class="mt-4 space-y-2 border-t border-ink/10 pt-4">${paxRows}</div><div class="mt-4 border-t border-ink/10 pt-4">${prices}</div>${cta}${hint}`
                 : `<p class="mt-4 border-t border-ink/10 pt-4 text-sm text-ink-soft">${esc(basicHint)}</p>${cta}`}`;
+        const priceOptions = el.querySelector<HTMLElement>("[data-price-options]");
+        if (priceOptions) priceOptions.scrollTop = previousScroll;
     }
 
     /* ---------- traveller reviews and photos: loaded in the browser only, never in the page source ---------- */
@@ -513,6 +525,7 @@ const jsonLd = [
     function render() {
         const p = params();
         const code = p.get('p');
+        window.dispatchEvent(new Event('vg:experience-navigation'));
         const active = Boolean(p.get('d') || (p.get('q') && p.get('q')!.trim().length >= 2));
         detailEl.hidden = !code;
         resultsEl.hidden = Boolean(code) || !active;
@@ -526,7 +539,7 @@ const jsonLd = [
             detailEl.scrollIntoView({ block: 'start' });
         } else {
             bk = null;
-            if (active) renderResults(p);
+            if (active) { renderResults(p); resultsEl.scrollIntoView({ block: 'start' }); }
         }
     }
 

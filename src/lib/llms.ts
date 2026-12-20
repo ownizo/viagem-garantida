@@ -1,11 +1,13 @@
 import { getCollection } from 'astro:content';
 import { CATEGORIES, PARTNER, SITE } from '../site';
+import { EXPERIENCE_DESTINATIONS } from '../data/experiencias';
 
 export const PAGES = [
     { path:'/viagens-internacionais', title:'Planejamento de viagens internacionais para brasileiros', desc:'Guias por tema: documentos, custos, roteiros, cruzeiros, parques, feriados e viagens em família.' },
     { path:'/calculadora-viagem', title:'Calculadora de orçamento em reais', desc:'Calculadora de passagens, hospedagem, despesas diárias, seguro e câmbio PTAX. Usa os valores informados pelo viajante.' },
     { path:'/calculadora-schengen', title:'Calculadora de estadias Schengen', desc:'Estimativa informativa de dias em janela móvel de 180 dias com base nas estadias fornecidas; confirmar na fonte oficial.' },
     { path: '/passeios', title: 'Passeios, ingressos e traslados', desc: 'Mais de 300 mil passeios, ingressos de atrações, bate-voltas e traslados do aeroporto em mais de 2.500 destinos, da Viator (grupo Tripadvisor), com preços em reais. A Viator vende e cuida de pagamento, ingressos e reembolsos; a Viagem Garantida não é agência de viagens e pode receber comissão.' },
+    ...EXPERIENCE_DESTINATIONS.map(d => ({path: '/passeios/'+d.slug, title: 'Passeios em '+d.city, desc: d.intro})),
     { path: '/planejar', title: 'Planejador de viagem', desc: 'Calculadora de cancelamento, verificação de documentos, comparação de benefícios e checklist.' },
     { path: '/', title: 'Página inicial', desc: 'Formulário de cotação de seguro de viagem: destinos, datas, idades dos viajantes, cancelamento. Compara ofertas de várias seguradoras disponibilizadas pela HelloSafe.' },
     { path: '/cotacao', title: 'Comparar seguros', desc: 'Comparador da HelloSafe embutido; as ofertas aparecem por preço, podem ser ordenadas por cobertura e são contratadas na própria página.' },

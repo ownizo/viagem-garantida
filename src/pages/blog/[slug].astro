@@ -3,6 +3,8 @@ import { getCollection, render } from 'astro:content';
 import Layout from '../../layouts/Layout.astro';
 import ArticleCard from '../../components/ArticleCard.astro';
 import ArticleSalesCta from '../../components/ArticleSalesCta.astro';
+import ExperienceCta from '../../components/ExperienceCta.astro';
+import { experienceForGuide } from '../../data/experiencias';
 import ProductPicks from '../../components/ProductPicks.astro';
 import DirectAnswer from '../../components/DirectAnswer.astro';
 import QuoteSection from '../../components/QuoteSection.astro';
@@ -32,6 +34,7 @@ if (post.data.travelTopic) quoteParams.set('residencia', 'BR');
 if (post.data.quoteDestinations) quoteParams.set('destinos', post.data.quoteDestinations);
 if (post.data.purpose) quoteParams.set('purpose', post.data.purpose);
 const quoteHref = post.data.quoteWidget ? '#comparar-aqui' : '/cotacao' + (quoteParams.size ? '?' + quoteParams.toString() : '');
+const experienceHref = experienceForGuide(post.id, post.data.quoteDestinations);
 const dateFmt = new Intl.DateTimeFormat('pt-BR', { day: 'numeric', month: 'long', year: 'numeric' });
 const articleLd = {
     '@context': 'https://schema.org',
@@ -70,7 +73,7 @@ const crumbs = breadcrumbLd([
                 </p>
             </div>
         </header>
-        <div class="container-vg mb-8"><ArticleSalesCta href={quoteHref} position="top" /></div>
+        <div class="container-vg mb-8"><ArticleSalesCta href={quoteHref} position="top" />{post.data.travelTopic && <div class="mt-3"><ExperienceCta href={experienceHref} position="travel-guide-top" title="Já está planejando a viagem?" label="Ver passeios e preços" /></div>}</div>
 
         {post.data.answer && <DirectAnswer text={post.data.answer} />}
         {post.data.quoteWidget && <QuoteSection purpose={post.data.purpose ?? ''} heading={post.data.quoteHeading} />}
@@ -81,6 +84,7 @@ const crumbs = breadcrumbLd([
             <div class="min-w-0 max-w-[720px]">
                 <div class="prose-vg"><Content /></div>
                 <div class="mt-10"><ArticleSalesCta href={quoteHref} position="body" /></div>
+                <div class="mt-5"><ExperienceCta href={experienceHref} position="article-body" title="Transforme este roteiro em experiências" label="Consultar passeios e ingressos" /></div>
                 {post.data.priceRef && <PrecoReferencia />}
                 {
                     post.data.faqs.length > 0 && (

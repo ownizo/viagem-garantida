@@ -1,0 +1,37 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import ExperiencePreview from '../../components/ExperiencePreview.astro';
+import { EXPERIENCE_DESTINATIONS, experienceSearchHref } from '../../data/experiencias';
+import { breadcrumbLd } from '../../lib/seo';
+
+export function getStaticPaths() {
+    return EXPERIENCE_DESTINATIONS.map(destination => ({params:{slug:destination.slug}, props:{destination}}));
+}
+const { destination:d } = Astro.props;
+const title = `Passeios em ${d.city}: ingressos e experiências`;
+const description = `O que fazer em ${d.city}? Planeje seus passeios saindo do Brasil, compare atividades, datas e preços em reais e reserve pela Viator.`;
+---
+<Layout title={title} description={description} jsonLd={breadcrumbLd([['Início','/'],['Passeios','/passeios'],[d.city,'/passeios/'+d.slug]])}>
+    <header class="paper-grain">
+        <div class="container-vg py-10 sm:py-16">
+            <nav aria-label="Navegação estrutural" class="text-sm text-ink-soft"><a href="/passeios" class="underline">Passeios</a> / {d.city}</nav>
+            <h1 class="mt-5 max-w-4xl">Passeios em <span class="accent">{d.city}</span></h1>
+            <h2 class="mt-5 !text-2xl">{d.headline}</h2>
+            <p class="mt-3 max-w-3xl text-lg leading-relaxed text-ink-soft">{d.intro}</p>
+            <div class="mt-6 flex flex-wrap gap-3"><a class="btn-experience" href={experienceSearchHref(d.city)} data-experience-cta="destination-hero">Consultar datas e reservar →</a><a href={`/cotacao?residencia=BR&destinos=${d.code}`} class="btn-ghost">Comparar seguro viagem</a></div>
+        </div>
+    </header>
+    <section class="container-vg py-10">
+        <h2>Encontre experiências em {d.city}</h2>
+        <ExperiencePreview city={d.city} />
+        <p class="mt-3 text-xs text-ink-soft">Os preços, disponibilidade e avaliações vêm da Viator. Reserva, pagamento e atendimento de atividades são feitos pela Viator.</p>
+    </section>
+    <section class="container-vg py-8">
+        <h2>O que fazer em {d.city}?</h2>
+        <div class="mt-6 grid gap-4 sm:grid-cols-3">{d.ideas.map(([name,copy]:string[]) => <article class="card flex flex-col gap-3"><h3>{name}</h3><p class="text-sm leading-relaxed text-ink-soft">{copy}</p><a class="mt-auto font-bold text-sunset-deep underline" href={experienceSearchHref(d.city+' '+name)} data-experience-cta="destination-idea">Encontrar opções →</a></article>)}</div>
+    </section>
+    <section class="container-vg py-8">
+        <div class="experience-cta"><div><h2 class="!text-2xl">Proteja também o seu roteiro</h2><p class="mt-2 text-ink-soft">Confira as coberturas para as atividades contratadas e as regras de cancelamento antes de viajar. Compare seguros de viagem em reais para residentes no Brasil.</p><a class="mt-3 inline-block font-semibold underline" href={d.guide}>Leia nosso guia de viagem</a></div><a class="btn-primary shrink-0" href={`/cotacao?residencia=BR&destinos=${d.code}`}>Cotar seguro viagem</a></div>
+        <p class="mt-4 text-xs leading-relaxed text-ink-soft">A Viagem Garantida pode receber comissão por reservas realizadas na Viator, sem custo extra para você. Os operadores das atividades e as condições de cada oferta são informados na reserva.</p>
+    </section>
+</Layout>

@@ -2,6 +2,7 @@
 import Layout from '../layouts/Layout.astro';
 import PageHeader from '../components/PageHeader.astro';
 import QuoteForm from '../components/QuoteForm.astro';
+import ExperienceCta from '../components/ExperienceCta.astro';
 ---
 
 <Layout title="Cotação de seguro viagem em reais" description="Faça uma cotação de seguro viagem online. Informe residência, destino e datas para comparar preços e coberturas. Residentes no Brasil cotam em reais.">
@@ -33,4 +34,5 @@ import QuoteForm from '../components/QuoteForm.astro';
             </div>
         </aside>
     </section>
+    <div class="container-vg mt-10"><ExperienceCta position="after-quote" title="Já escolheu seu seguro? Agora escolha os passeios" label="Reservar experiências" /></div>
 </Layout>

@@ -108,6 +108,13 @@ const { purpose = '' } = Astro.props;
     Comparador de seguros de viagem fornecido pela <a href="https://hellosafe.com/pt/travel-insurance" class="underline">HelloSafe</a>
 </p>
 
+<div id="quote-experiences" hidden class="mt-4">
+    <aside class="experience-cta" aria-label="Próximo passo">
+        <div><h2 class="!text-xl">Seguro contratado. Agora é hora de planejar os passeios!</h2><p class="mt-2 text-sm text-ink-soft">Descubra o que fazer no seu destino e reserve as experiências pela Viator.</p></div>
+        <a href="/passeios" class="btn-experience shrink-0" data-experience-cta="confirmed-insurance">Encontrar passeios →</a>
+    </aside>
+</div>
+
 <script>
     const FUNNEL = 'https://hellosafe.com';
     const MAX_HEIGHT = 20000;
@@ -201,6 +208,7 @@ const { purpose = '' } = Astro.props;
         const data: Payload = msg.data ?? {};
         track(`hellosafe_${msg.name}`, { ...data, purpose });
         if (msg.name === 'sale_confirmed') {
+            document.getElementById('quote-experiences')?.removeAttribute('hidden');
             const value = Number(pick(data, ['amount', 'value', 'price', 'total', 'premium']));
             const currency = pick(data, ['currency', 'currencyCode', 'currency_code']);
             const transactionId = pick(data, ['orderNumber', 'order_number', 'orderId', 'order_id', 'reference', 'saleId', 'sale_id', 'id']);

@@ -3,6 +3,7 @@ import { getCollection } from 'astro:content';
 import Layout from '../layouts/Layout.astro';
 import ArticleCard from '../components/ArticleCard.astro';
 import ArticleSalesCta from '../components/ArticleSalesCta.astro';
+import ExperienceCta from '../components/ExperienceCta.astro';
 import { breadcrumbLd } from '../lib/seo';
 const topics = {
     "documentos": "Documentos e primeira viagem",
@@ -27,7 +28,7 @@ const posts = (await getCollection('blog')).filter(p=>p.data.travelTopic);
         <div class="mt-6 flex flex-wrap gap-3"><a class="btn-primary" href="/calculadora-viagem">Calcular custo da viagem</a><a class="btn-ghost" href="/calculadora-schengen">Calcular dias na Europa</a><a class="btn-ghost" href="/planejar">Montar checklist</a></div>
         <nav class="mt-8 flex flex-wrap gap-2" aria-label="Temas de viagem">{Object.entries(topics).filter(([id])=>posts.some(p=>p.data.travelTopic===id)).map(([id,label])=><a href={'#'+id} class="rounded-full border border-ink/15 px-4 py-2 text-sm font-medium hover:border-sunset">{label}</a>)}</nav>
     </div></header>
-    <div class="container-vg my-8"><ArticleSalesCta href="/cotacao?residencia=BR" position="listing"/></div>
+    <div class="container-vg my-8 space-y-4"><ArticleSalesCta href="/cotacao?residencia=BR" position="listing"/><ExperienceCta position="travel-hub" title="Encontre atividades para o seu roteiro" label="Ver experiências" /></div>
     {Object.entries(topics).map(([id,label])=>{
         const group=posts.filter(p=>p.data.travelTopic===id);
         return group.length>0&&<section id={id} class="container-vg mt-12 scroll-mt-28"><h2 class="text-2xl sm:text-3xl">{label}</h2><div class="mt-5 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">{group.map(post=><ArticleCard post={post}/>)}</div></section>;

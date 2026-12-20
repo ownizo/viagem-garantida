@@ -35,7 +35,7 @@ const orgLd = {
     logo: `${SITE.url}/brand/logo-viagem-garantida.png`,
     description: SITE.description,
     slogan: SITE.tagline,
-    knowsAbout: ['Seguro de viagem', 'Seguro de cancelamento de viagem', 'Seguro de viagem para estudantes', 'Seguro de viagem para famílias', 'Repatriação', 'Assistência em viagem'],
+    knowsAbout: ['Seguro de viagem', 'Seguro de cancelamento de viagem', 'Seguro de viagem para estudantes', 'Seguro de viagem para famílias', 'Repatriação', 'Assistência em viagem', 'Passeios e experiências', 'Ingressos de atrações'],
     sameAs: SOCIAL.map((s) => s.href),
     areaServed: ['BR']
 };
@@ -43,7 +43,7 @@ const siteLd = {
     '@context': 'https://schema.org',
     '@type': 'WebSite',
     name: SITE.name,
-    alternateName: 'VG — Comparador de seguros de viagem',
+    alternateName: 'VG — Seguros de viagem e experiências',
     url: SITE.url,
     inLanguage: 'pt-BR',
     publisher: { '@type': 'Organization', name: SITE.name }
@@ -103,5 +103,24 @@ const ldBlocks = [orgLd, ...(isHome ? [siteLd] : []), ...(jsonLd ? (Array.isArra
         <MobileCta />
         <CookieBanner />
         <VisitTracker />
+        <script>
+            function experienceEvent(event: string, position: string) {
+                if (location.hostname.replace(/^www\./,'') !== 'viagemgarantida.com') return;
+                try {
+                    const w = window as Window & {vgConsent?:{analytics:boolean};dataLayer?:unknown[]};
+                    if (!(w.vgConsent?.analytics ?? JSON.parse(localStorage.getItem('vg-consent') ?? 'null')?.analytics)) return;
+                    w.dataLayer = w.dataLayer || [];
+                    w.dataLayer.push({event, cta_position:position, page_path:location.pathname});
+                } catch { /* Analytics optional. */ }
+            }
+            document.addEventListener('click', e => {
+                const link = (e.target as Element | null)?.closest<HTMLAnchorElement>('a[data-experience-cta]');
+                if (link) experienceEvent(link.dataset.experienceCta === 'viator-booking' ? 'viator_booking_click' : 'experience_cta_click',link.dataset.experienceCta!);
+            });
+            document.addEventListener('submit', e => {
+                const form = e.target as HTMLFormElement;
+                if (form.matches('[data-experience-search]')) experienceEvent('experience_search_submit',form.dataset.experienceSearch!);
+            });
+        </script>
     </body>
 </html>

@@ -4,9 +4,9 @@
 export const SITE = {
     name: 'Viagem Garantida',
     url: 'https://viagemgarantida.com',
-    tagline: 'Compare seguros viagem por cobertura e preço.',
+    tagline: 'Compare seguros viagem e encontre experiências pelo mundo.',
     description:
-        'Compare seguro viagem internacional para residentes no Brasil. Veja preços em reais e confira as coberturas médicas, de bagagem e de cancelamento.',
+        'Compare seguro viagem internacional para residentes no Brasil. Veja preços em reais e confira as coberturas médicas, de bagagem e de cancelamento. Encontre também passeios, ingressos e traslados.',
     email: 'geral@viagemgarantida.com'
 } as const;
 
@@ -36,12 +36,12 @@ export const PARTNER = {
 export const LEGAL_UPDATED = '4 de dezembro de 2026';
 
 export const NAV = [
+    { href: '/passeios', label: 'Passeios' },
     { href: '/seguro-viagem', label: 'Destinos' },
     { href: '/coberturas', label: 'Coberturas' },
     { href: '/seguro-cancelamento', label: 'Cancelamento' },
     { href: '/blog', label: 'Guias' },
     { href: '/planejar', label: 'Planejar' },
-    { href: '/passeios', label: 'Passeios' },
     { href: '/sobre', label: 'Quem somos' }
 ] as const;
 

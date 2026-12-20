@@ -1,5 +1,6 @@
 ---
 import Layout from '../layouts/Layout.astro';
+import ExperienceCta from '../components/ExperienceCta.astro';
 import { COUNTRIES } from '../lib/countries';
 import { DEFAULT_RESIDENCE } from '../lib/insurance/currency';
 import { breadcrumbLd } from '../lib/seo';
@@ -33,6 +34,7 @@ const checks = ['Certificados e passaportes conferidos', 'Vigência e países do
     <a href="/blog/calendario-feriados-viagens-2027-brasil" class="card hover:border-sunset"><h2 class="text-xl">Feriados de 2027</h2><p class="mt-2 text-sm">Planeje as viagens e possíveis feriadões do calendário brasileiro.</p></a>
     <a href="/viagens-internacionais" class="card hover:border-sunset"><h2 class="text-xl">Guias de viagens internacionais</h2><p class="mt-2 text-sm">Roteiros, documentação, cruzeiros e muito mais.</p></a>
 </div>
+<ExperienceCta position="planner" title="Reserve o que você quer viver" label="Pesquisar passeios" />
 <section class="card space-y-4">
 <h2>Que cobertura comparar?</h2>
 <label class="block">País de residência<select class="field" id="plan-res">{COUNTRIES.map(c=><option value={c.code} selected={c.code===DEFAULT_RESIDENCE}>{c.name}</option>)}</select></label>
