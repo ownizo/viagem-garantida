@@ -3,38 +3,48 @@
   "reviewer": {
     "name": "Hugo Gonçalves",
     "url": "/autores/hugo-goncalves",
-    "linkedin": "https://www.linkedin.com/in/hugogon%C3%A7alvestech/"
+    "linkedin": "https://www.linkedin.com/in/hugogon%C3%A7alvestech/",
+    "role": "Mediador de seguros na União Europeia · Responsável editorial",
+    "photo": "/images/hugo-goncalves.webp",
+    "professionalProfile": "https://adlerrochefort.com/en/international-health-insurance/allianz-care/",
+    "registryUrl": "https://www.asf.com.pt/documents/42559/3434092/Autoriza%C3%A7%C3%B5es%2Be%2Bregistos%2B05-08-2025%2Binternet.pdf/32d1cf6a-3649-2faa-e7fa-5a8831bdf222?t=1754561829629&version=1.0#page=3"
   },
   "clusters": {
     "preco": {
       "title": "Compare preços em reais",
       "intro": "Escolha pelo custo total, pelas coberturas e pela franquia — não só pelo menor preço.",
-      "cta": "Comparar preços em R$"
+      "cta": "Comparar preços em R$",
+      "expertQuote": "O seguro mais barato nem sempre é o mais econômico. A diferença está na proteção que você recebe pelo valor pago."
     },
     "destinos": {
       "title": "Seguro por destino e visto",
       "intro": "Informe todos os países e a duração da viagem; confira os documentos antes de contratar.",
-      "cta": "Cotar pelo meu destino"
+      "cta": "Cotar pelo meu destino",
+      "expertQuote": "Escolha o seguro em função dos riscos do seu destino, e não apenas das exigências de entrada."
     },
     "familia": {
       "title": "Famílias, idosos e estudantes",
       "intro": "Compare ofertas para a idade e o objetivo de cada viajante.",
-      "cta": "Cotar para os viajantes"
+      "cta": "Cotar para os viajantes",
+      "expertQuote": "Depois dos 65 anos, a qualidade da cobertura médica deve pesar mais na decisão do que o preço."
     },
     "saude": {
       "title": "Coberturas médicas e assistência",
       "intro": "Compare limites, franquias, exclusões e como solicitar assistência.",
-      "cta": "Comparar cobertura médica"
+      "cta": "Comparar cobertura médica",
+      "expertQuote": "O verdadeiro valor de um seguro de viagem revela-se quando você precisa de assistência."
     },
     "cancelamento": {
       "title": "Proteja o dinheiro da viagem",
       "intro": "Confira quais despesas não reembolsáveis e quais motivos o plano cobre.",
-      "cta": "Ver planos com cancelamento"
+      "cta": "Ver planos com cancelamento",
+      "expertQuote": "Proteger o dinheiro investido na viagem é tão importante quanto proteger a sua saúde durante o percurso."
     },
     "aventura": {
       "title": "Cruzeiros, neve e viagens especiais",
       "intro": "Confira se o itinerário e as atividades estão previstos nas condições do seguro.",
-      "cta": "Comparar planos para meu roteiro"
+      "cta": "Comparar planos para meu roteiro",
+      "expertQuote": "Cada atividade tem riscos diferentes. O seguro precisa acompanhar o roteiro que você realmente pretende fazer."
     }
   },
   "sources": {

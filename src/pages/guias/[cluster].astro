@@ -1,6 +1,7 @@
 ---
 import { getCollection } from 'astro:content';
 import Layout from '../../layouts/Layout.astro';
+import ExpertQuote from '../../components/ExpertQuote.astro';
 import ArticleSalesCta from '../../components/ArticleSalesCta.astro';
 import QuoteSection from '../../components/QuoteSection.astro';
 import { CLUSTERS, GUIDES, type ClusterId } from '../../lib/editorial';
@@ -19,6 +20,7 @@ const countries = id==='destinos' ? (await getCollection('destinos')).sort((a,b)
         <div class="mt-5"><ArticleSalesCta href="#comparar-aqui" position="top" label={cluster.cta}/></div>
     </div></header>
     <QuoteSection heading={cluster.cta} cancellation={id==='cancelamento'} />
+    <div class="container-vg mb-8"><ExpertQuote quote={cluster.expertQuote} /></div>
     <section class="container-vg">
         <h2 class="text-2xl">Escolha o que quer comparar</h2>
         <div class="mt-6 grid gap-5 md:grid-cols-2 lg:grid-cols-3">

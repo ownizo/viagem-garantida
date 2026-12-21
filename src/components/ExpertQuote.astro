@@ -1,0 +1,21 @@
+---
+import { EDITORIAL } from '../lib/editorial';
+interface Props { quote: string; }
+const { quote } = Astro.props;
+const reviewer=EDITORIAL.reviewer;
+---
+<figure id="opiniao-editorial" class="rounded-3xl border border-ink/10 bg-white p-5 shadow-sm sm:p-8" aria-label="Opinião de Hugo Gonçalves">
+    <div class="grid items-start gap-5 sm:grid-cols-[96px_minmax(0,1fr)]">
+        <a href={reviewer.url} class="block w-20 sm:w-24" aria-label="Conheça Hugo Gonçalves">
+            <img src={reviewer.photo} width="640" height="853" alt="Hugo Gonçalves" loading="lazy" decoding="async" class="aspect-square w-full rounded-2xl object-cover object-[50%_25%]" />
+        </a>
+        <div>
+            <p class="text-xs font-bold uppercase tracking-wider text-sea">Opinião do responsável editorial</p>
+            <blockquote class="mt-2 border-l-4 border-action pl-4 text-xl font-semibold leading-relaxed text-ink sm:text-2xl">“{quote}”</blockquote>
+            <figcaption class="mt-4">
+                <a class="font-bold underline decoration-ink/20 underline-offset-4 hover:decoration-sea" href={reviewer.url}>{reviewer.name}</a>
+                <p class="mt-1 text-sm leading-relaxed text-ink-soft">{reviewer.role}</p>
+            </figcaption>
+        </div>
+    </div>
+</figure>
