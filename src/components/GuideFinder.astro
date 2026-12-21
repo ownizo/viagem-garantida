@@ -1,13 +1,18 @@
 ---
-import temas from '../data/temas.json';
-const groups = [[1,60,'Países'],[61,90,'Cidades e regiões'],[91,115,'Comparações'],[116,140,'Perfis de viajantes'],[141,170,'Coberturas e exclusões'],[171,185,'Cartões e alternativas'],[186,200,'Preço e duração'],[201,220,'Entrada e vistos'],[221,250,'Assistência e sinistros']] as const;
+import { getCollection } from 'astro:content';
+import { GUIDES, CLUSTERS } from '../lib/editorial';
+const dests = (await getCollection('destinos')).sort((a,b)=>a.data.order-b.data.order);
+const groups = [
+    {label:'Países',items:dests.map(d=>({title:'Seguro viagem '+d.data.country,url:'/seguro-viagem/'+d.id}))},
+    ...Object.entries(CLUSTERS).map(([id,c])=>({label:c.title, items:Object.entries(GUIDES).filter(([,d])=>d.cluster===id).map(([slug,d])=>({title:d.title,url:'/blog/'+slug}))}))
+];
 ---
 <section class="container-vg my-10" aria-labelledby="find-guide">
-<h2 id="find-guide">Encontre seu guia de seguro viagem</h2>
-<label class="field-label mt-4" for="guide-search">Buscar por destino ou assunto</label>
-<input type="search" class="field" id="guide-search" placeholder="Ex.: Orlando, bagagem, franquia" />
-<div class="mt-5">{groups.map(([min,max,label])=><details class="border-t border-ink/10 py-3" data-guide-group><summary class="cursor-pointer font-semibold">{label}</summary><ul class="grid gap-2 py-4 sm:grid-cols-2">{temas.filter(t=>t.id>=min&&t.id<=max).map(t=><li data-guide><a class="underline" href={t.url}>{t.title}</a></li>)}</ul></details>)}</div>
-<p id="guide-status" role="status"></p>
+    <h2 id="find-guide">Encontre seu seguro por assunto ou país</h2>
+    <label class="field-label mt-4" for="guide-search">Buscar por destino ou cobertura</label>
+    <input type="search" class="field" id="guide-search" placeholder="Ex.: Portugal, bagagem, idosos" />
+    <div class="mt-5">{groups.map(group=><details class="border-t border-ink/10 py-3" data-guide-group><summary class="cursor-pointer font-semibold">{group.label}</summary><ul class="grid gap-2 py-4 sm:grid-cols-2">{group.items.map(item=><li data-guide><a class="underline" href={item.url}>{item.title}</a></li>)}</ul></details>)}</div>
+    <p id="guide-status" role="status"></p>
 </section>
 <script>
 const search=document.querySelector<HTMLInputElement>('#guide-search')!;
@@ -21,8 +26,7 @@ search.addEventListener('input',()=>{
             item.hidden=!fold(item.textContent??'').includes(query);
             if(!item.hidden){found=true;count++;}
         });
-        group.hidden=!found;
-        group.open=Boolean(query)&&found;
+        group.hidden=!found;group.open=Boolean(query)&&found;
     });
     document.getElementById('guide-status')!.textContent=query?count+' resultados.':'';
 });

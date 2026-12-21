@@ -1,3 +1,4 @@
+import { GUIDES, DESTINATIONS, REDIRECTS, EDITORIAL, isActiveGuide, decisionMarkdown } from '../editorial';
 // Ferramentas expostas aos assistentes de IA pelo servidor MCP da Viagem Garantida (/mcp).
 // Nomes das ferramentas em inglês (iguais aos da Voyelis); descrições e respostas em português do Brasil.
 // Cotações e links de compra vêm da API HelloSafe Atlas; pagamento, dados pessoais e apólice ficam na HelloSafe.
@@ -192,13 +193,12 @@ interface Guide {
 async function allGuides(): Promise<Guide[]> {
     const dests = (await getCollection('destinos'))
         .sort((a, b) => a.data.order - b.data.order)
-        .map((d) => ({ kind: 'destination' as const, slug: d.id, title: d.data.title, description: d.data.description, url: `${SITE.url}/seguro-viagem/${d.id}`, code: d.data.code, country: d.data.country }));
-    const posts = (await getCollection('blog'))
+        .map((d) => ({ kind: 'destination' as const, slug: d.id, title: `Seguro viagem ${d.data.country}: compare em reais`, description: DESTINATIONS[d.id].intro, url: `${SITE.url}/seguro-viagem/${d.id}`, code: d.data.code, country: d.data.country }));
+    const posts = (await getCollection('blog')).filter(p=>isActiveGuide(p.id))
         .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf())
-        .map((p) => ({ kind: 'guide' as const, slug: p.id, title: p.data.title, description: p.data.description, url: `${SITE.url}/blog/${p.id}` }));
+        .map((p) => ({ kind: 'guide' as const, slug: p.id, title: GUIDES[p.id].title!, description: GUIDES[p.id].intro, url: `${SITE.url}/blog/${p.id}` }));
     return [...dests, ...posts];
 }
-const absolute = (body: string) => body.trim().replace(/\]\(\//g, `](${SITE.url}/`);
 const fold = (s: string) => s.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase();
 
 // ---------- ferramentas ----------
@@ -463,36 +463,24 @@ const guideTool: Tool = {
     },
     annotations: { title: 'Ler um guia de seguro viagem da Viagem Garantida', readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: false },
     async run(a) {
-        const slug = String(a.slug ?? '').trim();
+        const inputSlug = String(a.slug ?? '').trim();
+        const slug = REDIRECTS[inputSlug] ?? inputSlug;
         const dest = (await getCollection('destinos')).find((d) => d.id === slug);
-        const post = dest ? undefined : (await getCollection('blog')).find((p) => p.id === slug);
+        const post = dest ? undefined : (await getCollection('blog')).find((p) => p.id === slug && isActiveGuide(p.id));
         if (!dest && !post) throw new ToolInputError(`Não existe o guia "${slug}". Use search_travel_insurance_guides para encontrar os slugs.`);
         if (dest) {
             const d = dest.data;
             const url = `${SITE.url}/seguro-viagem/${slug}`;
-            const body = [
-                `# ${d.title}`,
-                '',
-                `Fonte: ${url}`,
-                `Seguro obrigatório: ${d.mandatory ? 'sim' : 'não (recomendado)'}`,
-                '',
-                d.description,
-                '',
-                d.summary,
-                '',
-                '## O que o seguro deve incluir',
-                ...d.checklist.map((c) => `- ${c}`),
-                '',
-                absolute(dest.body ?? ''),
-                ...(d.faqs.length ? ['', '## Perguntas frequentes', '', ...d.faqs.flatMap(({ q, a: ans }) => [`**${q}**`, '', ans, ''])] : [])
-            ].join('\n');
-            return { text: body, structured: { kind: 'destination', title: d.title, country: d.country, code: d.code, url, language: 'pt-BR', updated: d.updatedDate.toISOString().slice(0, 10) } };
+            const title = `Seguro viagem ${d.country}: compare em reais`;
+            const body = `# ${title}\n\nFonte: ${url}\n\n${decisionMarkdown(DESTINATIONS[slug])}`;
+            return { text: body, structured: { kind: 'destination', title, country: d.country, code: d.code, url, language: 'pt-BR', updated: EDITORIAL.updatedAt } };
         }
-        const p = post!.data;
+        const decision = GUIDES[slug];
         const url = `${SITE.url}/blog/${slug}`;
-        const body = [`# ${p.title}`, '', `Fonte: ${url}`, '', p.description, '', absolute(post!.body ?? ''), ...(p.faqs.length ? ['', '## Perguntas frequentes', '', ...p.faqs.flatMap(({ q, a: ans }) => [`**${q}**`, '', ans, ''])] : [])].join('\n');
-        return { text: body, structured: { kind: 'guide', title: p.title, url, language: 'pt-BR', updated: (p.updatedDate ?? p.pubDate).toISOString().slice(0, 10) } };
+        const body = `# ${decision.title}\n\nFonte: ${url}\n\n${decisionMarkdown(decision)}`;
+        return { text: body, structured: { kind: 'guide', title: decision.title, url, language: 'pt-BR', updated: EDITORIAL.updatedAt } };
     }
 };
 
 export const TOOLS: Tool[] = [searchTool, detailsTool, linkTool, guidesTool, guideTool];
+

@@ -22,6 +22,7 @@ const destDates = Object.fromEntries(
         .map((f) => [f.replace(/\.md$/, ''), readFileSync(`./src/content/destinos/${f}`, 'utf8').match(/^updatedDate:\s*(\S+)/m)?.[1]])
 );
 const buildDate = new Date().toISOString();
+const editorial = JSON.parse(readFileSync('./src/data/editorial.json', 'utf8'));
 
 // https://astro.build/config
 export default defineConfig({
@@ -38,11 +39,16 @@ export default defineConfig({
         react(),
         sitemap({
             customPages: ['https://viagemgarantida.com/precos-seguro-viagem'],
-            filter: (page) => !page.includes('/404'),
+            filter: (page) => {
+                const route = new URL(page).pathname.replace(/\/$/, '');
+                if (route === '/404' || route.startsWith('/blog/categoria/')) return false;
+                const slug = route.match(/^\/blog\/([^/]+)$/)?.[1];
+                return !slug || Object.hasOwn(editorial.guides, slug);
+            },
             serialize(item) {
                 const slug = item.url.match(/\/blog\/([^/]+)$/)?.[1];
                 const dest = item.url.match(/\/seguro-viagem\/([^/]+)$/)?.[1];
-                const raw = (slug && blogDates[slug]) || (dest && destDates[dest]);
+                const raw = (slug && editorial.guides[slug]) || (dest && editorial.destinations[dest]) ? editorial.updatedAt : (slug && blogDates[slug]) || (dest && destDates[dest]);
                 const date = raw ? new Date(raw).toISOString() : buildDate;
                 const isHome = item.url === 'https://viagemgarantida.com/' || item.url === 'https://viagemgarantida.com';
                 return {
@@ -60,3 +66,4 @@ export default defineConfig({
         }
     })
 });
+

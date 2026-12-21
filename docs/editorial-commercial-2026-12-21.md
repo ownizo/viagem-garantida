@@ -1,0 +1,8 @@
+# Revisão editorial e comercial — 21/12/2026
+
+- Inventário: 80 artigos e 33 destinos. 31 artigos selecionados, 33 destinos reconstruídos, 46 artigos em arquivo reversível (noindex,follow) e três duplicações consolidadas com 301. Os Markdown históricos permanecem no Git para recuperação, mas não são servidos nas páginas arquivadas, no índice de pesquisa nem pelo MCP.
+- A fonte editorial ativa é src/data/editorial.json. Seis clusters com páginas próprias. Todas as 64 decisões têm caso hipotético, checklist, CTA, referências e comparador incorporado. Destinos e cancelamento podem ser pré-preenchidos, mas editáveis; sem cotações inventadas ou compra automática.
+- Triagem qualitativa por intenção comercial, não por dados de GSC. Antes de excluir permanentemente, cruzar URLs com impressões, cliques, conversões e backlinks; possíveis reativações podem ser feitas incluindo a entrada novamente no manifesto. Monitorar indexação e conversões por cluster.
+- Revisão: Hugo Gonçalves é responsável editorial. reviewedAt só pode ser preenchido após aprovação humana da versão. Alterar a versão exige limpar a data. A data de atualização não é data de revisão humana. A referência SUSEP é educativa, não afirma que produtos comercializados pelo parceiro estrangeiro sejam registrados no Brasil.
+- Contratação e pós-venda são do intermediário HelloSafe, não da Viagem Garantida. Passeios continuam com Viator. Não foram alteradas as APIs, condições de oferta ou integrações de pagamento.
+- Verificar as páginas após publicação, sitemap, links, conversão e GSC. Não prometer recuperação automática de rankings.

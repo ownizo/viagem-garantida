@@ -17,8 +17,10 @@ import { PARTNER } from '../site';
 interface Props {
     /** Tipo de viagem por omissão (valores de TRIP_PURPOSES). */
     purpose?: string;
+    destinations?: string;
+    cancellation?: boolean;
 }
-const { purpose = '' } = Astro.props;
+const { purpose = '', destinations: defaultDestinations = '', cancellation: defaultCancellation = false } = Astro.props;
 const GAP: Record<string, string> = {
     cancelamento: 'Para quem mora no Brasil, não existe um seguro só de cancelamento. A cotação mostra os planos de lazer: o cancelamento vem incluído em alguns, como o WorldSecure Platinum. Confira essa cobertura em cada oferta antes de contratar.',
     anual: 'Para quem mora no Brasil, o seguro anual multiviagem não está disponível. A cotação mostra os planos de lazer, que aceitam estadias de até 12 meses. Informe as datas reais da viagem.',
@@ -34,7 +36,7 @@ const GAP: Record<string, string> = {
     <span>Veja o preço e contrate aqui. Pagamento seguro com a {PARTNER.name}, corretora de seguros registrada (ORIAS n.º {PARTNER.orias}).</span>
 </p>
 <p id="quote-gap" class="mb-3 hidden rounded-2xl bg-sand px-4 py-3 text-sm leading-relaxed text-ink"></p>
-<div id="quote-widget" class="vg-quote-panel relative rounded-xl bg-white p-2 sm:p-3" data-purpose-default={purpose} data-purpose={purpose} data-residence={DEFAULT_RESIDENCE} data-gap={JSON.stringify(GAP)}>
+<div id="quote-widget" class="vg-quote-panel relative rounded-xl bg-white p-2 sm:p-3" data-purpose-default={purpose} data-destinations-default={defaultDestinations} data-cancellation-default={String(defaultCancellation)} data-purpose={purpose} data-residence={DEFAULT_RESIDENCE} data-gap={JSON.stringify(GAP)}>
     <form id="vq-form" class="grid gap-4" novalidate>
         <div>
             <label class="field-label" for="vq-residence">País de residência</label>
@@ -269,7 +271,7 @@ const GAP: Record<string, string> = {
             if (destEl.value) addDestination(destEl.value);
             destEl.value = '';
         });
-        (params.get('destinos') ?? '').toUpperCase().split(',').map((s) => s.trim()).filter(isCode).forEach(addDestination);
+        (params.get('destinos') ?? root.dataset.destinationsDefault ?? '').toUpperCase().split(',').map((s) => s.trim()).filter(isCode).forEach(addDestination);
 
         // ---------- viajantes ----------
         function addAge(value = '') {
@@ -312,7 +314,7 @@ const GAP: Record<string, string> = {
         });
         const urlPurpose = params.get('purpose') || (params.get('cancelamento') === '1' ? 'cancelamento' : '');
         if (urlPurpose && [...purposeEl.options].some((o) => o.value === urlPurpose)) purposeEl.value = urlPurpose;
-        cancelEl.checked = params.get('cancelamento') === '1' || purposeEl.value === 'cancelamento';
+        cancelEl.checked = (params.has('cancelamento') ? params.get('cancelamento') === '1' : root.dataset.cancellationDefault === 'true') || purposeEl.value === 'cancelamento';
         const syncOptions = () => {
             if (purposeEl.value === 'cancelamento') cancelEl.checked = true;
             costWrap.hidden = !cancelEl.checked;
@@ -553,3 +555,4 @@ const GAP: Record<string, string> = {
         });
     }
 </script>
+

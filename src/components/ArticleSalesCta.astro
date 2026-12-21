@@ -1,10 +1,10 @@
 ---
-interface Props { href?: string; position?: 'top' | 'aside' | 'body' | 'final' | 'listing'; }
-const { href = '/cotacao', position = 'top' } = Astro.props;
+interface Props { href?: string; title?: string; label?: string; copy?: string; position?: 'top' | 'aside' | 'body' | 'final' | 'listing'; }
+const { href = '/cotacao', position = 'top', title = 'Quanto custa o seguro da sua viagem?', label = 'Ver preços e contratar', copy = 'Compare preços em reais e as coberturas para seu roteiro. Se encontrar o plano certo, contrate online pela HelloSafe.' } = Astro.props;
 ---
 <aside class="article-sales-card" data-article-sales={position}>
-    <div><p class="article-sales-title">Quanto custa o seguro da sua viagem?</p><p class="article-sales-copy">Compare preços em reais e as coberturas para seu roteiro. Se encontrar o plano certo, contrate online pela HelloSafe.</p></div>
-    <a class="article-sales-button" href={href} data-cta={`article-${position}`}>Ver preços e contratar</a>
+    <div><p class="article-sales-title">{title}</p><p class="article-sales-copy">{copy}</p></div>
+    <a class="article-sales-button" href={href} data-cta={`article-${position}`}>{label}</a>
     {position !== 'aside' && <p class="article-sales-reassurance">Compare grátis · Sem compromisso</p>}
 </aside>
 <style is:global>

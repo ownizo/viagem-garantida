@@ -1,0 +1,31 @@
+---
+import { getCollection } from 'astro:content';
+import Layout from '../../layouts/Layout.astro';
+import ArticleSalesCta from '../../components/ArticleSalesCta.astro';
+import QuoteSection from '../../components/QuoteSection.astro';
+import { CLUSTERS, GUIDES, type ClusterId } from '../../lib/editorial';
+import { breadcrumbLd } from '../../lib/seo';
+export function getStaticPaths() {return Object.keys(CLUSTERS).map(cluster=>({params:{cluster}}));}
+const id=Astro.params.cluster as ClusterId;
+const cluster=CLUSTERS[id];
+const posts=Object.entries(GUIDES).filter(([,d])=>d.cluster===id);
+const countries = id==='destinos' ? (await getCollection('destinos')).sort((a,b)=>a.data.order-b.data.order) : [];
+---
+<Layout title={cluster.title + ' | Seguro viagem'} description={cluster.intro} articleQuoteHref="#comparar-aqui" jsonLd={breadcrumbLd([['Início','/'],['Guias de compra','/blog'],[cluster.title,'/guias/'+id]])}>
+    <header class="paper-grain"><div class="container-vg pt-14 pb-6">
+        <a href="/blog" class="text-sm underline">Guias de compra</a>
+        <h1 class="mt-4">{cluster.title}</h1>
+        <p class="mt-4 max-w-2xl text-lg text-ink-soft">{cluster.intro}</p>
+        <div class="mt-5"><ArticleSalesCta href="#comparar-aqui" position="top" label={cluster.cta}/></div>
+    </div></header>
+    <QuoteSection heading={cluster.cta} cancellation={id==='cancelamento'} />
+    <section class="container-vg">
+        <h2 class="text-2xl">Escolha o que quer comparar</h2>
+        <div class="mt-6 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+            {posts.map(([slug,d])=><a href={'/blog/'+slug} class="card flex flex-col hover:border-sunset"><h3 class="text-lg">{d.title}</h3><p class="mt-3 text-sm text-ink-soft">{d.intro}</p><p class="mt-auto pt-4 font-semibold text-sunset-deep">{d.cta} →</p></a>)}
+        </div>
+        {!!countries.length && <div class="mt-8"><h2 class="text-2xl">Compare por país</h2><div class="mt-4 flex flex-wrap gap-2">{countries.map(d=><a class="rounded-full border border-ink/15 bg-white px-4 py-2 hover:border-sunset" href={'/seguro-viagem/'+d.id}>{d.data.country}</a>)}</div></div>}
+    </section>
+    <div class="container-vg mt-10"><ArticleSalesCta href="#comparar-aqui" position="final" label={cluster.cta}/></div>
+    <nav class="container-vg mt-8 flex flex-wrap gap-3" aria-label="Outros temas">{Object.entries(CLUSTERS).filter(([key])=>key!==id).map(([key,c])=><a class="underline text-sm" href={'/guias/'+key}>{c.title}</a>)}</nav>
+</Layout>

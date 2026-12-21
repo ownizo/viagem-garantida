@@ -1,0 +1,16 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import { EDITORIAL } from '../../lib/editorial';
+import { SITE } from '../../site';
+---
+<Layout title="Hugo Gonçalves | Responsável editorial" description="Conheça o responsável pela revisão editorial da Viagem Garantida e nossa política de revisão." jsonLd={{'@context':'https://schema.org','@type':'Person',name:EDITORIAL.reviewer.name,url:SITE.url+EDITORIAL.reviewer.url,sameAs:[EDITORIAL.reviewer.linkedin],jobTitle:'Responsável pela revisão editorial'}}>
+    <section class="container-vg pt-14">
+        <div class="max-w-3xl rounded-3xl border border-ink/10 bg-white p-8">
+            <h1>Hugo Gonçalves</h1>
+            <p class="mt-4 text-xl font-semibold text-ink-soft">Responsável pela revisão editorial</p>
+            <p class="mt-5 leading-relaxed">Hugo atua no setor de seguros em Portugal. Na Viagem Garantida, é o responsável pela revisão editorial dos guias de comparação. A plataforma não atua como intermediário de seguros: a comercialização e a contratação são feitas pela HelloSafe.</p>
+            <p class="mt-4 leading-relaxed">A equipe editorial prepara os casos ilustrativos, verifica as referências e organiza os critérios de comparação. A indicação “Revisado por Hugo Gonçalves” é publicada somente quando Hugo aprova individualmente a versão do guia; as versões ainda não aprovadas assinalam a revisão pendente.</p>
+            <div class="mt-6 flex flex-wrap gap-3"><a class="btn-ghost" href={EDITORIAL.reviewer.linkedin} target="_blank" rel="noopener noreferrer">Perfil profissional</a><a class="btn-ghost" href="/sobre#metodologia">Metodologia editorial</a><a class="btn-primary" href="/cotacao">Comparar seguros em reais</a></div>
+        </div>
+    </section>
+</Layout>

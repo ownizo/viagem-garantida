@@ -6,6 +6,7 @@ import ArticleCard from '../../../components/ArticleCard.astro';
 import CategoryNav from '../../../components/CategoryNav.astro';
 import ArticleSalesCta from '../../../components/ArticleSalesCta.astro';
 import CtaBanner from '../../../components/CtaBanner.astro';
+import { isActiveGuide } from '../../../lib/editorial';
 import { CATEGORIES, type CategoryKey } from '../../../site';
 
 export function getStaticPaths() {
@@ -14,10 +15,10 @@ export function getStaticPaths() {
 
 const category = Astro.params.category as CategoryKey;
 const label = CATEGORIES[category];
-const posts = (await getCollection('blog', (p) => p.data.category === category)).sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
+const posts = (await getCollection('blog', (p) => p.data.category === category && isActiveGuide(p.id))).sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
 ---
 
-<Layout articleQuoteHref={'/cotacao'} title={`Seguro de viagem — guias: ${label}`} description={`Guias práticos de seguro de viagem: ${label.toLowerCase()}. O que verificar nas coberturas antes de comparar e contratar.`}>
+<Layout noindex articleQuoteHref={'/cotacao'} title={`Seguro de viagem — guias: ${label}`} description={`Guias práticos de seguro de viagem: ${label.toLowerCase()}. O que verificar nas coberturas antes de comparar e contratar.`}>
     <PageHeader eyebrow="Guias" title={label}>
         <CategoryNav active={category} />
     </PageHeader>
@@ -35,3 +36,4 @@ const posts = (await getCollection('blog', (p) => p.data.category === category))
     </section>
     <CtaBanner />
 </Layout>
+

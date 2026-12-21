@@ -31,7 +31,7 @@ const checks = ['Certificados e passaportes conferidos', 'Vigência e países do
 <div class="grid gap-4 sm:grid-cols-2">
     <a href="/calculadora-viagem" class="card hover:border-sunset"><h2 class="text-xl">Calculadora de viagem em reais</h2><p class="mt-2 text-sm">Passagens, hotel, gastos diários, seguro e câmbio de referência.</p></a>
     <a href="/calculadora-schengen" class="card hover:border-sunset"><h2 class="text-xl">Calculadora Schengen</h2><p class="mt-2 text-sm">Confira os dias da sua estadia pela regra móvel de 90 em 180.</p></a>
-    <a href="/blog/calendario-feriados-viagens-2027-brasil" class="card hover:border-sunset"><h2 class="text-xl">Feriados de 2027</h2><p class="mt-2 text-sm">Planeje as viagens e possíveis feriadões do calendário brasileiro.</p></a>
+    <a href="/guias/cancelamento" class="card hover:border-sunset"><h2 class="text-xl">Proteja suas reservas</h2><p class="mt-2 text-sm">Compare opções de cancelamento para os valores não reembolsáveis.</p></a>
     <a href="/viagens-internacionais" class="card hover:border-sunset"><h2 class="text-xl">Guias de viagens internacionais</h2><p class="mt-2 text-sm">Roteiros, documentação, cruzeiros e muito mais.</p></a>
 </div>
 <ExperienceCta position="planner" title="Reserve o que você quer viver" label="Pesquisar passeios" />
@@ -54,7 +54,7 @@ const checks = ['Certificados e passaportes conferidos', 'Vigência e países do
 <p>Valor não recuperável estimado <output id="plan-total" aria-live="polite">R$ 0,00</output></p></section>
 <section class="card space-y-4"><h2>Cartão de crédito ou seguro separado?</h2>
 <p>Abra o certificado do cartão e a proposta de seguro. Marque onde você encontrou confirmação escrita para cada item.</p>
-<table class="w-full text-left"><thead><tr><th>Critério</th><th>Cartão</th><th>Seguro</th></tr></thead><tbody>{['Todos os viajantes identificados','Datas e países cobertos','Franquia conhecida','Atividade prevista','Canal para acionar assistência'].map(label=><tr><th scope="row">{label}</th>{['Cartão','Seguro'].map(type=><td><input type="checkbox" aria-label={type+' — '+label} /></td>)}</tr>)}</tbody></table><p>Para cada campo em branco, peça a cláusula ao emissor ou à seguradora. <a class="underline" href="/blog/seguro-cartoes-bandeiras-certificado">Como conferir o certificado do cartão</a></p></section>
+<table class="w-full text-left"><thead><tr><th>Critério</th><th>Cartão</th><th>Seguro</th></tr></thead><tbody>{['Todos os viajantes identificados','Datas e países cobertos','Franquia conhecida','Atividade prevista','Canal para acionar assistência'].map(label=><tr><th scope="row">{label}</th>{['Cartão','Seguro'].map(type=><td><input type="checkbox" aria-label={type+' — '+label} /></td>)}</tr>)}</tbody></table><p>Para cada campo em branco, peça a cláusula ao emissor ou à seguradora. <a class="underline" href="/blog/seguro-cartao-credito-vs-seguro-viagem">Como conferir o certificado do cartão</a></p></section>
 <section class="card space-y-3"><h2>Checklist antes de embarcar</h2>{checks.map(label=><label class="block"><input type="checkbox" /> {label}</label>)}<label class="block">Lembrete para o seu roteiro<textarea class="field" placeholder="Ex.: baixar a confirmação da aula de esqui"></textarea></label><button id="plan-print" class="btn-primary" type="button">Imprimir minha lista</button><p><a class="underline" href="/blog/seguro-viagem-acionar-reembolso">Como acionar a assistência e organizar os documentos</a></p></section>
 </article></Layout>
 <script>
@@ -87,3 +87,4 @@ inputs.forEach(input=>input.addEventListener('input',total));
 document.getElementById('plan-print')!.addEventListener('click',()=>window.print());
 refresh();
 </script>
+

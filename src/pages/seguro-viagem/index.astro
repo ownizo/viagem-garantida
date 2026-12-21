@@ -3,6 +3,8 @@ import { getCollection } from 'astro:content';
 import Layout from '../../layouts/Layout.astro';
 import PageHeader from '../../components/PageHeader.astro';
 import CtaBanner from '../../components/CtaBanner.astro';
+import { DESTINATIONS } from '../../lib/editorial';
+import ArticleSalesCta from '../../components/ArticleSalesCta.astro';
 import { REGIONS } from '../../site';
 import { breadcrumbLd, faqLd } from '../../lib/seo';
 
@@ -32,6 +34,7 @@ const ld = [breadcrumbLd([['Início', '/'], ['Seguro de viagem por destino', '/s
         intro="Cada país tem custos médicos, regras de entrada e riscos próprios. Escolha o destino e confira território, vigência e exclusões antes de comparar."
     />
 
+    <div class="container-vg mb-6"><ArticleSalesCta position="listing" /></div>
     <p class="container-vg mb-8"><a href="/blog#find-guide" class="underline">Consultar o índice de países e cidades</a> · <a href="/planejar" class="underline">Verificar documentos para o destino</a></p>
     <section class="container-vg space-y-14">
         {
@@ -43,9 +46,9 @@ const ld = [breadcrumbLd([['Início', '/'], ['Seguro de viagem por destino', '/s
                             <a href={`/seguro-viagem/${d.id}`} class="card group flex flex-col transition hover:-translate-y-1 hover:border-sunset/40">
                                 <p class="font-serif text-4xl italic text-sunset/40" aria-hidden="true">{d.data.country}</p>
                                 <h3 class="mt-4 text-lg leading-snug group-hover:text-sunset-deep">Seguro de viagem {d.data.country}</h3>
-                                <p class="mt-2 line-clamp-3 text-sm leading-relaxed text-ink-soft">{d.data.summary}</p>
-                                <span class:list={['mt-auto pt-5 text-xs font-semibold uppercase tracking-[0.15em]', d.data.mandatory ? 'text-sunset-deep' : 'text-sea']}>
-                                    Consultar guia
+                                <p class="mt-2 line-clamp-3 text-sm leading-relaxed text-ink-soft">{DESTINATIONS[d.id].intro}</p>
+                                <span class:list={['mt-auto pt-5 text-xs font-semibold uppercase tracking-[0.15em]', 'text-sunset-deep']}>
+                                    Ver preços e comparar →
                                 </span>
                             </a>
                         ))}
@@ -78,3 +81,4 @@ const ld = [breadcrumbLd([['Início', '/'], ['Seguro de viagem por destino', '/s
 
     <CtaBanner />
 </Layout>
+

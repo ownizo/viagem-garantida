@@ -1,7 +1,8 @@
 ---
 import Logo from './Logo.astro';
 import { getCollection } from 'astro:content';
-import { SITE, CATEGORIES, SOCIAL } from '../site';
+import { CLUSTERS, EDITORIAL } from '../lib/editorial';
+import { SITE, SOCIAL } from '../site';
 
 const destinos = (await getCollection('destinos')).sort((a, b) => a.data.order - b.data.order).slice(0, 6);
 
@@ -62,14 +63,15 @@ import { EXPERIENCE_DESTINATIONS } from '../data/experiencias';
             <p class="text-xs font-semibold uppercase tracking-[0.2em] text-action">Guias</p>
             <ul class="mt-4 space-y-2 text-sm">
                 {
-                    Object.entries(CATEGORIES).map(([key, label]) => (
+                    Object.entries(CLUSTERS).map(([key, cluster]) => (
                         <li>
-                            <a class="hover:text-action" href={`/blog/categoria/${key}`}>
-                                {label}
+                            <a class="hover:text-action" href={`/guias/${key}`}>
+                                {cluster.title}
                             </a>
                         </li>
                     ))
                 }
+                <li><a class="hover:text-action" href={EDITORIAL.reviewer.url}>Responsável editorial</a></li>
             </ul>
         </div>
 
@@ -123,3 +125,4 @@ import { EXPERIENCE_DESTINATIONS } from '../data/experiencias';
         </div>
     </div>
 </footer>
+
