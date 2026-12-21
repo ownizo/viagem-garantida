@@ -42,3 +42,15 @@ test('commerce, archive, discovery and machine-readable guides use the same edit
     assert.match(read('src/lib/mcp/tools.ts'),/isActiveGuide\(p.id\)/);
     assert.match(read('src/lib/mcp/tools.ts'),/decisionMarkdown\(decision\)/);
 });
+test('approved expert opinions appear once per cluster, with truthful professional identity',()=>{
+    const opinions=Object.values(data.clusters).map((c:any)=>c.expertQuote);
+    assert.equal(opinions.length,6);
+    assert.equal(new Set(opinions).size,6);
+    for(const quote of opinions) assert.ok(typeof quote==='string' && quote.length>50);
+    assert.match(data.reviewer.role,/Mediador de seguros na União Europeia/);
+    assert.match(read('src/pages/guias/[cluster].astro'),/ExpertQuote quote=\{cluster.expertQuote\}/);
+    assert.match(read('src/components/ExpertQuote.astro'),/blockquote/);
+    assert.match(read('src/components/ExpertQuote.astro'),/reviewer.role/);
+    assert.match(read('src/pages/autores/hugo-goncalves.astro'),/425591790/);
+    assert.match(read('src/components/DecisionPage.astro'),/Revisão humana pendente/);
+});
