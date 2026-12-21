@@ -1,0 +1,1322 @@
+{
+  "updatedAt": "2026-12-21",
+  "reviewer": {
+    "name": "Hugo Gonçalves",
+    "url": "/autores/hugo-goncalves",
+    "linkedin": "https://www.linkedin.com/in/hugogon%C3%A7alvestech/"
+  },
+  "clusters": {
+    "preco": {
+      "title": "Compare preços em reais",
+      "intro": "Escolha pelo custo total, pelas coberturas e pela franquia — não só pelo menor preço.",
+      "cta": "Comparar preços em R$"
+    },
+    "destinos": {
+      "title": "Seguro por destino e visto",
+      "intro": "Informe todos os países e a duração da viagem; confira os documentos antes de contratar.",
+      "cta": "Cotar pelo meu destino"
+    },
+    "familia": {
+      "title": "Famílias, idosos e estudantes",
+      "intro": "Compare ofertas para a idade e o objetivo de cada viajante.",
+      "cta": "Cotar para os viajantes"
+    },
+    "saude": {
+      "title": "Coberturas médicas e assistência",
+      "intro": "Compare limites, franquias, exclusões e como solicitar assistência.",
+      "cta": "Comparar cobertura médica"
+    },
+    "cancelamento": {
+      "title": "Proteja o dinheiro da viagem",
+      "intro": "Confira quais despesas não reembolsáveis e quais motivos o plano cobre.",
+      "cta": "Ver planos com cancelamento"
+    },
+    "aventura": {
+      "title": "Cruzeiros, neve e viagens especiais",
+      "intro": "Confira se o itinerário e as atividades estão previstos nas condições do seguro.",
+      "cta": "Comparar planos para meu roteiro"
+    }
+  },
+  "sources": {
+    "susep": {
+      "name": "SUSEP — Seguro viagem (referência sobre coberturas)",
+      "url": "https://www.gov.br/susep/pt-br/assuntos/meu-futuro-seguro/seguros-previdencia-e-capitalizacao/seguros/seguro-viagem"
+    },
+    "mre": {
+      "name": "Itamaraty — Portal Consular (orientações e contatos oficiais)",
+      "url": "https://www.gov.br/mre/pt-br/assuntos/portal-consular/capa-defeso"
+    },
+    "visa": {
+      "name": "União Europeia — Código de Vistos, artigo 15",
+      "url": "https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX%3A02009R0810-20240611"
+    },
+    "exemption": {
+      "name": "União Europeia — Regulamento 2018/1806, anexo II",
+      "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?from=ES&uri=CELEX%3A32018R1806"
+    },
+    "etias": {
+      "name": "União Europeia — Informações oficiais sobre ETIAS",
+      "url": "https://travel-europe.europa.eu/pt/etias/ltr/about-etias/what-is-etias"
+    },
+    "cdam": {
+      "name": "Ministério da Saúde — Certificado de Direito à Assistência Médica",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/s/saude-do-viajante/cdam/"
+    },
+    "pf": {
+      "name": "Polícia Federal — Viagem de crianças e adolescentes ao exterior",
+      "url": "https://www.gov.br/pf/pt-br/assuntos/imigracao/duvidas-frequentes/controle-migratorio/quais-as-regras-de-viagem"
+    },
+    "anac": {
+      "name": "ANAC — Resolução nº 400/2016 (direitos dos passageiros)",
+      "url": "https://www.anac.gov.br/acesso-a-informacao/reunioes-da-diretoria-colegiada/reunioes-deliberativas-da-diretoria/2016/26a-reuniao-deliberativa-da-diretoria/00058-054992-2014-33/ra2016-0400-retificada.pdf"
+    }
+  },
+  "guides": {
+    "seguro-viagem-internacional-em-reais": {
+      "cluster": "preco",
+      "title": "Seguro viagem internacional em reais: cote e contrate",
+      "intro": "Compare ofertas para residentes no Brasil, com preço em R$ para o seu roteiro. Veja a franquia e as condições antes de escolher.",
+      "checks": [
+        "Informe todos os países e as datas reais.",
+        "Adicione a idade de cada viajante.",
+        "Compare o preço total e os limites de cobertura por pessoa."
+      ],
+      "example": "Um casal de 34 e 36 anos sai de São Paulo rumo ao Japão por 14 dias: faça uma única cotação com as duas idades. Se um plano custar R$ 560 e outro R$ 720, a diferença de R$ 160 só vale a pena se as coberturas adicionais forem úteis ao casal.",
+      "cta": "Ver preços para minha viagem",
+      "sources": [
+        "susep"
+      ],
+      "destinations": "",
+      "purpose": "",
+      "cancellation": false,
+      "reviewedAt": null
+    },
+    "quanto-custa-seguro-de-viagem": {
+      "cluster": "preco",
+      "title": "Quanto custa seguro viagem? Compare em R$",
+      "intro": "O preço muda com idade, destino, duração e garantias. Consulte o índice histórico e faça uma cotação para saber quanto pagaria hoje.",
+      "checks": [
+        "Compare o mesmo roteiro e todas as idades.",
+        "Veja o total em reais, não apenas o preço por dia.",
+        "Confira franquia, limite médico e moeda dos capitais."
+      ],
+      "example": "Uma oferta hipotética de R$ 420 por 14 dias equivale a R$ 30 por dia. Uma de R$ 490 equivale a R$ 35. A diferença é R$ 70 na viagem; veja qual cobertura muda antes de pagar.",
+      "cta": "Calcular meu preço em reais",
+      "sources": [
+        "susep"
+      ],
+      "destinations": "",
+      "purpose": "",
+      "cancellation": false,
+      "reviewedAt": null
+    },
+    "melhor-seguro-de-viagem": {
+      "cluster": "preco",
+      "title": "Melhor seguro viagem: compare pelo seu perfil",
+      "intro": "Não existe um plano universalmente melhor. Compare coberturas relevantes ao seu roteiro, elegibilidade e preço final no mesmo formulário.",
+      "checks": [
+        "Defina o risco principal: saúde, cancelamento ou atividade.",
+        "Leia limites, franquias e exclusões por oferta.",
+        "Confira como acionar a assistência e quem vende."
+      ],
+      "example": "Dois planos fictícios custam R$ 380 e R$ 520. Um inclui apenas despesas médicas; o outro também prevê cancelamento por motivos listados. Para uma viagem com R$ 8.000 não reembolsáveis, o segundo merece análise, mas pode não compensar se tudo for reembolsável.",
+      "cta": "Encontrar o plano para meu perfil",
+      "sources": [
+        "susep"
+      ],
+      "destinations": "",
+      "purpose": "",
+      "cancellation": false,
+      "reviewedAt": null
+    },
+    "seguro-cartao-credito-vs-seguro-viagem": {
+      "cluster": "preco",
+      "title": "Seguro do cartão de crédito ou seguro viagem?",
+      "intro": "Antes de depender do benefício do cartão, confirme elegibilidade, certificado e condições aplicáveis ao seu cartão específico.",
+      "checks": [
+        "Consulte a seguradora do cartão e emita o certificado, se exigido.",
+        "Confirme duração, passageiros elegíveis e forma de pagamento da passagem.",
+        "Compare o que falta com as ofertas disponíveis."
+      ],
+      "example": "Um casal paga passagens com milhas e R$ 620 de taxas no cartão. Não presuma cobertura para ambos: confira as regras de emissão e pagamento. Se o certificado cobrir só um viajante, cote o outro separadamente.",
+      "cta": "Comparar com meu seguro do cartão",
+      "sources": [
+        "susep"
+      ],
+      "destinations": "",
+      "purpose": "",
+      "cancellation": false,
+      "reviewedAt": null
+    },
+    "franquia-seguro-viagem-como-comparar": {
+      "cluster": "saude",
+      "title": "Franquia do seguro viagem: compare o custo real",
+      "intro": "A franquia é a parcela de uma despesa coberta que pode ficar com o viajante. Confirme se é por evento, pessoa ou outra base contratual.",
+      "checks": [
+        "Veja a franquia de cada garantia, inclusive médica.",
+        "Confira se há pagamento direto ou reembolso.",
+        "Compare limite e preço na mesma moeda ou converta pelo mesmo câmbio."
+      ],
+      "example": "Em uma conta hipotética de R$ 1.200, uma franquia de R$ 300 deixa até R$ 900 sujeitos ao reembolso, se todas as despesas forem elegíveis e o limite suficiente. Não confunda franquia com capital segurado.",
+      "cta": "Comparar preços e franquias",
+      "sources": [
+        "susep"
+      ],
+      "destinations": "",
+      "purpose": "",
+      "cancellation": false,
+      "reviewedAt": null
+    },
+    "coberturas-medicas-essenciais": {
+      "cluster": "saude",
+      "title": "Seguro viagem: compare despesas médicas e repatriação",
+      "intro": "Para uma emergência no exterior, compare assistência, despesas médicas e transporte de emergência, separando o limite de cada garantia.",
+      "checks": [
+        "Veja limite médico por viajante e moeda.",
+        "Confirme regras de doenças preexistentes e atendimento.",
+        "Confira transporte médico e assistência 24 horas."
+      ],
+      "example": "Em um exemplo fictício, atendimento custa R$ 6.000 e transporte R$ 4.000. Um limite médico de R$ 10.000 não significa que o transporte esteja incluído: verifique a garantia separada e a autorização exigida.",
+      "cta": "Ver planos com cobertura médica",
+      "sources": [
+        "susep"
+      ],
+      "destinations": "",
+      "purpose": "",
+      "cancellation": false,
+      "reviewedAt": null
+    },
+    "o-que-cobre-seguro-de-viagem": {
+      "cluster": "saude",
+      "title": "O que cobre seguro viagem? Veja as garantias",
+      "intro": "Cobertura depende da apólice. Compare despesas médicas, assistência e, se necessário, bagagem, interrupção e cancelamento.",
+      "checks": [
+        "Abra as condições de cada plano.",
+        "Veja os capitais e os sub-limites por garantia.",
+        "Confira o procedimento para acionar cada cobertura."
+      ],
+      "example": "Uma mala atrasada gera R$ 450 em compras essenciais e uma consulta custa R$ 800. São eventos distintos; cada garantia pode ter comprovação, franquia e limite próprios.",
+      "cta": "Comparar as coberturas",
+      "sources": [
+        "susep"
+      ],
+      "destinations": "",
+      "purpose": "",
+      "cancellation": false,
+      "reviewedAt": null
+    },
+    "exclusoes-seguro-de-viagem": {
+      "cluster": "saude",
+      "title": "Exclusões do seguro viagem: confira antes de contratar",
+      "intro": "O melhor preço não compensa se o cenário que você precisa proteger estiver excluído. Examine as condições do plano.",
+      "checks": [
+        "Confira condições médicas anteriores e atividades planejadas.",
+        "Verifique limites de idade, território e período.",
+        "Leia exclusões específicas para cancelamento, álcool e esportes."
+      ],
+      "example": "Uma pessoa aluga uma moto na Tailândia. Mesmo com limite médico elevado, a condução pode ter exigências de habilitação, capacete ou exclusões próprias. Confirme por escrito antes da compra.",
+      "cta": "Comparar condições e exclusões",
+      "sources": [
+        "susep"
+      ],
+      "destinations": "",
+      "purpose": "",
+      "cancellation": false,
+      "reviewedAt": null
+    },
+    "o-que-fazer-emergencia-medica-estrangeiro": {
+      "cluster": "saude",
+      "title": "Emergência médica no exterior: como acionar seu seguro",
+      "intro": "Em situação urgente, procure o serviço de emergência local. Assim que possível, informe a central de assistência e siga as orientações previstas na apólice.",
+      "checks": [
+        "Salve o telefone da assistência e o número da apólice.",
+        "Confira atendimento direto, rede credenciada e autorização.",
+        "Guarde laudos, notas e comprovantes conforme o contrato."
+      ],
+      "example": "Em uma consulta hipotética de R$ 700, o viajante paga e guarda nota e relatório. O reembolso depende da cobertura e do processo previsto; um plano com pagamento direto pode reduzir a necessidade de desembolso.",
+      "cta": "Comparar seguros com assistência",
+      "sources": [
+        "susep",
+        "mre"
+      ],
+      "destinations": "",
+      "purpose": "",
+      "cancellation": false,
+      "reviewedAt": null
+    },
+    "seguro-viagem-acionar-reembolso": {
+      "cluster": "saude",
+      "title": "Reembolso do seguro viagem: o que conferir antes da compra",
+      "intro": "Escolha um plano sabendo como funciona a apresentação do sinistro e o pagamento de despesas cobertas.",
+      "checks": [
+        "Identifique canal e prazo de comunicação.",
+        "Veja se atendimento precisa de autorização, inclusive em emergências.",
+        "Guarde comprovantes originais e confirme documentos exigidos."
+      ],
+      "example": "Se uma despesa elegível de R$ 2.000 tiver franquia de R$ 200, o valor teórico é R$ 1.800, antes dos demais limites e ajustes contratuais. Não é uma garantia de reembolso.",
+      "cta": "Ver planos e regras de reembolso",
+      "sources": [
+        "susep"
+      ],
+      "destinations": "",
+      "purpose": "",
+      "cancellation": false,
+      "reviewedAt": null
+    },
+    "seguro-viagem-atraso-bagagem": {
+      "cluster": "saude",
+      "title": "Seguro viagem para atraso e extravio de bagagem",
+      "intro": "Compare a proteção da apólice com os direitos já existentes junto à companhia aérea. A cobertura de atraso pode ser diferente da de perda.",
+      "checks": [
+        "Registre a ocorrência com a companhia aérea.",
+        "Confira o tempo mínimo de atraso, comprovantes e teto.",
+        "Veja se bens de valor têm exclusões ou limites."
+      ],
+      "example": "Uma mala demora a chegar e gera R$ 320 em itens essenciais. Guarde notas e protocolo. A obrigação da companhia e eventual reembolso do seguro são apurados separadamente, sem presumir duplicação.",
+      "cta": "Comparar proteção para bagagem",
+      "sources": [
+        "susep",
+        "anac"
+      ],
+      "destinations": "",
+      "purpose": "",
+      "cancellation": false,
+      "reviewedAt": null
+    },
+    "seguro-viagem-conexao-perdida": {
+      "cluster": "saude",
+      "title": "Seguro viagem para conexão perdida e atrasos",
+      "intro": "Se seu roteiro tem conexões, verifique a definição de atraso e conexão perdida na apólice; o direito junto à companhia aérea continua independente.",
+      "checks": [
+        "Distinga passagem única de bilhetes separados.",
+        "Leia causas cobertas e tempo mínimo de conexão.",
+        "Confira hotel, nova passagem e limites previstos."
+      ],
+      "example": "Um voo internacional atrasa e o viajante perde um trecho comprado à parte de R$ 1.100. O reembolso não é automático: a cobertura pode exigir uma causa e uma conexão elegíveis.",
+      "cta": "Ver proteção para atrasos",
+      "sources": [
+        "susep",
+        "anac"
+      ],
+      "destinations": "",
+      "purpose": "",
+      "cancellation": false,
+      "reviewedAt": null
+    },
+    "seguro-cancelamento-viagem-guia": {
+      "cluster": "cancelamento",
+      "title": "Seguro viagem com cancelamento: proteja suas reservas",
+      "intro": "Compare planos que incluam cancelamento por motivos cobertos. Informe o custo real não reembolsável; mudar de ideia normalmente não basta.",
+      "checks": [
+        "Some os valores pré-pagos que não seriam devolvidos.",
+        "Confira a lista de motivos e o prazo de contratação.",
+        "Compare o capital de cancelamento de cada oferta e a franquia."
+      ],
+      "example": "Passagens de R$ 6.000 e hotel de R$ 4.000, com devolução de R$ 2.000 pelo hotel, deixam R$ 8.000 em risco. Informe o valor correto conforme as condições; a indenização depende do evento e dos limites.",
+      "cta": "Comparar planos com cancelamento",
+      "sources": [
+        "susep"
+      ],
+      "destinations": "",
+      "purpose": "",
+      "cancellation": true,
+      "reviewedAt": null
+    },
+    "cancelamento-lista-de-motivos-ou-motivo-justificado": {
+      "cluster": "cancelamento",
+      "title": "Motivos cobertos no cancelamento de viagem",
+      "intro": "Não presuma que todo cancelamento justificado está coberto. Compare os eventos definidos e os comprovantes exigidos.",
+      "checks": [
+        "Leia a lista de eventos e as definições de familiares.",
+        "Confira exclusões de fatos já conhecidos e datas.",
+        "Veja quais documentos demonstram o motivo."
+      ],
+      "example": "Uma reserva não reembolsável de R$ 3.500 é cancelada por mudança de trabalho. Mesmo com justificativa, só existe cobertura se esse motivo estiver previsto nas condições.",
+      "cta": "Ver planos e motivos cobertos",
+      "sources": [
+        "susep"
+      ],
+      "destinations": "",
+      "purpose": "",
+      "cancellation": true,
+      "reviewedAt": null
+    },
+    "seguro-cancelamento-qualquer-motivo": {
+      "cluster": "cancelamento",
+      "title": "Seguro cancelamento por qualquer motivo: o que comparar",
+      "intro": "Cobertura por qualquer motivo não é sinônimo de reembolso integral. Confirme a disponibilidade real para residentes no Brasil; o comparador pode mostrar apenas cancelamento por motivos definidos.",
+      "checks": [
+        "Procure a cláusula expressa de qualquer motivo.",
+        "Confira percentual, prazo e franquia, se disponível.",
+        "Se não houver essa cobertura, compare motivos enumerados."
+      ],
+      "example": "Uma viagem de R$ 12.000 é cancelada por decisão pessoal. Uma cláusula hipotética que reembolsasse 60% daria até R$ 7.200 antes de ajustes; sem cláusula aplicável, não conte com esse valor.",
+      "cta": "Consultar opções de cancelamento",
+      "sources": [
+        "susep"
+      ],
+      "destinations": "",
+      "purpose": "",
+      "cancellation": true,
+      "reviewedAt": null
+    },
+    "proteger-viagem-luxo-cancelamento": {
+      "cluster": "cancelamento",
+      "title": "Seguro para viagem de alto valor: compare cancelamento",
+      "intro": "Em uma viagem com hotel, cruzeiro ou passeios caros, confira a parcela não reembolsável e os tetos por pessoa e por reserva.",
+      "checks": [
+        "Some apenas os valores de risco e identifique cada viajante.",
+        "Compare o capital por pessoa com a exposição total.",
+        "Leia exclusões, prazos e requisitos de contratação."
+      ],
+      "example": "Uma lua de mel tem R$ 24.000 pagos; R$ 9.000 são devolvíveis. Restam R$ 15.000 sujeitos à perda. Um capital de R$ 5.000 por pessoa pode ficar abaixo dessa exposição.",
+      "cta": "Proteger minhas reservas",
+      "sources": [
+        "susep"
+      ],
+      "destinations": "",
+      "purpose": "",
+      "cancellation": true,
+      "reviewedAt": null
+    },
+    "seguro-viagem-europa-brasileiros": {
+      "cluster": "destinos",
+      "title": "Seguro viagem Europa para brasileiros: compare em reais",
+      "intro": "Brasileiros dispensados de visto para turismo de curta duração não estão sujeitos, por esse motivo, à exigência de seguro do pedido de visto Schengen. Compare proteção mesmo quando não exigida.",
+      "checks": [
+        "Confira passaporte, finalidade e regras oficiais; vistos têm requisitos próprios.",
+        "Inclua todos os países, inclusive conexões relevantes.",
+        "Compare despesas médicas, repatriação, duração e franquia."
+      ],
+      "example": "Uma viagem de 15 dias passa por Portugal, Espanha e França. Informe os três destinos na mesma cotação. Para pedido de visto uniforme, o artigo 15 exige cobertura mínima de € 30 mil, salvo exceções aplicáveis.",
+      "cta": "Cotar seguro para Europa",
+      "sources": [
+        "visa",
+        "exemption",
+        "cdam"
+      ],
+      "destinations": "PT,ES,FR",
+      "purpose": "",
+      "cancellation": false,
+      "reviewedAt": null
+    },
+    "seguro-visto-schengen": {
+      "cluster": "destinos",
+      "title": "Seguro para visto Schengen: compare e confira certificado",
+      "intro": "Para pedidos de visto uniforme Schengen, o artigo 15 prevê seguro médico de viagem de pelo menos € 30 mil, válido no território e período exigidos. Confirme as condições do consulado.",
+      "checks": [
+        "Verifique se é pedido de visto uniforme, e não turismo isento.",
+        "Confira repatriação e assistência médica de urgência no certificado.",
+        "Compare a vigência com a duração e os territórios exigidos."
+      ],
+      "example": "Um solicitante de visto para 20 dias em França e Itália deve conferir as duas datas e o território do certificado. Uma cota em dólares precisa atender ao valor exigido em euros e às demais condições.",
+      "cta": "Comparar seguro para visto",
+      "sources": [
+        "visa",
+        "exemption"
+      ],
+      "destinations": "FR,IT",
+      "purpose": "schengen",
+      "cancellation": false,
+      "reviewedAt": null
+    },
+    "paises-que-exigem-seguro-de-viagem": {
+      "cluster": "destinos",
+      "title": "Onde seguro viagem é exigido? Confira antes de cotar",
+      "intro": "A exigência de seguro varia por país, nacionalidade, finalidade e visto. Não use uma lista estática como confirmação de entrada; consulte o consulado responsável.",
+      "checks": [
+        "Consulte o consulado para o seu passaporte e visto.",
+        "Confira território, datas e valores no certificado.",
+        "Cote todos os países do roteiro, mesmo quando seguro não for exigido."
+      ],
+      "example": "Uma brasileira passa 12 dias na Europa como turista e um familiar vai estudar por seis meses. A situação de entrada e a proteção necessária podem ser diferentes; cada um deve verificar o próprio visto.",
+      "cta": "Cotar seguro para meu roteiro",
+      "sources": [
+        "mre",
+        "visa",
+        "exemption"
+      ],
+      "destinations": "",
+      "purpose": "",
+      "cancellation": false,
+      "reviewedAt": null
+    },
+    "seguro-viagem-cidades-estados-unidos": {
+      "cluster": "destinos",
+      "title": "Seguro viagem Estados Unidos: Orlando, Miami e Nova York",
+      "intro": "Escolha um seguro que inclua os EUA durante toda a viagem. Confira despesas médicas, franquia, transporte e os limites em moeda estrangeira.",
+      "checks": [
+        "Inclua EUA mesmo se houver outro destino principal.",
+        "Compare limite médico e forma de pagamento da assistência.",
+        "Se houver parques, aluguel de carro ou cruzeiro, leia as exclusões específicas."
+      ],
+      "example": "Uma família com dois adultos e duas crianças planeja 12 dias em Orlando. Compare o preço para quatro viajantes e confira os limites por pessoa; um teto de grupo não equivale a quatro tetos individuais.",
+      "cta": "Ver preços para os EUA",
+      "sources": [
+        "susep",
+        "mre"
+      ],
+      "destinations": "US",
+      "purpose": "",
+      "cancellation": false,
+      "reviewedAt": null
+    },
+    "seguro-viagem-familias": {
+      "cluster": "familia",
+      "title": "Seguro viagem família: compare para adultos e crianças",
+      "intro": "Faça uma cotação para toda a família, incluindo as idades e as datas reais. Confira o que acontece se um adulto ou criança precisar interromper a viagem.",
+      "checks": [
+        "Adicione cada pessoa, inclusive bebês.",
+        "Confira assistência e acompanhamento familiar quando previstos.",
+        "Compare limites individuais e cancelamento do grupo."
+      ],
+      "example": "Dois adultos de 38 e 40 anos e crianças de 5 e 9 viajam para Orlando. Uma oferta de R$ 1.400 para o grupo custa R$ 350 por pessoa em média, mas a cobertura deve ser verificada individualmente.",
+      "cta": "Cotar seguro para minha família",
+      "sources": [
+        "susep",
+        "pf"
+      ],
+      "destinations": "US",
+      "purpose": "",
+      "cancellation": false,
+      "reviewedAt": null
+    },
+    "seguro-viagem-seniores": {
+      "cluster": "familia",
+      "title": "Seguro viagem para idosos: compare aos 60, 70 e 80 anos",
+      "intro": "Informe a idade exata de cada viajante e veja as ofertas elegíveis. Confira cobertura de condições anteriores, assistência e limites antes de contratar.",
+      "checks": [
+        "Compare idade máxima na partida e toda a vigência.",
+        "Leia regras de crises de doenças preexistentes e medicamentos.",
+        "Confira transporte, retorno antecipado e franquia."
+      ],
+      "example": "Uma pessoa de 74 anos e outra de 68 visitam filhos em Portugal por 30 dias. Cote as duas idades: a oferta elegível para uma pode não ser para a outra. Se necessário, compare propostas separadas.",
+      "cta": "Ver seguros para minha idade",
+      "sources": [
+        "susep",
+        "cdam"
+      ],
+      "destinations": "",
+      "purpose": "",
+      "cancellation": false,
+      "reviewedAt": null
+    },
+    "seguro-viagem-estudantes-intercambio": {
+      "cluster": "familia",
+      "title": "Seguro viagem para intercâmbio: compare para os estudos",
+      "intro": "Compare seguros para o período de estudos e os requisitos da instituição ou do visto. Seguro viagem não substitui automaticamente plano de saúde de longa duração.",
+      "checks": [
+        "Peça à universidade os requisitos escritos.",
+        "Informe as datas do curso e a viagem, incluindo chegada antecipada.",
+        "Confira elegibilidade, atividade de estágio e assistência."
+      ],
+      "example": "Um aluno viaja por 150 dias e tem escola que exige cobertura específica para acidente em laboratório. Uma cotação de lazer de 30 dias não atende ao período ou necessariamente à atividade.",
+      "cta": "Cotar seguro para intercâmbio",
+      "sources": [
+        "susep",
+        "mre"
+      ],
+      "destinations": "",
+      "purpose": "estudos",
+      "cancellation": false,
+      "reviewedAt": null
+    },
+    "seguro-viagem-gravidez": {
+      "cluster": "familia",
+      "title": "Seguro viagem para gestantes: compare as condições",
+      "intro": "Antes de viajar, confirme com o profissional de saúde se a viagem é adequada. Compare a faixa de semanas cobertas, idade, gestação e eventos previstos na apólice.",
+      "checks": [
+        "Confirme as semanas nas datas de ida e volta.",
+        "Leia cobertura de complicações e exclusões de parto e recém-nascido.",
+        "Confirme elegibilidade por escrito com o vendedor do seguro."
+      ],
+      "example": "Uma gestante parte na 20ª semana e volta na 23ª. A idade gestacional no retorno também importa; não escolha só pelo limite médico se o plano restringir a cobertura nesse período.",
+      "cta": "Comparar planos para gestantes",
+      "sources": [
+        "susep"
+      ],
+      "destinations": "",
+      "purpose": "",
+      "cancellation": false,
+      "reviewedAt": null
+    },
+    "seguro-viagem-duracao-dias-meses": {
+      "cluster": "familia",
+      "title": "Seguro viagem de longa duração: compare pelas datas",
+      "intro": "Para estadias de semanas ou meses, informe o período integral. Confira se o plano é renovável e adequado ao motivo da viagem.",
+      "checks": [
+        "Cubra ida, volta e eventuais extensões autorizadas.",
+        "Confira duração máxima consecutiva e residência exigida.",
+        "Verifique regras de contratação depois da partida."
+      ],
+      "example": "Quem visita familiares por 85 dias deve cotar 85 dias, não três ofertas de 30 dias presumindo continuidade. Confirme a vigência e o procedimento para estender a estadia.",
+      "cta": "Cotar pelas datas da minha viagem",
+      "sources": [
+        "susep"
+      ],
+      "destinations": "",
+      "purpose": "",
+      "cancellation": false,
+      "reviewedAt": null
+    },
+    "documentos-viagem-filhos-menores-exterior": {
+      "cluster": "familia",
+      "title": "Viagem internacional com menores: documentos e seguro",
+      "intro": "Autorização de saída e seguro são decisões diferentes. Confira as regras da Polícia Federal e do destino e compare proteção para cada criança.",
+      "checks": [
+        "Verifique passaporte e autorização conforme os acompanhantes.",
+        "Adicione a idade de cada criança à cotação.",
+        "Confira assistência a menor e acompanhamento quando previstos."
+      ],
+      "example": "Uma mãe sai do Brasil com um filho de 8 anos. Em geral, precisa da autorização do outro genitor, salvo exceções legais; na cotação, inclua os dois viajantes e revise a garantia de acompanhante.",
+      "cta": "Cotar seguro para adultos e crianças",
+      "sources": [
+        "pf",
+        "susep"
+      ],
+      "destinations": "",
+      "purpose": "",
+      "cancellation": false,
+      "reviewedAt": null
+    },
+    "seguro-viagem-cruzeiro": {
+      "cluster": "aventura",
+      "title": "Seguro viagem cruzeiro: compare antes de embarcar",
+      "intro": "Inclua os países e o tipo de viagem cruzeiro. Confira se o plano cobre atendimento a bordo, desembarque e transporte médico conforme suas condições.",
+      "checks": [
+        "Inclua portos e dias no mar conforme o produto.",
+        "Confira atendimento em navio e evacuação.",
+        "Compare perda de embarque e cancelamento, se necessários."
+      ],
+      "example": "Um cruzeiro sai de Santos, visita Buenos Aires e Montevidéu. Cote o roteiro completo com a finalidade cruzeiro e confirme se os dias a bordo estão cobertos.",
+      "cta": "Cotar seguro para meu cruzeiro",
+      "sources": [
+        "susep",
+        "mre"
+      ],
+      "destinations": "AR,UY",
+      "purpose": "cruzeiro",
+      "cancellation": false,
+      "reviewedAt": null
+    },
+    "seguro-viagem-ski-neve": {
+      "cluster": "aventura",
+      "title": "Seguro viagem para esqui e neve: compare as atividades",
+      "intro": "Não presuma que um seguro de viagem comum cobre esqui. Confira modalidade, pista, resgate e exclusões antes da compra.",
+      "checks": [
+        "Informe as atividades de neve ao vendedor.",
+        "Confira pistas autorizadas, esportes excluídos e resgate.",
+        "Verifique equipamentos alugados e assistência médica."
+      ],
+      "example": "Um brasileiro viaja sete dias para Bariloche e vai esquiar três. Se o plano excluir esqui, um capital médico alto não resolve essa lacuna; confirme a extensão de cobertura.",
+      "cta": "Comparar seguro para neve",
+      "sources": [
+        "susep"
+      ],
+      "destinations": "AR,CL",
+      "purpose": "",
+      "cancellation": false,
+      "reviewedAt": null
+    },
+    "seguro-viagem-argentina-chile": {
+      "cluster": "aventura",
+      "title": "Seguro viagem Argentina e Chile: compare o roteiro",
+      "intro": "Se sua viagem combina cidades, montanhas e estrada, inclua os dois países e confira atividades e traslados antes de contratar.",
+      "checks": [
+        "Inclua cada país do itinerário.",
+        "Confira atendimento fora dos centros urbanos e traslado médico.",
+        "Leia condições de atividades de neve, altitude e trilhas."
+      ],
+      "example": "Um casal passa cinco dias em Santiago e quatro em Mendoza de carro. Confirme se a travessia e as datas completas estão na zona coberta; seguro viagem não substitui seguro do veículo.",
+      "cta": "Ver preços Argentina e Chile",
+      "sources": [
+        "susep",
+        "mre"
+      ],
+      "destinations": "AR,CL",
+      "purpose": "",
+      "cancellation": false,
+      "reviewedAt": null
+    },
+    "seguro-viagem-anual-multiviagem": {
+      "cluster": "aventura",
+      "title": "Seguro viagem anual: compare alternativas para brasileiros",
+      "intro": "Confira se há seguro anual multiviagem elegível para sua residência. Quando não houver, compare seguro por viagem, sem presumir continuidade entre apólices.",
+      "checks": [
+        "Confira disponibilidade para residentes no Brasil.",
+        "Compare duração máxima de cada viagem, não só a vigência anual.",
+        "Se não houver opção anual, cote cada roteiro individualmente."
+      ],
+      "example": "Uma viajante faz viagens de 10, 14 e 20 dias ao ano. Compare as três cotações pelos destinos e datas reais; não use os 44 dias somados como se fossem uma viagem contínua.",
+      "cta": "Consultar seguros para minhas viagens",
+      "sources": [
+        "susep"
+      ],
+      "destinations": "",
+      "purpose": "anual",
+      "cancellation": false,
+      "reviewedAt": null
+    },
+    "seguro-visto-residencia-portugal": {
+      "cluster": "destinos",
+      "title": "Seguro para visto de residência em Portugal: confira seu caso",
+      "intro": "Vistos nacionais e residência têm requisitos próprios. Confirme a documentação no consulado; um seguro turístico ou CDAM não deve ser presumido suficiente.",
+      "checks": [
+        "Consulte a lista oficial do visto específico.",
+        "Confira o CDAM se você for elegível e a abrangência exigida.",
+        "Compare a duração e o objetivo do seguro; verifique aceitação do certificado."
+      ],
+      "example": "Um residente brasileiro pretende mudar-se para Portugal. Se chegar antes do início do curso ou contrato, confirme qual proteção se aplica nesse intervalo e ao período solicitado no visto.",
+      "cta": "Ver opções para Portugal",
+      "sources": [
+        "mre",
+        "cdam"
+      ],
+      "destinations": "PT",
+      "purpose": "",
+      "cancellation": false,
+      "reviewedAt": null
+    }
+  },
+  "destinations": {
+    "alemanha": {
+      "cluster": "destinos",
+      "intro": "Um roteiro por Berlim e Munique pode incluir trem e atividades em regiões distintas. Confira a zona europeia e vigência até o retorno.",
+      "checks": [
+        "Compare despesas médicas e retorno ao Brasil.",
+        "Inclua outros países visitados de trem.",
+        "Confira procedimentos em caso de cancelamento de conexão."
+      ],
+      "example": "Uma brasileira viaja de Frankfurt a Praga; adicione Alemanha e República Tcheca, não só o aeroporto de chegada.",
+      "cta": "Ver preços para este destino",
+      "sources": [
+        "susep",
+        "visa",
+        "exemption"
+      ],
+      "destinations": "DE",
+      "purpose": "",
+      "cancellation": false,
+      "reviewedAt": null
+    },
+    "angola": {
+      "cluster": "destinos",
+      "intro": "Em viagens entre Luanda e outras províncias, verifique a rede e o transporte médico do plano.",
+      "checks": [
+        "Confira assistência 24 horas.",
+        "Veja traslado para centro médico adequado.",
+        "Consulte requisitos de visto e entrada no consulado."
+      ],
+      "example": "Uma viagem de trabalho de 12 dias em Luanda com visita ao interior precisa incluir as datas e a finalidade real de negócios.",
+      "cta": "Ver preços para este destino",
+      "sources": [
+        "susep",
+        "mre"
+      ],
+      "destinations": "AO",
+      "purpose": "",
+      "cancellation": false,
+      "reviewedAt": null
+    },
+    "argentina": {
+      "cluster": "destinos",
+      "intro": "De Buenos Aires a Bariloche, o tipo de atividade altera as garantias que vale conferir.",
+      "checks": [
+        "Compare cobertura de saúde e transporte.",
+        "Se for à neve, confira esqui e resgate.",
+        "Inclua todo o período da viagem terrestre ou aérea."
+      ],
+      "example": "Uma família viaja 8 dias a Bariloche e aluga esquis. Confirme a cobertura para esporte em vez de assumir que lazer inclui neve.",
+      "cta": "Ver preços para este destino",
+      "sources": [
+        "susep",
+        "mre"
+      ],
+      "destinations": "AR",
+      "purpose": "",
+      "cancellation": false,
+      "reviewedAt": null
+    },
+    "australia": {
+      "cluster": "destinos",
+      "intro": "A distância do Brasil torna relevante verificar assistência, transporte e eventual retorno antecipado.",
+      "checks": [
+        "Informe toda a estadia e o propósito.",
+        "Confira despesas médicas e repatriação.",
+        "Veja exigências do visto, especialmente para estudos."
+      ],
+      "example": "Um estudante vai a Sydney por quatro meses; compare requisitos da escola e duração real, não um seguro de férias de 30 dias.",
+      "cta": "Ver preços para este destino",
+      "sources": [
+        "susep",
+        "mre"
+      ],
+      "destinations": "AU",
+      "purpose": "",
+      "cancellation": false,
+      "reviewedAt": null
+    },
+    "bolivia": {
+      "cluster": "destinos",
+      "intro": "Roteiros por La Paz e Uyuni exigem atenção às cláusulas de altitude e acesso à assistência.",
+      "checks": [
+        "Veja se trilhas e altitude estão contempladas.",
+        "Confira traslado médico de regiões afastadas.",
+        "Inclua a travessia de fronteiras nas datas."
+      ],
+      "example": "Um viajante faz passeio de três dias pelo salar e retorno a La Paz. Confirme transporte de emergência e os limites de atividade antes de embarcar.",
+      "cta": "Ver preços para este destino",
+      "sources": [
+        "susep",
+        "mre"
+      ],
+      "destinations": "BO",
+      "purpose": "",
+      "cancellation": false,
+      "reviewedAt": null
+    },
+    "brasil": {
+      "cluster": "destinos",
+      "intro": "Para viajar dentro do Brasil, confira se existem ofertas nacionais para sua residência e roteiro; alguns planos só cobrem viagem ao exterior.",
+      "checks": [
+        "Verifique elegibilidade para destino no mesmo país.",
+        "Compare cobertura fora do município de domicílio.",
+        "Não presuma que seu plano de saúde ou seguro do cartão se estende ao destino."
+      ],
+      "example": "Uma família de Recife viaja a Foz do Iguaçu. Antes de escolher, confira se há seguro nacional elegível; se atravessar para Argentina, inclua o destino internacional.",
+      "cta": "Ver preços para este destino",
+      "sources": [
+        "susep"
+      ],
+      "destinations": "BR",
+      "purpose": "",
+      "cancellation": false,
+      "reviewedAt": null
+    },
+    "cabo-verde": {
+      "cluster": "destinos",
+      "intro": "Se for elegível ao CDAM, confira o acesso à rede pública e compare o que um seguro acrescenta.",
+      "checks": [
+        "Consulte o serviço oficial do CDAM.",
+        "Confira transporte médico entre ilhas.",
+        "Compare assistência e repatriação."
+      ],
+      "example": "Uma viagem de dez dias passa por Sal e Santiago. O CDAM trata de acesso à rede pública; confira separadamente traslados e outras garantias.",
+      "cta": "Ver preços para este destino",
+      "sources": [
+        "susep",
+        "cdam"
+      ],
+      "destinations": "CV",
+      "purpose": "",
+      "cancellation": false,
+      "reviewedAt": null
+    },
+    "canada": {
+      "cluster": "destinos",
+      "intro": "Informe Canadá no território do seguro e confira o atendimento médico, a moeda dos limites e atividades de inverno.",
+      "checks": [
+        "Compare limite médico e franquia.",
+        "Confira esqui e esportes, se planejados.",
+        "Inclua escalas e os EUA, se visitar o país."
+      ],
+      "example": "Um casal vai a Vancouver e cruza a fronteira para Seattle; selecione Canadá e EUA na cotação.",
+      "cta": "Ver preços para este destino",
+      "sources": [
+        "susep",
+        "mre"
+      ],
+      "destinations": "CA",
+      "purpose": "",
+      "cancellation": false,
+      "reviewedAt": null
+    },
+    "chile": {
+      "cluster": "destinos",
+      "intro": "De Santiago ao Atacama ou à neve, confira altitude, assistência remota e atividades.",
+      "checks": [
+        "Confira altitude e passeios de aventura.",
+        "Compare os limites de traslado.",
+        "Inclua Argentina se for cruzar a fronteira."
+      ],
+      "example": "Uma viagem de oito dias inclui três no Atacama. Confira cobertura para a excursão e transporte até atendimento adequado.",
+      "cta": "Ver preços para este destino",
+      "sources": [
+        "susep",
+        "mre"
+      ],
+      "destinations": "CL",
+      "purpose": "",
+      "cancellation": false,
+      "reviewedAt": null
+    },
+    "colombia": {
+      "cluster": "destinos",
+      "intro": "Para combinar Bogotá, Medellín e Cartagena, compare atendimento, deslocamentos e bagagem.",
+      "checks": [
+        "Confira território e datas completas.",
+        "Veja assistência em várias cidades.",
+        "Leia condições de atividades aquáticas."
+      ],
+      "example": "Um viajante combina Bogotá com passeio de barco em Cartagena; confirme se a atividade está contemplada.",
+      "cta": "Ver preços para este destino",
+      "sources": [
+        "susep",
+        "mre"
+      ],
+      "destinations": "CO",
+      "purpose": "",
+      "cancellation": false,
+      "reviewedAt": null
+    },
+    "cuba": {
+      "cluster": "destinos",
+      "intro": "Antes de viajar, verifique com a autoridade consular os documentos e o seguro exigidos; confirme aceitação e assistência do plano.",
+      "checks": [
+        "Consulte o consulado sobre requisitos atuais.",
+        "Verifique o certificado e a rede de assistência.",
+        "Confira moeda, pagamento direto e reembolso."
+      ],
+      "example": "Um casal viaja 10 dias a Havana e Varadero; confirme por escrito se o certificado e atendimento do plano são utilizáveis no destino.",
+      "cta": "Ver preços para este destino",
+      "sources": [
+        "susep",
+        "mre"
+      ],
+      "destinations": "CU",
+      "purpose": "",
+      "cancellation": false,
+      "reviewedAt": null
+    },
+    "egito": {
+      "cluster": "destinos",
+      "intro": "Cruzeiros pelo Nilo e excursões ao deserto pedem atenção aos locais e atividades incluídos.",
+      "checks": [
+        "Informe se o roteiro inclui cruzeiro.",
+        "Confira transporte médico e atividades.",
+        "Leia exclusões e alertas oficiais antes da partida."
+      ],
+      "example": "Uma viagem ao Cairo continua em cruzeiro de Luxor a Aswan; confirme cobertura no navio e em terra para todas as datas.",
+      "cta": "Ver preços para este destino",
+      "sources": [
+        "susep",
+        "mre"
+      ],
+      "destinations": "EG",
+      "purpose": "",
+      "cancellation": false,
+      "reviewedAt": null
+    },
+    "emirados-arabes-unidos": {
+      "cluster": "destinos",
+      "intro": "Ao combinar Dubai com outras escalas, informe os destinos visitados e consulte as regras de entrada.",
+      "checks": [
+        "Veja limite médico e moeda.",
+        "Confira safári no deserto e atividades motorizadas.",
+        "Inclua escalas em que haverá permanência."
+      ],
+      "example": "Um brasileiro visita Dubai e Abu Dhabi e fará passeio de quadriciclo: confira a cláusula específica da atividade.",
+      "cta": "Ver preços para este destino",
+      "sources": [
+        "susep",
+        "mre"
+      ],
+      "destinations": "AE",
+      "purpose": "",
+      "cancellation": false,
+      "reviewedAt": null
+    },
+    "espanha": {
+      "cluster": "destinos",
+      "intro": "Para turismo e peregrinações, confira as datas de Schengen e as atividades incluídas no seguro.",
+      "checks": [
+        "Consulte a regra aplicável ao seu passaporte.",
+        "Confira caminhada, altitude e assistência.",
+        "Inclua Portugal e França se fizer roteiro integrado."
+      ],
+      "example": "Uma peregrina percorre parte do Caminho de Santiago desde Portugal por 12 dias; cote os dois países e confirme a caminhada.",
+      "cta": "Ver preços para este destino",
+      "sources": [
+        "susep",
+        "visa",
+        "exemption"
+      ],
+      "destinations": "ES",
+      "purpose": "",
+      "cancellation": false,
+      "reviewedAt": null
+    },
+    "estados-unidos": {
+      "cluster": "destinos",
+      "intro": "Priorize a comparação de despesas médicas, franquias e transporte. Confira os EUA expressamente no território do plano.",
+      "checks": [
+        "Compare limite médico por pessoa e moeda.",
+        "Confira atendimento direto e reembolso.",
+        "Adicione todas as idades e passeios especiais."
+      ],
+      "example": "Uma família de quatro pessoas vai à Disney por 12 dias. Se os ingressos e hotéis não reembolsáveis somarem R$ 9.000, compare cancelamento separadamente e não presuma que o capital médico os cobre.",
+      "cta": "Ver preços para este destino",
+      "sources": [
+        "susep",
+        "mre"
+      ],
+      "destinations": "US",
+      "purpose": "",
+      "cancellation": false,
+      "reviewedAt": null
+    },
+    "franca": {
+      "cluster": "destinos",
+      "intro": "Para Paris e outras cidades, confira o território europeu, os deslocamentos e o tipo de entrada.",
+      "checks": [
+        "Verifique as regras para passaporte e finalidade.",
+        "Confirme limite médico e repatriação.",
+        "Informe outros países do roteiro."
+      ],
+      "example": "Um casal viaja Paris–Bruxelas–Amsterdã: adicione França, Bélgica e Países Baixos no comparador.",
+      "cta": "Ver preços para este destino",
+      "sources": [
+        "susep",
+        "visa",
+        "exemption"
+      ],
+      "destinations": "FR",
+      "purpose": "",
+      "cancellation": false,
+      "reviewedAt": null
+    },
+    "indonesia": {
+      "cluster": "destinos",
+      "intro": "Ao visitar Bali e outras ilhas, confira o território e as condições de transporte entre ilhas.",
+      "checks": [
+        "Confira atividades, mergulho e moto.",
+        "Verifique traslado médico e assistência.",
+        "Leia requisitos locais e alertas consulares."
+      ],
+      "example": "Uma pessoa planeja 15 dias em Bali e alugar scooter. Confirme habilitação exigida, capacete e cobertura antes de contratar.",
+      "cta": "Ver preços para este destino",
+      "sources": [
+        "susep",
+        "mre"
+      ],
+      "destinations": "ID",
+      "purpose": "",
+      "cancellation": false,
+      "reviewedAt": null
+    },
+    "italia": {
+      "cluster": "destinos",
+      "intro": "Além de verificar o CDAM quando elegível, compare garantias que não se confundem com acesso à saúde pública.",
+      "checks": [
+        "Consulte o CDAM e requisitos de entrada.",
+        "Confira repatriação e assistência privada.",
+        "Inclua outros destinos da Europa."
+      ],
+      "example": "Uma viajante visita Roma e depois Suíça. O acesso pelo CDAM da Itália não deve ser presumido válido em toda a Europa; compare a apólice para os dois países.",
+      "cta": "Ver preços para este destino",
+      "sources": [
+        "susep",
+        "cdam",
+        "visa",
+        "exemption"
+      ],
+      "destinations": "IT",
+      "purpose": "",
+      "cancellation": false,
+      "reviewedAt": null
+    },
+    "japao": {
+      "cluster": "destinos",
+      "intro": "Compare o limite médico, a forma de atendimento e se as datas incluem conexões de ida e volta.",
+      "checks": [
+        "Inclua o Japão e países visitados em escalas.",
+        "Confira assistência e procedimento de pagamento.",
+        "Se houver esqui em Hokkaido, confirme cobertura."
+      ],
+      "example": "Um casal de 34 e 36 anos viaja 14 dias a Tóquio e Kyoto: cote as duas idades e confira como acionar a central em caso de atendimento.",
+      "cta": "Ver preços para este destino",
+      "sources": [
+        "susep",
+        "mre"
+      ],
+      "destinations": "JP",
+      "purpose": "",
+      "cancellation": false,
+      "reviewedAt": null
+    },
+    "marrocos": {
+      "cluster": "destinos",
+      "intro": "Em roteiros entre Marrakech e o deserto, verifique assistência fora da cidade e atividades contratadas.",
+      "checks": [
+        "Confira transporte e assistência remota.",
+        "Leia cláusulas de passeio no deserto.",
+        "Consulte requisitos oficiais para o itinerário."
+      ],
+      "example": "Uma viagem de nove dias inclui duas noites no Saara; confirme o traslado médico e as atividades previstas no plano.",
+      "cta": "Ver preços para este destino",
+      "sources": [
+        "susep",
+        "mre"
+      ],
+      "destinations": "MA",
+      "purpose": "",
+      "cancellation": false,
+      "reviewedAt": null
+    },
+    "mexico": {
+      "cluster": "destinos",
+      "intro": "Em Cancún, Cidade do México ou resorts, verifique assistência, atividades aquáticas e reservas não reembolsáveis.",
+      "checks": [
+        "Compare limite médico e franquia.",
+        "Veja regras de snorkeling e mergulho.",
+        "Confira cancelamento para hotel e passeios."
+      ],
+      "example": "Uma lua de mel de R$ 18.000 em Cancún tem R$ 10.000 não reembolsáveis; compare o capital de cancelamento além da proteção médica.",
+      "cta": "Ver preços para este destino",
+      "sources": [
+        "susep",
+        "mre"
+      ],
+      "destinations": "MX",
+      "purpose": "",
+      "cancellation": false,
+      "reviewedAt": null
+    },
+    "mocambique": {
+      "cluster": "destinos",
+      "intro": "Em viagens para Maputo e regiões costeiras, compare transporte de emergência e acesso à assistência.",
+      "checks": [
+        "Confira traslado médico e retorno ao Brasil.",
+        "Consulte alertas consulares.",
+        "Leia condições de mergulho e excursões."
+      ],
+      "example": "Uma pessoa passa dez dias entre Maputo e uma ilha costeira; confirme cobertura para os deslocamentos e eventual transporte de emergência.",
+      "cta": "Ver preços para este destino",
+      "sources": [
+        "susep",
+        "mre"
+      ],
+      "destinations": "MZ",
+      "purpose": "",
+      "cancellation": false,
+      "reviewedAt": null
+    },
+    "paraguai": {
+      "cluster": "destinos",
+      "intro": "Inclua Paraguai mesmo em bate-voltas e confira se a apólice cobre a duração e o território do roteiro.",
+      "checks": [
+        "Informe as travessias previstas.",
+        "Confira cobertura para viagens curtas.",
+        "Não confunda proteção pessoal com seguro de automóvel."
+      ],
+      "example": "Uma família hospedada em Foz atravessa para Ciudad del Este em um dia. Confirme se a viagem internacional e esse período são elegíveis.",
+      "cta": "Ver preços para este destino",
+      "sources": [
+        "susep",
+        "mre"
+      ],
+      "destinations": "PY",
+      "purpose": "",
+      "cancellation": false,
+      "reviewedAt": null
+    },
+    "peru": {
+      "cluster": "destinos",
+      "intro": "Para Cusco e Machu Picchu, confira as cláusulas de altitude, trilha e transporte de emergência.",
+      "checks": [
+        "Confira as condições de altitude e caminhada.",
+        "Veja assistência fora dos grandes centros.",
+        "Informe todas as datas, inclusive deslocamentos."
+      ],
+      "example": "Uma brasileira vai a Cusco e faz a trilha inca. Confira expressamente se a modalidade e a altitude estão cobertas, não apenas o limite médico.",
+      "cta": "Ver preços para este destino",
+      "sources": [
+        "susep",
+        "mre"
+      ],
+      "destinations": "PE",
+      "purpose": "",
+      "cancellation": false,
+      "reviewedAt": null
+    },
+    "portugal": {
+      "cluster": "destinos",
+      "intro": "Compare seguro de viagem e CDAM/PB4 sem confundir acesso à rede pública com as garantias de uma apólice.",
+      "checks": [
+        "Consulte o CDAM, se elegível.",
+        "Veja repatriação, bagagem e cancelamento separadamente.",
+        "Confira se a finalidade é turismo ou residência."
+      ],
+      "example": "Pais de 69 e 73 anos visitam os filhos em Lisboa por 30 dias. Cote cada idade e confira as condições médicas; o PB4 por si só não é um seguro de cancelamento.",
+      "cta": "Ver preços para este destino",
+      "sources": [
+        "susep",
+        "cdam",
+        "visa",
+        "exemption"
+      ],
+      "destinations": "PT",
+      "purpose": "",
+      "cancellation": false,
+      "reviewedAt": null
+    },
+    "reino-unido": {
+      "cluster": "destinos",
+      "intro": "Informe Reino Unido separadamente e confirme os requisitos de entrada no portal oficial; não trate o destino como Schengen.",
+      "checks": [
+        "Confira o território do seguro e requisitos do passaporte.",
+        "Compare despesas médicas e franquias.",
+        "Inclua Irlanda ou Europa continental se visitadas."
+      ],
+      "example": "Uma pessoa viaja a Londres e Paris no mesmo roteiro; confirme ambos no comparador e os documentos de entrada de cada destino.",
+      "cta": "Ver preços para este destino",
+      "sources": [
+        "susep",
+        "mre"
+      ],
+      "destinations": "GB",
+      "purpose": "",
+      "cancellation": false,
+      "reviewedAt": null
+    },
+    "republica-dominicana": {
+      "cluster": "destinos",
+      "intro": "Para viagens a Punta Cana, compare assistência médica, deslocamentos e atividades aquáticas.",
+      "checks": [
+        "Confira limite médico e assistência.",
+        "Veja exclusões de esportes e atividades no mar.",
+        "Compare cancelamento de pacotes não reembolsáveis."
+      ],
+      "example": "Uma família tem R$ 7.500 de despesas não reembolsáveis no resort; veja o capital de cancelamento por pessoa e motivos definidos.",
+      "cta": "Ver preços para este destino",
+      "sources": [
+        "susep",
+        "mre"
+      ],
+      "destinations": "DO",
+      "purpose": "",
+      "cancellation": false,
+      "reviewedAt": null
+    },
+    "sao-tome-e-principe": {
+      "cluster": "destinos",
+      "intro": "Em viagens entre São Tomé e Príncipe, confirme acesso a assistência e transporte de emergência.",
+      "checks": [
+        "Confira evacuação e transporte entre ilhas.",
+        "Consulte o consulado sobre os documentos de entrada.",
+        "Veja regras de passeios de barco."
+      ],
+      "example": "Um casal fará sete dias em São Tomé e quatro no Príncipe; confirme as datas, cobertura nas duas ilhas e procedimentos de assistência.",
+      "cta": "Ver preços para este destino",
+      "sources": [
+        "susep",
+        "mre"
+      ],
+      "destinations": "ST",
+      "purpose": "",
+      "cancellation": false,
+      "reviewedAt": null
+    },
+    "suica": {
+      "cluster": "destinos",
+      "intro": "Informe Suíça no território e confira as atividades alpinas quando houver montanha ou neve.",
+      "checks": [
+        "Confira limite médico e franquia.",
+        "Verifique altitude, esqui e resgate.",
+        "Consulte exigências de entrada para seu passaporte."
+      ],
+      "example": "Um viajante combina Genebra e esqui nos Alpes. Confirme se o plano prevê a modalidade e resgate, não só serviços médicos.",
+      "cta": "Ver preços para este destino",
+      "sources": [
+        "susep",
+        "visa",
+        "exemption"
+      ],
+      "destinations": "CH",
+      "purpose": "",
+      "cancellation": false,
+      "reviewedAt": null
+    },
+    "tailandia": {
+      "cluster": "destinos",
+      "intro": "Para Bangkok e ilhas, compare assistência, deslocamentos e atividades motorizadas ou aquáticas.",
+      "checks": [
+        "Confira scooter, habilitação e capacete nas condições.",
+        "Veja transporte entre ilhas e assistência.",
+        "Informe outros países do Sudeste Asiático."
+      ],
+      "example": "Uma pessoa planeja 20 dias na Tailândia, com mergulho em Koh Tao. Confira se a atividade e assistência em área insular estão previstas.",
+      "cta": "Ver preços para este destino",
+      "sources": [
+        "susep",
+        "mre"
+      ],
+      "destinations": "TH",
+      "purpose": "",
+      "cancellation": false,
+      "reviewedAt": null
+    },
+    "turquia": {
+      "cluster": "destinos",
+      "intro": "Ao combinar Istambul e Capadócia, confira o território e eventuais exclusões de atividades de aventura.",
+      "checks": [
+        "Confirme a cobertura de toda a Turquia.",
+        "Leia condições de passeio de balão.",
+        "Compare assistência e repatriação."
+      ],
+      "example": "Uma viajante reserva passeio de balão por R$ 1.100 e hotel em Göreme. Verifique a atividade e o cancelamento separadamente, sem presumir cobertura.",
+      "cta": "Ver preços para este destino",
+      "sources": [
+        "susep",
+        "mre"
+      ],
+      "destinations": "TR",
+      "purpose": "",
+      "cancellation": false,
+      "reviewedAt": null
+    },
+    "uruguai": {
+      "cluster": "destinos",
+      "intro": "Se for ao Uruguai de carro ou cruzeiro, compare proteção pessoal e não a confunda com seguro do veículo.",
+      "checks": [
+        "Inclua todos os destinos e datas.",
+        "Se embarcar em cruzeiro, informe a finalidade.",
+        "Confira assistência e extravio de bagagem."
+      ],
+      "example": "Uma família viaja de Porto Alegre a Punta del Este e Montevidéu; confira assistência durante o percurso e a proteção automóvel em separado.",
+      "cta": "Ver preços para este destino",
+      "sources": [
+        "susep",
+        "mre"
+      ],
+      "destinations": "UY",
+      "purpose": "",
+      "cancellation": false,
+      "reviewedAt": null
+    },
+    "vietna": {
+      "cluster": "destinos",
+      "intro": "Para Hanói, Ha Long e Ho Chi Minh, confira transporte, assistência e as atividades do itinerário.",
+      "checks": [
+        "Confira assistência fora das capitais.",
+        "Leia exclusões de moto e cruzeiro.",
+        "Inclua outros países visitados no roteiro."
+      ],
+      "example": "Um casal faz passeio de barco em Ha Long e segue ao Camboja. Compare o roteiro internacional completo e confira a cobertura do barco.",
+      "cta": "Ver preços para este destino",
+      "sources": [
+        "susep",
+        "mre"
+      ],
+      "destinations": "VN",
+      "purpose": "",
+      "cancellation": false,
+      "reviewedAt": null
+    }
+  },
+  "redirects": {
+    "seguro-viagem-europa": "seguro-viagem-europa-brasileiros",
+    "seguro-viagem-com-cancelamento": "seguro-cancelamento-viagem-guia",
+    "seguro-medico-de-viagem": "coberturas-medicas-essenciais"
+  }
+}

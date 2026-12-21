@@ -1,45 +1,18 @@
 ---
-import { getCollection } from 'astro:content';
-import GuideFinder from '../../components/GuideFinder.astro';
 import Layout from '../../layouts/Layout.astro';
-import PageHeader from '../../components/PageHeader.astro';
-import ArticleCard from '../../components/ArticleCard.astro';
-import CategoryNav from '../../components/CategoryNav.astro';
 import ArticleSalesCta from '../../components/ArticleSalesCta.astro';
-import CtaBanner from '../../components/CtaBanner.astro';
-
-const posts = (await getCollection('blog')).sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
-const [lead, ...rest] = posts;
+import GuideFinder from '../../components/GuideFinder.astro';
+import { CLUSTERS, GUIDES } from '../../lib/editorial';
 ---
-
-<Layout articleQuoteHref={'/cotacao'} title="Guias de seguro de viagem" description="Guias práticos sobre seguros de viagem para famílias, estudantes, destinos asiáticos e sul-americanos, coberturas médicas e cancelamento.">
-    <PageHeader eyebrow="Guias" title="O que conferir" accent="antes de partir">
-        <CategoryNav />
-    </PageHeader>
-    <div class="container-vg mb-10"><ArticleSalesCta position="listing" /></div>
-
-    <div class="container-vg mb-8"><a href="/viagens-internacionais" class="card block hover:border-sunset"><h2 class="text-xl">Planeje sua viagem internacional</h2><p class="mt-2 text-ink-soft">Veja guias para brasileiros sobre roteiros, custos, passagens, documentos, cruzeiros e férias.</p></a></div>
-    <GuideFinder />
-    <section class="container-vg">
-        {
-            lead && (
-                <a href={`/blog/${lead.id}`} class="group mb-10 grid overflow-hidden rounded-[2rem] bg-ink text-paper md:grid-cols-[1.2fr_1fr]">
-                    <div class="p-8 sm:p-12">
-                        <span class="eyebrow !text-sunset">{lead.data.kicker ?? 'Em destaque'}</span>
-                        <h2 class="mt-5 text-paper transition group-hover:text-sunset">{lead.data.title}</h2>
-                        <p class="mt-4 max-w-xl text-paper/70">{lead.data.description}</p>
-                        <p class="mt-8 text-sm font-semibold text-sunset">Ler o guia →</p>
-                    </div>
-                    <div class="relative hidden items-center justify-center bg-gradient-to-br from-sunset/30 to-sea/30 md:flex" aria-hidden="true">
-                        <span class="route-line h-1 w-2/3 text-paper/60" />
-                    </div>
-                </a>
-            )
-        }
-        <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-            {rest.map((post) => <ArticleCard post={post} />)}
-        </div>
+<Layout title="Compare e contrate seguro viagem: guias de compra" description="Escolha seu seguro viagem em reais por destino, perfil, preço, cobertura ou cancelamento. Compare e contrate online." articleQuoteHref="/cotacao?residencia=BR">
+    <header class="paper-grain"><div class="container-vg pt-14 pb-8">
+        <h1>Encontre o seguro certo <span class="accent">para sua viagem</span></h1>
+        <p class="mt-4 max-w-2xl text-lg text-ink-soft">Escolha o que quer proteger. Compare preços e coberturas para residentes no Brasil e contrate pela HelloSafe.</p>
+        <div class="mt-5"><ArticleSalesCta position="listing" href="/cotacao?residencia=BR"/></div>
+    </div></header>
+    <section class="container-vg mt-5 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+        {Object.entries(CLUSTERS).map(([id,c])=><a href={'/guias/'+id} class="card flex flex-col hover:border-sunset"><h2 class="text-xl">{c.title}</h2><p class="mt-3 text-ink-soft">{c.intro}</p><p class="mt-auto pt-5 font-semibold text-sunset-deep">Ver opções e comparar →</p></a>)}
     </section>
-
-    <CtaBanner />
+    <GuideFinder />
+    <div class="container-vg"><ArticleSalesCta position="final"/></div>
 </Layout>

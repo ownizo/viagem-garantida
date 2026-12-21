@@ -5,8 +5,10 @@ interface Props {
     /** Tipo de viagem por omissão do comparador (ver QuoteForm). */
     purpose?: string;
     heading?: string;
+    destinations?: string;
+    cancellation?: boolean;
 }
-const { purpose = '', heading = 'Veja o preço e contrate aqui' } = Astro.props;
+const { purpose = '', heading = 'Veja o preço e contrate aqui', destinations = '', cancellation = false } = Astro.props;
 ---
 
 <section class="container-vg mt-8 pb-10" aria-labelledby="comparar-aqui">
@@ -14,5 +16,6 @@ const { purpose = '', heading = 'Veja o preço e contrate aqui' } = Astro.props;
     <p class="mt-2 max-w-2xl text-sm text-ink-soft">
         Informe destino, datas e idades, compare preços em reais e escolha a cobertura que faz sentido para sua viagem. Confira a <strong>franquia</strong> e o preço final antes de contratar pela HelloSafe.
     </p>
-    <div class="mt-5 max-w-4xl rounded-2xl border border-ink/10 bg-white p-3 sm:p-5"><QuoteForm purpose={purpose} /></div>
+    <div class="mt-5 max-w-4xl rounded-2xl border border-ink/10 bg-white p-3 sm:p-5"><QuoteForm purpose={purpose} destinations={destinations} cancellation={cancellation} /></div>
 </section>
+

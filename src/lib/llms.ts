@@ -1,8 +1,11 @@
 import { getCollection } from 'astro:content';
-import { CATEGORIES, PARTNER, SITE } from '../site';
+import { CLUSTERS, DESTINATIONS, EDITORIAL, GUIDES, decisionMarkdown, isActiveGuide } from './editorial';
+import { PARTNER, SITE } from '../site';
 import { EXPERIENCE_DESTINATIONS } from '../data/experiencias';
 
 export const PAGES = [
+    ...Object.entries(CLUSTERS).map(([id,c]) => ({path:'/guias/'+id, title:c.title, desc:c.intro})),
+    {path:EDITORIAL.reviewer.url,title:'Responsável editorial',desc:'Hugo Gonçalves; revisão humana indicada apenas quando aprovada.'},
     { path:'/viagens-internacionais', title:'Planejamento de viagens internacionais para brasileiros', desc:'Guias por tema: documentos, custos, roteiros, cruzeiros, parques, feriados e viagens em família.' },
     { path:'/calculadora-viagem', title:'Calculadora de orçamento em reais', desc:'Calculadora de passagens, hospedagem, despesas diárias, seguro e câmbio PTAX. Usa os valores informados pelo viajante.' },
     { path:'/calculadora-schengen', title:'Calculadora de estadias Schengen', desc:'Estimativa informativa de dias em janela móvel de 180 dias com base nas estadias fornecidas; confirmar na fonte oficial.' },
@@ -22,7 +25,7 @@ export const PAGES = [
 ];
 
 export async function posts() {
-    return (await getCollection('blog')).sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
+    return (await getCollection('blog')).filter(p=>isActiveGuide(p.id)).sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
 }
 
 export function header(): string {
@@ -45,10 +48,10 @@ export function header(): string {
 export async function llmsIndex(): Promise<string> {
     const list = await posts();
     const pages = PAGES.map((p) => `- [${p.title}](${SITE.url}${p.path === '/' ? '' : p.path}): ${p.desc}`).join('\n');
-    const guides = list.map((p) => `- [${p.data.title}](${SITE.url}/blog/${p.id}): ${p.data.description}`).join('\n');
+    const guides = list.map((p) => `- [${GUIDES[p.id].title}](${SITE.url}/blog/${p.id}): ${GUIDES[p.id].intro}`).join('\n');
     const dests = (await getCollection('destinos'))
         .sort((a, b) => a.data.order - b.data.order)
-        .map((d) => `- [${d.data.title}](${SITE.url}/seguro-viagem/${d.id}): ${d.data.summary}`)
+        .map((d) => `- [Seguro viagem ${d.data.country}: compare em reais](${SITE.url}/seguro-viagem/${d.id}): ${DESTINATIONS[d.id].intro}`)
         .join('\n');
     return `${header()}
 ## Páginas principais
@@ -59,33 +62,22 @@ ${pages}
 
 ${dests}
 
-## Guias
+## Guias de decisão
 
 ${guides}
 
 ## Opcional
 
-- [Texto integral dos guias](${SITE.url}/llms-full.txt): todos os guias num único ficheiro de texto.
+- [Texto integral dos guias](${SITE.url}/llms-full.txt): guias ativos em um único arquivo de texto.
 - [Sitemap](${SITE.url}/sitemap-index.xml)
 `;
 }
 
 export async function llmsFull(): Promise<string> {
     const list = await posts();
-    const body = list
-        .map(
-            (p) =>
-                `---\n\n# ${p.data.title}\n\nURL: ${SITE.url}/blog/${p.id}\nCategoria: ${CATEGORIES[p.data.category]}\nPublicado: ${p.data.pubDate.toISOString().slice(0, 10)}\n\n> ${p.data.description}\n\n${(p.body ?? '')
-                    .replace(/\]\(\//g, `](${SITE.url}/`)
-                    .trim()}\n`
-        )
-        .join('\n');
+    const body = list.map(p => `---\n\n# ${GUIDES[p.id].title}\n\nURL: ${SITE.url}/blog/${p.id}\n\n${decisionMarkdown(GUIDES[p.id])}`).join('\n\n');
     const dests = (await getCollection('destinos'))
-        .sort((a, b) => a.data.order - b.data.order)
-        .map(
-            (d) =>
-                `---\n\n# ${d.data.title}\n\nURL: ${SITE.url}/seguro-viagem/${d.id}\nRequisitos: confira nacionalidade e finalidade no guia.\n\n> ${d.data.summary}\n\nO que o seguro deve incluir:\n${d.data.checklist.map((c) => `- ${c}`).join('\n')}\n\n${(d.body ?? '').replace(/\]\(\//g, `](${SITE.url}/`).trim()}\n`
-        )
-        .join('\n');
+        .sort((a,b)=>a.data.order-b.data.order)
+        .map(d=>`---\n\n# Seguro viagem ${d.data.country}: compare em reais\n\nURL: ${SITE.url}/seguro-viagem/${d.id}\n\n${decisionMarkdown(DESTINATIONS[d.id])}`).join('\n\n');
     return `${header()}\n${dests}\n${body}`;
 }
