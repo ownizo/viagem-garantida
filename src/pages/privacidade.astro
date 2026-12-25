@@ -3,8 +3,8 @@ import Layout from '../layouts/Layout.astro';
 import PageHeader from '../components/PageHeader.astro';
 import { SITE, OPERATOR, PARTNER } from '../site';
 
-// Atualizada a 6/12/2026 (servidor MCP para assistentes de IA); as outras páginas legais mantêm LEGAL_UPDATED.
-const PRIVACY_UPDATED = '6 de dezembro de 2026';
+// Atualizada a 25/12/2026 (comparador pela API HelloSafe e passeios da Viator); as outras páginas legais mantêm LEGAL_UPDATED.
+const PRIVACY_UPDATED = '25 de dezembro de 2026';
 ---
 
 <Layout title="Política de privacidade" description="Como a Viagem Garantida trata os dados de quem visita o site e compara seguros de viagem, e o papel da HelloSafe na contratação.">
@@ -23,10 +23,13 @@ const PRIVACY_UPDATED = '6 de dezembro de 2026';
             <h2>2. Que dados tratamos</h2>
             <h3>a) Comparação de seguros</h3>
             <p>
-                A comparação funciona em um <strong>widget da {PARTNER.name} embutido na página</strong>. Os dados da viagem que indicar nele (residência, destinos, datas, idades e opções) são enviados diretamente à {PARTNER.name}, não à Viagem Garantida; se escolher uma oferta, a contratação é concluída no mesmo widget, na plataforma da {PARTNER.name}. A Viagem Garantida não recebe nem guarda os seus destinos, datas, idades, nome, contatos, pagamento ou dados de saúde; o contador de visitas registra apenas a utilização do comparador, sem dados pessoais (ver alínea c). Para sugerir o país de residência, o site consulta o país aproximado da conexão através do serviço de hospedagem (Netlify), sem guardar o endereço IP.
+                Os dados da viagem que você indicar no comparador (residência, destinos, datas, idades e opções) são transmitidos pelo nosso servidor à {PARTNER.name} para calcular os preços e guardados por cerca de 6 horas, sem nome nem contato, para permitir a contratação da oferta escolhida. <strong>Os dados pessoais e o pagamento são preenchidos diretamente na {PARTNER.name}</strong>, em uma janela da plataforma dela aberta no site: a Viagem Garantida não recebe nem guarda o seu nome, contatos, dados de pagamento ou dados de saúde. O contador de visitas registra apenas a utilização do comparador, sem dados pessoais (ver alínea c). Para sugerir o país de residência, o site consulta o país aproximado da conexão através do serviço de hospedagem (Netlify), sem guardar o endereço IP.
             </p>
             <p>
                 <strong>Assistentes de IA (servidor MCP).</strong> Se usar a Viagem Garantida através de um assistente de IA ligado ao nosso servidor MCP (<a href="/assistentes-ia">viagemgarantida.com/assistentes-ia</a>), o assistente envia à Viagem Garantida os dados da viagem necessários para a cotação (países, datas, idades, tipo de viagem e, para cancelamento, o custo da viagem). A Viagem Garantida reencaminha-os à {PARTNER.name} para calcular os preços e guarda-os, com as ofertas devolvidas, por até 6 horas, para que a mesma pesquisa possa mostrar os detalhes de uma oferta e criar o link de contratação. Não é pedido nome, contato, pagamento nem dados de saúde, e a Viagem Garantida não guarda a conversa. A contratação é concluída na {PARTNER.name}. A Viagem Garantida também conta, de forma anônima, como o servidor é usado: em cada chamada de ferramenta registra apenas a ferramenta, o nome do assistente, a data, os códigos de país de residência e de destino e a língua, sem endereço IP, sem conversa e sem dados pessoais. O link de contratação leva uma referência aleatória com o nome do assistente, que a {PARTNER.name} nos devolve se houver uma venda, sem dados pessoais do viajante.
+            </p>
+            <p>
+                <strong>Passeios e ingressos (Viator).</strong> Quando você pesquisa passeios, o nosso servidor transmite à Viator os dados da pesquisa (destino ou texto pesquisado, filtros e, para consultar disponibilidade e preço, a data e o número de viajantes), sem nome nem contato. A reserva, os dados pessoais e o pagamento são preenchidos diretamente na Viator, nos termos da política de privacidade dela.
             </p>
             <h3>b) Dados técnicos</h3>
             <p>
@@ -45,7 +48,7 @@ const PRIVACY_UPDATED = '6 de dezembro de 2026';
             <table>
                 <thead><tr><th>Finalidade</th><th>Fundamento (RGPD)</th></tr></thead>
                 <tbody>
-                    <tr><td>Mostrar o comparador da {PARTNER.name} no site, a seu pedido</td><td>Diligências a pedido do titular e interesse legítimo em prestar o serviço pedido (art. 6.º, n.º 1, al. b) e f))</td></tr>
+                    <tr><td>Mostrar as ofertas da {PARTNER.name} e os passeios da Viator no site, a seu pedido</td><td>Diligências a pedido do titular e interesse legítimo em prestar o serviço pedido (art. 6.º, n.º 1, al. b) e f))</td></tr>
                     <tr><td>Receber da {PARTNER.name} as vendas associadas à nossa referência, para faturamento da nossa remuneração</td><td>Interesse legítimo (art. 6.º, n.º 1, al. f))</td></tr>
                     <tr><td>Funcionamento, segurança e prevenção de fraude do site</td><td>Interesse legítimo (art. 6.º, n.º 1, al. f))</td></tr>
                     <tr><td>Responder a contatos</td><td>Interesse legítimo e diligências a pedido do titular</td></tr>
@@ -59,8 +62,9 @@ const PRIVACY_UPDATED = '6 de dezembro de 2026';
             <h2>4. Com quem partilhamos</h2>
             <ul>
                 <li>
-                    <strong>{PARTNER.name}</strong> ({PARTNER.legalName}, {PARTNER.registry}, {PARTNER.address}): recebe diretamente, através do widget embutido no site, os dados da viagem que indicar para calcular os preços e, se escolher uma oferta, os dados necessários à contratação (identificação, contatos, pagamento, eventuais dados de saúde). Esses dados são tratados exclusivamente pela {PARTNER.name} e pelas seguradoras, nos termos das respectivas políticas de privacidade. A {PARTNER.name} informa-nos das vendas e anulações associadas à nossa referência (identificador da venda, seguradora, valores e estado), sem dados pessoais do viajante.
+                    <strong>{PARTNER.name}</strong> ({PARTNER.legalName}, {PARTNER.registry}, {PARTNER.address}): recebe do nosso servidor os dados da viagem que você indicar, para calcular os preços, e, se escolher uma oferta, recebe diretamente de você os dados necessários à contratação (identificação, contatos, pagamento, eventuais dados de saúde). Os dados da contratação são tratados exclusivamente pela {PARTNER.name} e pelas seguradoras, nos termos das respectivas políticas de privacidade. A {PARTNER.name} informa-nos das vendas e anulações associadas à nossa referência (identificador da venda, seguradora, valores e estado), sem dados pessoais do viajante.
                 </li>
+                <li><strong>Viator</strong> (grupo Tripadvisor): recebe do nosso servidor os dados da pesquisa de passeios e, se você reservar, recebe diretamente de você os dados da reserva e do pagamento.</li>
                 <li><strong>Prestadores de serviços</strong> que atuam por nossa conta (subcontratantes): hospedagem do site e funções de servidor (Netlify), base de dados das estatísticas de visitas (Supabase), gestão de etiquetas e estatísticas com consentimento (Google Tag Manager / Google Analytics, Google Ireland Ltd.) e envio de emails de serviço (Resend).</li>
                 <li><strong>Autoridades</strong>, quando a lei o exigir.</li>
             </ul>
@@ -73,6 +77,7 @@ const PRIVACY_UPDATED = '6 de dezembro de 2026';
 
             <h2>6. Durante quanto tempo</h2>
             <ul>
+                <li>Dados da viagem indicados no comparador do site: cerca de 6 horas.</li>
                 <li>Dados da viagem recebidos através do servidor MCP (assistentes de IA): até 6 horas.</li>
                 <li>Contadores anônimos de utilização do servidor MCP (ferramenta, nome do assistente, data, códigos de país, língua): até 400 dias.</li>
                 <li>Registros de vendas e anulações comunicados pela {PARTNER.name}: pelo prazo legal de conservação de documentos contábeis (10 anos).</li>
@@ -86,7 +91,7 @@ const PRIVACY_UPDATED = '6 de dezembro de 2026';
             </p>
 
             <h2>8. Segurança</h2>
-            <p>O site usa conexão criptografada (HTTPS). O comparador é servido pela {PARTNER.name} em HTTPS; a Viagem Garantida não expõe no navegador nenhuma credencial de acesso à plataforma da {PARTNER.name}.</p>
+            <p>O site usa conexão criptografada (HTTPS). Os dados da viagem são transmitidos à {PARTNER.name} também em HTTPS; a Viagem Garantida não expõe no navegador nenhuma credencial de acesso à plataforma da {PARTNER.name}.</p>
 
             <h2>9. Alterações</h2>
             <p>Podemos atualizar esta política. A versão em vigor é sempre a publicada nesta página, com a data da última atualização.</p>
