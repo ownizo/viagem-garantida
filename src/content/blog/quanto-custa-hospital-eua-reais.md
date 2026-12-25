@@ -3,6 +3,7 @@ title: 'Quanto custa um hospital nos EUA em reais: exemplos para Orlando e Miami
 seoTitle: 'Quanto custa um hospital nos EUA em reais'
 description: 'Uma perna quebrada pode custar até US$ 7.500 e três dias de internação, cerca de US$ 30.000 nos EUA. Veja os valores em reais, com IOF, e o que conferir no seguro.'
 category: coberturas
+travelTopic: orcamento
 pubDate: 2026-12-08
 readingTime: 5
 kicker: 'Estados Unidos'

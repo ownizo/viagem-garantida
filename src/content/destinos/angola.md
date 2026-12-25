@@ -21,7 +21,7 @@ faqs:
     a: "Sim. Angola exige o Certificado Internacional de Vacinação ou Profilaxia (CIVP) contra febre amarela de quem chega do Brasil. Tome a vacina com pelo menos 10 dias de antecedência."
   - q: "Viagem de trabalho a Angola tem cobertura?"
     a: "Muitos planos de lazer excluem trabalho manual ou atividades de risco. Em viagens a trabalho, informe a finalidade correta na cotação e confira as condições."
-related: ['seguro-viagem-africa-oceania-brasil', 'seguro-viagem-anual-multiviagem', 'o-que-fazer-emergencia-medica-estrangeiro']
+related: ['coberturas-medicas-essenciais', 'seguro-viagem-anual-multiviagem', 'o-que-fazer-emergencia-medica-estrangeiro']
 updatedDate: 2026-11-29
 order: 30
 ---
@@ -46,7 +46,7 @@ A malária existe em todo o país. Marque uma consulta de medicina do viajante c
 
 ## Viagens de negócios
 
-Quem vai a Angola várias vezes por ano deve comparar um **[seguro anual multiviagem](/blog/seguro-viagem-anual-multiviagem)** com território Mundo e remoção médica, conferindo o limite de dias por viagem. Veja também o guia de [roteiros na África e na Oceania](/blog/seguro-viagem-africa-oceania-brasil).
+Quem vai a Angola várias vezes por ano deve comparar um **[seguro anual multiviagem](/blog/seguro-viagem-anual-multiviagem)** com território Mundo e remoção médica, conferindo o limite de dias por viagem. Veja também o guia de [roteiros na África e na Oceania](/seguro-viagem).
 
 [Comparar seguros para Angola](/cotacao?residencia=BR&destinos=AO) · [Conferir documentos e preparar a viagem](/planejar)
 

@@ -20,7 +20,7 @@ faqs:
     a: "Quem viaja do Brasil deve apresentar o Certificado Internacional de Vacinação ou Profilaxia (CIVP) contra febre amarela. Tome a vacina com pelo menos 10 dias de antecedência."
   - q: "O seguro viagem é obrigatório no Egito?"
     a: "Não é pedido na entrada, mas é recomendado: o turista é atendido na rede privada e muitos passeios ficam longe de um hospital de referência."
-related: ['seguro-viagem-cruzeiro', 'seguro-viagem-africa-oceania-brasil', 'o-que-fazer-emergencia-medica-estrangeiro']
+related: ['seguro-viagem-cruzeiro', 'coberturas-medicas-essenciais', 'o-que-fazer-emergencia-medica-estrangeiro']
 updatedDate: 2026-11-29
 order: 24
 ---
@@ -46,7 +46,7 @@ Hurghada, Sharm el-Sheikh, Dahab e Marsa Alam têm alguns dos melhores pontos de
 
 ## Cruzeiro no Nilo e pacotes
 
-A maioria das viagens ao Egito é vendida em pacote. Confira se o seguro incluído no pacote, quando existe, tem limites suficientes e cancelamento pelo valor total. Veja o guia de [seguro para cruzeiros](/blog/seguro-viagem-cruzeiro) e [como comparar para este destino](/blog/seguro-viagem-africa-oceania-brasil#guia-054).
+A maioria das viagens ao Egito é vendida em pacote. Confira se o seguro incluído no pacote, quando existe, tem limites suficientes e cancelamento pelo valor total. Veja o guia de [seguro para cruzeiros](/blog/seguro-viagem-cruzeiro) e [como comparar para este destino](/seguro-viagem).
 
 [Comparar seguros para o Egito](/cotacao?residencia=BR&destinos=EG) · [Conferir documentos e preparar a viagem](/planejar)
 

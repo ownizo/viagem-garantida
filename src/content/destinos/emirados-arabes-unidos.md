@@ -20,7 +20,7 @@ faqs:
     a: "Não é exigido na entrada para turismo, mas é muito recomendado: os hospitais são privados e caros para o visitante."
   - q: "Posso levar meus remédios para Dubai?"
     a: "Os Emirados controlam rigorosamente alguns medicamentos comuns no Brasil. Leve receita médica, a embalagem original e só a quantidade necessária, e confira a lista de substâncias controladas antes de viajar."
-related: ['seguro-viagem-asia-oriente-medio', 'exclusoes-seguro-de-viagem', 'seguro-viagem-conexao-perdida']
+related: ['coberturas-medicas-essenciais', 'exclusoes-seguro-de-viagem', 'seguro-viagem-conexao-perdida']
 updatedDate: 2026-11-29
 order: 15
 ---
@@ -47,7 +47,7 @@ O passeio de 4x4 nas dunas, quadriciclo, camelo, jet ski e mergulho são as ativ
 
 ## Escalas longas
 
-Muitas viagens para a Ásia e a Oceania passam por Dubai. Se fizer uma escala longa e sair do aeroporto, inclua os Emirados nos destinos do seguro. As coberturas de **atraso** e **perda de conexão** ganham importância. Veja também [como comparar para este destino](/blog/seguro-viagem-asia-oriente-medio#guia-051).
+Muitas viagens para a Ásia e a Oceania passam por Dubai. Se fizer uma escala longa e sair do aeroporto, inclua os Emirados nos destinos do seguro. As coberturas de **atraso** e **perda de conexão** ganham importância. Veja também [como comparar para este destino](/seguro-viagem).
 
 [Comparar seguros para os Emirados](/cotacao?residencia=BR&destinos=AE) · [Conferir documentos e preparar a viagem](/planejar)
 

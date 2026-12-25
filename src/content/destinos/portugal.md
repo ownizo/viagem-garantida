@@ -58,7 +58,7 @@ Os vistos de estudo, trabalho, D7 e nômade digital têm regras próprias, e cid
 
 ## Como comparar
 
-Se o roteiro inclui Espanha ou outro país, selecione todos os destinos. Veja também [como comparar para este destino](/blog/seguro-roteiros-eua-europa-ocidental#guia-002).
+Se o roteiro inclui Espanha ou outro país, selecione todos os destinos. Veja também [como comparar para este destino](/blog/pb4-cdam-portugal-substitui-seguro-viagem).
 
 [Comparar seguros para Portugal](/cotacao?residencia=BR&destinos=PT) · [Conferir documentos e preparar a viagem](/planejar)
 

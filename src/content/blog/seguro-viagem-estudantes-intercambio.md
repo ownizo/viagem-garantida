@@ -3,6 +3,7 @@ title: 'Seguro viagem para intercâmbio: estudos, cursos de idiomas e estágios'
 seoTitle: "Seguro viagem para intercâmbio e estudantes"
 description: "Seguro para intercâmbio: o que escolas e universidades exigem, quanto tempo deve durar e o que conferir em cursos, estágios e graduação no exterior."
 category: estudantes
+travelTopic: familia
 pubDate: 2026-11-19
 updatedDate: 2026-12-07
 readingTime: 7

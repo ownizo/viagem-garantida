@@ -21,6 +21,8 @@ interface Props {
     cancellation?: boolean;
 }
 const { purpose = '', destinations: defaultDestinations = '', cancellation: defaultCancellation = false } = Astro.props;
+const PRIORITY_CODES = new Set(['BR', 'PT', 'US', 'AR', 'CL', 'UY', 'ES', 'FR', 'IT', 'GB', 'DE', 'CA']);
+const SSR_COUNTRIES = COUNTRIES.filter((c) => PRIORITY_CODES.has(c.code));
 const GAP: Record<string, string> = {
     cancelamento: 'Para quem mora no Brasil, não existe um seguro só de cancelamento. A cotação mostra os planos de lazer: o cancelamento vem incluído em alguns, como o WorldSecure Platinum. Confira essa cobertura em cada oferta antes de contratar.',
     anual: 'Para quem mora no Brasil, o seguro anual multiviagem não está disponível. A cotação mostra os planos de lazer, que aceitam estadias de até 12 meses. Informe as datas reais da viagem.',
@@ -40,8 +42,8 @@ const GAP: Record<string, string> = {
     <form id="vq-form" class="grid gap-4" novalidate>
         <div>
             <label class="field-label" for="vq-residence">País de residência</label>
-            <select id="vq-residence" class="field">
-                {COUNTRIES.map((c) => <option value={c.code} selected={c.code === DEFAULT_RESIDENCE}>{c.name}</option>)}
+            <select id="vq-residence" class="field" data-countries={JSON.stringify(COUNTRIES)}>
+                {SSR_COUNTRIES.map((c) => <option value={c.code} selected={c.code === DEFAULT_RESIDENCE}>{c.name}</option>)}
             </select>
         </div>
         <div>
@@ -108,7 +110,7 @@ const GAP: Record<string, string> = {
     </section>
 </div>
 <p class="mt-2 text-center text-[13px] leading-snug text-ink/70">
-    Preços e contratação pela <a href="https://hellosafe.com/pt/travel-insurance" class="underline">HelloSafe</a>
+    Preços e contratação pela <a href="https://hellosafe.com/pt/travel-insurance" rel="sponsored noopener" class="underline">HelloSafe</a>
 </p>
 
 <div id="quote-experiences" hidden class="mt-4">
@@ -234,6 +236,11 @@ const GAP: Record<string, string> = {
         const sortEl = $<HTMLSelectElement>('vq-sort');
         const moreEl = $<HTMLButtonElement>('vq-more');
         const gapEl = $<HTMLParagraphElement>('quote-gap');
+        const fullCountries = JSON.parse(residenceEl.dataset.countries || '[]') as { code: string; name: string }[];
+        if (fullCountries.length > residenceEl.options.length) {
+            const cur = residenceEl.value || 'BR';
+            residenceEl.replaceChildren(...fullCountries.map((c) => new Option(c.name, c.code, c.code === cur, c.code === cur)));
+        }
         const names = new Map([...residenceEl.options].map((o) => [o.value, o.text]));
 
         // ---------- residência ----------

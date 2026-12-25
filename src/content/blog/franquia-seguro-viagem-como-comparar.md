@@ -2,6 +2,7 @@
 title: "Franquia no seguro viagem: como ler duas ofertas"
 description: "Compare o preço em reais, a franquia na moeda do contrato e o limite de despesas médicas usando um exemplo com duas ofertas fictícias."
 category: coberturas
+travelTopic: orcamento
 pubDate: 2026-11-29
 readingTime: 2
 ---

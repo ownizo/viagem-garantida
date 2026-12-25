@@ -3,6 +3,7 @@ title: 'O seguro do cartão de crédito chega? Cartão vs seguro de viagem'
 seoTitle: "Seguro do cartão de crédito ou seguro de viagem?"
 description: "O seguro do cartão de crédito chega para viajar? O que costuma cobrir, as condições de pagamento com o cartão e as lacunas face a um seguro de viagem."
 category: coberturas
+travelTopic: aereo
 pubDate: 2026-11-21
 updatedDate: 2026-12-07
 readingTime: 6

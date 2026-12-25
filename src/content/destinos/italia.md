@@ -21,7 +21,7 @@ faqs:
     a: "Sim. Na Itália, o CDAM é conhecido como IB2 e dá acesso à rede pública como um residente. Ele não cobre a rede privada, a remoção, a repatriação nem os outros países do roteiro."
   - q: "Tenho cidadania italiana. Preciso de seguro?"
     a: "Ter passaporte italiano não dá acesso ao sistema de saúde se você mora e não está segurado na Itália. Para quem mora no Brasil, o seguro viagem continua sendo a proteção da viagem."
-related: ['seguro-viagem-europa-brasileiros', 'cartao-europeu-seguro-doenca-vs-seguro-viagem', 'seguro-viagem-cidades-europa']
+related: ['seguro-viagem-europa-brasileiros', 'cartao-europeu-seguro-doenca-vs-seguro-viagem', 'seguro-viagem-europa-brasileiros']
 updatedDate: 2026-12-08
 order: 6
 ---
@@ -44,7 +44,7 @@ Muitos brasileiros viajam com passaporte italiano. Isso facilita a imigração, 
 
 ## Furtos e roteiros por várias cidades
 
-Em Roma, Milão e Veneza, furtos de carteira e celular em transportes e pontos turísticos são comuns. A cobertura de bagagem tem limites por objeto e exige boletim de ocorrência. Se o roteiro segue de trem para outros países, selecione todos os destinos na cotação. Veja também [como comparar para este destino](/blog/seguro-roteiros-eua-europa-ocidental#guia-005).
+Em Roma, Milão e Veneza, furtos de carteira e celular em transportes e pontos turísticos são comuns. A cobertura de bagagem tem limites por objeto e exige boletim de ocorrência. Se o roteiro segue de trem para outros países, selecione todos os destinos na cotação. Veja também [como comparar para este destino](/blog/pb4-cdam-portugal-substitui-seguro-viagem).
 
 [Comparar seguros para a Itália](/cotacao?residencia=BR&destinos=IT) · [Conferir documentos e preparar a viagem](/planejar)
 

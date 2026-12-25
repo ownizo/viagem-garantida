@@ -3,6 +3,7 @@ title: 'Seguro de cancelamento por qualquer motivo (cancel for any reason): como
 seoTitle: "Seguro de cancelamento por qualquer motivo (CFAR)"
 description: 'O que reembolsa o cancelamento por qualquer motivo (CFAR), os prazos para contratar e para cancelar, quanto custa e quando compensa.'
 category: cancelamento
+travelTopic: luxo
 pubDate: 2026-11-27
 updatedDate: 2026-12-07
 readingTime: 7

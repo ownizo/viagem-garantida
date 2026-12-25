@@ -26,7 +26,7 @@ faqs:
     a: "O Chile não exige seguro viagem na entrada para turismo, e ir esquiar não muda essa regra. Mesmo assim, vale ter: as clínicas privadas de Santiago são caras, e o resgate em pista e o transporte até o hospital costumam ser cobrados à parte. Escolha um plano que inclua esportes de inverno, confira se o fora de pista está coberto e veja a franquia de cada cobertura."
   - q: "O seguro cobre esqui no Valle Nevado?"
     a: "Só se o plano incluir esportes de inverno. Muitos planos básicos excluem esqui e snowboard, e o resgate em pista é cobrado à parte."
-related: ['seguro-viagem-argentina-chile', 'seguro-viagem-ski-neve', 'seguro-roteiros-americas']
+related: ['seguro-viagem-argentina-chile', 'seguro-viagem-ski-neve', 'seguro-viagem-argentina-chile']
 updatedDate: 2026-12-10
 order: 4
 ---
@@ -57,7 +57,7 @@ San Pedro de Atacama fica a mais de 2.000 metros, e os passeios aos gêiseres e 
 
 ## Roteiro com a Argentina
 
-Se o roteiro cruza a fronteira, selecione os dois países e confira as datas no guia de [Argentina e Chile no mesmo roteiro](/blog/seguro-viagem-argentina-chile). Veja também as regras do [seguro viagem para a Argentina](/seguro-viagem/argentina) e do [Uruguai](/seguro-viagem/uruguai), e [como comparar para este destino](/blog/seguro-roteiros-americas#guia-027).
+Se o roteiro cruza a fronteira, selecione os dois países e confira as datas no guia de [Argentina e Chile no mesmo roteiro](/blog/seguro-viagem-argentina-chile). Veja também as regras do [seguro viagem para a Argentina](/seguro-viagem/argentina) e do [Uruguai](/seguro-viagem/uruguai), e [como comparar para este destino](/blog/seguro-viagem-argentina-chile).
 
 [Comparar seguros para o Chile](/cotacao?residencia=BR&destinos=CL) · [Conferir documentos e preparar a viagem](/planejar)
 

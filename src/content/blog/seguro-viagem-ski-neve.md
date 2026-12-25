@@ -2,6 +2,7 @@
 title: 'Seguro de viagem para esqui e neve: o que cobre e o que exclui'
 description: "Seguro de viagem para esqui e neve: resgate na montanha, fora de pista, equipamento e responsabilidade civil. O que cobre e o que costuma ficar de fora."
 category: tipos
+travelTopic: eventos
 pubDate: 2026-11-21
 readingTime: 7
 kicker: 'Neve'

@@ -3,6 +3,7 @@ title: 'Seguro de viagem para famílias: o que proteger quando viajam todos junt
 seoTitle: "Seguro de viagem para famílias: o que proteger"
 description: 'Crianças, avós e muitas reservas no mesmo nome. Guia prático para escolher um seguro de viagem familiar com as coberturas que realmente contam.'
 category: familias
+travelTopic: familia
 pubDate: 2026-11-20
 updatedDate: 2026-12-07
 readingTime: 7

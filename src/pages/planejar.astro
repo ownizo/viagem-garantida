@@ -22,6 +22,8 @@ const sources = [
     ['AU','Austrália','Confira a carta de concessão. Se ela incluir a condição 8501, consulte a orientação oficial sobre seguro.','https://immi.homeaffairs.gov.au/visas/already-have-a-visa/check-visa-details-and-conditions/see-your-visa-conditions?cno=8501'],
     ['AE','Emirados Árabes Unidos','Confira o tipo de visto e os documentos exigidos pela autoridade emissora para a sua finalidade.','https://u.ae/en/information-and-services/visa-and-emirates-id/residence-visas/tourist-visa']
 ];
+const PRIORITY_CODES = new Set(['BR', 'PT', 'US', 'AR', 'CL', 'UY', 'ES', 'FR', 'IT', 'GB', 'DE', 'CA', 'CU', 'NZ', 'AU', 'AE']);
+const SSR_COUNTRIES = COUNTRIES.filter((c) => PRIORITY_CODES.has(c.code));
 const checks = ['Certificados e passaportes conferidos', 'Vigência e países do roteiro conferidos', 'Telefone de assistência salvo offline', 'Documentos de reserva e cancelamento guardados', 'Contato de emergência compartilhado'];
 ---
 <Layout title="Planejador de viagem internacional para brasileiros" description="Calcule orçamento em reais, dias Schengen e cancelamento. Consulte documentos, roteiros e confira o checklist de viagem." jsonLd={breadcrumbLd([['Início','/'],['Planejador','/planejar']])}>
@@ -37,8 +39,8 @@ const checks = ['Certificados e passaportes conferidos', 'Vigência e países do
 <ExperienceCta position="planner" title="Reserve o que você quer viver" label="Pesquisar passeios" />
 <section class="card space-y-4">
 <h2>Que cobertura comparar?</h2>
-<label class="block">País de residência<select class="field" id="plan-res">{COUNTRIES.map(c=><option value={c.code} selected={c.code===DEFAULT_RESIDENCE}>{c.name}</option>)}</select></label>
-<label class="block">Destino<select class="field" id="plan-dest">{COUNTRIES.map(c=><option value={c.code} selected={c.code==='PT'}>{c.name}</option>)}</select></label>
+<label class="block">País de residência<select class="field" id="plan-res" data-countries={JSON.stringify(COUNTRIES)}>{SSR_COUNTRIES.map(c=><option value={c.code} selected={c.code===DEFAULT_RESIDENCE}>{c.name}</option>)}</select></label>
+<label class="block">Destino<select class="field" id="plan-dest">{SSR_COUNTRIES.map(c=><option value={c.code} selected={c.code==='PT'}>{c.name}</option>)}</select></label>
 <label class="block">Tipo de viagem<select class="field" id="plan-profile">{profiles.map(([id,label,help])=><option value={id} data-help={help}>{label}</option>)}</select></label>
 <p id="plan-advice" aria-live="polite">{profiles[0][2]}</p>
 <h3>Documentos para o destino</h3>
@@ -61,6 +63,8 @@ const checks = ['Certificados e passaportes conferidos', 'Vigência e países do
 import { quoteCurrency } from '../lib/insurance/currency';
 const select=(id:string)=>document.getElementById(id) as HTMLSelectElement;
 const residence=select('plan-res'), destination=select('plan-dest'), profile=select('plan-profile');
+const allPlanCountries=JSON.parse(residence.dataset.countries||'[]') as {code:string;name:string}[];
+if(allPlanCountries.length){residence.replaceChildren(...allPlanCountries.map(c=>new Option(c.name,c.code,c.code==='BR',c.code==='BR')));destination.replaceChildren(...allPlanCountries.map(c=>new Option(c.name,c.code,c.code==='PT',c.code==='PT')));}
 const inputs=Array.from(document.querySelectorAll<HTMLInputElement>('#plan-costs input'));
 let currency=quoteCurrency(residence.value);
 function total(){

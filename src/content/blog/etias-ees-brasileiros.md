@@ -3,6 +3,7 @@ title: 'ETIAS e EES para brasileiros em 2027: o que já vale e o que ainda não 
 seoTitle: 'ETIAS e EES para brasileiros em 2027'
 description: 'O EES já registra biometria nas fronteiras da Europa; o ETIAS ainda não começou e está previsto para 2027. Veja o que muda, quanto custa e onde entra o seguro viagem.'
 category: destinos
+travelTopic: documentos
 pubDate: 2026-12-08
 readingTime: 5
 kicker: 'Europa'
@@ -66,7 +67,7 @@ Mesmo sem obrigação, o atendimento médico para visitantes é pago, e uma fila
 - **Perda de conexão** e **atraso de voo**, com as condições de cada plano. Veja [o que conferir quando a conexão é perdida](/blog/seguro-viagem-conexao-perdida).
 - A **franquia** de cada cobertura, isto é, a parte da despesa que fica com você. Ela aparece nas condições de cada oferta; veja [como comparar franquias](/blog/franquia-seguro-viagem-como-comparar).
 
-Para o inverno europeu, leia também [Europa no inverno: greves, filas do EES e neve](/blog/europa-inverno-greves-ees-neve-seguro).
+Para o inverno europeu, leia também [Europa no inverno: greves, filas do EES e neve](/blog/seguro-viagem-europa-brasileiros).
 
 [Comparar seguros para a Europa](/cotacao?residencia=BR&destinos=PT,ES,FR,IT) · [Conferir documentos e preparar a viagem](/planejar)
 

@@ -3,6 +3,7 @@ title: 'Seguro para visto de residência em Portugal: estudo, trabalho, D7 e nô
 seoTitle: "Seguro para visto de residência em Portugal"
 description: "Seguro para visto de residência em Portugal: o que pedem os consulados para estudo, trabalho, D7 e nômades digitais, e como escolher a apólice certa."
 category: tipos
+travelTopic: documentos
 pubDate: 2026-11-25
 readingTime: 7
 kicker: 'Mudar para Portugal'

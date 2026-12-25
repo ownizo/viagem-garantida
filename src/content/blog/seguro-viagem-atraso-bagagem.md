@@ -2,6 +2,7 @@
 title: "A mala não chegou. Como funciona o seguro de bagagem?"
 description: "Saiba o que registrar no aeroporto e onde procurar na apólice as regras para atraso, extravio e compras enquanto a mala está desaparecida."
 category: coberturas
+travelTopic: aereo
 pubDate: 2026-11-29
 readingTime: 2
 ---

@@ -3,88 +3,207 @@ import Layout from '../layouts/Layout.astro';
 import ArticleSalesCta from './ArticleSalesCta.astro';
 import QuoteSection from './QuoteSection.astro';
 import ExperienceCta from './ExperienceCta.astro';
+import DirectAnswer from './DirectAnswer.astro';
+import ProductPicks from './ProductPicks.astro';
+import PrecoReferencia from './PrecoReferencia.astro';
 import { EDITORIAL, CLUSTERS, GUIDES, SOURCES, reviewLabel, type Decision } from '../lib/editorial';
 import { SITE } from '../site';
-import { breadcrumbLd } from '../lib/seo';
+import { breadcrumbLd, faqLd } from '../lib/seo';
 
 interface Props {
     decision: Decision;
     title: string;
+    seoTitle?: string;
+    description?: string;
     path: string;
     experienceHref: string;
     published?: string;
+    updated?: string;
     country?: string;
+    answer?: string;
+    checklist?: string[];
+    faqs?: { q: string; a: string }[];
+    priceRef?: boolean;
+    picks?: any;
 }
-const { decision: d, title, path, experienceHref, published, country } = Astro.props;
+
+const {
+    decision: d,
+    title,
+    seoTitle,
+    description,
+    path,
+    experienceHref,
+    published,
+    updated,
+    country,
+    answer,
+    checklist = [],
+    faqs = [],
+    priceRef = false,
+    picks
+} = Astro.props;
+
 const cluster = CLUSTERS[d.cluster];
 const clusterHref = '/guias/' + d.cluster;
-const date = new Intl.DateTimeFormat('pt-BR', { timeZone: 'UTC', day: 'numeric', month: 'long', year: 'numeric' }).format(new Date(EDITORIAL.updatedAt));
+const effectiveModified = updated ?? EDITORIAL.updatedAt;
+const date = new Intl.DateTimeFormat('pt-BR', { timeZone: 'UTC', day: 'numeric', month: 'long', year: 'numeric' }).format(new Date(effectiveModified));
 const related = Object.entries(GUIDES).filter(([slug, guide]) => guide.cluster === d.cluster && path !== '/blog/' + slug).slice(0, 4);
+const metaDescription = description ?? d.intro;
+const checksToShow = checklist.length > 0 ? checklist : d.checks;
+
 const articleLd = {
-    '@context':'https://schema.org', '@type':'Article', headline:title, description:d.intro,
-    mainEntityOfPage:SITE.url + path, inLanguage:'pt-BR',
-    ...(published ? {datePublished: published} : {}),
-    dateModified:EDITORIAL.updatedAt,
-    author:{'@type':'Organization', name:SITE.name, url:SITE.url},
-    publisher:{'@type':'Organization', name:SITE.name, url:SITE.url},
-    ...(d.reviewedAt ? { reviewedBy:{'@type':'Person', name:EDITORIAL.reviewer.name, url:SITE.url + EDITORIAL.reviewer.url}, lastReviewed:d.reviewedAt } : {}),
-    citation:d.sources.map(key => SOURCES[key].url),
-    ...(country ? {about:{'@type':'Country',name:country}} : {}),
+    '@context': 'https://schema.org',
+    '@type': 'Article',
+    headline: title,
+    description: metaDescription,
+    mainEntityOfPage: SITE.url + path,
+    inLanguage: 'pt-BR',
+    ...(published ? { datePublished: published } : {}),
+    dateModified: effectiveModified,
+    author: { '@type': 'Organization', name: SITE.name, url: SITE.url },
+    publisher: { '@type': 'Organization', name: SITE.name, url: SITE.url },
+    ...(d.reviewedAt ? { reviewedBy: { '@type': 'Person', name: EDITORIAL.reviewer.name, url: SITE.url + EDITORIAL.reviewer.url }, lastReviewed: d.reviewedAt } : {}),
+    citation: d.sources.map((key) => SOURCES[key].url),
+    ...(country ? { about: { '@type': 'Country', name: country } } : {})
 };
+
+const ldBlocks: Record<string, unknown>[] = [
+    articleLd,
+    breadcrumbLd([
+        ['Início', '/'],
+        [cluster.title, clusterHref],
+        [seoTitle ?? title, path]
+    ]),
+    ...(faqs.length ? [faqLd(faqs)] : [])
+];
 ---
-<Layout title={title} description={d.intro} type="article" articleQuoteHref="#comparar-aqui" jsonLd={[articleLd,breadcrumbLd([['Início','/'],[cluster.title,clusterHref],[title,path]])]}>
+<Layout title={seoTitle ?? title} description={metaDescription} type="article" articleQuoteHref="#comparar-aqui" jsonLd={ldBlocks}>
     <article>
         <header class="paper-grain">
             <div class="container-vg pt-10 pb-6 sm:pt-14">
-                <nav aria-label="Navegação estrutural" class="text-sm text-ink-soft"><a class="underline" href="/blog">Guias de compra</a> / <a class="underline" href={clusterHref}>{cluster.title}</a></nav>
+                <nav aria-label="Navegação estrutural" class="text-sm text-ink-soft">
+                    <a class="underline" href="/blog">Guias de seguro viagem</a> / <a class="underline" href={clusterHref}>{cluster.title}</a>
+                </nav>
                 <h1 class="mt-4 max-w-4xl !text-4xl sm:!text-[3.1rem]">{title}</h1>
                 <p class="mt-4 max-w-3xl text-lg leading-relaxed text-ink-soft">{d.intro}</p>
-                <p class="mt-3 text-xs text-ink-soft">Conteúdo atualizado em <time datetime={EDITORIAL.updatedAt}>{date}</time> · <a class="underline" href={EDITORIAL.reviewer.url}>{reviewLabel(d)}</a>{!d.reviewedAt && ' · Revisão humana pendente'}</p>
-                <div class="mt-5"><ArticleSalesCta href="#comparar-aqui" position="top" title="Proteja sua viagem antes de embarcar" label={country ? 'Ver preços para ' + country : d.cta} copy="Compare as ofertas disponíveis para sua viagem. Escolha pela cobertura e pelo preço em reais e contrate pela HelloSafe." /></div>
+                <p class="mt-3 text-xs text-ink-soft">
+                    Conteúdo atualizado em <time datetime={effectiveModified}>{date}</time> · <a class="underline" href={EDITORIAL.reviewer.url}>{reviewLabel(d)}</a>
+                    {d.reviewedAt && ` (${d.reviewedAt})`}
+                </p>
+                <div class="mt-5">
+                    <ArticleSalesCta
+                        href="#comparar-aqui"
+                        position="top"
+                        title="Proteja sua viagem antes de embarcar"
+                        label={country ? 'Ver preços para ' + country : d.cta}
+                        copy="Compare as ofertas disponíveis para sua viagem. Escolha pela cobertura e pelo preço em reais e contrate pela HelloSafe."
+                    />
+                </div>
             </div>
         </header>
-        <QuoteSection purpose={d.purpose} destinations={d.destinations} cancellation={d.cancellation} heading={country ? 'Ver preços para ' + country : d.cta} />
-        <div class="container-vg grid gap-8 lg:grid-cols-[minmax(0,1fr)_300px]">
-            <div>
+
+        {answer && <div class="mt-6"><DirectAnswer text={answer} /></div>}
+
+        <div class="container-vg mt-8 grid gap-8 lg:grid-cols-[minmax(0,1fr)_300px]">
+            <div class="min-w-0">
                 <section class="rounded-3xl border border-ink/10 bg-white p-6 sm:p-8">
-                    <h2 class="text-2xl">3 pontos para conferir antes de contratar</h2>
-                    <ul class="mt-5 space-y-4">{d.checks.map(check => <li class="flex items-start gap-3"><span class="font-bold text-sea" aria-hidden="true">✓</span><span>{check}</span></li>)}</ul>
+                    <h2 class="text-2xl">O que conferir antes de contratar</h2>
+                    <ul class="mt-5 space-y-3">
+                        {checksToShow.map((check) => (
+                            <li class="flex items-start gap-3">
+                                <span class="font-bold text-sea" aria-hidden="true">✓</span>
+                                <span>{check}</span>
+                            </li>
+                        ))}
+                    </ul>
                 </section>
-                <section class="mt-6 rounded-3xl bg-sky p-6 sm:p-8">
-                    <h2 class="text-2xl">Exemplo prático</h2>
+
+                <div class="prose-vg mt-8 max-w-none">
+                    <slot />
+                </div>
+
+                <section class="mt-8 rounded-3xl bg-sky p-6 sm:p-8">
+                    <h2 class="text-2xl">Cenário prático de comparação</h2>
                     <p class="mt-2 text-xs font-semibold text-ink-soft">Cenário ilustrativo, não é uma cotação nem um caso real.</p>
                     <p class="mt-4 leading-relaxed">{d.example}</p>
                     <a class="btn-primary mt-5" href="#comparar-aqui" data-cta="article-example">Ver meu preço real →</a>
                 </section>
-                {path.includes('quanto-custa-seguro-de-viagem') && <p class="mt-5"><a class="underline font-semibold" href="/precos-seguro-viagem">Consultar índice de preços coletados e datas das cotações</a></p>}
-                <div class="mt-6"><ArticleSalesCta href="#comparar-aqui" position="body" label={country ? 'Ver preços para ' + country : d.cta}/></div>
+
+                {priceRef && <PrecoReferencia />}
+
+                {faqs.length > 0 && (
+                    <section class="mt-10 border-t border-ink/10 pt-8">
+                        <h2 class="text-2xl">Perguntas frequentes</h2>
+                        <div class="mt-4 divide-y divide-ink/10 border-y border-ink/10">
+                            {faqs.map(({ q, a }) => (
+                                <details class="group py-5">
+                                    <summary class="flex cursor-pointer list-none items-center justify-between gap-4 text-base font-semibold">
+                                        {q}
+                                        <span class="flex h-7 w-7 shrink-0 items-center justify-center rounded-full border border-ink/15 transition group-open:rotate-45">+</span>
+                                    </summary>
+                                    <p class="mt-3 leading-relaxed text-ink-soft">{a}</p>
+                                </details>
+                            ))}
+                        </div>
+                    </section>
+                )}
+
+                <div class="mt-8"><ArticleSalesCta href="#comparar-aqui" position="body" label={country ? 'Ver preços para ' + country : d.cta} /></div>
                 <div class="mt-6"><ExperienceCta href={experienceHref} position="decision-guide" title="Já escolheu o destino? Reserve seus passeios" label="Consultar passeios e ingressos" /></div>
+
                 <section class="mt-8 border-t border-ink/10 pt-6">
                     <h2 class="text-xl">Fontes consultadas</h2>
                     <p class="mt-2 text-xs text-ink-soft">Consulta em {date}. Para entrada e vistos, confirme as regras junto às autoridades competentes.</p>
-                    <ul class="mt-4 list-disc space-y-2 pl-5 text-sm">{d.sources.map(key => <li><a class="underline text-sea" href={SOURCES[key].url} target="_blank" rel="noopener noreferrer">{SOURCES[key].name}</a></li>)}</ul>
-                    <p class="mt-4 text-xs leading-relaxed text-ink-soft">As garantias, franquias, elegibilidade e exclusões são as da oferta selecionada. A SUSEP é uma referência educativa brasileira; não significa que os produtos da HelloSafe sejam registrados na SUSEP. A Viagem Garantida é uma plataforma de marketing e comparação, não comercializa seguros. <a href="/sobre#metodologia" class="underline">Nossa metodologia</a>.</p>
+                    <ul class="mt-4 list-disc space-y-2 pl-5 text-sm">
+                        {d.sources.map((key) => (
+                            <li>
+                                <a class="underline text-sea" href={SOURCES[key].url} target="_blank" rel="noopener noreferrer">{SOURCES[key].name}</a>
+                            </li>
+                        ))}
+                    </ul>
+                    <p class="mt-4 text-xs leading-relaxed text-ink-soft">
+                        As garantias, franquias, elegibilidade e exclusões são as da oferta selecionada. A SUSEP é uma referência educativa brasileira; não significa que os produtos da HelloSafe sejam registrados na SUSEP. A Viagem Garantida é uma plataforma de marketing e comparação, não comercializa seguros. <a href="/sobre#metodologia" class="underline">Nossa metodologia</a>.
+                    </p>
                 </section>
             </div>
+
             <aside class="space-y-5">
-                <div class="lg:sticky lg:top-28 space-y-5">
-                    <ArticleSalesCta href="#comparar-aqui" position="aside" label={country ? 'Ver preços para ' + country : d.cta}/>
+                <div class="space-y-5 lg:sticky lg:top-28">
+                    <ArticleSalesCta href="#comparar-aqui" position="aside" label={country ? 'Ver preços para ' + country : d.cta} />
                     <div class="card">
                         <div class="flex items-start gap-3">
-                            <a href={EDITORIAL.reviewer.url} class="w-16 shrink-0" aria-label="Conheça Hugo Gonçalves"><img src={EDITORIAL.reviewer.photo} width="640" height="853" class="aspect-square w-full rounded-xl object-cover object-[50%_25%]" loading="lazy" decoding="async" alt="Hugo Gonçalves" /></a>
-                            <div><p class="font-semibold">{reviewLabel(d)}</p><p class="mt-1 text-xs leading-relaxed text-ink-soft">{EDITORIAL.reviewer.role}</p></div>
+                            <a href={EDITORIAL.reviewer.url} class="w-16 shrink-0" aria-label="Conheça Hugo Gonçalves">
+                                <img src={EDITORIAL.reviewer.photo} width="640" height="853" class="aspect-square w-full rounded-xl object-cover object-[50%_25%]" loading="lazy" decoding="async" alt="Hugo Gonçalves" />
+                            </a>
+                            <div>
+                                <p class="font-semibold">{reviewLabel(d)}</p>
+                                <p class="mt-1 text-xs leading-relaxed text-ink-soft">{EDITORIAL.reviewer.role}</p>
+                            </div>
                         </div>
-                        {d.reviewedAt ? <p class="text-sm mt-2">Revisão humana em <time datetime={d.reviewedAt}>{d.reviewedAt}</time>.</p> : <p class="mt-2 text-sm text-ink-soft">Esta versão aguarda revisão humana individual.</p>}
-                        <a class="mt-3 inline-block underline text-sm" href={EDITORIAL.reviewer.url}>Conheça o responsável editorial</a><a class="mt-2 block underline text-sm" href={clusterHref+'#opiniao-editorial'}>Leia a opinião de Hugo sobre este tema</a>
+                        {d.reviewedAt ? (
+                            <p class="mt-2 text-sm">Revisão técnica aprovada em <time datetime={d.reviewedAt}>{d.reviewedAt}</time>.</p>
+                        ) : (
+                            <p class="mt-2 text-xs leading-relaxed text-ink-soft">Critérios de comparação e fontes definidos pela supervisão editorial.</p>
+                        )}
+                        <a class="mt-3 inline-block text-sm underline" href={EDITORIAL.reviewer.url}>Conheça o responsável editorial</a>
+                        <a class="mt-2 block text-sm underline" href={clusterHref + '#opiniao-editorial'}>Leia a diretriz editorial deste tema</a>
                     </div>
                     <div class="card">
                         <h2 class="text-lg">{cluster.title}</h2>
-                        <ul class="mt-3 space-y-3 text-sm">{related.map(([slug, guide]) => <li><a class="underline" href={'/blog/'+slug}>{guide.title}</a></li>)}</ul>
+                        <ul class="mt-3 space-y-3 text-sm">
+                            {related.map(([slug, guide]) => (
+                                <li><a class="underline" href={'/blog/' + slug}>{guide.title}</a></li>
+                            ))}
+                        </ul>
                         <a href={clusterHref} class="mt-4 inline-block text-sm font-bold text-sunset-deep">Ver todas as opções →</a>
                     </div>
                 </div>
             </aside>
         </div>
+
+        {picks && <div class="mt-12"><ProductPicks picks={picks} href="#comparar-aqui" /></div>}
+
+        <QuoteSection purpose={d.purpose} destinations={d.destinations} cancellation={d.cancellation} heading={country ? 'Ver preços para ' + country : d.cta} />
     </article>
-    <div class="container-vg mt-10"><ArticleSalesCta href="#comparar-aqui" position="final" title="Pronto para proteger sua viagem?" label={country ? 'Ver preços para ' + country : d.cta} /></div>
 </Layout>

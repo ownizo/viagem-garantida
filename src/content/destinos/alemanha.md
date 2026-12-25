@@ -20,7 +20,7 @@ faqs:
     a: "É obrigatório para quem precisa de visto Schengen. Para o brasileiro isento, a fronteira pode pedir comprovante de seguro, além de hospedagem, meios de subsistência e passagem de volta."
   - q: "O seguro viagem serve para estudar na Alemanha?"
     a: "Para estadias longas de estudo, as universidades e o visto costumam exigir um seguro de saúde específico. Confira os requisitos da instituição antes de contratar."
-related: ['seguro-viagem-europa-brasileiros', 'seguro-roteiros-europa-norte-central', 'seguro-exigido-universidades-estrangeiro']
+related: ['seguro-viagem-europa-brasileiros', 'seguro-viagem-europa-brasileiros', 'seguro-exigido-universidades-estrangeiro']
 updatedDate: 2026-12-08
 order: 17
 ---
@@ -43,7 +43,7 @@ Viagens para feiras de negócios ou para os mercados de Natal têm hospedagens c
 
 ## Conexões e roteiros de trem
 
-Quem chega por Frankfurt ou Munique e segue para outros países deve incluir todos os destinos no seguro. As coberturas de **atraso** e **perda de conexão** ajudam em roteiros com várias etapas. Veja também [como comparar para este destino](/blog/seguro-roteiros-eua-europa-ocidental#guia-007).
+Quem chega por Frankfurt ou Munique e segue para outros países deve incluir todos os destinos no seguro. As coberturas de **atraso** e **perda de conexão** ajudam em roteiros com várias etapas. Veja também [como comparar para este destino](/blog/seguro-viagem-europa-brasileiros).
 
 [Comparar seguros para a Alemanha](/cotacao?residencia=BR&destinos=DE) · [Conferir documentos e preparar a viagem](/planejar)
 

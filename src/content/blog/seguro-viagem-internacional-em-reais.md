@@ -3,6 +3,7 @@ title: 'Cotação de seguro viagem internacional em reais'
 seoTitle: "Cotação de seguro viagem em reais"
 description: "A cotação de seguro viagem internacional em reais mostra o preço na própria página. O valor depende de destino, datas, idade e coberturas. Confira a franquia antes de contratar."
 category: tipos
+travelTopic: orcamento
 pubDate: 2026-11-29
 updatedDate: 2026-12-10
 readingTime: 4

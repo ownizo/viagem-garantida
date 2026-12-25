@@ -2,6 +2,7 @@
 title: "Perdi a conexão. O que conferir no seguro viagem?"
 description: "Entenda como comparar coberturas para atraso e perda de conexão e quais comprovantes salvar quando o primeiro voo compromete o próximo embarque."
 category: coberturas
+travelTopic: aereo
 pubDate: 2026-11-29
 readingTime: 2
 ---

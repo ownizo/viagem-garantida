@@ -21,7 +21,7 @@ faqs:
     a: "Não. Mas a Organização Nacional de Turismo do Japão recomenda que os visitantes viajem com seguro, porque o custo do tratamento é pago integralmente pelo turista."
   - q: "E se houver um terremoto durante a viagem?"
     a: "As despesas médicas decorrentes costumam estar cobertas. Já o cancelamento ou a interrupção por catástrofe natural depende das condições de cada plano."
-related: ['seguro-viagem-asia-oriente-medio', 'seguro-viagem-ski-neve', 'coberturas-medicas-essenciais']
+related: ['coberturas-medicas-essenciais', 'seguro-viagem-ski-neve', 'coberturas-medicas-essenciais']
 updatedDate: 2026-11-29
 order: 8
 ---
@@ -50,7 +50,7 @@ Niseko, Hakuba e outras estações atraem cada vez mais brasileiros pela qualida
 
 ## Terremotos e tufões
 
-O Japão é um país sísmico, e a temporada de tufões vai do verão ao início do outono. No seguro, confira o que acontece com o **cancelamento e a interrupção** em caso de catástrofe natural. Veja também [como comparar para este destino](/blog/seguro-viagem-asia-oriente-medio#guia-042).
+O Japão é um país sísmico, e a temporada de tufões vai do verão ao início do outono. No seguro, confira o que acontece com o **cancelamento e a interrupção** em caso de catástrofe natural. Veja também [como comparar para este destino](/seguro-viagem).
 
 [Comparar seguros para o Japão](/cotacao?residencia=BR&destinos=JP) · [Conferir documentos e preparar a viagem](/planejar)
 

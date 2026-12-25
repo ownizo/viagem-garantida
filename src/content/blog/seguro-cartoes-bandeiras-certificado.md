@@ -3,6 +3,7 @@ title: "Como saber se meu cartão tem seguro viagem"
 seoTitle: "Como saber se meu cartão tem seguro viagem"
 description: "Como saber se meu cartão tem seguro viagem: pergunte ao banco emissor e peça o certificado em seu nome. No cartão de crédito, confira limites, franquia e exclusões."
 category: tipos
+travelTopic: aereo
 pubDate: 2026-11-29
 updatedDate: 2026-12-10
 readingTime: 3

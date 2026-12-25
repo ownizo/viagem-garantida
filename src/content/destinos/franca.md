@@ -21,7 +21,7 @@ faqs:
     a: "É obrigatório para quem precisa de visto Schengen. Para o brasileiro isento de visto, a fronteira pode pedir comprovante de seguro, além de hospedagem, meios de subsistência e passagem de volta."
   - q: "O resgate na neve está coberto?"
     a: "Só se o plano incluir esportes de inverno e resgate. Nas estações francesas, o resgate em pista e o helicóptero são cobrados do acidentado."
-related: ['seguro-viagem-europa-brasileiros', 'seguro-viagem-ski-neve', 'seguro-viagem-cidades-europa']
+related: ['seguro-viagem-europa-brasileiros', 'seguro-viagem-ski-neve', 'seguro-viagem-europa-brasileiros']
 updatedDate: 2026-12-08
 order: 5
 ---
@@ -53,7 +53,7 @@ Para uma viagem a Paris com ingressos de museus e espetáculos, ou uma ida à Di
 
 ## Roteiro de trem
 
-Se a viagem segue de trem para outros países, selecione todos os destinos na cotação. Veja também [como comparar para este destino](/blog/seguro-roteiros-eua-europa-ocidental#guia-004).
+Se a viagem segue de trem para outros países, selecione todos os destinos na cotação. Veja também [como comparar para este destino](/blog/seguro-viagem-europa-brasileiros).
 
 [Comparar seguros para a França](/cotacao?residencia=BR&destinos=FR) · [Conferir documentos e preparar a viagem](/planejar)
 

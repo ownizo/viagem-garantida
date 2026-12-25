@@ -28,7 +28,7 @@ faqs:
     a: "Não é exigido, mas em janeiro e fevereiro hospedagens e eventos são caros e pouco flexíveis. Se o valor pago não é reembolsável, confira a cobertura de cancelamento, que protege o que você já pagou."
   - q: "O seguro viagem cobre o carro?"
     a: "Não. Danos ao veículo e a responsabilidade civil obrigatória do automóvel são do seguro do carro. O seguro viagem cobre as pessoas: despesas médicas, assistência e repatriação."
-related: ['seguro-viagem-argentina-chile', 'seguro-roteiros-americas', 'seguro-viagem-familias', 'coberturas-medicas-essenciais']
+related: ['seguro-viagem-argentina-chile', 'coberturas-medicas-essenciais', 'seguro-viagem-familias', 'coberturas-medicas-essenciais']
 updatedDate: 2026-12-10
 order: 11
 ---
@@ -59,7 +59,7 @@ Quem atravessa pelo Chuí, por Santana do Livramento ou por Jaguarão deve confe
 
 ## Verão em Punta del Este
 
-Em janeiro e fevereiro, hospedagens e eventos são caros e pouco flexíveis. A cobertura de **cancelamento** protege o valor já pago. Veja também [como comparar para este destino](/blog/seguro-roteiros-americas#guia-028).
+Em janeiro e fevereiro, hospedagens e eventos são caros e pouco flexíveis. A cobertura de **cancelamento** protege o valor já pago. Veja também [como comparar para este destino](/seguro-viagem).
 
 Combina o Uruguai com a Argentina ou o Chile? Veja o [seguro para a Argentina](/seguro-viagem/argentina) e o [seguro para o Chile](/seguro-viagem/chile).
 

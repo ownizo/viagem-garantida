@@ -21,7 +21,7 @@ faqs:
     a: "Sim. A Tailândia exige o Certificado Internacional de Vacinação ou Profilaxia (CIVP) de quem chega de países com risco de febre amarela, como o Brasil. A vacina deve ser tomada pelo menos 10 dias antes da viagem."
   - q: "O seguro cobre acidente de scooter na Tailândia?"
     a: "Muitos planos cobrem, mas só se o condutor tiver habilitação válida para a categoria do veículo e usar capacete. Dirigir sem essas condições é uma das causas mais comuns de recusa de sinistros."
-related: ['seguro-viagem-asia-oriente-medio', 'exclusoes-seguro-de-viagem', 'o-que-fazer-emergencia-medica-estrangeiro']
+related: ['coberturas-medicas-essenciais', 'exclusoes-seguro-de-viagem', 'o-que-fazer-emergencia-medica-estrangeiro']
 updatedDate: 2026-11-29
 order: 16
 ---
@@ -45,7 +45,7 @@ Alugar uma scooter é quase um ritual nas ilhas e é a principal causa de aciden
 
 ## Mergulho e ilhas
 
-Koh Tao, Similan e Phi Phi são famosas pelo mergulho. Os planos costumam limitar a **profundidade** e exigir certificação. Nas ilhas menores, um caso grave pode exigir lancha ou voo até Phuket, Samui ou Bangkok: é aqui que o limite de **remoção médica** faz diferença. Veja também [como comparar para este destino](/blog/seguro-viagem-asia-oriente-medio#guia-045).
+Koh Tao, Similan e Phi Phi são famosas pelo mergulho. Os planos costumam limitar a **profundidade** e exigir certificação. Nas ilhas menores, um caso grave pode exigir lancha ou voo até Phuket, Samui ou Bangkok: é aqui que o limite de **remoção médica** faz diferença. Veja também [como comparar para este destino](/seguro-viagem).
 
 [Comparar seguros para a Tailândia](/cotacao?residencia=BR&destinos=TH) · [Conferir documentos e preparar a viagem](/planejar)
 

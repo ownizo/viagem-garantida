@@ -3,6 +3,7 @@ title: 'Orçamento de viagem internacional 2027: IOF de 3,5%, dólar e onde entr
 seoTitle: 'Orçamento de viagem 2027: IOF de 3,5%, dólar e seguro'
 description: 'Cartão, dinheiro, pré-pago e saque no exterior pagam IOF de 3,5%. Veja como montar o orçamento da viagem em reais, com câmbio e IOF, e onde entra o seguro viagem.'
 category: tipos
+travelTopic: orcamento
 pubDate: 2026-12-08
 readingTime: 5
 kicker: 'Orçamento'

@@ -20,7 +20,7 @@ faqs:
     a: "Não é exigido na entrada. É recomendado porque o visitante paga o atendimento de saúde integralmente e as clínicas privadas costumam pedir pagamento antecipado."
   - q: "O seguro cobre o passeio de quadriciclo no deserto?"
     a: "Muitos planos básicos excluem quadriciclo e outras atividades motorizadas. Confira as exclusões e marque esportes de aventura no comparador."
-related: ['seguro-viagem-africa-oceania-brasil', 'exclusoes-seguro-de-viagem', 'o-que-fazer-emergencia-medica-estrangeiro']
+related: ['coberturas-medicas-essenciais', 'exclusoes-seguro-de-viagem', 'o-que-fazer-emergencia-medica-estrangeiro']
 updatedDate: 2026-11-29
 order: 25
 ---
@@ -47,7 +47,7 @@ As viagens de carro entre cidades são longas. Se alugar carro, confira a habili
 
 ## Alimentação e calor
 
-Intoxicação alimentar e desidratação são os problemas mais frequentes. Beba água mineral, evite gelo e saladas lavadas com água da torneira e proteja-se do sol. Veja também [como comparar para este destino](/blog/seguro-viagem-africa-oceania-brasil#guia-055).
+Intoxicação alimentar e desidratação são os problemas mais frequentes. Beba água mineral, evite gelo e saladas lavadas com água da torneira e proteja-se do sol. Veja também [como comparar para este destino](/seguro-viagem).
 
 [Comparar seguros para o Marrocos](/cotacao?residencia=BR&destinos=MA) · [Conferir documentos e preparar a viagem](/planejar)
 

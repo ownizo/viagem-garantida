@@ -7,6 +7,7 @@ quoteWidget: true
 quoteHeading: 'Compare seguros para a Europa em reais'
 priceRef: true
 category: destinos
+travelTopic: roteiros
 pubDate: 2026-11-25
 updatedDate: 2026-12-10
 readingTime: 4
@@ -84,7 +85,7 @@ Se você quer usar a assistência pública prevista em acordo internacional, con
 
 ## Quanto custa o seguro viagem para a Europa
 
-A tabela de preços de referência em reais está mais abaixo nesta página, na linha de Portugal, França, Itália, Espanha e Reino Unido. Para um roteiro por vários países, veja o [guia de seguro viagem para a Europa](/blog/seguro-viagem-europa) e o [índice de preços por duração e idade](/precos-seguro-viagem).
+A tabela de preços de referência em reais está mais abaixo nesta página, na linha de Portugal, França, Itália, Espanha e Reino Unido. Para um roteiro por vários países, veja o [guia de seguro viagem para a Europa](/blog/pb4-cdam-portugal-substitui-seguro-viagem) e o [índice de preços por duração e idade](/precos-seguro-viagem).
 
 ## Como comparar o mesmo roteiro
 

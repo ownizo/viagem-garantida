@@ -1,27 +1,55 @@
 ---
-import { getCollection } from 'astro:content';
+import { getCollection, render } from 'astro:content';
 import Layout from '../../layouts/Layout.astro';
 import DecisionPage from '../../components/DecisionPage.astro';
 import ArticleSalesCta from '../../components/ArticleSalesCta.astro';
 import ExperienceCta from '../../components/ExperienceCta.astro';
 import { experienceForGuide } from '../../data/experiencias';
-import { GUIDES, REDIRECTS } from '../../lib/editorial';
+import { GUIDES, REDIRECTS, DESTINATION_REDIRECTS } from '../../lib/editorial';
+
 export async function getStaticPaths() {
     const posts = await getCollection('blog');
-    return posts.filter(post => !Object.hasOwn(REDIRECTS, post.id)).map(post => ({ params: { slug: post.id }, props: { post } }));
+    return posts
+        .filter((post) => !Object.hasOwn(REDIRECTS, post.id) && !Object.hasOwn(DESTINATION_REDIRECTS, post.id))
+        .map((post) => ({ params: { slug: post.id }, props: { post } }));
 }
+
 const { post } = Astro.props;
 const decision = GUIDES[post.id];
+const { Content } = await render(post);
 const experienceHref = experienceForGuide(post.id, post.data.quoteDestinations ?? decision?.destinations);
-const quoteHref = '/cotacao?residencia=BR' + (post.data.quoteDestinations ? '&destinos='+post.data.quoteDestinations : '');
+const quoteHref = '/cotacao?residencia=BR' + (post.data.quoteDestinations ? '&destinos=' + post.data.quoteDestinations : '');
+const updatedIso = (post.data.updatedDate ?? post.data.pubDate).toISOString().slice(0, 10);
 ---
-{decision ? <DecisionPage decision={decision} title={decision.title!} path={'/blog/'+post.id} published={post.data.pubDate.toISOString()} experienceHref={experienceHref}/> :
-<Layout title={post.data.title} description="Este guia foi arquivado. Confira nossas páginas atuais de comparação e planejamento." noindex articleQuoteHref={quoteHref}>
-    <section class="container-vg pt-14">
-        <p class="eyebrow">Arquivo editorial</p><h1 class="mt-4">{post.data.title}</h1>
-        <p class="mt-4 max-w-2xl text-lg text-ink-soft">Este guia saiu do catálogo de pesquisa durante nossa revisão editorial. Consulte as opções atuais, os preços e as condições da sua viagem.</p>
-        <div class="mt-6"><ArticleSalesCta href={quoteHref}/></div>
-        <div class="mt-5 flex flex-wrap gap-3"><a class="btn-ghost" href="/blog">Ver guias de compra atualizados</a><a class="btn-ghost" href="/planejar">Planejar minha viagem</a></div>
-        <div class="mt-6"><ExperienceCta href={experienceHref} position="archive" /></div>
-    </section>
-</Layout>}
+{decision ? (
+    <DecisionPage
+        decision={decision}
+        title={decision.title ?? post.data.title}
+        seoTitle={post.data.seoTitle}
+        description={post.data.description}
+        path={'/blog/' + post.id}
+        published={post.data.pubDate.toISOString()}
+        updated={updatedIso}
+        experienceHref={experienceHref}
+        answer={post.data.answer}
+        faqs={post.data.faqs}
+        priceRef={post.data.priceRef}
+        picks={post.data.picks}
+    >
+        <Content />
+    </DecisionPage>
+) : (
+    <Layout title={post.data.title} description="Este guia foi arquivado. Confira nossas páginas atuais de comparação e planejamento." noindex articleQuoteHref={quoteHref}>
+        <section class="container-vg pt-14">
+            <p class="eyebrow">Arquivo editorial</p>
+            <h1 class="mt-4">{post.data.title}</h1>
+            <p class="mt-4 max-w-2xl text-lg text-ink-soft">Este conteúdo foi consolidado nos nossos guias principais. Consulte as opções atuais, os preços e as condições da sua viagem.</p>
+            <div class="mt-6"><ArticleSalesCta href={quoteHref} /></div>
+            <div class="mt-5 flex flex-wrap gap-3">
+                <a class="btn-ghost" href="/blog">Ver guias de compra atualizados</a>
+                <a class="btn-ghost" href="/planejar">Planejar minha viagem</a>
+            </div>
+            <div class="mt-6"><ExperienceCta href={experienceHref} position="archive" /></div>
+        </section>
+    </Layout>
+)}

@@ -21,7 +21,7 @@ faqs:
     a: "Não. O Brasil não tem acordo de saúde recíproco com a Austrália, e o turista paga integralmente os cuidados, a preços elevados."
   - q: "O seguro é condição do visto australiano?"
     a: "Alguns vistos trazem a condição 8501, que exige manter seguro de saúde adequado durante a estadia. Confira a carta de concessão do seu visto."
-related: ['seguro-viagem-africa-oceania-brasil', 'coberturas-medicas-essenciais', 'seguro-exigido-universidades-estrangeiro']
+related: ['coberturas-medicas-essenciais', 'coberturas-medicas-essenciais', 'seguro-exigido-universidades-estrangeiro']
 updatedDate: 2026-11-29
 order: 26
 ---
@@ -48,7 +48,7 @@ Mergulho na Grande Barreira, surf e passeios no outback são o centro de muitas 
 
 ## Working Holiday e intercâmbio
 
-Para estadias longas com estudo ou trabalho temporário, um seguro de férias comum não basta. Escolha o tipo de viagem correspondente no comparador e confira as condições do visto. Veja também [como comparar para este destino](/blog/seguro-viagem-africa-oceania-brasil#guia-057).
+Para estadias longas com estudo ou trabalho temporário, um seguro de férias comum não basta. Escolha o tipo de viagem correspondente no comparador e confira as condições do visto. Veja também [como comparar para este destino](/seguro-viagem).
 
 [Comparar seguros para a Austrália](/cotacao?residencia=BR&destinos=AU) · [Conferir documentos e preparar a viagem](/planejar)
 

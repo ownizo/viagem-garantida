@@ -20,7 +20,7 @@ faqs:
     a: "O mais alto que couber no orçamento. Os custos hospitalares estão entre os mais altos do mundo, comparáveis aos dos Estados Unidos."
   - q: "O seguro cobre resgate de helicóptero nos Alpes?"
     a: "Só se o plano incluir resgate e busca em montanha. Nos Alpes, o resgate é cobrado do acidentado e pode custar milhares de francos."
-related: ['seguro-viagem-ski-neve', 'seguro-viagem-europa-brasileiros', 'seguro-roteiros-europa-norte-central']
+related: ['seguro-viagem-ski-neve', 'seguro-viagem-europa-brasileiros', 'seguro-viagem-europa-brasileiros']
 updatedDate: 2026-11-29
 order: 18
 ---
@@ -49,7 +49,7 @@ Leia o [guia de seguro para esqui](/blog/seguro-viagem-ski-neve).
 
 ## Roteiros com França, Itália e Alemanha
 
-A Suíça costuma fazer parte de roteiros de trem pela Europa. Selecione todos os países na cotação. Veja também [como comparar para este destino](/blog/seguro-roteiros-eua-europa-ocidental#guia-008).
+A Suíça costuma fazer parte de roteiros de trem pela Europa. Selecione todos os países na cotação. Veja também [como comparar para este destino](/blog/seguro-viagem-europa-brasileiros).
 
 [Comparar seguros para a Suíça](/cotacao?residencia=BR&destinos=CH) · [Conferir documentos e preparar a viagem](/planejar)
 

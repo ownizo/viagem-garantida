@@ -20,7 +20,7 @@ faqs:
     a: "É o formulário digital e gratuito da Migración Colombia, preenchido entre 72 horas e 1 hora antes do voo, na entrada e na saída do país."
   - q: "Precisa de vacina de febre amarela para a Colômbia?"
     a: "As fontes divergem sobre a exigência na entrada geral, mas a vacina é recomendada e o certificado pode ser pedido em parques como o Tayrona e na região amazônica. Leve o CIVP."
-related: ['destinos-america-do-sul-em-alta', 'seguro-roteiros-americas', 'seguro-viagem-ilhas-caribe']
+related: ['destinos-america-do-sul-em-alta', 'coberturas-medicas-essenciais', 'coberturas-medicas-essenciais']
 updatedDate: 2026-11-29
 order: 13
 ---
@@ -44,7 +44,7 @@ Para as ilhas do Rosário, San Andrés ou o Parque Tayrona, confira a **remoçã
 
 ## Segurança nas cidades
 
-Em áreas turísticas, furtos de celular são frequentes. A cobertura de bagagem tem limites por objeto e exige boletim de ocorrência no mesmo dia. Veja também [como comparar para este destino](/blog/seguro-roteiros-americas#guia-031).
+Em áreas turísticas, furtos de celular são frequentes. A cobertura de bagagem tem limites por objeto e exige boletim de ocorrência no mesmo dia. Veja também [como comparar para este destino](/seguro-viagem).
 
 [Comparar seguros para a Colômbia](/cotacao?residencia=BR&destinos=CO) · [Conferir documentos e preparar a viagem](/planejar)
 

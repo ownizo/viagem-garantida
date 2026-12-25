@@ -20,7 +20,7 @@ faqs:
     a: "O mal agudo de montanha costuma ser tratado como doença súbita, mas muitos planos limitam o trekking acima de certa altitude. Confira esse limite antes de reservar o Caminho Inca ou outras trilhas."
   - q: "Precisa de vacina de febre amarela para o Peru?"
     a: "Não é exigida na entrada geral, mas é recomendada para a Amazônia peruana. Confira a lista da Anvisa e marque uma consulta de medicina do viajante."
-related: ['destinos-america-do-sul-em-alta', 'seguro-roteiros-americas', 'seguro-viagem-neve-praia-deserto']
+related: ['destinos-america-do-sul-em-alta', 'coberturas-medicas-essenciais', 'seguro-viagem-ski-neve']
 updatedDate: 2026-11-29
 order: 14
 ---
@@ -48,7 +48,7 @@ Ingressos, trens e permissões para o Caminho Inca esgotam com antecedência e t
 
 ## Amazônia peruana
 
-Iquitos e Puerto Maldonado exigem prevenção contra doenças transmitidas por mosquitos. Marque uma consulta de medicina do viajante e confira o limite de **remoção** a partir da selva. Veja também [como comparar para este destino](/blog/seguro-roteiros-americas#guia-030).
+Iquitos e Puerto Maldonado exigem prevenção contra doenças transmitidas por mosquitos. Marque uma consulta de medicina do viajante e confira o limite de **remoção** a partir da selva. Veja também [como comparar para este destino](/seguro-viagem).
 
 [Comparar seguros para o Peru](/cotacao?residencia=BR&destinos=PE) · [Conferir documentos e preparar a viagem](/planejar)
 

@@ -3,6 +3,7 @@ title: 'Seguros exigidos pelas universidades estrangeiras: como cumprir sem paga
 seoTitle: "Seguro exigido por universidades estrangeiras"
 description: 'Requisitos mínimos, waivers, certificados em inglês e vistos de estudante. O que as universidades pedem e como provar que o seu seguro cumpre.'
 category: estudantes
+travelTopic: familia
 pubDate: 2026-11-18
 updatedDate: 2026-12-07
 readingTime: 6

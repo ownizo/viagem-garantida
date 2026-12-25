@@ -21,7 +21,7 @@ faqs:
     a: "Sim. O certificado de febre amarela (CIVP) é exigido de quem chega de países com risco, como o Brasil."
   - q: "Por que o seguro é tão importante em São Tomé e Príncipe?"
     a: "Os recursos hospitalares para casos graves são limitados e os voos são poucos. Um acidente ou uma doença grave pode exigir evacuação em voo medicalizado."
-related: ['seguro-viagem-africa-oceania-brasil', 'coberturas-medicas-essenciais', 'o-que-fazer-emergencia-medica-estrangeiro']
+related: ['coberturas-medicas-essenciais', 'coberturas-medicas-essenciais', 'o-que-fazer-emergencia-medica-estrangeiro']
 updatedDate: 2026-11-29
 order: 32
 ---
@@ -53,7 +53,7 @@ As trilhas no **Parque Natural Obô**, a subida ao Pico de São Tomé, a observa
 
 ## Voos e conexões
 
-Com poucos voos por semana, um atraso pode significar dias de espera. As coberturas de **atraso**, **perda de conexão** e **prolongamento de estadia** ganham importância. Veja também o guia de [roteiros na África e na Oceania](/blog/seguro-viagem-africa-oceania-brasil).
+Com poucos voos por semana, um atraso pode significar dias de espera. As coberturas de **atraso**, **perda de conexão** e **prolongamento de estadia** ganham importância. Veja também o guia de [roteiros na África e na Oceania](/seguro-viagem).
 
 [Comparar seguros para São Tomé e Príncipe](/cotacao?residencia=BR&destinos=ST) · [Conferir documentos e preparar a viagem](/planejar)
 

@@ -43,12 +43,12 @@ export default defineConfig({
                 const route = new URL(page).pathname.replace(/\/$/, '');
                 if (route === '/404' || route.startsWith('/blog/categoria/')) return false;
                 const slug = route.match(/^\/blog\/([^/]+)$/)?.[1];
-                return !slug || Object.hasOwn(editorial.guides, slug);
+                return !slug || (Object.hasOwn(editorial.guides, slug) && !Object.hasOwn(editorial.destinationRedirects ?? {}, slug));
             },
             serialize(item) {
                 const slug = item.url.match(/\/blog\/([^/]+)$/)?.[1];
                 const dest = item.url.match(/\/seguro-viagem\/([^/]+)$/)?.[1];
-                const raw = (slug && editorial.guides[slug]) || (dest && editorial.destinations[dest]) ? editorial.updatedAt : (slug && blogDates[slug]) || (dest && destDates[dest]);
+                const raw = (slug && blogDates[slug]) || (dest && destDates[dest]) || ((slug && editorial.guides[slug]) || (dest && editorial.destinations[dest]) ? editorial.updatedAt : undefined);
                 const date = raw ? new Date(raw).toISOString() : buildDate;
                 const isHome = item.url === 'https://viagemgarantida.com/' || item.url === 'https://viagemgarantida.com';
                 return {

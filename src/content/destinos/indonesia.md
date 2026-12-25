@@ -21,7 +21,7 @@ faqs:
     a: "São 150 mil rupias por pessoa, pagas no portal oficial Love Bali. A taxa é separada do visto."
   - q: "O seguro cobre acidente de scooter em Bali?"
     a: "Muitos planos excluem acidentes quando o condutor não tem habilitação de moto válida, não usa capacete ou está sob efeito de álcool."
-related: ['seguro-viagem-asia-oriente-medio', 'exclusoes-seguro-de-viagem', 'coberturas-medicas-essenciais']
+related: ['coberturas-medicas-essenciais', 'exclusoes-seguro-de-viagem', 'coberturas-medicas-essenciais']
 updatedDate: 2026-11-29
 order: 27
 ---
@@ -51,7 +51,7 @@ O mergulho em Nusa Penida, Amed e nas Gili, o surf em Uluwatu e as trilhas no Ba
 
 ## Mosquitos e "Bali belly"
 
-A dengue é comum: use repelente também durante o dia. Gastroenterites são o problema mais frequente — beba água mineral e evite gelo de origem duvidosa. Marque uma consulta de medicina do viajante antes de partir. Veja também [como comparar para este destino](/blog/seguro-viagem-asia-oriente-medio#guia-047).
+A dengue é comum: use repelente também durante o dia. Gastroenterites são o problema mais frequente — beba água mineral e evite gelo de origem duvidosa. Marque uma consulta de medicina do viajante antes de partir. Veja também [como comparar para este destino](/seguro-viagem).
 
 [Comparar seguros para a Indonésia](/cotacao?residencia=BR&destinos=ID) · [Conferir documentos e preparar a viagem](/planejar)
 

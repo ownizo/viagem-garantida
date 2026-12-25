@@ -1,12 +1,30 @@
 ---
-import { getCollection } from 'astro:content';
+import { getCollection, render } from 'astro:content';
 import DecisionPage from '../../components/DecisionPage.astro';
 import { experienceSearchHref } from '../../data/experiencias';
 import { DESTINATIONS } from '../../lib/editorial';
+
 export async function getStaticPaths() {
-    return (await getCollection('destinos')).map(d => ({ params: { slug: d.id }, props: { d } }));
+    return (await getCollection('destinos')).map((d) => ({ params: { slug: d.id }, props: { d } }));
 }
+
 const { d } = Astro.props;
 const decision = DESTINATIONS[d.id];
+const { Content } = await render(d);
 ---
-<DecisionPage decision={decision} title={`Seguro viagem ${d.data.country}: compare em reais`} path={'/seguro-viagem/'+d.id} country={d.data.country} experienceHref={experienceSearchHref(d.data.country)} />
+<DecisionPage
+    decision={decision}
+    title={d.data.title}
+    seoTitle={d.data.seoTitle ?? `Seguro viagem ${d.data.country}: compare em reais`}
+    description={d.data.description}
+    path={'/seguro-viagem/' + d.id}
+    country={d.data.country}
+    updated={d.data.updatedDate.toISOString().slice(0, 10)}
+    experienceHref={experienceSearchHref(d.data.country)}
+    answer={d.data.answer}
+    checklist={d.data.checklist}
+    faqs={d.data.faqs}
+    priceRef={d.data.priceRef ?? true}
+>
+    <Content />
+</DecisionPage>

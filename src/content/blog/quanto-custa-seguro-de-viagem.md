@@ -3,6 +3,7 @@ title: 'Quanto custa um seguro de viagem? O que faz variar o preço'
 seoTitle: "Quanto custa seguro viagem? Preços por destino"
 description: "Quanto custa um seguro viagem saindo do Brasil: preços em reais por destino, com a data da cotação, o que faz o valor variar e a franquia a conferir."
 category: tipos
+travelTopic: orcamento
 pubDate: 2026-11-21
 updatedDate: 2026-12-10
 readingTime: 6

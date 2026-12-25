@@ -21,7 +21,7 @@ faqs:
     a: "Não. É muito recomendado porque os hospitais privados das zonas turísticas são caros e costumam pedir garantia de pagamento."
   - q: "Mergulho em cenote está coberto?"
     a: "Depende do plano. O mergulho em caverna é atividade de alto risco e muitas vezes é excluído ou exige certificação. Confira as condições antes de reservar."
-related: ['seguro-roteiros-americas', 'coberturas-medicas-essenciais', 'seguro-cancelamento-viagem-guia']
+related: ['coberturas-medicas-essenciais', 'coberturas-medicas-essenciais', 'seguro-cancelamento-viagem-guia']
 updatedDate: 2026-11-29
 order: 9
 ---
@@ -48,7 +48,7 @@ Entre junho e novembro, a costa do Caribe pode ser atingida por tempestades trop
 
 ## Conexões nos Estados Unidos
 
-Se o voo faz conexão nos EUA, você precisa do visto americano para a escala. Se sair do aeroporto ou ficar alguns dias em Miami ou Nova York, inclua os Estados Unidos no seguro. Veja também [como comparar para este destino](/blog/seguro-roteiros-americas#guia-025).
+Se o voo faz conexão nos EUA, você precisa do visto americano para a escala. Se sair do aeroporto ou ficar alguns dias em Miami ou Nova York, inclua os Estados Unidos no seguro. Veja também [como comparar para este destino](/seguro-viagem).
 
 [Comparar seguros para o México](/cotacao?residencia=BR&destinos=MX) · [Conferir documentos e preparar a viagem](/planejar)
 

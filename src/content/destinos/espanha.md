@@ -21,7 +21,7 @@ faqs:
     a: "É obrigatório para quem precisa de visto Schengen. Para o brasileiro isento de visto, o seguro pode ser pedido na fronteira, e a referência usada é de 30 mil euros de despesas médicas válidos em todo o espaço Schengen."
   - q: "O CDAM vale na Espanha?"
     a: "Não. O CDAM só vale em Portugal, na Itália e em Cabo Verde. Na Espanha, o visitante brasileiro depende do seguro viagem ou paga o atendimento."
-related: ['seguro-viagem-europa-brasileiros', 'seguro-visto-schengen', 'seguro-viagem-cidades-europa']
+related: ['seguro-viagem-europa-brasileiros', 'seguro-visto-schengen', 'seguro-viagem-europa-brasileiros']
 updatedDate: 2026-12-08
 order: 7
 ---
@@ -50,7 +50,7 @@ Serra Nevada, os Pirineus e Andorra recebem muitos visitantes no inverno. O esqu
 
 ## Furtos
 
-Em Barcelona e Madri, furtos de celular e carteira em metrô e áreas turísticas são frequentes. A cobertura de bagagem tem limites por objeto e costuma exigir boletim de ocorrência feito no mesmo dia. Veja também [como comparar para este destino](/blog/seguro-roteiros-eua-europa-ocidental#guia-003).
+Em Barcelona e Madri, furtos de celular e carteira em metrô e áreas turísticas são frequentes. A cobertura de bagagem tem limites por objeto e costuma exigir boletim de ocorrência feito no mesmo dia. Veja também [como comparar para este destino](/blog/seguro-viagem-europa-brasileiros).
 
 [Comparar seguros para a Espanha](/cotacao?residencia=BR&destinos=ES) · [Conferir documentos e preparar a viagem](/planejar)
 

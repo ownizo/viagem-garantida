@@ -4,6 +4,8 @@ import ArticleSalesCta from '../components/ArticleSalesCta.astro';
 import { COUNTRIES } from '../lib/countries';
 import { breadcrumbLd } from '../lib/seo';
 import { supportedCurrencies } from '../lib/travel-planner';
+const PRIORITY_CODES = new Set(['PT', 'US', 'AR', 'CL', 'UY', 'ES', 'FR', 'IT', 'GB', 'DE', 'CA', 'JP', 'MX']);
+const SSR_DESTS = COUNTRIES.filter((c) => c.code !== 'BR' && PRIORITY_CODES.has(c.code));
 ---
 <Layout title="Calculadora de viagem internacional em reais" description="Calcule passagens, hospedagem, alimentação, passeios, seguro e câmbio para viagens saindo do Brasil. Use seus preços e a PTAX do Banco Central." articleQuoteHref="/cotacao" jsonLd={breadcrumbLd([['Início','/'],['Planejar','/planejar'],['Calculadora de viagem','/calculadora-viagem']])}>
     <section class="container-vg pt-12 pb-8">
@@ -16,7 +18,7 @@ import { supportedCurrencies } from '../lib/travel-planner';
             <section>
                 <h2 class="text-xl">Sua viagem</h2>
                 <div class="mt-4 grid gap-4 sm:grid-cols-3">
-                    <label class="block">Destino<select class="field" id="budget-destination">{COUNTRIES.filter(c=>c.code !== 'BR').map(c=><option value={c.code} selected={c.code==='PT'}>{c.name}</option>)}</select></label>
+                    <label class="block">Destino<select class="field" id="budget-destination" data-countries={JSON.stringify(COUNTRIES.filter(c=>c.code !== 'BR'))}>{SSR_DESTS.map(c=><option value={c.code} selected={c.code==='PT'}>{c.name}</option>)}</select></label>
                     <label>Viajantes<input id="travelers" class="field" type="number" min="1" max="100" step="1" value="2" /></label>
                     <label>Dias<input id="days" class="field" type="number" min="1" max="366" step="1" value="10" /></label>
                     <label>Noites de hospedagem<input id="nights" class="field" type="number" min="0" max="366" step="1" value="9" /></label>
@@ -68,6 +70,8 @@ import { supportedCurrencies } from '../lib/travel-planner';
     import { calculateBudget, type BudgetInput } from '../lib/travel-planner';
     const input = (id:string) => document.getElementById(id) as HTMLInputElement;
     const dest = document.getElementById('budget-destination') as HTMLSelectElement;
+    const allDests = JSON.parse(dest.dataset.countries || '[]') as { code: string; name: string }[];
+    if (allDests.length > dest.options.length) dest.replaceChildren(...allDests.map(c => new Option(c.name, c.code, c.code === 'PT', c.code === 'PT')));
     const currency = document.getElementById('budget-currency') as HTMLSelectElement;
     const status = document.getElementById('budget-rate-status')!;
     const button = document.getElementById('budget-ptax') as HTMLButtonElement;

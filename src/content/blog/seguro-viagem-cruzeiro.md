@@ -3,6 +3,7 @@ title: 'Seguro de viagem para cruzeiros: o que muda quando a viagem é no mar'
 seoTitle: "Seguro de viagem para cruzeiros: o que muda"
 description: 'Em um cruzeiro, o centro médico de bordo fatura à parte e uma evacuação no mar é cara. O que deve ter o seguro, do desembarque médico às escalas perdidas.'
 category: tipos
+travelTopic: cruzeiros
 pubDate: 2026-11-21
 readingTime: 6
 kicker: 'Cruzeiros'

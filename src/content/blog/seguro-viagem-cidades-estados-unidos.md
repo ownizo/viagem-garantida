@@ -2,6 +2,7 @@
 title: "Seguro viagem nos Estados Unidos por cidade"
 description: "Do parque temático à conexão entre aeroportos, veja como as reservas de cada cidade ajudam a comparar o seguro da sua viagem aos Estados Unidos."
 category: destinos
+travelTopic: parques
 pubDate: 2026-11-29
 readingTime: 3
 ---

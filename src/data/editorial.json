@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21",
+  "updatedAt": "2026-12-25",
   "reviewer": {
     "name": "Hugo Gonçalves",
     "url": "/autores/hugo-goncalves",
@@ -686,6 +686,207 @@
       "purpose": "",
       "cancellation": false,
       "reviewedAt": null
+    },
+    "etias-ees-brasileiros": {
+      "cluster": "destinos",
+      "title": "ETIAS e EES para brasileiros em 2027: o que já vale na Europa",
+      "intro": "O registro biométrico EES já funciona nas fronteiras Schengen; o ETIAS fica para 2027. Veja o que muda e onde entra o seguro viagem.",
+      "checks": [
+        "Desconfie de sites que cobram emissão de ETIAS antes do lançamento oficial pela UE.",
+        "Controle os 90 dias a cada 180 dias, agora contabilizados digitalmente pelo EES.",
+        "Leve comprovante de seguro viagem ou CDAM conforme os países do roteiro europeu."
+      ],
+      "example": "Um turista brasileiro desembarca em Lisboa e segue para Paris e Roma em janeiro de 2027: passa pelo registro biométrico gratuito do EES na chegada, ainda não precisa de ETIAS e garante cobertura médica privada para os três países com uma única apólice Europa.",
+      "cta": "Cotar seguro viagem para a Europa",
+      "sources": [
+        "etias",
+        "visa",
+        "exemption"
+      ],
+      "destinations": "PT,FR,IT,ES",
+      "purpose": "lazer",
+      "cancellation": false,
+      "reviewedAt": null
+    },
+    "argentina-hospital-publico-turistas-seguro": {
+      "cluster": "destinos",
+      "title": "Argentina 2027: hospital público cobra turistas e regras do seguro",
+      "intro": "Hospitais nacionais argentinos cobram atendimento não emergencial de turistas sem seguro (Resolução 1066/2026). Veja o que levar na fronteira.",
+      "checks": [
+        "Leve o certificado do seguro salvo no celular com nome completo de cada viajante.",
+        "Priorize planos com pagamento direto para não adiantar valores em hospitais argentinos.",
+        "Inclua cobertura para esportes de inverno se o roteiro passar por Bariloche ou Ushuaia."
+      ],
+      "example": "Um viajante brasileiro em Buenos Aires precisa de exames e observação clínica após o atendimento inicial de urgência: com seguro válido e acionamento da central 24h, a fatura hospitalar é encaminhada à seguradora em vez de ser cobrada antecipadamente no cartão.",
+      "cta": "Ver preços de seguro para a Argentina",
+      "sources": [
+        "mre",
+        "susep"
+      ],
+      "destinations": "AR",
+      "purpose": "lazer",
+      "cancellation": false,
+      "reviewedAt": null
+    },
+    "quanto-custa-hospital-eua-reais": {
+      "cluster": "saude",
+      "title": "Quanto custa um hospital nos EUA em reais (com câmbio e IOF)",
+      "intro": "Uma perna quebrada pode custar até US$ 7.500 e três dias de internação cerca de US$ 30.000 nos EUA. Compare esses custos em reais com o valor do seguro.",
+      "checks": [
+        "Compare limites médicos de 300.000 € a 500.000 € frente ao custo hospitalar americano.",
+        "Verifique se o atendimento é por pagamento direto à rede credenciada nos EUA.",
+        "Confira a franquia em dólar ou euro antes de viajar com crianças para Orlando."
+      ],
+      "example": "Em uma viagem familiar de 15 dias à Flórida, três dias de internação hospitalar sem seguro representariam cerca de R$ 176 mil no cartão com IOF de 3,5%, enquanto a mediana do seguro viagem para os EUA na coleta de dezembro de 2026 ficou em R$ 721 para um adulto de 35 anos.",
+      "cta": "Comparar cobertura médica para os EUA",
+      "sources": [
+        "susep",
+        "mre"
+      ],
+      "destinations": "US",
+      "purpose": "lazer",
+      "cancellation": false,
+      "reviewedAt": null
+    },
+    "orcamento-viagem-internacional-iof-dolar": {
+      "cluster": "preco",
+      "title": "Orçamento de viagem internacional 2027: IOF de 3,5%, dólar e seguro",
+      "intro": "Cartão, pré-pago, saque e moeda em espécie pagam 3,5% de IOF. Monte o orçamento da viagem em reais com folga cambial e proteção desde a reserva.",
+      "checks": [
+        "Aplique a alíquota de 3,5% de IOF e uma margem cambial sobre todos os gastos no exterior.",
+        "Some as reservas não reembolsáveis para avaliar se vale incluir cobertura de cancelamento.",
+        "Confira se o pagamento do seguro é processado no exterior (sujeito a IOF na fatura)."
+      ],
+      "example": "Um casal orça US$ 2.000 para hospedagem e alimentação no exterior com dólar a R$ 5,70: além dos R$ 11.400 convertidos, reserva R$ 399 para o IOF de 3,5% e cota o seguro viagem em reais no mesmo dia da emissão aérea para proteger o capital investido.",
+      "cta": "Cotar seguro viagem em reais",
+      "sources": [
+        "susep",
+        "mre"
+      ],
+      "destinations": "",
+      "purpose": "lazer",
+      "cancellation": false,
+      "reviewedAt": null
+    },
+    "seguro-cartoes-bandeiras-certificado": {
+      "cluster": "preco",
+      "title": "Como saber se meu cartão de crédito tem seguro viagem e emitir o certificado",
+      "intro": "Aprenda a confirmar com o banco emissor se a variante do seu cartão oferece seguro viagem, quando a compra com milhas é aceita e como emitir a apólice.",
+      "checks": [
+        "Confirme se a passagem foi paga integralmente com o cartão elegível (ou taxas em milhas, conforme regra da bandeira).",
+        "Emita obrigatoriamente o Bilhete/Certificado de Seguro antes da data de embarque.",
+        "Verifique quem está coberto (cônjuge e filhos) e se há necessidade de reembolso prévio."
+      ],
+      "example": "Uma viajante resgata passagens com pontos de outro programa e paga apenas a taxa de embarque num cartão Platinum: ao consultar o regulamento do emissor antes da viagem, descobre que aquela variante não ativa o benefício nessa condição e contrata um seguro dedicado em reais.",
+      "cta": "Comparar seguro dedicado em reais",
+      "sources": [
+        "susep"
+      ],
+      "destinations": "",
+      "purpose": "lazer",
+      "cancellation": false,
+      "reviewedAt": null
+    },
+    "seguro-exigido-universidades-estrangeiro": {
+      "cluster": "familia",
+      "title": "Seguro exigido por universidades estrangeiras: waivers e vistos de estudante",
+      "intro": "Veja o que universidades nos EUA, Canadá e Europa exigem para aceitar o seguro (waiver), certificados em inglês e cobertura durante todo o semestre.",
+      "checks": [
+        "Compare os requisitos do formulário de waiver da universidade com o IPID do plano.",
+        "Garanta vigência contínua desde a chegada até o retorno, incluindo férias letivas.",
+        "Solicite o certificado da apólice em inglês com os capitais claramente discriminados."
+      ],
+      "example": "Um estudante brasileiro aprovado para um semestre acadêmico no exterior recebe uma cobrança automática do plano interno da universidade: antes de pedir isenção (waiver), compara limites médicos, saúde mental, repatriação e franquia exigidos pela instituição.",
+      "cta": "Comparar planos para estudos no exterior",
+      "sources": [
+        "susep",
+        "visa"
+      ],
+      "destinations": "",
+      "purpose": "estudos",
+      "cancellation": false,
+      "reviewedAt": null
+    },
+    "cartao-europeu-seguro-doenca-vs-seguro-viagem": {
+      "cluster": "destinos",
+      "title": "Cartão Europeu de Seguro de Doença vale para brasileiros? CESD vs CDAM",
+      "intro": "O CESD é exclusivo para segurados residentes na Europa. Entenda quem tem direito, quando usar o CDAM brasileiro e por que nenhum deles cobre repatriação.",
+      "checks": [
+        "Residente no Brasil não emite CESD: verifique elegibilidade ao CDAM apenas para Portugal, Itália e Cabo Verde.",
+        "Se mora legalmente na UE e contribui localmente, peça o CESD antes de viajar dentro do bloco.",
+        "Complemente sempre com seguro viagem para ter repatriação sanitária, bagagem e rede privada."
+      ],
+      "example": "Um brasileiro residente em São Paulo com dupla cidadania europeia viaja de férias pela França e Alemanha: como não reside nem contribui para a seguridade social europeia, não possui CESD e contrata um seguro viagem internacional saindo do Brasil.",
+      "cta": "Cotar seguro viagem Europa em reais",
+      "sources": [
+        "cdam",
+        "susep",
+        "visa"
+      ],
+      "destinations": "PT,IT,FR,ES",
+      "purpose": "lazer",
+      "cancellation": false,
+      "reviewedAt": null
+    },
+    "seguro-viagem-doencas-preexistentes": {
+      "cluster": "saude",
+      "title": "Seguro viagem cobre doença preexistente? Crise aguda, limites e idade",
+      "intro": "Compare como cada apólice trata crises agudas de hipertensão, diabetes ou asma, quais são os limites por idade e o que fica excluído.",
+      "checks": [
+        "Verifique no IPID se há cobertura para agudização súbita ou sublimite específico.",
+        "Informe a idade exata de cada viajante para filtrar planos elegíveis até 84 anos.",
+        "Leve medicamentos contínuos na bagagem de mão com receita médica traduzida."
+      ],
+      "example": "Um viajante de 67 anos com hipertensão controlada há dois anos embarca para Lisboa por 15 dias: a cotação filtra planos elegíveis para a faixa etária (como Go Explore + ou World Travel), permitindo conferir antes da compra a cláusula de emergência médica e estabilidade clínica prévia.",
+      "cta": "Comparar planos por idade e cobertura",
+      "sources": [
+        "susep"
+      ],
+      "destinations": "",
+      "purpose": "lazer",
+      "cancellation": false,
+      "reviewedAt": null
+    },
+    "pb4-cdam-portugal-substitui-seguro-viagem": {
+      "cluster": "destinos",
+      "title": "PB4 (CDAM) em Portugal e Itália: como emitir grátis e o que não cobre",
+      "intro": "Emita o certificado gratuito do Ministério da Saúde e veja por que ele não cobre repatriação ao Brasil, hospitais privados nem conexões fora de Portugal e Itália.",
+      "checks": [
+        "Confira se o seu voo faz escala ou passeio em países onde o CDAM não vale (como Espanha ou França).",
+        "Compare o limite de repatriação sanitária e funerária ao Brasil, ausente no CDAM.",
+        "Verifique o atendimento privado sem longas filas de urgência pública."
+      ],
+      "example": "Um casal sai de São Paulo para Lisboa com conexão de 7 horas em Madri e um bate-volta a Sevilha: o CDAM atende apenas na rede pública portuguesa, deixando a passagem pela Espanha e qualquer repatriação ao Brasil descobertas sem um seguro viagem Schengen.",
+      "cta": "Cotar seguro complementar para a Europa",
+      "sources": [
+        "cdam",
+        "susep",
+        "visa"
+      ],
+      "destinations": "PT,IT",
+      "purpose": "lazer",
+      "cancellation": false,
+      "reviewedAt": null
+    },
+    "seguro-viagem-estados-unidos-quanto-contratar": {
+      "cluster": "destinos",
+      "title": "Seguro viagem Estados Unidos: qual cobertura médica contratar?",
+      "intro": "Compare tetos médicos de 100 mil a 500 mil para Orlando, Miami e Nova York com base nos custos hospitalares americanos e nos preços reais em R$.",
+      "checks": [
+        "Priorize limites entre 300.000 € e 500.000 € com pagamento direto à rede hospitalar nos EUA.",
+        "Confirme que a zona geográfica da apólice inclui expressamente Estados Unidos e Canadá.",
+        "Verifique se há franquia por atendimento antes de viajar com crianças."
+      ],
+      "example": "Uma família com duas crianças viaja 15 dias para Orlando: em vez de um plano básico com franquia de US$ 100 por consulta pediátrica, compara no widget opções de 300.000 € a 500.000 € sem franquia e com acionamento direto pela central 24h.",
+      "cta": "Ver preços em R$ para os Estados Unidos",
+      "sources": [
+        "susep",
+        "mre"
+      ],
+      "destinations": "US",
+      "purpose": "lazer",
+      "cancellation": false,
+      "reviewedAt": null
     }
   },
   "destinations": {
@@ -1327,6 +1528,34 @@
   "redirects": {
     "seguro-viagem-europa": "seguro-viagem-europa-brasileiros",
     "seguro-viagem-com-cancelamento": "seguro-cancelamento-viagem-guia",
-    "seguro-medico-de-viagem": "coberturas-medicas-essenciais"
+    "seguro-medico-de-viagem": "coberturas-medicas-essenciais",
+    "visitar-filhos-portugal-pais-idosos": "seguro-viagem-seniores",
+    "roteiro-europa-15-dias-brasileiros": "seguro-viagem-europa-brasileiros",
+    "ferias-julho-neve-argentina-chile": "seguro-viagem-argentina-chile",
+    "cruzeiros-santos-argentina-uruguai": "seguro-viagem-cruzeiro",
+    "cruzeiro-transatlantico-brasil-europa": "seguro-viagem-cruzeiro",
+    "seguro-viagem-cidades-europa": "seguro-viagem-europa-brasileiros",
+    "seguro-roteiros-eua-europa-ocidental": "seguro-viagem-europa-brasileiros",
+    "seguro-roteiros-europa-norte-central": "seguro-viagem-europa-brasileiros",
+    "seguro-viagem-neve-praia-deserto": "seguro-viagem-ski-neve",
+    "viajar-com-milhas-seguro-cartao": "seguro-cartoes-bandeiras-certificado",
+    "europa-inverno-greves-ees-neve-seguro": "seguro-viagem-europa-brasileiros",
+    "orlando-15-dias-roteiro-familia": "seguro-viagem-estados-unidos-quanto-contratar",
+    "quanto-custa-viajar-orlando": "seguro-viagem-estados-unidos-quanto-contratar",
+    "visitar-familia-estados-unidos-brasileiros": "seguro-viagem-estados-unidos-quanto-contratar",
+    "universal-epic-universe-guia-brasileiros": "seguro-viagem-cidades-estados-unidos"
+  },
+  "destinationRedirects": {
+    "roteiro-portugal-10-dias": "/seguro-viagem/portugal",
+    "quanto-custa-viajar-portugal": "/seguro-viagem/portugal",
+    "peregrinacao-fatima-saindo-brasil": "/seguro-viagem/portugal",
+    "stopover-tap-portugal-como-funciona": "/seguro-viagem/portugal",
+    "quanto-custa-viajar-paris": "/seguro-viagem/franca",
+    "roteiro-chile-santiago-atacama": "/seguro-viagem/chile",
+    "roteiro-peru-machu-picchu-brasileiros": "/seguro-viagem/peru",
+    "seguro-roteiros-americas": "/seguro-viagem",
+    "seguro-viagem-asia-oriente-medio": "/seguro-viagem",
+    "seguro-viagem-africa-oceania-brasil": "/seguro-viagem",
+    "seguro-viagem-ilhas-caribe": "/seguro-viagem/republica-dominicana"
   }
 }

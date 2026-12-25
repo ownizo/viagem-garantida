@@ -3,6 +3,7 @@ title: 'Países que exigem seguro viagem em 2027: lista para brasileiros'
 seoTitle: 'Países que exigem seguro viagem em 2027'
 description: 'Geórgia, Quênia, Tanzânia, Zanzibar, Cuba e Catar exigem seguro de visitantes; na Argentina, a declaração ainda não é pedida. Veja datas, mínimos e onde comprar.'
 category: destinos
+travelTopic: documentos
 pubDate: 2026-11-21
 updatedDate: 2026-12-08
 readingTime: 5

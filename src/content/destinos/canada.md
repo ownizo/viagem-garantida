@@ -48,7 +48,7 @@ Estudantes e participantes de programas de trabalho podem ter que apresentar um 
 
 ## Como comparar
 
-Se o roteiro inclui trechos nos Estados Unidos, selecione os dois países. Veja também [como comparar para este destino](/blog/seguro-roteiros-americas#guia-024).
+Se o roteiro inclui trechos nos Estados Unidos, selecione os dois países. Veja também [como comparar para este destino](/seguro-viagem).
 
 [Comparar seguros para o Canadá](/cotacao?residencia=BR&destinos=CA) · [Conferir documentos e preparar a viagem](/planejar)
 

@@ -21,7 +21,7 @@ faqs:
     a: "Não é exigido na imigração para turismo. Ainda assim, sem seguro o visitante paga integralmente qualquer atendimento, e os preços estão entre os mais altos do mundo."
   - q: "Qual limite médico escolher para os EUA?"
     a: "O mais alto que couber no orçamento. Uma internação simples pode passar de dezenas de milhares de dólares. Compare também se a assistência paga diretamente ao hospital."
-related: ['seguro-viagem-cidades-estados-unidos', 'coberturas-medicas-essenciais', 'seguro-roteiros-eua-europa-ocidental']
+related: ['seguro-viagem-cidades-estados-unidos', 'coberturas-medicas-essenciais', 'seguro-viagem-estados-unidos-quanto-contratar']
 updatedDate: 2026-11-29
 order: 1
 ---
@@ -51,7 +51,7 @@ Por isso as seguradoras tratam os EUA à parte, e o preço de um plano com Estad
 
 ## Como comparar
 
-Informe os Estados Unidos como destino e a idade de todos os viajantes. Ordene as ofertas por cobertura para ver primeiro os limites de despesas médicas mais altos, o critério que mais pesa nesta viagem. Veja também [como comparar para este destino](/blog/seguro-roteiros-eua-europa-ocidental#guia-001).
+Informe os Estados Unidos como destino e a idade de todos os viajantes. Ordene as ofertas por cobertura para ver primeiro os limites de despesas médicas mais altos, o critério que mais pesa nesta viagem. Veja também [como comparar para este destino](/blog/seguro-viagem-estados-unidos-quanto-contratar).
 
 [Comparar seguros para os Estados Unidos](/cotacao?residencia=BR&destinos=US) · [Conferir documentos e preparar a viagem](/planejar)
 

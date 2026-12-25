@@ -20,7 +20,7 @@ faqs:
     a: "O certificado de febre amarela (CIVP) é exigido de quem chega do Brasil, e a fiscalização pode acontecer também nas fronteiras terrestres. Tome a vacina com pelo menos 10 dias de antecedência."
   - q: "Preciso de seguro para um bate-volta em Ciudad del Este?"
     a: "Não é exigido, mas um acidente ou mal-estar do lado paraguaio é atendido na rede local, com cobrança. Um seguro de poucos dias cobre esse risco."
-related: ['seguro-roteiros-americas', 'seguro-viagem-duracao-dias-meses', 'coberturas-medicas-essenciais']
+related: ['coberturas-medicas-essenciais', 'seguro-viagem-duracao-dias-meses', 'coberturas-medicas-essenciais']
 updatedDate: 2026-11-29
 order: 20
 ---
@@ -44,7 +44,7 @@ Mesmo um bate-volta pode terminar em um pronto-socorro. Contrate um seguro com a
 
 ## Compras e furtos
 
-Em áreas de comércio movimentadas, guarde notas fiscais e registre qualquer furto na polícia no mesmo dia: a cobertura de bagagem costuma exigir o boletim. Veja também [como comparar para este destino](/blog/seguro-roteiros-americas#guia-029).
+Em áreas de comércio movimentadas, guarde notas fiscais e registre qualquer furto na polícia no mesmo dia: a cobertura de bagagem costuma exigir o boletim. Veja também [como comparar para este destino](/seguro-viagem).
 
 [Comparar seguros para o Paraguai](/cotacao?residencia=BR&destinos=PY) · [Conferir documentos e preparar a viagem](/planejar)
 

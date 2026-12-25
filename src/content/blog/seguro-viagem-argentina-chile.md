@@ -2,6 +2,7 @@
 title: "Seguro viagem para Argentina e Chile no mesmo roteiro"
 description: "Como preencher uma cotação para dois países, conferir as datas da travessia e verificar se passeios na neve entram na cobertura."
 category: destinos
+travelTopic: roteiros
 pubDate: 2026-11-29
 readingTime: 2
 ---

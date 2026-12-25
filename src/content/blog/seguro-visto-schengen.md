@@ -3,6 +3,7 @@ title: 'Seguro para visto Schengen: os requisitos dos 30 000 € explicados'
 seoTitle: "Seguro para visto Schengen: requisitos dos 30 000 €"
 description: "Seguro para visto Schengen: mínimo de 30 000 €, válido em todo o espaço Schengen e durante toda a estadia, com repatriação. Como obter o certificado."
 category: tipos
+travelTopic: documentos
 pubDate: 2026-11-25
 readingTime: 7
 kicker: 'Visto Schengen'

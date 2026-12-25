@@ -20,7 +20,7 @@ faqs:
     a: "Sim. A Bolívia exige o Certificado Internacional de Vacinação ou Profilaxia (CIVP) contra febre amarela de quem chega do Brasil. Para fronteiras terrestres, leve-o impresso."
   - q: "O seguro viagem cobre mal de altitude?"
     a: "O mal de altitude costuma ser tratado como doença súbita, mas muitos planos limitam atividades acima de certa altitude. Confira esse limite e a remoção médica."
-related: ['destinos-america-do-sul-em-alta', 'seguro-roteiros-americas', 'seguro-viagem-neve-praia-deserto']
+related: ['destinos-america-do-sul-em-alta', 'coberturas-medicas-essenciais', 'seguro-viagem-ski-neve']
 updatedDate: 2026-11-29
 order: 21
 ---
@@ -44,7 +44,7 @@ As melhores clínicas privadas ficam em La Paz e Santa Cruz de la Sierra. Fora d
 
 ## Estradas e passeios de 4x4
 
-Os passeios pelo altiplano são feitos em 4x4 por estradas de terra. Confira se o plano cobre acidentes nesses passeios e escolha operadores reconhecidos. Veja também [como comparar para este destino](/blog/seguro-roteiros-americas#guia-032).
+Os passeios pelo altiplano são feitos em 4x4 por estradas de terra. Confira se o plano cobre acidentes nesses passeios e escolha operadores reconhecidos. Veja também [como comparar para este destino](/seguro-viagem).
 
 [Comparar seguros para a Bolívia](/cotacao?residencia=BR&destinos=BO) · [Conferir documentos e preparar a viagem](/planejar)
 

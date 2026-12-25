@@ -21,7 +21,7 @@ faqs:
     a: "Confira a lista da Anvisa e a orientação da representação de Moçambique: países africanos costumam exigir o CIVP de quem chega de países com risco, como o Brasil."
   - q: "Por que a evacuação médica é tão importante em Moçambique?"
     a: "Fora de Maputo, os recursos são limitados, e um caso grave costuma exigir transporte aéreo para a África do Sul, uma despesa muito alta."
-related: ['seguro-viagem-africa-oceania-brasil', 'exclusoes-seguro-de-viagem', 'o-que-fazer-emergencia-medica-estrangeiro']
+related: ['coberturas-medicas-essenciais', 'exclusoes-seguro-de-viagem', 'o-que-fazer-emergencia-medica-estrangeiro']
 updatedDate: 2026-11-29
 order: 31
 ---
@@ -44,7 +44,7 @@ A malária existe em todo o país, inclusive nas praias. Marque uma consulta de 
 
 ## Mergulho e natureza
 
-O mergulho no Tofo, em Ponta do Ouro e no Bazaruto é de nível mundial. Confira se o seguro inclui **mergulho com cilindro**, até que profundidade, e se cobre tratamento em **câmara hiperbárica**. Para safáris nos parques nacionais, confira se as atividades estão cobertas. Veja também o guia de [roteiros na África e na Oceania](/blog/seguro-viagem-africa-oceania-brasil).
+O mergulho no Tofo, em Ponta do Ouro e no Bazaruto é de nível mundial. Confira se o seguro inclui **mergulho com cilindro**, até que profundidade, e se cobre tratamento em **câmara hiperbárica**. Para safáris nos parques nacionais, confira se as atividades estão cobertas. Veja também o guia de [roteiros na África e na Oceania](/seguro-viagem).
 
 [Comparar seguros para Moçambique](/cotacao?residencia=BR&destinos=MZ) · [Conferir documentos e preparar a viagem](/planejar)
 

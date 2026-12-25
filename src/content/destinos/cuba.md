@@ -21,7 +21,7 @@ faqs:
     a: "Sim, o visto de turista. Ele é obtido por agências, companhias aéreas ou representações consulares cubanas. Além disso, é preciso preencher o formulário digital D'Viajeros antes do voo."
   - q: "Qual limite médico o seguro deve ter?"
     a: "As autoridades não publicam de forma consistente um valor mínimo e as fontes divergem. Escolha um limite confortável e confirme os requisitos atuais com a companhia aérea ou a agência antes de viajar."
-related: ['paises-que-exigem-seguro-de-viagem', 'seguro-viagem-ilhas-caribe', 'coberturas-medicas-essenciais']
+related: ['paises-que-exigem-seguro-de-viagem', 'coberturas-medicas-essenciais', 'coberturas-medicas-essenciais']
 updatedDate: 2026-11-29
 order: 22
 ---
@@ -50,7 +50,7 @@ Por causa do embargo dos Estados Unidos, apólices emitidas ou administradas por
 
 ## Saúde em Cuba
 
-Os turistas são atendidos em clínicas internacionais com cobrança própria. Fora de Havana e Varadero os recursos podem ser limitados, inclusive medicamentos. Leve seus remédios de uso contínuo na embalagem original e dê importância ao limite de **remoção e repatriação**. Veja também [como comparar para este destino](/blog/seguro-viagem-ilhas-caribe#guia-039).
+Os turistas são atendidos em clínicas internacionais com cobrança própria. Fora de Havana e Varadero os recursos podem ser limitados, inclusive medicamentos. Leve seus remédios de uso contínuo na embalagem original e dê importância ao limite de **remoção e repatriação**. Veja também [como comparar para este destino](/seguro-viagem/republica-dominicana).
 
 [Comparar seguros para Cuba](/cotacao?residencia=BR&destinos=CU) · [Conferir documentos e preparar a viagem](/planejar)
 

@@ -43,7 +43,7 @@ Planos vendidos como "Europa" ou "Schengen" podem excluir o Reino Unido. Se o ro
 
 ## Estudos e estadias longas
 
-Quem vai estudar ou trabalhar no Reino Unido entra em outro regime de imigração, com regras próprias de acesso ao NHS. Veja o guia de [seguro exigido por escolas e universidades](/blog/seguro-exigido-universidades-estrangeiro). Veja também [como comparar para este destino](/blog/seguro-roteiros-eua-europa-ocidental#guia-006).
+Quem vai estudar ou trabalhar no Reino Unido entra em outro regime de imigração, com regras próprias de acesso ao NHS. Veja o guia de [seguro exigido por escolas e universidades](/blog/seguro-exigido-universidades-estrangeiro). Veja também [como comparar para este destino](/blog/seguro-viagem-europa-brasileiros).
 
 [Comparar seguros para o Reino Unido](/cotacao?residencia=BR&destinos=GB) · [Conferir documentos e preparar a viagem](/planejar)
 

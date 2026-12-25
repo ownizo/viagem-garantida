@@ -80,7 +80,7 @@ Despesas de um familiar que acompanha o paciente internado, ou passagem e hosped
 
 ### Cancelamento
 
-Reembolsa as despesas já pagas e não recuperáveis — voos, hotel, pacote — se tiver de cancelar por um **motivo coberto**: doença grave, acidente, falecimento de familiar, convocatória judicial, entre outros. Só funciona se for contratado com antecedência e se o capital corresponder ao custo total da viagem. Veja o [guia completo de cancelamento](/blog/seguro-cancelamento-viagem-guia) e o artigo sobre [seguro de viagem com cancelamento incluído](/blog/seguro-viagem-com-cancelamento).
+Reembolsa as despesas já pagas e não recuperáveis — voos, hotel, pacote — se tiver de cancelar por um **motivo coberto**: doença grave, acidente, falecimento de familiar, convocatória judicial, entre outros. Só funciona se for contratado com antecedência e se o capital corresponder ao custo total da viagem. Veja o [guia completo de cancelamento](/blog/seguro-cancelamento-viagem-guia) e o artigo sobre [seguro de viagem com cancelamento incluído](/blog/seguro-cancelamento-viagem-guia).
 
 ### Interrupção e retorno antecipado
 

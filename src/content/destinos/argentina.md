@@ -27,7 +27,7 @@ faqs:
     a: "Em cotações de referência de 6 de dezembro de 2026, para um viajante de 35 anos, 15 dias e sem cobertura de cancelamento, as ofertas para Argentina, Chile, México e Uruguai partiam de R$ 196, com mediana de R$ 355. O preço muda com datas, idade e coberturas: faça a cotação com os seus dados."
   - q: "Existe um valor mínimo de cobertura médica?"
     a: "As orientações oficiais não fixam um valor mínimo universal para turistas. Escolha um limite confortável e com pagamento direto, porque o atendimento privado é caro."
-related: ['argentina-hospital-publico-turistas-seguro', 'seguro-viagem-argentina-chile', 'seguro-roteiros-americas', 'seguro-viagem-ski-neve']
+related: ['argentina-hospital-publico-turistas-seguro', 'seguro-viagem-argentina-chile', 'argentina-hospital-publico-turistas-seguro', 'seguro-viagem-ski-neve']
 updatedDate: 2026-12-10
 order: 2
 ---
@@ -61,7 +61,7 @@ Em El Calafate, El Chaltén e Ushuaia, as distâncias entre as localidades são 
 
 ## Roteiro com o Chile
 
-Muita gente cruza a cordilheira entre Mendoza e Santiago. Selecione os dois países na cotação e confira as datas da travessia no guia de [Argentina e Chile no mesmo roteiro](/blog/seguro-viagem-argentina-chile). Os guias do [Chile](/seguro-viagem/chile) e do [Uruguai](/seguro-viagem/uruguai) trazem as regras de cada país. Veja também [como comparar para este destino](/blog/seguro-roteiros-americas#guia-026).
+Muita gente cruza a cordilheira entre Mendoza e Santiago. Selecione os dois países na cotação e confira as datas da travessia no guia de [Argentina e Chile no mesmo roteiro](/blog/seguro-viagem-argentina-chile). Os guias do [Chile](/seguro-viagem/chile) e do [Uruguai](/seguro-viagem/uruguai) trazem as regras de cada país. Veja também [como comparar para este destino](/blog/argentina-hospital-publico-turistas-seguro).
 
 [Comparar seguros para a Argentina](/cotacao?residencia=BR&destinos=AR) · [Conferir documentos e preparar a viagem](/planejar)
 

@@ -20,7 +20,7 @@ faqs:
     a: "Não é pedido na entrada para turismo, mas é recomendado: o turista é atendido em hospitais privados, que costumam pedir garantia de pagamento."
   - q: "O seguro cobre o passeio de balão na Capadócia?"
     a: "Depende do plano. O voo de balão pode estar excluído ou ter limites. Confira as condições e marque esportes de aventura no comparador."
-related: ['seguro-roteiros-europa-norte-central', 'exclusoes-seguro-de-viagem', 'coberturas-medicas-essenciais']
+related: ['seguro-viagem-europa-brasileiros', 'exclusoes-seguro-de-viagem', 'coberturas-medicas-essenciais']
 updatedDate: 2026-11-29
 order: 23
 ---
@@ -49,7 +49,7 @@ A Turquia é muito procurada para transplante capilar, tratamentos dentários e 
 
 ## Calor, estrada e furtos
 
-No verão, desidratação, insolação e intoxicação alimentar são os problemas mais frequentes. Se alugar carro, confira a responsabilidade civil. Em Istambul, guarde cópia digital do passaporte e registre qualquer furto na polícia no mesmo dia. Veja também [como comparar para este destino](/blog/seguro-roteiros-europa-norte-central#guia-023).
+No verão, desidratação, insolação e intoxicação alimentar são os problemas mais frequentes. Se alugar carro, confira a responsabilidade civil. Em Istambul, guarde cópia digital do passaporte e registre qualquer furto na polícia no mesmo dia. Veja também [como comparar para este destino](/blog/seguro-viagem-europa-brasileiros).
 
 [Comparar seguros para a Turquia](/cotacao?residencia=BR&destinos=TR) · [Conferir documentos e preparar a viagem](/planejar)
 

@@ -21,7 +21,7 @@ faqs:
     a: "Não é pedido na entrada. Mesmo assim, o atendimento nas zonas turísticas é privado e caro, e um seguro com pagamento direto evita adiantar a conta."
   - q: "O seguro do pacote é suficiente?"
     a: "Muitas vezes é um seguro básico, com limites médicos baixos e sem cancelamento. Compare os limites antes de dispensar um plano próprio."
-related: ['seguro-viagem-ilhas-caribe', 'seguro-cancelamento-viagem-guia', 'seguro-viagem-familias']
+related: ['coberturas-medicas-essenciais', 'seguro-cancelamento-viagem-guia', 'seguro-viagem-familias']
 updatedDate: 2026-11-29
 order: 19
 ---
@@ -48,7 +48,7 @@ Buggy, mergulho, parasail e passeios de lancha às ilhas Saona e Catalina são m
 
 ## Mosquitos e sol
 
-Use repelente, sobretudo no fim do dia, e protetor solar alto. A desidratação é uma das causas mais comuns de ida ao médico nos resorts. Veja também [como comparar para este destino](/blog/seguro-viagem-ilhas-caribe#guia-036).
+Use repelente, sobretudo no fim do dia, e protetor solar alto. A desidratação é uma das causas mais comuns de ida ao médico nos resorts. Veja também [como comparar para este destino](/seguro-viagem/republica-dominicana).
 
 [Comparar seguros para a República Dominicana](/cotacao?residencia=BR&destinos=DO) · [Conferir documentos e preparar a viagem](/planejar)
 

@@ -45,7 +45,7 @@ picks:
       note: "Mora fora do Brasil? O comparador mostra as ofertas do seu país de residência, que podem ser diferentes destas."
 ---
 
-Quando se compara seguros de viagem, a tentação é olhar primeiro para o preço e depois para uma lista de coberturas com dezenas de linhas. Na prática, há meia dúzia de coberturas que decidem quase tudo. São as coberturas médicas e de assistência — as que entram em ação quando alguém adoece ou se magoa longe de casa.
+Quando se compara seguros de viagem, a tentação é olhar primeiro para o preço e depois para uma lista de coberturas com dezenas de linhas. Na prática, há meia dúzia de coberturas que decidem quase tudo. São as coberturas médicas e de assistência — as que entram em ação quando alguém adoece ou se machuca longe de casa.
 
 ## 1. Despesas médicas e hospitalização
 
@@ -53,7 +53,7 @@ Quando se compara seguros de viagem, a tentação é olhar primeiro para o preç
 
 **O que avaliar:**
 
-- **O capital.** Deve ser proporcional ao custo dos cuidados de saúde no destino. Um internação com cirurgia nos Estados Unidos, no Canadá, no Japão ou na Suíça pode atingir valores de seis dígitos. Para estes destinos, procure capitais muito elevados; para a Europa, o capital pode ser mais moderado, mas nunca simbólico.
+- **O capital.** Deve ser proporcional ao custo dos cuidados de saúde no destino. Uma internação com cirurgia nos Estados Unidos, no Canadá, no Japão ou na Suíça pode atingir valores de seis dígitos. Para estes destinos, procure capitais muito elevados; para a Europa, o capital pode ser mais moderado, mas nunca simbólico.
 - **Pagamento direto.** As melhores assistências pagam diretamente ao hospital. Sem isso, o viajante tem que adiantar o valor e pedir reembolso depois.
 - **Franquia.** Algumas apólices deduzem um valor fixo a cada sinistro. Confirme o valor.
 - **Despesas após o retorno.** Algumas apólices cobrem, durante um período limitado, tratamentos no Brasil relacionados ao acidente ocorrido na viagem.

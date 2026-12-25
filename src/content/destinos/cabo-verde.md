@@ -20,7 +20,7 @@ faqs:
     a: "Sim. O CDAM, emitido pelo Ministério da Saúde, dá acesso ao sistema público cabo-verdiano. Ele não cobre clínicas privadas nem evacuação, que são as despesas mais caras neste destino."
   - q: "Por que a remoção médica é tão importante em Cabo Verde?"
     a: "Nas ilhas mais turísticas, os recursos para casos graves são limitados. Um acidente sério pode exigir transporte para outra ilha ou para fora do país."
-related: ['seguro-viagem-africa-oceania-brasil', 'coberturas-medicas-essenciais', 'seguro-viagem-familias']
+related: ['coberturas-medicas-essenciais', 'coberturas-medicas-essenciais', 'seguro-viagem-familias']
 updatedDate: 2026-11-29
 order: 29
 ---
@@ -47,7 +47,7 @@ Sal e Boa Vista são referências em kitesurf e windsurf, e há bom mergulho em 
 
 ## Pacotes com tudo incluído
 
-Muitas famílias viajam a Cabo Verde em pacote. O seguro incluído, quando existe, costuma ser básico, com despesas médicas baixas e sem cancelamento. Compare os limites. Veja também [como comparar para este destino](/blog/seguro-viagem-africa-oceania-brasil#guia-060).
+Muitas famílias viajam a Cabo Verde em pacote. O seguro incluído, quando existe, costuma ser básico, com despesas médicas baixas e sem cancelamento. Compare os limites. Veja também [como comparar para este destino](/seguro-viagem).
 
 [Comparar seguros para Cabo Verde](/cotacao?residencia=BR&destinos=CV) · [Conferir documentos e preparar a viagem](/planejar)
 

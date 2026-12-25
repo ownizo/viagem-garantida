@@ -3,6 +3,7 @@ title: 'Argentina 2027: hospital público passou a cobrar dos turistas, e o segu
 seoTitle: 'Argentina 2027: hospital cobra turistas; seguro é exigido?'
 description: 'Os hospitais nacionais argentinos cobram de turistas o atendimento que não é emergência. A declaração de seguro na entrada ainda não é pedida. Veja o que vale e o que levar.'
 category: destinos
+travelTopic: roteiros
 pubDate: 2026-12-08
 readingTime: 4
 kicker: 'Argentina'

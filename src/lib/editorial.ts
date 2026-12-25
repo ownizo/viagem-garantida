@@ -10,10 +10,11 @@ export const CLUSTERS = data.clusters;
 export const GUIDES = data.guides as unknown as Record<string, Decision>;
 export const DESTINATIONS = data.destinations as unknown as Record<string, Decision>;
 export const REDIRECTS = data.redirects as Record<string, string>;
+export const DESTINATION_REDIRECTS = (data as Record<string, unknown>).destinationRedirects as Record<string, string> ?? {};
 export const SOURCES = data.sources as Record<string, { name: string; url: string }>;
 export const isActiveGuide = (slug: string) => Object.hasOwn(GUIDES, slug);
 export const reviewLabel = (decision: Decision) => decision.reviewedAt
-    ? 'Revisado por Hugo Gonçalves' : 'Responsável pela revisão editorial: Hugo Gonçalves';
+    ? 'Revisado por Hugo Gonçalves' : 'Supervisão editorial: Hugo Gonçalves';
 export const guideTitle = (slug: string, fallback: string) => GUIDES[slug]?.title ?? fallback;
 export const quotePath = (d: Decision) => {
     const params = new URLSearchParams({ residencia: 'BR' });
@@ -32,8 +33,8 @@ export function decisionMarkdown(d: Decision) {
         'As garantias, franquias, elegibilidade e exclusões dependem da documentação da oferta. A SUSEP é uma referência educativa brasileira; não implica que os produtos da HelloSafe sejam registrados na SUSEP.',
         '## Fontes consultadas em ' + EDITORIAL.updatedAt,
         ...d.sources.map(key => '- [' + SOURCES[key].name + '](' + SOURCES[key].url + ')'),
-        reviewLabel(d) + ' (' + EDITORIAL.reviewer.role + ')' + (d.reviewedAt ? ' — ' + d.reviewedAt : ' — revisão humana pendente.'),
-        '[Opinião do responsável editorial sobre este tema](https://viagemgarantida.com/guias/' + d.cluster + '#opiniao-editorial)',
+        reviewLabel(d) + ' (' + EDITORIAL.reviewer.role + ')' + (d.reviewedAt ? ' — ' + d.reviewedAt : ''),
+        '[Diretriz do responsável editorial sobre este tema](https://viagemgarantida.com/guias/' + d.cluster + '#opiniao-editorial)',
         '[' + d.cta + '](https://viagemgarantida.com' + quotePath(d) + ')'
     ].join('\n\n');
 }

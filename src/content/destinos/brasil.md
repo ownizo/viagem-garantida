@@ -21,7 +21,7 @@ faqs:
     a: "O SUS é universal e atende quem está no Brasil. Na prática, porém, muitos visitantes acabam em hospitais privados, mais perto da hospedagem e mais rápidos, onde a conta é integralmente privada."
   - q: "Estrangeiro precisa de seguro viagem para entrar no Brasil?"
     a: "O Brasil não exige seguro viagem na entrada para turismo. As regras de visto dependem da nacionalidade: confira o quadro do Itamaraty."
-related: ['seguro-viagem-africa-oceania-brasil', 'coberturas-medicas-essenciais', 'o-que-fazer-emergencia-medica-estrangeiro']
+related: ['coberturas-medicas-essenciais', 'coberturas-medicas-essenciais', 'o-que-fazer-emergencia-medica-estrangeiro']
 updatedDate: 2026-11-29
 order: 90
 ---
@@ -52,6 +52,6 @@ O seguro viagem permite ir ao privado sem adiantar dinheiro, ter uma central de 
 
 ## Visitas longas à família
 
-Quem passa várias semanas com a família no Brasil deve conferir a **duração máxima** do plano e, se viaja com crianças, as coberturas de acompanhamento de menores. Veja também [como comparar para este destino](/blog/seguro-viagem-africa-oceania-brasil#guia-059).
+Quem passa várias semanas com a família no Brasil deve conferir a **duração máxima** do plano e, se viaja com crianças, as coberturas de acompanhamento de menores. Veja também [como comparar para este destino](/seguro-viagem).
 
 *Informações conferidas em novembro de 2026.*

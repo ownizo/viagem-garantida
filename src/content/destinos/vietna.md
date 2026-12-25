@@ -21,7 +21,7 @@ faqs:
     a: "Só se tiver habilitação de moto válida e reconhecida no país, usar capacete e não estiver sob efeito de álcool. Sem isso, os acidentes costumam ser excluídos. O loop de Ha Giang é um caso clássico de recusa."
   - q: "Onde há bons hospitais no Vietnã?"
     a: "Hanói, Ho Chi Minh e Da Nang têm hospitais e clínicas internacionais com preços privados. No resto do país, os recursos são limitados e um caso grave pode exigir remoção."
-related: ['seguro-viagem-asia-oriente-medio', 'exclusoes-seguro-de-viagem', 'seguro-medico-de-viagem']
+related: ['coberturas-medicas-essenciais', 'exclusoes-seguro-de-viagem', 'coberturas-medicas-essenciais']
 updatedDate: 2026-11-29
 order: 28
 ---
@@ -48,7 +48,7 @@ As trilhas nas montanhas do norte, as cavernas de Phong Nha e o mergulho em Nha 
 
 ## Prevenção
 
-Marque uma consulta de medicina do viajante antes de partir, use repelente contra a dengue e beba água mineral. Intoxicações alimentares leves são o problema mais comum. Veja também [como comparar para este destino](/blog/seguro-viagem-asia-oriente-medio#guia-046).
+Marque uma consulta de medicina do viajante antes de partir, use repelente contra a dengue e beba água mineral. Intoxicações alimentares leves são o problema mais comum. Veja também [como comparar para este destino](/seguro-viagem).
 
 [Comparar seguros para o Vietnã](/cotacao?residencia=BR&destinos=VN) · [Conferir documentos e preparar a viagem](/planejar)
 
