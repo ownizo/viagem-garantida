@@ -1,11 +1,13 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import PageHeader from '../components/PageHeader.astro';
-import { SITE, PARTNER, LEGAL_UPDATED } from '../site';
+import { SITE, PARTNER } from '../site';
+
+const COOKIES_UPDATED = '25 de dezembro de 2026';
 ---
 
 <Layout title="Política de cookies" description="Que cookies e armazenamento local usa a Viagem Garantida e como gerenciar as suas preferências.">
-    <PageHeader eyebrow="Cookies" title="Política de" accent="cookies" intro={`Última atualização: ${LEGAL_UPDATED}.`}>
+    <PageHeader eyebrow="Cookies" title="Política de" accent="cookies" intro={`Última atualização: ${COOKIES_UPDATED}.`}>
         <button type="button" data-cookie-settings class="btn-primary mt-8">Gerenciar preferências de cookies</button>
     </PageHeader>
 
@@ -48,7 +50,7 @@ import { SITE, PARTNER, LEGAL_UPDATED } from '../site';
 
             <h2>Conteúdos e sites de terceiros</h2>
             <p>
-                O comparador é carregado a partir dos servidores da {PARTNER.name} (hellosafe.com e atlas.hellosafe.com), que recebem o seu endereço IP e podem usar os cookies ou o armazenamento local necessários à comparação e à contratação, nos termos da política de cookies da {PARTNER.name}.
+                As ofertas do comparador são pedidas à {PARTNER.name} pelo nosso servidor, sem cookies da {PARTNER.name}. Só quando você escolhe uma oferta e abre a janela de contratação é que o seu navegador se liga aos servidores da {PARTNER.name} (hellosafe.com), que recebem o seu endereço IP e podem usar os cookies ou o armazenamento local necessários à contratação, nos termos da política de cookies da {PARTNER.name}.
             </p>
 
             <h2>Como gerenciar</h2>

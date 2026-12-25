@@ -18,7 +18,7 @@ faqs:
   - q: "Qual a cobertura mínima do seguro viagem para a Europa?"
     a: "Para o pedido de visto Schengen, o mínimo é de 30 mil euros em despesas médicas, com validade em todo o território e no período da viagem. Para turismo sem visto não há mínimo exigido na entrada, mas um limite alto evita surpresas: os planos do nosso comparador citam, por exemplo, despesas médicas até 300.000 €."
   - q: "Quanto custa um seguro viagem para a Europa?"
-    a: "Em cotações de referência de 6 de dezembro de 2026, para um viajante de 35 anos, 15 dias e sem cobertura de cancelamento, as ofertas para Portugal, França, Itália, Espanha e Reino Unido partiam de R$ 276, com mediana de R$ 426. O preço muda com datas, idade e coberturas: faça a cotação com os seus dados."
+    a: "Em cotações de referência de 20 de dezembro de 2026, para um viajante de 35 anos, 15 dias e sem cobertura de cancelamento, as ofertas para Portugal, França, Itália, Espanha e Reino Unido partiam de R$ 271, com mediana de R$ 419. O preço muda com datas, idade e coberturas: faça a cotação com os seus dados."
   - q: "Quais documentos preciso para viajar à Europa como turista?"
     a: "Passaporte válido e, na fronteira, podem ser pedidos comprovantes de hospedagem, recursos e passagem de volta. O ETIAS ainda não funciona. Quem vai a Portugal pode consultar o CDAM no Ministério da Saúde. Quem pede visto Schengen segue a lista do consulado, que inclui o seguro."
   - q: "O ETIAS já é obrigatório para brasileiros?"
@@ -85,7 +85,7 @@ Se você quer usar a assistência pública prevista em acordo internacional, con
 
 ## Quanto custa o seguro viagem para a Europa
 
-A tabela de preços de referência em reais está mais abaixo nesta página, na linha de Portugal, França, Itália, Espanha e Reino Unido. Para um roteiro por vários países, veja o [guia de seguro viagem para a Europa](/blog/pb4-cdam-portugal-substitui-seguro-viagem) e o [índice de preços por duração e idade](/precos-seguro-viagem).
+A tabela de preços de referência em reais está mais abaixo nesta página, na linha de Portugal, França, Itália, Espanha e Reino Unido. Se o roteiro inclui Portugal ou Itália, veja também [o que o PB4 (CDAM) não cobre](/blog/pb4-cdam-portugal-substitui-seguro-viagem) e o [índice de preços por duração e idade](/precos-seguro-viagem).
 
 ## Como comparar o mesmo roteiro
 

@@ -1,6 +1,6 @@
 ---
 title: 'Cotação de seguro viagem internacional em reais'
-seoTitle: "Cotação de seguro viagem em reais"
+seoTitle: "Seguro viagem internacional em reais: como cotar"
 description: "A cotação de seguro viagem internacional em reais mostra o preço na própria página. O valor depende de destino, datas, idade e coberturas. Confira a franquia antes de contratar."
 category: tipos
 travelTopic: orcamento
@@ -52,7 +52,7 @@ faqs:
   - q: "Como fazer a cotação de seguro viagem internacional em reais?"
     a: "Selecione Brasil como residência, informe destino, datas de ida e volta e a idade de cada viajante. A cotação mostra o preço em reais na própria página. Confira a moeda, se o valor é inicial ou total, e a franquia de cada oferta antes de contratar. A venda é da HelloSafe."
   - q: "Qual o preço e o valor de um seguro viagem internacional?"
-    a: "Em cotações da HelloSafe de 6 de dezembro de 2026, um seguro de 15 dias para um viajante de 35 anos, sem cancelamento, teve preço mínimo de R$ 196 a R$ 415 e mediana de R$ 355 a R$ 734, conforme o destino. O valor da sua viagem depende de datas, idade, coberturas e franquia. A tabela por duração e idade está no índice de preços de seguro viagem."
+    a: "Em cotações da HelloSafe de 20 de dezembro de 2026, um seguro de 15 dias para um viajante de 35 anos, sem cancelamento, teve preço mínimo de R$ 192 a R$ 407 e mediana de R$ 349 a R$ 721, conforme o destino. O valor da sua viagem depende de datas, idade, coberturas e franquia. A tabela por duração e idade está no índice de preços de seguro viagem."
   - q: "O seguro viagem pode ser cotado e pago em reais?"
     a: "Para quem mora no Brasil, o comparador mostra o preço em reais. Cada oferta informa a moeda do preço e das coberturas; os limites médicos costumam vir em euros ou dólares. Confira a moeda ao lado de cada valor antes de pagar."
   - q: "Preciso conferir a franquia antes de contratar?"

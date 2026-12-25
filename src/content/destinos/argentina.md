@@ -24,7 +24,7 @@ faqs:
   - q: "Brasileiro pode entrar na Argentina com RG?"
     a: "Sim. O brasileiro pode entrar com o RG em bom estado ou com o passaporte válido, para turismo de até 90 dias."
   - q: "Quanto custa um seguro viagem para a Argentina?"
-    a: "Em cotações de referência de 6 de dezembro de 2026, para um viajante de 35 anos, 15 dias e sem cobertura de cancelamento, as ofertas para Argentina, Chile, México e Uruguai partiam de R$ 196, com mediana de R$ 355. O preço muda com datas, idade e coberturas: faça a cotação com os seus dados."
+    a: "Em cotações de referência de 20 de dezembro de 2026, para um viajante de 35 anos, 15 dias e sem cobertura de cancelamento, as ofertas para Argentina, Chile, México e Uruguai partiam de R$ 192, com mediana de R$ 349. O preço muda com datas, idade e coberturas: faça a cotação com os seus dados."
   - q: "Existe um valor mínimo de cobertura médica?"
     a: "As orientações oficiais não fixam um valor mínimo universal para turistas. Escolha um limite confortável e com pagamento direto, porque o atendimento privado é caro."
 related: ['argentina-hospital-publico-turistas-seguro', 'seguro-viagem-argentina-chile', 'argentina-hospital-publico-turistas-seguro', 'seguro-viagem-ski-neve']
@@ -65,4 +65,4 @@ Muita gente cruza a cordilheira entre Mendoza e Santiago. Selecione os dois paí
 
 [Comparar seguros para a Argentina](/cotacao?residencia=BR&destinos=AR) · [Conferir documentos e preparar a viagem](/planejar)
 
-*Regras de entrada conferidas em 8 de dezembro de 2026; preços de referência de 6 de dezembro de 2026. Confirme na fonte oficial antes de embarcar.*
+*Regras de entrada conferidas em 8 de dezembro de 2026; preços de referência de 20 de dezembro de 2026. Confirme na fonte oficial antes de embarcar.*

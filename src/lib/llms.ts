@@ -13,7 +13,7 @@ export const PAGES = [
     ...EXPERIENCE_DESTINATIONS.map(d => ({path: '/passeios/'+d.slug, title: 'Passeios em '+d.city, desc: d.intro})),
     { path: '/planejar', title: 'Planejador de viagem', desc: 'Calculadora de cancelamento, verificação de documentos, comparação de benefícios e checklist.' },
     { path: '/', title: 'Página inicial', desc: 'Formulário de cotação de seguro de viagem: destinos, datas, idades dos viajantes, cancelamento. Compara ofertas de várias seguradoras disponibilizadas pela HelloSafe.' },
-    { path: '/cotacao', title: 'Comparar seguros', desc: 'Comparador da HelloSafe embutido; as ofertas aparecem por preço, podem ser ordenadas por cobertura e são contratadas na própria página.' },
+    { path: '/cotacao', title: 'Comparar seguros', desc: 'Comparador com ofertas da HelloSafe; aparecem na ordem recomendada pela HelloSafe, podem ser ordenadas por preço ou cobertura médica e são contratadas em uma janela da HelloSafe na própria página.' },
     { path: '/seguro-viagem', title: 'Seguro de viagem por destino', desc: 'Requisitos de entrada e coberturas a comparar por país: Estados Unidos, Brasil, Cuba, Japão, Tailândia, Cabo Verde, México, Canadá, Reino Unido.' },
     { path: '/coberturas', title: 'Coberturas', desc: 'Despesas médicas, repatriação, assistência 24h, cancelamento, bagagem, responsabilidade civil e acidentes pessoais.' },
     { path: '/seguro-cancelamento', title: 'Seguro de cancelamento', desc: 'O que cobre, exclusões habituais e porque deve ser contratado no dia da reserva.' },

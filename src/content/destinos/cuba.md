@@ -50,7 +50,7 @@ Por causa do embargo dos Estados Unidos, apólices emitidas ou administradas por
 
 ## Saúde em Cuba
 
-Os turistas são atendidos em clínicas internacionais com cobrança própria. Fora de Havana e Varadero os recursos podem ser limitados, inclusive medicamentos. Leve seus remédios de uso contínuo na embalagem original e dê importância ao limite de **remoção e repatriação**. Veja também [como comparar para este destino](/seguro-viagem/republica-dominicana).
+Os turistas são atendidos em clínicas internacionais com cobrança própria. Fora de Havana e Varadero os recursos podem ser limitados, inclusive medicamentos. Leve seus remédios de uso contínuo na embalagem original e dê importância ao limite de **remoção e repatriação**. Veja também [os países que exigem seguro viagem](/blog/paises-que-exigem-seguro-de-viagem).
 
 [Comparar seguros para Cuba](/cotacao?residencia=BR&destinos=CU) · [Conferir documentos e preparar a viagem](/planejar)
 

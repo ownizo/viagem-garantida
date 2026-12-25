@@ -103,6 +103,8 @@ const ldBlocks: Record<string, unknown>[] = [
             </div>
         </header>
 
+        <QuoteSection purpose={d.purpose} destinations={d.destinations} cancellation={d.cancellation} heading={country ? 'Ver preços para ' + country : d.cta} />
+
         {answer && <div class="mt-6"><DirectAnswer text={answer} /></div>}
 
         <div class="container-vg mt-8 grid gap-8 lg:grid-cols-[minmax(0,1fr)_300px]">
@@ -203,7 +205,6 @@ const ldBlocks: Record<string, unknown>[] = [
         </div>
 
         {picks && <div class="mt-12"><ProductPicks picks={picks} href="#comparar-aqui" /></div>}
-
-        <QuoteSection purpose={d.purpose} destinations={d.destinations} cancellation={d.cancellation} heading={country ? 'Ver preços para ' + country : d.cta} />
     </article>
+    <div class="container-vg mt-10"><ArticleSalesCta href="#comparar-aqui" position="final" title="Pronto para proteger sua viagem?" label={country ? 'Ver preços para ' + country : d.cta} /></div>
 </Layout>

@@ -21,7 +21,7 @@ faqs:
   - q: "O seguro viagem é obrigatório no Uruguai?"
     a: "Não é exigido na entrada para turismo. É recomendado porque o visitante paga o atendimento privado."
   - q: "Quanto custa um seguro viagem para o Uruguai?"
-    a: "Em cotações de referência de 6 de dezembro de 2026, para um viajante de 35 anos, 15 dias e sem cobertura de cancelamento, as ofertas para Argentina, Chile, México e Uruguai partiam de R$ 196, com mediana de R$ 355. O preço muda com datas, idade e coberturas: faça a cotação com os seus dados."
+    a: "Em cotações de referência de 20 de dezembro de 2026, para um viajante de 35 anos, 15 dias e sem cobertura de cancelamento, as ofertas para Argentina, Chile, México e Uruguai partiam de R$ 192, com mediana de R$ 349. O preço muda com datas, idade e coberturas: faça a cotação com os seus dados."
   - q: "Qual a cobertura médica mínima para viajar ao Uruguai?"
     a: "Não há valor mínimo exigido para turistas na entrada. Escolha um limite de despesas médicas confortável e, de preferência, com pagamento direto, porque o atendimento é privado e cobrado integralmente."
   - q: "Preciso de seguro para ir a Punta del Este no verão?"
@@ -65,4 +65,4 @@ Combina o Uruguai com a Argentina ou o Chile? Veja o [seguro para a Argentina](/
 
 [Comparar seguros para o Uruguai](/cotacao?residencia=BR&destinos=UY) · [Conferir documentos e preparar a viagem](/planejar)
 
-*Regras de entrada conferidas em novembro de 2026; preços de referência de 6 de dezembro de 2026. Confirme na fonte oficial antes de embarcar.*
+*Regras de entrada conferidas em novembro de 2026; preços de referência de 20 de dezembro de 2026. Confirme na fonte oficial antes de embarcar.*

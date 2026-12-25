@@ -48,7 +48,7 @@ Buggy, mergulho, parasail e passeios de lancha às ilhas Saona e Catalina são m
 
 ## Mosquitos e sol
 
-Use repelente, sobretudo no fim do dia, e protetor solar alto. A desidratação é uma das causas mais comuns de ida ao médico nos resorts. Veja também [como comparar para este destino](/seguro-viagem/republica-dominicana).
+Use repelente, sobretudo no fim do dia, e protetor solar alto. A desidratação é uma das causas mais comuns de ida ao médico nos resorts. Veja também [as coberturas médicas essenciais](/blog/coberturas-medicas-essenciais).
 
 [Comparar seguros para a República Dominicana](/cotacao?residencia=BR&destinos=DO) · [Conferir documentos e preparar a viagem](/planejar)
 
